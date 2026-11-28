@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Lying Lab Test Poster — How Not to Die on an Ordinary Tuesday</title>
-  <meta name="description" content="A printable 1-page forensic field poster cataloging 12 real medical emergencies where the first test, scan, or monitor printed 'normal'—and what to ask for instead." />
+  <title>The Lying Lab Test Poster (Volumes I &amp; II) — How Not to Die on an Ordinary Tuesday</title>
+  <meta name="description" content="A printable forensic field poster cataloging 24 real medical and forensic emergencies across Volumes I & II where the first test, scan, or monitor printed 'normal'—and what to ask for instead." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
   <style>
     .poster-sheet {
-      max-width: 1020px;
-      margin: 28px auto 48px;
+      max-width: 1040px;
+      margin: 26px auto 48px;
       background: #FFFFFF;
       border: 1px solid var(--rule-strong);
       border-top: 5px solid var(--crimson);
       border-radius: 14px;
-      padding: 32px 34px;
+      padding: 30px 32px;
       box-shadow: 0 12px 32px rgba(24, 24, 27, 0.06);
     }
     .poster-head {
@@ -27,8 +27,8 @@
       align-items: flex-end;
       gap: 16px;
       border-bottom: 2px solid var(--ink);
-      padding-bottom: 18px;
-      margin-bottom: 22px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
     }
     .poster-kicker {
       font-family: var(--font-mono);
@@ -41,7 +41,7 @@
     }
     .poster-head h1 {
       font-family: var(--font-serif);
-      font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+      font-size: clamp(1.9rem, 3.8vw, 2.65rem);
       line-height: 1.04;
       margin: 0 0 6px;
       letter-spacing: -0.02em;
@@ -50,7 +50,33 @@
       margin: 0;
       color: var(--ink-soft);
       font-size: 0.95rem;
-      max-width: 620px;
+      max-width: 610px;
+    }
+    .poster-vol-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: var(--paper-tint);
+      border: 1px solid var(--rule-strong);
+      padding: 4px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .poster-vol-tab {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .poster-vol-tab.active {
+      background: var(--ink);
+      color: #FFF;
     }
     .poster-grid {
       display: grid;
@@ -78,7 +104,7 @@
     .poster-tile-top a { color: var(--crimson); text-decoration: none; }
     .poster-tile h2 {
       font-family: var(--font-serif);
-      font-size: 1.08rem;
+      font-size: 1.07rem;
       line-height: 1.2;
       margin: 0;
       color: var(--ink);
@@ -115,28 +141,30 @@
       color: var(--ink-muted);
     }
     @media print {
-      @page { size: letter landscape; margin: 0.35in; }
+      @page { size: letter landscape; margin: 0.32in; }
       body { padding: 0 !important; background: #FFF !important; }
       .ot-ledger-bar, .ot-no-print { display: none !important; }
-      .poster-sheet { margin: 0; border: 1px solid #18181B; box-shadow: none; padding: 14px 16px; max-width: 100%; border-radius: 0; }
-      .poster-head { padding-bottom: 8px; margin-bottom: 10px; }
-      .poster-head h1 { font-size: 1.65rem; }
-      .poster-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; }
-      .poster-tile { padding: 8px 9px; gap: 4px; break-inside: avoid; }
-      .poster-tile h2 { font-size: 0.85rem; }
-      .poster-lie, .poster-truth { font-size: 9.5px; padding: 4px 6px; }
-      .poster-foot { margin-top: 10px; padding-top: 8px; font-size: 8.5px; }
+      .poster-sheet { margin: 0; border: 1px solid #18181B; box-shadow: none; padding: 12px 14px; max-width: 100%; border-radius: 0; }
+      .poster-head { padding-bottom: 7px; margin-bottom: 9px; }
+      .poster-head h1 { font-size: 1.55rem; }
+      .poster-grid { grid-template-columns: repeat(4, 1fr); gap: 7px; }
+      .poster-tile { padding: 7px 8px; gap: 4px; break-inside: avoid; }
+      .poster-tile h2 { font-size: 0.83rem; }
+      .poster-lie, .poster-truth { font-size: 9.2px; padding: 4px 5px; }
+      .poster-foot { margin-top: 8px; padding-top: 6px; font-size: 8.2px; }
     }
   </style>
 </head>
 <body>
   <div class="ot-ledger-bar ot-no-print">
     <div class="ot-ledger-inner">
-      <div><span class="ot-live-dot"></span>THE MORGUE GAZETTE · PRINTABLE WALL POSTER</div>
+      <div><span class="ot-live-dot"></span>THE MORGUE GAZETTE · PRINTABLE WALL POSTER (VOLUMES I &amp; II)</div>
       <div>
-        <a href="index.html">← Back to Full Archive</a> ·
+        <a href="index.html">← All 295 Case Files</a> ·
+        <a href="index.html#daily-triage">Daily Triage</a> ·
         <a href="cards.html">Fridge 6-Pack</a> ·
-        <a href="index.html?pack=lying-labs">Read All 12 Full Cases</a>
+        <a href="index.html?pack=lying-labs">Browse All 24 Cases</a> ·
+        <a href="index.html?support=1">Open-Science Lab</a>
       </div>
     </div>
   </div>
@@ -145,107 +173,244 @@
     <div class="poster-sheet">
       <div class="poster-head">
         <div>
-          <div class="poster-kicker">PRINTABLE FIELD REFERENCE · HOW NOT TO DIE ON AN ORDINARY TUESDAY</div>
+          <div class="poster-kicker" id="poster-vol-kicker">PRINTABLE FIELD REFERENCE · VOLUME I (12 CLASSIC BEDSIDE FAKEOUTS)</div>
           <h1>The Lying Lab Test</h1>
-          <p>Twelve documented clinical emergencies where the first test, scan, or monitor printed “normal”—and the single counter-question that exposes the trap.</p>
+          <p id="poster-vol-desc">Documented clinical and forensic emergencies where the first test, scan, or monitor printed “normal”—and the single counter-question that exposes the trap.</p>
         </div>
         <div class="ot-btn-row ot-no-print">
-          <button type="button" class="ot-btn primary" onclick="window.print()">🖨 Print / Save 1-Page PDF</button>
+          <button type="button" class="ot-btn primary" onclick="window.print()">🖨 Print Active 1-Page Sheet</button>
+          <button type="button" class="ot-btn" id="share-poster-btn">📋 Copy Poster Link</button>
           <a class="ot-btn" href="index.html">← Full Reader</a>
         </div>
       </div>
 
-      <div class="poster-grid">
-        <article class="poster-tile">
+      <div class="poster-vol-tabs ot-no-print" id="poster-tabs" role="tablist" aria-label="Select Poster Volume">
+        <button type="button" class="poster-vol-tab active" data-vol="1">Volume I · Classic 12 ER Fakeouts (1-Page Print)</button>
+        <button type="button" class="poster-vol-tab" data-vol="2">Volume II · 12 Advanced Diagnostic &amp; Tox Traps (1-Page Print)</button>
+        <button type="button" class="poster-vol-tab" data-vol="all">Show All 24 Fakeouts</button>
+      </div>
+
+      <div class="poster-grid" id="poster-grid">
+        <!-- VOLUME I (12 TILES) -->
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 015 · EP 2252</span><a href="story.html?case=chocolate-brown-blood">Read →</a></div>
           <h2>The Frozen 85% Pulse Oximeter</h2>
           <div class="poster-lie"><strong>What lied:</strong> Finger SpO₂ sits near 85–88% on 100% O₂ while PaO₂ looks great.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> After benzocaine/nitrites + gray skin, demand <strong>co-oximetry</strong> for methemoglobinemia + IV methylene blue.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 032 · EP 2248</span><a href="story.html?case=negative-test-ectopic-bleed">Read →</a></div>
           <h2>The Negative Urine Pregnancy Test</h2>
           <div class="poster-lie"><strong>What lied:</strong> Point-of-care urine hCG printed negative in a crashing patient.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Severe pelvic pain + fainting in any reproductive-age woman needs <strong>quantitative serum β-hCG + pelvic ultrasound</strong>.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 006 · EP 2285</span><a href="story.html?case=nail-gun-normal-xray">Read →</a></div>
           <h2>The “Clear” Nail-Gun Chest X-Ray</h2>
           <div class="poster-lie"><strong>What lied:</strong> Tiny skin dot + reassuring early exam hides an embedded projectile.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Never pull a nail out yourself; any chest/neck nail-gun puncture requires <strong>CT imaging</strong> near great vessels &amp; heart.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 008 · EP 2283</span><a href="story.html?case=wire-behind-the-pain">Read →</a></div>
           <h2>The Invisible Grill-Brush Wire</h2>
           <div class="poster-lie"><strong>What lied:</strong> Normal stool, zero metallic taste, and plain X-rays miss a 2-cm wire.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Tell the ER explicitly you ate grilled food—request <strong>thin-slice CT</strong> to spot walled-off perforation.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 072 · EP 2288</span><a href="story.html?case=toy-that-kept-growing-water-beads">Read →</a></div>
           <h2>The Radiolucent Water Bead</h2>
           <div class="poster-lie"><strong>What lied:</strong> Swallowed superabsorbent polymer beads are 99% water—invisible on X-ray.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> If a toddler vomits after water-bead exposure, ask for <strong>targeted abdominal ultrasound</strong> (shows crisp round spheres).</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 106 · EP 2615</span><a href="story.html?case=hook-and-the-changed-pupil">Read →</a></div>
           <h2>Normal Eye Pressure After a Bungee Hook</h2>
           <div class="poster-lie"><strong>What lied:</strong> Eye pressure measured 15–17 mmHg with a negative corneal dye test.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Blurred vision, irregular pupil, or hyphema blood = <strong>urgent ophthalmology</strong> even when pressure reads normal.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 104 · EP 2613</span><a href="story.html?case=scan-before-the-flap-aorta">Read →</a></div>
           <h2>The Clear CT Six Days Earlier</h2>
           <div class="poster-lie"><strong>What lied:</strong> A clean chest CTA last week gave false reassurance when new pain struck.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Aortic dissections evolve in hours. New tearing chest/back pain demands <strong>fresh imaging</strong>—not last week’s chart.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 107 · EP 2616</span><a href="story.html?case=test-with-a-smaller-target-legionella">Read →</a></div>
           <h2>The Narrow <em>Legionella</em> Urine Test</h2>
           <div class="poster-lie"><strong>What lied:</strong> Standard urinary antigen tests only catch serogroup 1—missing other strains.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Severe pneumonia after soil/compost/water exposure needs <strong>lower-respiratory PCR/culture</strong> and empiric coverage.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 116 · EP 2053</span><a href="story.html?case=lactate-that-was-not-lactate-antifreeze">Read →</a></div>
           <h2>The 26-mmol/L Fake Lactate</h2>
           <div class="poster-lie"><strong>What lied:</strong> Bedside blood-gas analyzer misread antifreeze glycolate as “septic shock lactate.”</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Huge gap between POC lactate and core-lab lactate = classic <strong>ethylene glycol</strong> clue—start fomepizole immediately.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 131 · EP 1149</span><a href="story.html?case=potassium-that-rose-in-the-tube">Read →</a></div>
           <h2>The Pneumatic-Tube Fake Potassium</h2>
           <div class="poster-lie"><strong>What lied:</strong> Pneumatic tube delivery sheared fragile leukemia WBCs, printing lethal K⁺.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Sky-high K⁺ with a normal ECG in leukocytosis? Check <strong>hand-carried whole-blood gas K⁺</strong> before giving insulin.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 088 · EP 2316</span><a href="story.html?case=lithium-that-came-from-the-tube">Read →</a></div>
           <h2>The Lithium That Came From the Tube</h2>
           <div class="poster-lie"><strong>What lied:</strong> Blood drawn into a lithium-heparin green-top tube printed toxic lithium levels.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> Asymptomatic “toxic” lithium level? Verify <strong>tube color</strong> and redraw in a plain serum tube before triggering dialysis.</div>
         </article>
 
-        <article class="poster-tile">
+        <article class="poster-tile" data-v="1">
           <div class="poster-tile-top"><span>CASE 092 · EP 2320</span><a href="story.html?case=illness-after-the-mushroom">Read →</a></div>
           <h2>The 87% Better Liver Chart (Pets &amp; Humans)</h2>
           <div class="poster-lie"><strong>What lied:</strong> Falling ALT after mushroom toxicity looked cured while cortisol flatlined.</div>
           <div class="poster-truth"><strong>Counter-move:</strong> A quieter smoke alarm isn’t a rebuilt house—<strong>worsening clinical signs ALWAYS outrank improving lab graphs.</strong></div>
         </article>
+
+        <!-- VOLUME II (12 ADVANCED FORENSIC & CLINICAL TRAPS) -->
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 295 · EP 3041</span><a href="story.html?case=tumor-behind-the-teenage-collapse-ales">Read →</a></div>
+          <h2>99% SpO₂ Hiding a Subglottic Airway Tumor</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Resting SpO₂ read 99% with a clean chest X-ray and ECG 48 h before arrest.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Unexplained exertional dyspnea or noisy breathing needs <strong>direct laryngoscopy / neck imaging</strong>—chest X-rays miss the subglottis.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 291 · EP 3037</span><a href="story.html?case=vape-liquid-off-the-standard-screen-5f-adb">Read →</a></div>
+          <h2>Routine THC Screen Missing 290× 5F-ADB</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Standard cannabinoid immunoassay only sees classical THC—missing indazole synthetics.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Shower chest pain or sudden amnestic agitation after vape/herbal packets? Save the packet + draw <strong>fluoride-stabilized plasma for LC-MS/MS</strong>.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 292 · EP 3038</span><a href="story.html?case=cathinone-without-a-co-ingestant-mdphp">Read →</a></div>
+          <h2>Calm Pulse 73 Before Synthetic Cathinone Crash</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Initial pulse 73 bpm, 98% SpO₂, and negative routine tox masked 399 ng/mL MDPHP.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Never use prone physical restraint in agitated delirium; cool rapidly, sedate safely, and send <strong>chilled blood for NPS mass-spec</strong>.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 281 · EP 3027</span><a href="story.html?case=artery-behind-the-collarbone-subclavian">Read →</a></div>
+          <h2>Single-Arm BP Missing Subclavian Tear</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Measuring blood pressure on only one arm missed a 10-mm left subclavian dissection.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Sudden chest/clavicle/shoulder pain requires <strong>bilateral arm blood pressures</strong> (&gt;15 mmHg gap) + arch-to-branch CTA.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 275 · EP 3021</span><a href="story.html?case=bone-beyond-the-scope-fish-bone">Read →</a></div>
+          <h2>Clean Day-1 Scope Missing Migrated Fish Bone</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Flexible endoscopy saw spotless mucosa because the 2.5-cm bone had exited the lumen.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Persistent throat/neck pain or hoarseness after a negative scope demands <strong>thin-slice neck CT</strong> before deep vascular/nerve injury.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 276 · EP 3022</span><a href="story.html?case=four-days-faster-than-flask-capnocytophaga">Read →</a></div>
+          <h2>Afebrile Dog Bite + 3 Days of Negative Cultures</h2>
+          <div class="poster-lie"><strong>What lied:</strong> No fever, intact spleen, and negative blood cultures through Day 3 hid septic shock.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Any malaise/purpura after a dog bite or lick needs <strong>immediate beta-lactam/beta-lactamase coverage</strong> + lab alert for slow <em>Capnocytophaga</em>.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 280 · EP 3026</span><a href="story.html?case=fever-after-the-flight-embalmed-malaria">Read →</a></div>
+          <h2>Normal Head CT in Post-Travel Malaria Coma</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Flu-like fever + normal non-contrast brain CT delayed malaria testing until GCS 7.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Any fever within months of malaria-endemic travel requires <strong>STAT thick/thin blood smears + RDT</strong> on presentation.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 285 · EP 3031</span><a href="story.html?case=duplex-kidney-and-infant-valve">Read →</a></div>
+          <h2>Negative Blood Culture Hiding Infant Valve Seeding</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Negative Day-19 blood cultures without an echocardiogram missed aortic endocarditis.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Neonatal <em>Enterococcus</em> bacteremia (especially with renal anomalies) needs <strong>transthoracic echocardiography</strong> before stopping IV therapy.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 287 · EP 3033</span><a href="story.html?case=first-two-hours-on-the-chest-supc">Read →</a></div>
+          <h2>Apgar 10 Before 2-Hour Skin-to-Skin Collapse</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Term birth + Apgar 10 created false certainty while prone airway flexion went unwatched.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Keep nose/mouth visible, neck neutral, mother awake or attended continuously during the <strong>first 2 hours of skin-to-skin care</strong>.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 278 · EP 3024</span><a href="story.html?case=prodrug-in-the-bottle-lisdexamfetamine">Read →</a></div>
+          <h2>Unchilled Blood Erasing Prodrug Evidence</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Red blood cells kept cleaving lisdexamfetamine into amphetamine in unchilled tubes.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Freeze blood at <strong>−20 °C</strong>, pair urine/gastric prodrug screens, and run <strong>chiral d/l-enantiomer analysis</strong> before alleging illicit use.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 283 · EP 3029</span><a href="story.html?case=tumor-in-the-quiet-crib-rhabdomyoma">Read →</a></div>
+          <h2>Spotless Gross Heart Hiding Microscopic Tumor</h2>
+          <div class="poster-lie"><strong>What lied:</strong> Ventricular slices looked 100% normal to the naked eye in a sudden infant death.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Every unexplained infant death needs <strong>systematic myocardial histology</strong> + family <em>TSC1/TSC2</em> evaluation if rhabdomyoma appears.</div>
+        </article>
+
+        <article class="poster-tile" data-v="2" style="display:none;">
+          <div class="poster-tile-top"><span>CASE 293 · EP 3039</span><a href="story.html?case=gravity-map-inside-the-skull-pmct">Read →</a></div>
+          <h2>Postmortem CT Gravity Fluid Mimicking Trauma</h2>
+          <div class="poster-lie"><strong>What lied:</strong> One-sided cranial CT hyperdensity persisted after 7 days of supine morgue cooling.</div>
+          <div class="poster-truth"><strong>Counter-move:</strong> Always pair cranial PMCT attenuation against <strong>documented scene head posture</strong> before diagnosing traumatic hemorrhage.</div>
+        </article>
       </div>
 
       <div class="poster-foot">
-        <span>HOW NOT TO DIE ON AN ORDINARY TUESDAY · EDUCATIONAL FORENSIC JOURNALISM (NOT PERSONAL MEDICAL ADVICE — CALL 911 IN EMERGENCIES)</span>
-        <span>FULL FORENSIC ARCHIVE: yorekms.github.io/my-ordinary-tuesday · my-ordinary-tuesday.carrd.co</span>
+        <span>HOW NOT TO DIE ON AN ORDINARY TUESDAY · INDEPENDENT OPEN-SCIENCE JOURNALISM (NOT PERSONAL MEDICAL ADVICE — CALL 911 IN EMERGENCIES)</span>
+        <span>ALL 295 CASES &amp; FREE ILLUSTRATED BOOK: yorekms.github.io/my-ordinary-tuesday · my-ordinary-tuesday.carrd.co</span>
       </div>
     </div>
   </main>
+
+  <script>
+    (function () {
+      var tabs = document.getElementById('poster-tabs');
+      var kicker = document.getElementById('poster-vol-kicker');
+      var tiles = document.querySelectorAll('#poster-grid .poster-tile');
+      function setVol(v) {
+        tiles.forEach(function (t) {
+          var tv = t.getAttribute('data-v');
+          t.style.display = (v === 'all' || tv === v) ? 'flex' : 'none';
+        });
+        tabs.querySelectorAll('.poster-vol-tab').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-vol') === v);
+        });
+        if (v === '2') {
+          kicker.textContent = 'PRINTABLE FIELD REFERENCE · VOLUME II (12 ADVANCED FORENSIC & TOX TRAPS)';
+        } else if (v === 'all') {
+          kicker.textContent = 'COMPLETE REFERENCE · VOLUMES I & II (ALL 24 DOCUMENTED FAKEOUTS)';
+        } else {
+          kicker.textContent = 'PRINTABLE FIELD REFERENCE · VOLUME I (12 CLASSIC BEDSIDE FAKEOUTS)';
+        }
+      }
+      var qv = new URLSearchParams(location.search).get('vol');
+      if (qv === '2' || qv === 'all') setVol(qv);
+      tabs.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-vol]');
+        if (!b) return;
+        var v = b.getAttribute('data-vol');
+        setVol(v);
+        if (history.replaceState) {
+          history.replaceState(null, '', v === '1' ? 'poster.html' : ('poster.html?vol=' + v));
+        }
+      });
+      var sh = document.getElementById('share-poster-btn');
+      if (sh) {
+        sh.onclick = function () {
+          navigator.clipboard.writeText(location.href).then(function () {
+            sh.textContent = '✓ Link Copied!';
+            setTimeout(function () { sh.textContent = '📋 Copy Poster Link'; }, 2000);
+          });
+        };
+      }
+    })();
+  </script>
 </body>
 </html>

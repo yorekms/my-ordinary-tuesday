@@ -13865,8 +13865,8 @@
     },
     {
       "id": "lying-labs",
-      "label": "🧪 When the First ER Test Lied (12)",
-      "tagline": "Normal X-rays, frozen 85% oximeters, negative pregnancy tests, clear CTs, and lab-tube illusions.",
+      "label": "🧪 When the First ER Test Lied (24)",
+      "tagline": "All 24 cases from Volumes I & II of the Lying Lab Poster where a normal SpO2, X-ray, urine screen, or culture nearly proved fatal.",
       "slugs": [
         "chocolate-brown-blood",
         "nail-gun-normal-xray",
@@ -13879,7 +13879,19 @@
         "test-with-a-smaller-target-legionella",
         "lactate-that-was-not-lactate-antifreeze",
         "potassium-that-rose-in-the-tube",
-        "piece-the-camera-couldnt-see-eoe"
+        "piece-the-camera-couldnt-see-eoe",
+        "bone-beyond-the-scope-fish-bone",
+        "four-days-faster-than-flask-capnocytophaga",
+        "prodrug-in-the-bottle-lisdexamfetamine",
+        "fever-after-the-flight-embalmed-malaria",
+        "artery-behind-the-collarbone-subclavian",
+        "tumor-in-the-quiet-crib-rhabdomyoma",
+        "duplex-kidney-and-infant-valve",
+        "first-two-hours-on-the-chest-supc",
+        "vape-liquid-off-the-standard-screen-5f-adb",
+        "cathinone-without-a-co-ingestant-mdphp",
+        "gravity-map-inside-the-skull-pmct",
+        "tumor-behind-the-teenage-collapse-ales"
       ]
     },
     {

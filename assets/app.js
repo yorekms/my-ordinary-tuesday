@@ -573,7 +573,7 @@
         '<span class="ot-stat-chip crimson">' + liveCases.length + ' Stories Live</span>' +
         (exStories ? '<span class="ot-stat-chip">🩻 ' + exStories + ' Verified Exhibits</span>' : '') +
         '<span class="ot-stat-chip">📐 ' + liveCases.length + ' Illustrated</span>' +
-        '<span class="ot-stat-chip" id="survived-counter-chip">✓ ' + survivedSet.size + ' / ' + liveCases.length + ' Survived</span>' +
+        '<button type="button" class="ot-stat-chip clickable" id="survived-counter-chip" title="Open your Forensic Field Passport &amp; 6-Room Progress">🎖️ ' + survivedSet.size + ' / ' + liveCases.length + ' Survived</button>' +
         '<button type="button" class="ot-btn primary small" id="open-exam-btn" style="border-radius:999px;">🧪 Take Survival Exam</button>' +
         '<a class="ot-btn steel small" href="' + esc(bookPdfUrl) + '" target="_blank" rel="noopener" style="border-radius:999px;">📖 Book PDF (' + liveCases.length + ' Ch) ↗</a>' +
         '<button type="button" class="ot-btn small" id="random-case-btn" style="border-radius:999px;">🎲 Random Case</button>' +
@@ -1684,6 +1684,253 @@
   }
 
   /* ========================================================================
+     INDEPENDENT OPEN-SCIENCE LAB BAR, MODAL & FORENSIC FIELD PASSPORT
+     ======================================================================== */
+  function getSurvivorRank(count, total) {
+    if (count >= total && total > 0) return { badge: '🏆 CHIEF MEDICAL EXAMINER OF TUESDAY', next: 'Every single danger zone cleared!' };
+    if (count >= 150) return { badge: '🔬 SENIOR FORENSIC INVESTIGATOR', next: (total - count) + ' cases to Chief Medical Examiner' };
+    if (count >= 75) return { badge: '🕵️ SIX-ROOM HAZARD INSPECTOR', next: (150 - count) + ' cases to Senior Investigator' };
+    if (count >= 30) return { badge: '🩺 ER FAKEOUT SPOTTER', next: (75 - count) + ' cases to Hazard Inspector' };
+    if (count >= 10) return { badge: '⚡ 60-SECOND FIRST RESPONDER', next: (30 - count) + ' cases to ER Fakeout Spotter' };
+    if (count >= 1) return { badge: '📋 JUNIOR TRIAGE OBSERVER', next: (10 - count) + ' cases to 60-Second Responder' };
+    return { badge: '🚶 UNINITIATED TUESDAY PEDESTRIAN', next: 'Stamp your first story survived to earn rank!' };
+  }
+
+  function initOpenScienceLab(catalog) {
+    const barEl = document.getElementById('open-science-bar');
+    const modal = document.getElementById('ot-lab-modal');
+    const panel = document.getElementById('ot-lab-panel');
+    const lab = (catalog && catalog.meta && catalog.meta.openScienceLab) || {};
+    const name = lab.researcherName || 'Matthew S. Yorek, M.S.';
+    const orcid = lab.orcid || '0000-0002-4737-9367';
+    const orcidUrl = lab.orcidUrl || ('https://orcid.org/' + orcid);
+    const pubmedUrl = lab.pubmedUrl || 'https://www.ncbi.nlm.nih.gov/myncbi/1XAQAfuLLOMkz/bibliography/public/';
+    const cvUrl = lab.scientistCvUrl || 'https://my-scientist.carrd.co';
+    const email = lab.email || 'yorekms@gmail.com';
+    const netEps = lab.networkEpisodes || 1951;
+    const netWords = lab.transcribedWords || '15.19M';
+    const liveTotal = (catalog && catalog.cases) ? catalog.cases.length : 295;
+    const bookPdfUrl = (catalog && catalog.meta && catalog.meta.bookPdfUrl) || 'https://github.com/yorekms/my-ordinary-tuesday/releases/download/latest-book/Ordinary_Tuesday_Book_Draft_Latest.pdf';
+    const portals = lab.portals || [];
+
+    function openModal() {
+      if (!modal || !panel) return;
+      const checkoutBtns = [];
+      if (lab.githubSponsorsUrl) {
+        checkoutBtns.push('<a class="ot-btn primary" href="' + esc(lab.githubSponsorsUrl) + '" target="_blank" rel="noopener">💚 GitHub Sponsors (0% Fee) ↗</a>');
+      }
+      if (lab.kofiUrl) {
+        checkoutBtns.push('<a class="ot-btn primary" href="' + esc(lab.kofiUrl) + '" target="_blank" rel="noopener">☕ Support Lab Compute / Tip ↗</a>');
+      }
+      if (lab.stripeOneTimeUrl) {
+        checkoutBtns.push('<a class="ot-btn primary" href="' + esc(lab.stripeOneTimeUrl) + '" target="_blank" rel="noopener">⚡ One-Time Research Contribution ↗</a>');
+      }
+      if (lab.stripeMonthlyUrl) {
+        checkoutBtns.push('<a class="ot-btn" href="' + esc(lab.stripeMonthlyUrl) + '" target="_blank" rel="noopener">🔁 Monthly Open-Science Patron ↗</a>');
+      }
+      if (lab.fiscalSponsorUrl) {
+        checkoutBtns.push('<a class="ot-btn" href="' + esc(lab.fiscalSponsorUrl) + '" target="_blank" rel="noopener">🏛️ Tax-Deductible Research Grant ↗</a>');
+      }
+
+      const mailHref = 'mailto:' + encodeURIComponent(email) + '?subject=' + encodeURIComponent('Independent Open-Science Research Support / Grant Inquiry');
+
+      panel.innerHTML =
+        '<div class="ot-exam-top">' +
+          '<span>INDEPENDENT OPEN-SCIENCE LAB · 100% AD-FREE &amp; PAYWALL-FREE</span>' +
+          '<button type="button" class="ot-btn small" id="ot-lab-close">Close ×</button>' +
+        '</div>' +
+        '<div class="ot-lab-hero">' +
+          '<h3>' + esc(name) + '</h3>' +
+          '<p>' + esc(lab.credentials || 'Biomedical Electrophysiology, Condensate Pharmacology & Open Science') + '. Every survival guide, verbatim transcript, interactive simulator, and long-form audio treatise across this network is built independently without pharmaceutical ads, pop-ups, or paywalls.</p>' +
+        '</div>' +
+        '<div class="ot-lab-metrics">' +
+          '<div class="ot-lab-metric"><strong>' + liveTotal + ' Chapters</strong><span>Illustrated Survival Book</span></div>' +
+          '<div class="ot-lab-metric"><strong>' + netEps.toLocaleString() + ' Episodes</strong><span>Commercial-Free Deep Dives</span></div>' +
+          '<div class="ot-lab-metric"><strong>' + esc(netWords) + ' Words</strong><span>Open Verbatim Archive</span></div>' +
+          '<div class="ot-lab-metric"><strong>ORCID Verified</strong><span>' + esc(orcid) + '</span></div>' +
+        '</div>' +
+        (portals.length ? (
+          '<div style="font-family:var(--font-mono);font-size:10.5px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:8px;">Explore Open Computational &amp; Translational Research Portals</div>' +
+          '<div class="ot-lab-grid">' +
+            portals.map(function (pt) {
+              return '<a class="ot-lab-portal" href="' + esc(pt.url) + '" target="_blank" rel="noopener">' +
+                '<div class="ot-lab-portal-kicker">' + esc(pt.kicker || 'Open Portal') + ' ↗</div>' +
+                '<div class="ot-lab-portal-title">' + esc(pt.title) + '</div>' +
+              '</a>';
+            }).join('') +
+          '</div>'
+        ) : '') +
+        '<div class="ot-lab-support-box">' +
+          '<h4>Support Independent Research, Compute &amp; Open Public Health</h4>' +
+          '<p>Reader patronage, compute sponsorships, and collaborative research grants keep all ' + liveTotal + ' illustrated chapters, ' + netEps.toLocaleString() + ' long-form podcasts, and open biomedical workbenches free for students, clinicians, and families worldwide.</p>' +
+          '<div class="ot-btn-row">' +
+            checkoutBtns.join('') +
+            '<a class="ot-btn ' + (checkoutBtns.length ? '' : 'primary') + '" href="' + mailHref + '">✉️ Research Grant / Sponsorship Inquiry</a>' +
+            '<button type="button" class="ot-btn" id="ot-lab-copy-email">📋 Copy ' + esc(email) + '</button>' +
+            '<a class="ot-btn" href="' + esc(bookPdfUrl) + '" target="_blank" rel="noopener">📖 Free ' + liveTotal + '-Ch Book PDF ↗</a>' +
+            '<button type="button" class="ot-btn" id="ot-lab-share-net">📣 Share With a Friend</button>' +
+          '</div>' +
+        '</div>';
+
+      document.getElementById('ot-lab-close').onclick = function () { modal.classList.remove('open'); };
+      const cpBtn = document.getElementById('ot-lab-copy-email');
+      if (cpBtn) {
+        cpBtn.onclick = function () {
+          navigator.clipboard.writeText(email).then(function () {
+            cpBtn.textContent = '✓ Email Copied!';
+            setTimeout(function () { cpBtn.textContent = '📋 Copy ' + email; }, 2000);
+          });
+        };
+      }
+      const shBtn = document.getElementById('ot-lab-share-net');
+      if (shBtn) {
+        shBtn.onclick = function () {
+          const msg = 'How Not to Die on an Ordinary Tuesday — ' + liveTotal + ' peer-reviewed forensic & ER survival stories + 60-second daily triage + free illustrated book (100% ad-free open science by ' + name + '): https://my-ordinary-tuesday.carrd.co';
+          navigator.clipboard.writeText(msg).then(function () {
+            shBtn.textContent = '✓ Share Blurb Copied!';
+            setTimeout(function () { shBtn.textContent = '📣 Share With a Friend'; }, 2200);
+          });
+        };
+      }
+      modal.classList.add('open');
+    }
+
+    if (modal) {
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
+    }
+
+    if (barEl) {
+      barEl.innerHTML =
+        '<div class="ot-lab-bar">' +
+          '<div class="ot-lab-bar-left">' +
+            '<span class="ot-lab-bar-name">' + esc(name) + '</span>' +
+            '<span class="ot-lab-bar-tag">100% AD-FREE OPEN SCIENCE</span>' +
+            '<span>' + liveTotal + ' Survival Chapters · ' + netEps.toLocaleString() + ' Deep Dives · ' + esc(netWords) + ' Words</span>' +
+          '</div>' +
+          '<div class="ot-lab-bar-actions">' +
+            '<button type="button" class="ot-lab-pill primary" id="open-lab-modal-btn">🔬 Open-Science Lab &amp; Support</button>' +
+            '<a class="ot-lab-pill" href="' + esc(cvUrl) + '" target="_blank" rel="noopener">🧬 Scientist CV ↗</a>' +
+            '<a class="ot-lab-pill" href="' + esc(pubmedUrl) + '" target="_blank" rel="noopener">📚 PubMed ↗</a>' +
+            '<a class="ot-lab-pill orcid" href="' + esc(orcidUrl) + '" target="_blank" rel="noopener"><span class="ot-orcid-dot">iD</span> ORCID ↗</a>' +
+          '</div>' +
+        '</div>';
+      const btn = document.getElementById('open-lab-modal-btn');
+      if (btn) btn.onclick = openModal;
+    }
+
+    const qp = new URLSearchParams(location.search);
+    if (qp.get('support') === '1' || location.hash === '#support') {
+      setTimeout(openModal, 180);
+    }
+    return { open: openModal };
+  }
+
+  function initPassportModal(catalog) {
+    const modal = document.getElementById('ot-passport-modal');
+    const panel = document.getElementById('ot-passport-panel');
+    if (!modal || !panel || !catalog || !catalog.cases) return { open: function () {} };
+
+    const shortRoom = {
+      garage: 'Part I · Garage & Yard',
+      kitchen: 'Part II · Kitchen & Table',
+      medicine: 'Part III · Med Cabinet',
+      outdoors: 'Part IV · Gym & Trail',
+      hospital: 'Part V · ER Fakeouts',
+      pets: 'Part VI · Pets (One Medicine)'
+    };
+
+    function openPassport() {
+      const sSet = getSurvivedSet();
+      const dt = getDailyTriageState();
+      const total = catalog.cases.length;
+      const done = catalog.cases.filter(function (c) { return sSet.has(c.slug); }).length;
+      const rk = getSurvivorRank(done, total);
+
+      panel.innerHTML =
+        '<div class="ot-exam-top">' +
+          '<span>FORENSIC FIELD PASSPORT · SIX-ROOM SURVIVAL RECORD</span>' +
+          '<button type="button" class="ot-btn small" id="ot-pass-close">Close ×</button>' +
+        '</div>' +
+        '<div class="ot-pass-rank-box">' +
+          '<div>' +
+            '<div style="font-family:var(--font-mono);font-size:10px;color:#FCA5A5;letter-spacing:0.07em;">CURRENT CORONER FIELD RANK</div>' +
+            '<div style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;margin:2px 0;">' + esc(rk.badge) + '</div>' +
+            '<div style="font-size:12px;color:#CBD5E1;">' + done + ' of ' + total + ' chapters stamped survived · ' + esc(rk.next) + '</div>' +
+          '</div>' +
+          '<div style="font-family:var(--font-mono);font-size:11px;text-align:right;color:#E7E5E4;">' +
+            '<div>🔥 Daily Streak: <strong>' + (dt.streak || 0) + 'd</strong></div>' +
+            '<div>✓ 1st-Try Triage Saves: <strong>' + (dt.wins || 0) + '</strong></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="ot-pass-rooms">' +
+          catalog.parts.map(function (p) {
+            const rCases = catalog.cases.filter(function (c) { return c.part === p.id; });
+            const rDone = rCases.filter(function (c) { return sSet.has(c.slug); }).length;
+            const pct = rCases.length ? Math.round((rDone / rCases.length) * 100) : 0;
+            const nextUnread = rCases.find(function (c) { return !sSet.has(c.slug); });
+            return '<div class="ot-pass-room">' +
+              '<div class="ot-pass-room-top"><span>' + esc(shortRoom[p.id] || p.stamp) + '</span><span style="font-family:var(--font-mono);font-size:11px;color:var(--crimson);">' + rDone + '/' + rCases.length + '</span></div>' +
+              '<div class="ot-pass-bar-track"><div class="ot-pass-bar-fill" style="width:' + pct + '%;"></div></div>' +
+              (nextUnread
+                ? '<a class="ot-btn small" style="width:100%;justify-content:center;" href="story.html?case=' + encodeURIComponent(nextUnread.slug) + '">Next Unread: Case ' + esc(nextUnread.fileNo) + ' →</a>'
+                : '<span style="font-family:var(--font-mono);font-size:10.5px;color:#059669;font-weight:700;">✓ ROOM 100% CLEARED</span>') +
+            '</div>';
+          }).join('') +
+        '</div>' +
+        '<div class="ot-btn-row" style="justify-content:space-between;">' +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="ot-btn primary small" id="ot-pass-share">📋 Share My Field Rank</button>' +
+            '<button type="button" class="ot-btn small" id="ot-pass-export">💾 Copy Progress Sync Code</button>' +
+            '<button type="button" class="ot-btn small" id="ot-pass-import">📥 Restore Sync Code</button>' +
+          '</div>' +
+        '</div>';
+
+      document.getElementById('ot-pass-close').onclick = function () { modal.classList.remove('open'); };
+      document.getElementById('ot-pass-share').onclick = function () {
+        const b = document.getElementById('ot-pass-share');
+        const txt = '🎖️ My Ordinary Tuesday Field Rank: ' + rk.badge + ' (' + done + '/' + total + ' survival chapters cleared · 🔥 ' + (dt.streak || 0) + 'd triage streak).\nTest your 60-second instincts: https://my-ordinary-tuesday.carrd.co';
+        navigator.clipboard.writeText(txt).then(function () {
+          b.textContent = '✓ Rank Copied!';
+          setTimeout(function () { b.textContent = '📋 Share My Field Rank'; }, 2000);
+        });
+      };
+      document.getElementById('ot-pass-export').onclick = function () {
+        const b = document.getElementById('ot-pass-export');
+        const payload = btoa(unescape(encodeURIComponent(JSON.stringify({ s: Array.from(sSet), d: dt }))));
+        navigator.clipboard.writeText('OTSYNC:' + payload).then(function () {
+          b.textContent = '✓ Sync Code Copied!';
+          setTimeout(function () { b.textContent = '💾 Copy Progress Sync Code'; }, 2200);
+        });
+      };
+      document.getElementById('ot-pass-import').onclick = function () {
+        const raw = window.prompt('Paste your OTSYNC:... progress backup code to restore survived chapters and streak:');
+        if (!raw) return;
+        try {
+          const clean = raw.trim().replace(/^OTSYNC:/, '');
+          const parsed = JSON.parse(decodeURIComponent(escape(atob(clean))));
+          if (parsed && Array.isArray(parsed.s)) {
+            const merged = getSurvivedSet();
+            parsed.s.forEach(function (sl) { merged.add(sl); });
+            saveSurvivedSet(merged);
+          }
+          if (parsed && parsed.d && typeof parsed.d === 'object') {
+            saveDailyTriageState(Object.assign(getDailyTriageState(), parsed.d));
+          }
+          openPassport();
+        } catch (err) {
+          window.alert('Invalid sync code format.');
+        }
+      };
+      modal.classList.add('open');
+    }
+
+    modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
+    const chip = document.getElementById('survived-counter-chip');
+    if (chip) chip.addEventListener('click', openPassport);
+    return { open: openPassport };
+  }
+
+  /* ========================================================================
      CROSS-SITE DEEP DIVE AUDIO NETWORK STRIP (index.html + story.html)
      ======================================================================== */
   function renderNetworkStrip(catalog) {
@@ -1715,6 +1962,8 @@
     } else {
       renderIndex(data, player);
     }
+    initOpenScienceLab(data.catalog);
+    initPassportModal(data.catalog);
     renderNetworkStrip(data.catalog);
   }).catch(function (err) {
     console.error('Failed to load Ordinary Tuesday bundle:', err);

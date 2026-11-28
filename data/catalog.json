@@ -95,7 +95,55 @@
       }
     ],
     "bookPdfUrl": "https://github.com/yorekms/my-ordinary-tuesday/releases/download/latest-book/Ordinary_Tuesday_Book_Draft_Latest.pdf",
-    "imageStockZipUrl": "https://github.com/yorekms/my-ordinary-tuesday/releases/download/latest-book/Ordinary_Tuesday_Images_Stock_All_Exhibits.zip"
+    "imageStockZipUrl": "https://github.com/yorekms/my-ordinary-tuesday/releases/download/latest-book/Ordinary_Tuesday_Images_Stock_All_Exhibits.zip",
+    "openScienceLab": {
+      "researcherName": "Matthew S. Yorek, M.S.",
+      "credentials": "Research Scientist · Biomedical Electrophysiology, Condensate Pharmacology & Open Science",
+      "orcid": "0000-0002-4737-9367",
+      "orcidUrl": "https://orcid.org/0000-0002-4737-9367",
+      "pubmedUrl": "https://www.ncbi.nlm.nih.gov/myncbi/1XAQAfuLLOMkz/bibliography/public/",
+      "scientistCvUrl": "https://my-scientist.carrd.co",
+      "email": "yorekms@gmail.com",
+      "networkEpisodes": 1951,
+      "transcribedWords": "15.19M",
+      "githubSponsorsUrl": "",
+      "kofiUrl": "",
+      "stripeOneTimeUrl": "",
+      "stripeMonthlyUrl": "",
+      "fiscalSponsorUrl": "",
+      "portals": [
+        {
+          "title": "Condensate Pharmacology & IDR Hub",
+          "kicker": "Allosteric Phase Partitioning · Proteome IDR Atlas",
+          "url": "https://yorekms.github.io/condensate-pharmacology/"
+        },
+        {
+          "title": "Seizure Transcriptomics Workbench",
+          "kicker": "Rab-Associated Pathways & Neuronal Forecasting",
+          "url": "https://yorekms.github.io/seizure-transcriptomics-workbench/"
+        },
+        {
+          "title": "TRPM8 Osmo-Cold 5-ODE Simulator",
+          "kicker": "Electro-Metabolic Relaxation Oscillator & VPD App",
+          "url": "https://yorekms.github.io/trpm8-osmo-cold/"
+        },
+        {
+          "title": "IDR & LLPS Zenodo Open Dataset",
+          "kicker": "DOI 10.5281/zenodo.24509495 · Open Data",
+          "url": "https://doi.org/10.5281/zenodo.24509495"
+        },
+        {
+          "title": "Deep Dive 1,951-Episode Audio Network",
+          "kicker": "14 Subject RSS Feeds · Verbatim Transcripts",
+          "url": "https://yorekms.github.io/deep-dive-podcasts/"
+        },
+        {
+          "title": "MY·Scientist CV & 18 Peer-Reviewed Papers",
+          "kicker": "JCI · Neuro-Oncology · eLife · Sci Adv · Nat Commun",
+          "url": "https://my-scientist.carrd.co"
+        }
+      ]
+    }
   },
   "parts": [
     {
