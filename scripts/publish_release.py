@@ -271,14 +271,12 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         img_existing = {x["name"]: x["id"] for x in img_ls}
         new_imgs = sorted(p for p in (REPO_ROOT / "assets/exhibits").glob("*.jpg") if p.name not in img_existing)
         if new_imgs:
-            print(f"  Uploading {len(new_imgs)} new commercial-safe exhibit JPEG(s) to Drive Images_Stock_and_Exhibits (4 workers)...")
+            print(f"  Uploading {len(new_imgs)} new commercial-safe exhibit JPEG(s) to Drive Images_Stock_and_Exhibits (2 workers with backoff)...")
             def _up_img(fp):
-                p = subprocess.run(["gdrive", "mutate", "upload", str(fp), "--parent", img_folder_id], cwd=REPO_ROOT, capture_output=True, text=True)
-                if p.returncode != 0:
-                    raise RuntimeError(f"Drive upload failed for {fp.name}: {p.stderr or p.stdout}")
+                run(["gdrive", "mutate", "upload", str(fp), "--parent", img_folder_id])
                 return fp.name
             done_n = 0
-            with ThreadPoolExecutor(max_workers=4) as tp:
+            with ThreadPoolExecutor(max_workers=2) as tp:
                 futs = [tp.submit(_up_img, fp) for fp in new_imgs]
                 for fut in as_completed(futs):
                     fut.result()
