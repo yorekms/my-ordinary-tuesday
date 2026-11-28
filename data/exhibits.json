@@ -1,17 +1,17 @@
 {
   "meta": {
-    "updated": "2026-11-26",
-    "totalStoriesEnriched": 271,
-    "ccByClinicalExhibitStories": 229,
-    "ccByClinicalExhibitImages": 238,
-    "primaryClinicalExhibitStories": 134,
-    "referenceClinicalExhibitStories": 60,
+    "updated": "2026-11-28",
+    "totalStoriesEnriched": 277,
+    "ccByClinicalExhibitStories": 235,
+    "ccByClinicalExhibitImages": 244,
+    "primaryClinicalExhibitStories": 139,
+    "referenceClinicalExhibitStories": 61,
     "hazardFieldPhotoStories": 35,
     "bespokeInfographics": 30,
-    "dynamicBlueprintStories": 241,
-    "perStoryQuizzes": 271,
-    "examPoolSize": 97,
-    "externalFigureLinkoutStories": 59
+    "dynamicBlueprintStories": 247,
+    "perStoryQuizzes": 277,
+    "examPoolSize": 103,
+    "externalFigureLinkoutStories": 61
   },
   "stories": {
     "fractal-wood-burning": {
@@ -9803,6 +9803,236 @@
           "licenseNote": "CC BY-NC 4.0 (view directly on PMC)"
         }
       ]
+    },
+    "wheel-without-the-guard-angle-grinder": {
+      "quiz": {
+        "prompt": "Your neighbor hands back your 13,300-RPM 115 mm angle grinder with the metal guard unscrewed so he could mount a wider 230 mm disc (stamped 6,600 RPM max) to trim a wooden plank near a lawnmower gas can. Before you touch the trigger—or if a wheel ever shatters into someone’s cheek and brow—what keeps everyone intact?",
+        "options": [
+          {
+            "label": "Refuse to run it: reinstall and lock a properly sized guard, mount only an unexpired non-toothed disc rated >=13,300 RPM, clamp the work away from all fuel vapors wearing an impact visor over goggles—and if a shard ever embeds near an eye, pad around it without pulling and tape a rigid zero-pressure shield over the orbital rim.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Oversized lower-RPM discs double rim velocity and quadruple centrifugal burst stress, wood planks trigger parasagittal facial kickback, sparks ignite fuel tanks, and rigid eye shields protect ruptured globes."
+          },
+          {
+            "label": "Keep a firm two-handed grip with standard reading glasses, trim the wood plank lightly with the 230 mm wheel, and pull out any embedded disc fragment immediately at the workbench before rushing for an urgent orbital MRI.",
+            "correct": false,
+            "feedback": "Reading glasses shatter or get bypassed at 80+ m/s, pulling impaled fragments releases tamponaded bleeding, and ferromagnetic metal grit makes orbital MRI dangerous until excluded."
+          },
+          {
+            "label": "Swap the abrasive wheel for a toothed circular chainsaw-style carving disc so it cuts the timber cleanly without resin dust, and pack tight gauze pressure directly onto the eyeball if debris hits the face.",
+            "correct": false,
+            "feedback": "Toothed wood/chainsaw discs on high-RPM grinders are prohibited safety hazards prone to violent kickback, and pressing gauze onto a lacerated globe extrudes intraocular contents."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · RADIOGRAPH",
+          "src": "assets/exhibits/PMC7900576_gr4.jpg",
+          "caption": "Posteroanterior left-hand radiograph from Curran et al.’s Irish orthopedic angle-grinder series showing open index proximal phalanx, 4th/5th metacarpal, and distal radius fractures in a right-handed 65-year-old man whose non-dominant stabilizing hand took the blade strike seconds before sparks ignited a nearby fuel tank.",
+          "spoilerNote": "Orthopedic radiograph from the cited peer-reviewed case series.",
+          "blurredByDefault": false,
+          "citation": "Fig. 4 from Curran et al. (2021), Trauma Case Reports · PMC7900576",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900576/"
+        }
+      ],
+      "externalFigureLinks": [
+        {
+          "label": "Carter, Wales, Varley & Telfer (2008), Head & Face Medicine — 6 maxillofacial surgical photography figures on PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2263029/",
+          "licenseNote": "CC BY 2.0 (view clinical facial photography directly on PMC)"
+        }
+      ]
+    },
+    "barb-beneath-the-current-stingray": {
+      "quiz": {
+        "prompt": "While wading barefoot in a warm muddy river, a 59-year-old man with type 2 diabetes takes a stingray strike to his outer ankle. A friend boils a kettle to ~60°C, offers a leftover 3-day blister pack of cephalexin, and promises an X-ray will spot any leftover venom sheath. What is the right play?",
+        "options": [
+          {
+            "label": "Pour the 60°C water directly over the ankle to neutralize the venom instantly, then start the leftover cephalexin and skip clinic review if a plain foot X-ray looks clear.",
+            "correct": false,
+            "feedback": "60°C water inflicts third-degree thermal burns (especially on a diabetic/venom-numbed foot), cephalexin misses freshwater Aeromonas, and plain X-rays cannot see radiolucent venom sheaths."
+          },
+          {
+            "label": "Rinse with clean water, soak 30–90 minutes in 43–45°C (110–113°F) water tested on an uninjured hand first without pulling any deep barb, and get prompt medical care for tetanus, ultrasound/MRI if needed, and Aeromonas-active antibiotic evaluation.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Tested 43–45°C water safely denatures thermolabile venom, while diabetic/freshwater wounds need proper imaging and Gram-negative/Aeromonas-aware follow-up across days 3–14."
+          },
+          {
+            "label": "Pack folk herbs or urine onto the puncture to draw out the toxin, dig into the ankle with pocket tweezers, and wait seven days before seeing a doctor unless a fever tops 40°C.",
+            "correct": false,
+            "feedback": "Folk poultices seed extra microbes into vasoconstricted necrotic tissue, blind probing shears fragile sheath fragments deeper, and Nattrodt Case 2 developed severe necrosis and WBC 30,000/µL within 48 hours."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/PMC11931577_fmed-12-1536540-g002.jpg",
+          "caption": "Five-stage clinical progression after an Amazonian Potamotrygonidae freshwater stingray strike in a 29-year-old fisherman: central necrosis and pus at day 2 (A), surgical debridement bed (B), continuous −125 mmHg negative-pressure wound therapy foam dressing (C), clean granulation tissue after 8 days of NPWT (D), and autologous skin graft healing prior to day-31 discharge (E).",
+          "spoilerNote": "Contains real clinical injury and surgical wound-healing photography from the primary case report. Breakfast optional.",
+          "blurredByDefault": true,
+          "citation": "Fig. 2 from Nattrodt et al. (2025), Frontiers in Medicine · PMC11931577",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931577/"
+        }
+      ]
+    },
+    "clear-bottle-on-counter-perchloroethylene": {
+      "quiz": {
+        "prompt": "Visiting a family dry-cleaning shop, an 80-year-old relative takes one sip from an unlabeled plastic water bottle before realizing it holds clear perchloroethylene spot-cleaning solvent. Within ten minutes she looks sleepy, though her mouth and lips show zero burns. What should you do right now?",
+        "options": [
+          {
+            "label": "Have her drink a tall glass of whole milk to dilute and bind the chemical in her stomach, then help her induce vomiting into a sink before she gets sleepier.",
+            "correct": false,
+            "feedback": "Dietary fat in whole milk accelerates gut absorption of lipophilic perchloroethylene, and inducing vomiting in an obtunding patient causes severe chemical aspiration pneumonitis."
+          },
+          {
+            "label": "Since her mouth has zero caustic burns and she only swallowed a tiny sip, let her nap it off in a back-room armchair and call a clinic tomorrow if her liver labs turn yellow.",
+            "correct": false,
+            "feedback": "Tetrachloroethylene is noncaustic yet partitions ~2,500:1 into brain lipids—driving Tarditi et al.’s patient from mild drowsiness at 10 minutes to snoring GCS 3 coma by 50 minutes."
+          },
+          {
+            "label": "Call 911 and Poison Control immediately, give nothing by mouth, place her on her side in fresh ventilated air, and send the capped bottle plus original shop label with paramedics for early airway and ECG protection.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Protecting the airway without milk or emesis bridges the rapid lipophilic narcosis peak while pulmonary exhalation clears 97–99% of unchanged solvent."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · TECHNICAL SCHEMATIC",
+          "src": "assets/exhibits/PMC9597952_13256_2022_3631_fig1_html.jpg",
+          "caption": "Clinical toxicology overview from Tarditi et al. contrasting inhalation versus oral ingestion of tetrachloroethylene (perchloroethylene, C2Cl4): rapid lipophilic central nervous system narcosis, respiratory failure, catecholamine-sensitized cardiac arrhythmias, and potential hepatorenal metabolite injury despite an unburned mouth.",
+          "spoilerNote": "Clinical toxicology schematic from the primary peer-reviewed case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Tarditi et al. (2022), Journal of Medical Case Reports · PMC9597952",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9597952/"
+        }
+      ]
+    },
+    "bone-beyond-the-scope-fish-bone": {
+      "quiz": {
+        "prompt": "During fish stew on Tuesday evening, your 62-year-old father (who wears an upper denture) feels a sharp pinprick in his throat. What should happen at the dinner table—and what if an urgent-care throat camera tomorrow sees nothing, yet five days later he develops shooting cheek twinges and sudden hoarseness?",
+        "options": [
+          {
+            "label": "Stop eating immediately without swallowing rice, bread, or vinegar and avoid finger probing; if pain or sudden hoarseness persists despite a negative throat scope, return promptly for a thin-slice noncontrast neck-and-thoracic-inlet CT.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Food boluses drive sharp bones extraluminally out of endoscopic sight, and Kim et al. (2015) proved thin-slice CT catches hidden esophageal bones in 75% of scope-negative adults."
+          },
+          {
+            "label": "Swallow two big mouthfuls of sticky white rice chased with household vinegar to soften and push the bone into the stomach, then get a plain neck X-ray only if he develops a high fever.",
+            "correct": false,
+            "feedback": "Rice boluses ram spines deeper or completely through the esophageal wall, culinary vinegar dissolves zero bone in transit, and plain neck X-rays miss ~68% of fish bones."
+          },
+          {
+            "label": "Drink a thick barium contrast swallow before seeing the ENT specialist, and reassure him after a clean laryngoscopy that delayed hoarseness without throat pain must just be viral laryngitis.",
+            "correct": false,
+            "feedback": "Barium coats mucosa and ruins endoscopic visibility, while Shi et al. (2026) showed an extraluminally migrated 2.5 cm bone can paralyze the vocal cord behind healed, painless mucosa."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC11325708_13256_2024_4719_fig1_html.jpg",
+          "caption": "Illustrative serial contrast-enhanced sagittal multiplanar CT from Yew, Tang & Lim’s companion extraluminal fish-bone series (not the Tianjin index patient): a linear fish bone (arrow) initially seen at the hypopharyngeal tongue base (a) migrated extraluminally into the lateral cervical esophageal wall on repeat thin-slice CT (b).",
+          "spoilerNote": "Illustrative peer-reviewed multiplanar CT exhibit from a separate CC BY 4.0 report showing extraluminal cervical fish-bone migration (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Yew, Tang & Lim et al. (2024), Journal of Medical Case Reports · PMC11325708 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11325708/"
+        }
+      ],
+      "externalFigureLinks": [
+        {
+          "label": "Shi, Zha & Liu (2026), International Journal of Emergency Medicine — 3 preoperative laryngoscopy, neck CT & 2.5 cm fish-bone figures on PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040845/",
+          "licenseNote": "CC BY-NC-ND 4.0 (view directly on PMC)"
+        }
+      ]
+    },
+    "four-days-faster-than-flask-capnocytophaga": {
+      "quiz": {
+        "prompt": "Five days after a small nip on the hand from her healthy family dog, an otherwise healthy 62-year-old woman (intact spleen, zero immune disease) develops vomiting, diarrhea, mild confusion, and tiny purple spots on her chest, but her home thermometer reads 36.8°C (no fever). What is the safest move?",
+        "options": [
+          {
+            "label": "Treat it at home with oral rehydration salts as viral gastroenteritis since she has an intact spleen and zero fever, and see her GP next week if the hand bite swells.",
+            "correct": false,
+            "feedback": "90.4% of Helsinki Capnocytophaga bloodstream cases were non-immunocompromised, and its weak lipid A lets lethal septic shock and platelet collapse arrive completely afebrile."
+          },
+          {
+            "label": "Go to the emergency department immediately and report the 5-day-old dog bite in sentence one at triage so clinicians check a blood smear, draw pre-antibiotic whole blood/cultures, alert the lab, and start beta-lactamase-stable IV therapy.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Disclosing the bite immediately connects afebrile GI symptoms and petechiae to fastidious Capnocytophaga Days before routine blood-culture flasks turn positive."
+          },
+          {
+            "label": "Take two leftover cephalexin capsules from the medicine cabinet tonight and ask an outpatient clinic to run a cell-free plasma DNA test in three days if she still feels weak.",
+            "correct": false,
+            "feedback": "Leftover oral cephalexin fails against beta-lactamase-producing strains and guts pre-treatment diagnostic yield by >25,000-fold, while spinning down to plasma discards >99% of neutrophil-bound bacteria."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · TECHNICAL SCHEMATIC",
+          "src": "assets/exhibits/PMC6657077_12879_2019_4173_fig1_html.jpg",
+          "caption": "Diagnostic and clinical progression timeline in a 62-year-old immunocompetent woman after a household dog bite: 19-hour real-time Oxford Nanopore MinION sequencing on day-0 whole blood (5.33 × 10^6 copies/mL) identified Capnocytophaga canimorsus 5.46 days ahead of day-4 blood-culture positivity and day-6 MALDI-TOF subculture.",
+          "spoilerNote": "Diagnostic timeline exhibit from the primary peer-reviewed case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Bialasiewicz et al. (2019), BMC Infectious Diseases · PMC6657077",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657077/"
+        }
+      ]
+    },
+    "when-water-moves-the-clock-adipocere": {
+      "quiz": {
+        "prompt": "After a reservoir’s floodgates drop two meters overnight, kayakers spot long-deceased human remains partly stranded on warm shoreline concrete with waxy whitish-gray skin preserving a forearm tattoo. How should the scene and forensic timeline be handled?",
+        "options": [
+          {
+            "label": "Haul the remains onto dry grass away from the water, wash the mud off the skin, and plug today’s air temperature into a standard terrestrial Accumulated Degree-Day equation for an exact hour of death.",
+            "correct": false,
+            "feedback": "Moving wet remains into dry air accelerates leathery crusting, rinsing destroys trace/larval clues and soft adipocere wound margins, and water-to-land transitions drop logADD R^2 as low as 0.48."
+          },
+          {
+            "label": "Close the identification immediately on the preserved forearm tattoo alone, and assume waxy adipocere proves the person must have been underwater for at least three winter months.",
+            "correct": false,
+            "feedback": "In Aravindan et al. (2025), warm waterlogged environments formed whole-body soft adipocere in ~2 to 14 days—and preserved tattoos are vital leads that still require primary DNA, dental, or fingerprint confirmation."
+          },
+          {
+            "label": "Secure the bank from a safe distance without moving the remains until scaled photos, waterline marks, and water/air temperatures are logged—then pair dam/weather records and entomology for honest PMI bounds while confirming the tattoo lead via molar DNA or dental records.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Preserving the exact transition boundary prevents post-recovery taphonomic artifacts, while multi-modal chronology and primary scientific ID protect families from false precision."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · TECHNICAL SCHEMATIC",
+          "src": "assets/exhibits/PMC13658479_414_2026_3887_fig1_html.jpg",
+          "caption": "Controlled forensic taphonomy layout at the Johannesburg Forensic Pathology Service (Lindsay, Hill & Keyes 2026) tracking 12 juvenile Sus scrofa domesticus remains across 7-day subaerial-to-freshwater and freshwater-to-subaerial transitions versus static controls spaced 1 m apart.",
+          "spoilerNote": "Experimental taphonomy schematic from the primary peer-reviewed study.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Lindsay, Hill & Keyes (2026), International Journal of Legal Medicine · PMC13658479",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658479/"
+        }
+      ]
     }
   },
   "exam": [
@@ -11939,26 +12169,158 @@
           "why": "Survived Tuesday! Immediate CPR and rapid AED shocks rescue shockable VF on the grass, while longitudinal specialist follow-up after post-arrest stunning clears catches unmasked cardiomyopathy or lethal arrhythmias."
         }
       ]
+    },
+    {
+      "q": "Your neighbor hands back your 13,300-RPM 115 mm angle grinder with the metal guard unscrewed so he could mount a wider 230 mm disc (stamped 6,600 RPM max) to trim a wooden plank near a lawnmower gas can. Before you touch the trigger—or if a wheel ever shatters into someone’s cheek and brow—what keeps everyone intact?",
+      "caseSlug": "wheel-without-the-guard-angle-grinder",
+      "caseRef": "Case 272",
+      "options": [
+        {
+          "label": "Refuse to run it: reinstall and lock a properly sized guard, mount only an unexpired non-toothed disc rated >=13,300 RPM, clamp the work away from all fuel vapors wearing an impact visor over goggles—and if a shard ever embeds near an eye, pad around it without pulling and tape a rigid zero-pressure shield over the orbital rim.",
+          "ok": true,
+          "why": "Survived Tuesday! Oversized lower-RPM discs double rim velocity and quadruple centrifugal burst stress, wood planks trigger parasagittal facial kickback, sparks ignite fuel tanks, and rigid eye shields protect ruptured globes."
+        },
+        {
+          "label": "Keep a firm two-handed grip with standard reading glasses, trim the wood plank lightly with the 230 mm wheel, and pull out any embedded disc fragment immediately at the workbench before rushing for an urgent orbital MRI.",
+          "ok": false,
+          "why": "Reading glasses shatter or get bypassed at 80+ m/s, pulling impaled fragments releases tamponaded bleeding, and ferromagnetic metal grit makes orbital MRI dangerous until excluded."
+        },
+        {
+          "label": "Swap the abrasive wheel for a toothed circular chainsaw-style carving disc so it cuts the timber cleanly without resin dust, and pack tight gauze pressure directly onto the eyeball if debris hits the face.",
+          "ok": false,
+          "why": "Toothed wood/chainsaw discs on high-RPM grinders are prohibited safety hazards prone to violent kickback, and pressing gauze onto a lacerated globe extrudes intraocular contents."
+        }
+      ]
+    },
+    {
+      "q": "While wading barefoot in a warm muddy river, a 59-year-old man with type 2 diabetes takes a stingray strike to his outer ankle. A friend boils a kettle to ~60°C, offers a leftover 3-day blister pack of cephalexin, and promises an X-ray will spot any leftover venom sheath. What is the right play?",
+      "caseSlug": "barb-beneath-the-current-stingray",
+      "caseRef": "Case 273",
+      "options": [
+        {
+          "label": "Pour the 60°C water directly over the ankle to neutralize the venom instantly, then start the leftover cephalexin and skip clinic review if a plain foot X-ray looks clear.",
+          "ok": false,
+          "why": "60°C water inflicts third-degree thermal burns (especially on a diabetic/venom-numbed foot), cephalexin misses freshwater Aeromonas, and plain X-rays cannot see radiolucent venom sheaths."
+        },
+        {
+          "label": "Rinse with clean water, soak 30–90 minutes in 43–45°C (110–113°F) water tested on an uninjured hand first without pulling any deep barb, and get prompt medical care for tetanus, ultrasound/MRI if needed, and Aeromonas-active antibiotic evaluation.",
+          "ok": true,
+          "why": "Survived Tuesday! Tested 43–45°C water safely denatures thermolabile venom, while diabetic/freshwater wounds need proper imaging and Gram-negative/Aeromonas-aware follow-up across days 3–14."
+        },
+        {
+          "label": "Pack folk herbs or urine onto the puncture to draw out the toxin, dig into the ankle with pocket tweezers, and wait seven days before seeing a doctor unless a fever tops 40°C.",
+          "ok": false,
+          "why": "Folk poultices seed extra microbes into vasoconstricted necrotic tissue, blind probing shears fragile sheath fragments deeper, and Nattrodt Case 2 developed severe necrosis and WBC 30,000/µL within 48 hours."
+        }
+      ]
+    },
+    {
+      "q": "Visiting a family dry-cleaning shop, an 80-year-old relative takes one sip from an unlabeled plastic water bottle before realizing it holds clear perchloroethylene spot-cleaning solvent. Within ten minutes she looks sleepy, though her mouth and lips show zero burns. What should you do right now?",
+      "caseSlug": "clear-bottle-on-counter-perchloroethylene",
+      "caseRef": "Case 274",
+      "options": [
+        {
+          "label": "Have her drink a tall glass of whole milk to dilute and bind the chemical in her stomach, then help her induce vomiting into a sink before she gets sleepier.",
+          "ok": false,
+          "why": "Dietary fat in whole milk accelerates gut absorption of lipophilic perchloroethylene, and inducing vomiting in an obtunding patient causes severe chemical aspiration pneumonitis."
+        },
+        {
+          "label": "Since her mouth has zero caustic burns and she only swallowed a tiny sip, let her nap it off in a back-room armchair and call a clinic tomorrow if her liver labs turn yellow.",
+          "ok": false,
+          "why": "Tetrachloroethylene is noncaustic yet partitions ~2,500:1 into brain lipids—driving Tarditi et al.’s patient from mild drowsiness at 10 minutes to snoring GCS 3 coma by 50 minutes."
+        },
+        {
+          "label": "Call 911 and Poison Control immediately, give nothing by mouth, place her on her side in fresh ventilated air, and send the capped bottle plus original shop label with paramedics for early airway and ECG protection.",
+          "ok": true,
+          "why": "Survived Tuesday! Protecting the airway without milk or emesis bridges the rapid lipophilic narcosis peak while pulmonary exhalation clears 97–99% of unchanged solvent."
+        }
+      ]
+    },
+    {
+      "q": "Five days after a small nip on the hand from her healthy family dog, an otherwise healthy 62-year-old woman (intact spleen, zero immune disease) develops vomiting, diarrhea, mild confusion, and tiny purple spots on her chest, but her home thermometer reads 36.8°C (no fever). What is the safest move?",
+      "caseSlug": "four-days-faster-than-flask-capnocytophaga",
+      "caseRef": "Case 276",
+      "options": [
+        {
+          "label": "Treat it at home with oral rehydration salts as viral gastroenteritis since she has an intact spleen and zero fever, and see her GP next week if the hand bite swells.",
+          "ok": false,
+          "why": "90.4% of Helsinki Capnocytophaga bloodstream cases were non-immunocompromised, and its weak lipid A lets lethal septic shock and platelet collapse arrive completely afebrile."
+        },
+        {
+          "label": "Go to the emergency department immediately and report the 5-day-old dog bite in sentence one at triage so clinicians check a blood smear, draw pre-antibiotic whole blood/cultures, alert the lab, and start beta-lactamase-stable IV therapy.",
+          "ok": true,
+          "why": "Survived Tuesday! Disclosing the bite immediately connects afebrile GI symptoms and petechiae to fastidious Capnocytophaga Days before routine blood-culture flasks turn positive."
+        },
+        {
+          "label": "Take two leftover cephalexin capsules from the medicine cabinet tonight and ask an outpatient clinic to run a cell-free plasma DNA test in three days if she still feels weak.",
+          "ok": false,
+          "why": "Leftover oral cephalexin fails against beta-lactamase-producing strains and guts pre-treatment diagnostic yield by >25,000-fold, while spinning down to plasma discards >99% of neutrophil-bound bacteria."
+        }
+      ]
+    },
+    {
+      "q": "After a reservoir’s floodgates drop two meters overnight, kayakers spot long-deceased human remains partly stranded on warm shoreline concrete with waxy whitish-gray skin preserving a forearm tattoo. How should the scene and forensic timeline be handled?",
+      "caseSlug": "when-water-moves-the-clock-adipocere",
+      "caseRef": "Case 277",
+      "options": [
+        {
+          "label": "Haul the remains onto dry grass away from the water, wash the mud off the skin, and plug today’s air temperature into a standard terrestrial Accumulated Degree-Day equation for an exact hour of death.",
+          "ok": false,
+          "why": "Moving wet remains into dry air accelerates leathery crusting, rinsing destroys trace/larval clues and soft adipocere wound margins, and water-to-land transitions drop logADD R^2 as low as 0.48."
+        },
+        {
+          "label": "Close the identification immediately on the preserved forearm tattoo alone, and assume waxy adipocere proves the person must have been underwater for at least three winter months.",
+          "ok": false,
+          "why": "In Aravindan et al. (2025), warm waterlogged environments formed whole-body soft adipocere in ~2 to 14 days—and preserved tattoos are vital leads that still require primary DNA, dental, or fingerprint confirmation."
+        },
+        {
+          "label": "Secure the bank from a safe distance without moving the remains until scaled photos, waterline marks, and water/air temperatures are logged—then pair dam/weather records and entomology for honest PMI bounds while confirming the tattoo lead via molar DNA or dental records.",
+          "ok": true,
+          "why": "Survived Tuesday! Preserving the exact transition boundary prevents post-recovery taphonomic artifacts, while multi-modal chronology and primary scientific ID protect families from false precision."
+        }
+      ]
+    },
+    {
+      "q": "During fish stew on Tuesday evening, your 62-year-old father (who wears an upper denture) feels a sharp pinprick in his throat. What should happen at the dinner table—and what if an urgent-care throat camera tomorrow sees nothing, yet five days later he develops shooting cheek twinges and sudden hoarseness?",
+      "caseSlug": "bone-beyond-the-scope-fish-bone",
+      "caseRef": "Case 275",
+      "options": [
+        {
+          "label": "Stop eating immediately without swallowing rice, bread, or vinegar and avoid finger probing; if pain or sudden hoarseness persists despite a negative throat scope, return promptly for a thin-slice noncontrast neck-and-thoracic-inlet CT.",
+          "ok": true,
+          "why": "Survived Tuesday! Food boluses drive sharp bones extraluminally out of endoscopic sight, and Kim et al. (2015) proved thin-slice CT catches hidden esophageal bones in 75% of scope-negative adults."
+        },
+        {
+          "label": "Swallow two big mouthfuls of sticky white rice chased with household vinegar to soften and push the bone into the stomach, then get a plain neck X-ray only if he develops a high fever.",
+          "ok": false,
+          "why": "Rice boluses ram spines deeper or completely through the esophageal wall, culinary vinegar dissolves zero bone in transit, and plain neck X-rays miss ~68% of fish bones."
+        },
+        {
+          "label": "Drink a thick barium contrast swallow before seeing the ENT specialist, and reassure him after a clean laryngoscopy that delayed hoarseness without throat pain must just be viral laryngitis.",
+          "ok": false,
+          "why": "Barium coats mucosa and ruins endoscopic visibility, while Shi et al. (2026) showed an extraluminally migrated 2.5 cm bone can paralyze the vocal cord behind healed, painless mucosa."
+        }
+      ]
     }
   ],
   "starterPacks": [
     {
       "id": "latest",
-      "label": "🆕 Wave 16 (Ep 3012–3017) (6)",
-      "tagline": "Freshly added on 2026-11-26 — 6 brand-new peer-reviewed forensic survival stories with clinical exhibits, diagrams, and custom quizzes.",
+      "label": "🆕 Wave 17 (Ep 3018–3023) (6)",
+      "tagline": "Freshly added on 2026-11-28 — 6 brand-new peer-reviewed forensic survival stories with clinical exhibits, diagrams, and custom quizzes.",
       "slugs": [
-        "mushroom-that-outlasted-boiling-bongkrekic",
-        "bitter-remedy-in-gourd-colocynth",
-        "harness-and-sudden-drop-suspension",
-        "three-spoonfuls-same-table-hemlock",
-        "eight-hours-after-cough-nitric-acid",
-        "thirty-seconds-on-pitch-vf-arrest"
+        "wheel-without-the-guard-angle-grinder",
+        "barb-beneath-the-current-stingray",
+        "clear-bottle-on-counter-perchloroethylene",
+        "bone-beyond-the-scope-fish-bone",
+        "four-days-faster-than-flask-capnocytophaga",
+        "when-water-moves-the-clock-adipocere"
       ]
     },
     {
       "id": "visual-pilot",
-      "label": "🩻 All Verified Exhibits (229)",
-      "tagline": "All 229 chapters featuring commercial-cleared primary case imaging (134), peer-reviewed reference exhibits (60), and verified hazard field photos (35).",
+      "label": "🩻 All Verified Exhibits (235)",
+      "tagline": "All 235 chapters featuring commercial-cleared primary case imaging (139), peer-reviewed reference exhibits (61), and verified hazard field photos (35).",
       "slugs": [
         "fractal-wood-burning",
         "ottoman-bed-and-gravity",
@@ -12188,13 +12550,19 @@
         "harness-and-sudden-drop-suspension",
         "three-spoonfuls-same-table-hemlock",
         "eight-hours-after-cough-nitric-acid",
-        "thirty-seconds-on-pitch-vf-arrest"
+        "thirty-seconds-on-pitch-vf-arrest",
+        "wheel-without-the-guard-angle-grinder",
+        "barb-beneath-the-current-stingray",
+        "clear-bottle-on-counter-perchloroethylene",
+        "bone-beyond-the-scope-fish-bone",
+        "four-days-faster-than-flask-capnocytophaga",
+        "when-water-moves-the-clock-adipocere"
       ]
     },
     {
       "id": "primary-exhibits",
-      "label": "🏥 Primary Case Exhibits (134)",
-      "tagline": "The 134 chapters featuring verified CC BY / Public Domain clinical scans and photos directly from each story’s own primary peer-reviewed case report.",
+      "label": "🏥 Primary Case Exhibits (139)",
+      "tagline": "The 139 chapters featuring verified CC BY / Public Domain clinical scans and photos directly from each story’s own primary peer-reviewed case report.",
       "slugs": [
         "fractal-wood-burning",
         "dry-ice-riding-shotgun",
@@ -12329,7 +12697,12 @@
         "parasite-and-antibody-babesiosis",
         "harness-and-sudden-drop-suspension",
         "eight-hours-after-cough-nitric-acid",
-        "thirty-seconds-on-pitch-vf-arrest"
+        "thirty-seconds-on-pitch-vf-arrest",
+        "wheel-without-the-guard-angle-grinder",
+        "barb-beneath-the-current-stingray",
+        "clear-bottle-on-counter-perchloroethylene",
+        "four-days-faster-than-flask-capnocytophaga",
+        "when-water-moves-the-clock-adipocere"
       ]
     },
     {
@@ -12338,35 +12711,35 @@
       "tagline": "All 30 chapters featuring hand-crafted “Airline Safety Card meets NTSB” original vector infographics across all 6 rooms.",
       "slugs": [
         "anesthetic-that-triggered-the-furnace",
-        "hot-baths-fentanyl-patches-deadly",
-        "family-behind-the-enzyme-g6pd",
-        "aquarium-more-than-one-patient-palytoxin",
-        "burn-looked-like-infection-wet-cement",
-        "hair-treatment-reached-the-cat",
-        "tank-after-the-collapse-h2s",
-        "small-hands-moving-treadmill-belt",
-        "room-not-safe-to-finish",
-        "dry-ice-riding-shotgun",
-        "one-finger-varicose-vein",
-        "thread-beneath-the-swelling-hair-tourniquet",
-        "thread-across-the-road-kite-string",
-        "potassium-that-rose-in-the-tube",
-        "van-that-was-not-empty",
-        "pool-had-another-hazard-drain-suction",
-        "charger-between-phone-and-wall",
-        "reheated-rice-and-botulism",
-        "ring-and-unbroken-bone-avulsion",
-        "driveway-ied-truck-tire",
-        "super-rat-bait-and-vitamin-k-trap",
         "puppy-with-the-twisted-stomach-gdv",
-        "chocolate-brown-blood",
-        "wire-behind-the-pain",
+        "fractal-wood-burning",
+        "aquarium-more-than-one-patient-palytoxin",
         "boots-in-the-snow-and-heatstroke",
-        "spin-class-rhabdo",
-        "battery-already-in-the-stomach",
-        "thyroid-that-changed-in-the-test-biotin",
+        "thread-beneath-the-swelling-hair-tourniquet",
+        "wire-behind-the-pain",
+        "dry-ice-riding-shotgun",
+        "ring-and-unbroken-bone-avulsion",
+        "tank-after-the-collapse-h2s",
         "handlebar-and-hidden-pancreatic-duct",
-        "fractal-wood-burning"
+        "hair-treatment-reached-the-cat",
+        "van-that-was-not-empty",
+        "super-rat-bait-and-vitamin-k-trap",
+        "chocolate-brown-blood",
+        "reheated-rice-and-botulism",
+        "room-not-safe-to-finish",
+        "hot-baths-fentanyl-patches-deadly",
+        "spin-class-rhabdo",
+        "charger-between-phone-and-wall",
+        "family-behind-the-enzyme-g6pd",
+        "one-finger-varicose-vein",
+        "burn-looked-like-infection-wet-cement",
+        "driveway-ied-truck-tire",
+        "potassium-that-rose-in-the-tube",
+        "pool-had-another-hazard-drain-suction",
+        "battery-already-in-the-stomach",
+        "small-hands-moving-treadmill-belt",
+        "thyroid-that-changed-in-the-test-biotin",
+        "thread-across-the-road-kite-string"
       ]
     },
     {

@@ -34598,5 +34598,833 @@
       "autopsy-that-reached-the-family",
       "calcified-heart-toothpaste-micro-tumors"
     ]
+  },
+  "wheel-without-the-guard-angle-grinder": {
+    "slug": "wheel-without-the-guard-angle-grinder",
+    "fileNo": "272",
+    "partId": "garage",
+    "partLabel": "Part I · The Garage, Backyard & Hardware Store",
+    "title": "288 Kilometers per Hour at Cheek Level—and the Guard Your Neighbor Borrowed",
+    "deck": "How omega-squared centrifugal physics turns oversized resinoid discs into shrapnel, why wood planks launch grinders straight up the sighting line, and why plain X-rays miss fiberglass and timber grit.",
+    "byline": "Compiled from Ep 3018 (PREV_1140) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Penetrating parasagittal maxillofacial fractures with right globe rupture (Carter Case 3) and open non-dominant hand fractures complicated by secondary fuel-tank blast trauma (Curran Case 3)",
+      "mechanism": "At 13,300 RPM, a 115 mm abrasive rim travels at 80.1 m/s (~288 km/h); removing the guard to mount a larger lower-RPM wheel doubles tangential velocity and quadruples centrifugal stress (proportional to omega^2), while timber/masonry kerf pinch hurls the unguarded wheel upward along the operator’s sighting axis",
+      "manner": "UK Maxillofacial & Irish Orthopedic Case Series + National Surveillance",
+      "avoidability": "High (locked guard, disc RPM >= spindle RPM, zero wood blades & visor)",
+      "falseReassurance": "“The wider cut-off wheel fits fine once I take the guard off—and I’m wearing regular shop glasses while I trim this plank.”"
+    },
+    "looksLike": "A quick five-minute flagstone or timber trim—made ‘easier’ by taking off the annoying metal guard so a wider wheel or toothed wood blade fits on the spindle",
+    "actuallyIs": "An 80 m/s (288 km/h) unshielded projectile launcher aligned straight up the parasagittal plane into your lips, jaw, and orbit—plus a shower of sparks waiting for the nearest fuel vapor",
+    "sections": [
+      {
+        "heading": "Three Faces in Yorkshire and the Neighbor Who Never Put the Guard Back On",
+        "paragraphs": [
+          "Workshop disasters rarely announce themselves with dramatic mechanical groans; usually they begin with a helpful neighbor and four missing screws. In Lachlan Carter, Craig Wales, Iain Varley, and Martin Telfer’s January 2008 Head & Face Medicine series from Yorkshire, three men arrived with the unmistakable forensic signature first described by Thurner and Pollak: curvilinear soft-tissue loss packed simultaneously with shattered abrasive-wheel grit and fragments of whatever material the blade just bit. Neither admission vitals, lab panels, millimeter wheel diameters, nor preoperative radiographs were printed in the five-page report, so the surgical record stands starkly on anatomy alone. Case 1, a left-handed 26-year-old man, had his abrasive wheel shatter at high speed, driving grit-laden wounds into his right upper lip, nasal base, and left cheek before saline debridement, margin excision, and layered repair under local anaesthetic healed cleanly by 12 months. Case 2, a right-handed 40-year-old man, tried cutting a wooden plank; the wheel pinched and kicked back into his right upper lip, philtrum, and nasal tip, embedding both wheel grit and wood splinters requiring general-anaesthetic debridement.",
+          "Case 3 paid the full tax on a missing guard. A right-handed 43-year-old man borrowed back an angle grinder whose safety guard had been removed by a neighbor and left off. When the bare wheel struck the edge of a flagstone, it kicked straight upward along a right parasagittal line from chin through lips, cheek, and supraorbital ridge—fracturing his right mandibular parasymphysis, right maxilla, and supraorbital rim while penetrating his right globe. Surgeons plated his jaw and maxilla, excised contaminated margins, and had to enucleate his ruptured right eye before prosthetic fitting months later."
+        ]
+      },
+      {
+        "heading": "288 Kilometers per Hour on the Rim—and Why Plain Films Miss Half the Shrapnel",
+        "paragraphs": [
+          "Portable angle grinders spin roughly three times faster than circular saws: 6,000 to 15,000 revolutions per minute. Do the rim arithmetic on a standard 115 mm (4.5-inch) cut-off wheel turning at 13,300 RPM: pi × 0.115 m × (13,300 ÷ 60 s) equals 80.08 m/s, or 288 km/h—the exact 80 m/s structural ceiling of resinoid-bonded fiberglass abrasive discs. Unscrewing the guard so a 230 mm disc (rated ~6,000–6,600 RPM) fits onto a 13,300 RPM spindle doubles rim velocity toward 160 m/s and quadruples outward centrifugal tensile stress, turning moisture-aged, dropped, or side-loaded resin into supersonic shrapnel. Worse, wood fibers clamp high-RPM rims without a circular saw’s baseplate shoe, riving geometry, or retracting lower guard; because operators lean forward sighting down the kerf, kickback climbs straight into the face.",
+          "Emergency imaging carries its own booby traps. Plain radiographs and thin-slice CT readily map facial fractures and radiopaque metal or stone grit, yet organic resinoid binders, fiberglass mesh, and wood splinters can hide completely on plain X-rays—requiring meticulous surgical exploration and saline debridement to prevent foreign-body granulomas and tattooing. Conversely, microscopic ferromagnetic filings near a lacerated eyelid forbid any orbital MRI until metallic shards are definitively ruled out."
+        ]
+      },
+      {
+        "heading": "15,121 UK Injuries, 94.2% of the Surge in the Face, and One Spark Near a Fuel Tank",
+        "paragraphs": [
+          "National numbers confirm that Yorkshire’s operating theater was no fluke. Across UK Royal Society for the Prevention of Accidents HASS/LASS surveillance quoted in Carter’s Table 1—ranking angle grinders the third most dangerous tool overall—15,121 injuries occurred between 2000 and 2002 (5,040 per year in Table 1 versus a rounded 5,400 in prose). Facial strikes climbed from 2,714 of 4,382 (61.9%) in 2000 and 2,945 of 4,712 (62.5%) in 2001 to 4,264 of 6,027 (70.7%) in 2002: 9,923 facial injuries in total (65.6% facial vs. 34.4% non-facial). While all grinder injuries rose 37.5% (+1,645), facial trauma jumped 57.1% (+1,550)—accounting for 1,550 ÷ 1,645 = 94.2% of the entire national increase.",
+          "Below the neck, M. G. Curran and colleagues’ 2021 Trauma Case Reports series from Ireland logged three orthopedic admissions inside three months: a left-handed 58-year-old man who sliced his non-dominant right brachioradialis muscle, a bootless left-handed 49-year-old man whose bouncing blade severed his right extensor hallucis longus tendon with a bone chip, and a right-handed 65-year-old man who fractured four bones in his stabilizing left hand just before grinder sparks ignited a nearby fuel tank—blowing both lower legs into open comminuted tibial-fibular fractures requiring 5 admissions, 141 hospital days, 4 operations, infected-hardware removal, and an 8-month pulmonary embolism (driving 130,133–136,360 EUR, or ~91%, of the cohort’s 143,447–149,674 EUR hospital bill). Two timelines keep every digit and eyeball intact: after any strike, cut power, check sparks, apply direct pressure around—never on—impaled shards or lacerated globes (rigid eye shield over orbital rims; avulsed tissue in saline-damp gauze inside a sealed bag on ice-water slush, never bare ice); before any cut, enforce HSE HSG17, OPSS PSA2/PSA5, and OSHA 1910.215—guard locked on, disc RPM matching or exceeding tool RPM within its 3-year expiry, zero toothed wood/chainsaw blades, clamped work out of the rotation plane, fuel cleared, and an impact-rated visor over goggles."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · NEVER BORROW AN UNGUARDED GRINDER OR FIT A TOOTHED BLADE",
+        "heading": "Stabilizing Impaled Shrapnel Today and Six Pre-Start Checks Tomorrow",
+        "bullets": [
+          "Never pull embedded disc shards or press a cut eye: Stabilize impaled wheel fragments in situ, tape a rigid shield resting on the bony orbital rim without gauze pressure on the globe, and bag avulsed tissue in saline-damp gauze over ice-water slush.",
+          "Keep the guard locked and verify RPM + 3-year expiry: Never remove the guard to fit a wider wheel; verify stamped disc RPM meets or exceeds spindle RPM and discard cracked, wet, or expired resinoid wheels.",
+          "Ban toothed wood and chainsaw discs completely: UK OPSS PSA2/PSA5 alerts prohibit circular wood-saw and chainsaw attachments on angle grinders because kerf binding hurls 10,000+ RPM teeth upward into the face and stabilizing arm.",
+          "Clear fuel cans, clamp the work, and wear a visor over goggles: Stand out of the wheel’s plane with a two-handed grip, wear steel-toe boots and an ANSI Z87+ / EN 166 B face shield over sealed goggles, and banish gasoline or solvent vapors from spark range."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "UK Maxillofacial Series (Carter 2008)",
+        "value": "Carter LM, Wales CJ, Varley I, Telfer MR (2008), Head Face Med 4:1 (PMID 18215305 · PMC2263029 · doi: 10.1186/1746-160X-4-1) · 3 men (26M shattered wheel -> lip/nasal/cheek grit wounds; 40M wood-plank kickback -> lip/philtrum/nasal grit + wood debris; 43M flagstone kickback after neighbor removed guard -> parasagittal chin-to-supraorbital wound, parasymphysis/maxilla/supraorbital fractures & right globe enucleation)"
+      },
+      {
+        "label": "Rotational Rim & Imaging Physics",
+        "value": "115 mm disc at 13,300 RPM reaches pi x 0.115 x (13,300/60) = 80.08 m/s (~288 km/h, bonded-wheel limit). Mounting a 230 mm (~6,600 RPM) wheel on a high-RPM unguarded spindle doubles rim speed and quadruples centrifugal stress (omega^2). Plain X-rays/CT show fractures and metal/stone grit but can miss radiolucent wood, resinoid binder, or fiberglass mesh; metal filings bar orbital MRI until excluded"
+      },
+      {
+        "label": "UK RoSPA Surveillance Math (2000–2002)",
+        "value": "Carter Table 1 (HASS/LASS, 3rd most dangerous tool): 2,714/4,382 (61.9%) facial in 2000; 2,945/4,712 (62.5%) in 2001; 4,264/6,027 (70.7%) in 2002 -> pooled 9,923/15,121 = 65.6% facial vs. 5,198/15,121 = 34.4% non-facial. Total injuries rose +37.5% (+1,645) while facial rose +57.1% (+1,550), driving 1,550/1,645 = 94.2% of the national surge"
+      },
+      {
+        "label": "Irish Orthopedic & Blast Series (Curran 2021)",
+        "value": "Curran MG et al. (2021), Trauma Case Rep 32:100413 (PMID 33665309 · PMC7900576 · doi: 10.1016/j.tcr.2021.100413) · 3 men in 3 mo: 58M left-handed cut right brachioradialis; 49M bootless cut right EHL tendon + bone chip; 65M right-handed suffered open left-hand fractures followed by spark-ignited fuel-tank explosion causing bilateral open tibial-fibular fractures (5 stays, 141 days, 4 ops, 8-mo PE)"
+      },
+      {
+        "label": "Non-Dominant Arm & Cost Skew",
+        "value": "2/2 (100%) upper-limb cuts struck the non-dominant stabilizing arm; 2/3 (66.7%) cut muscle/tendon and 2/3 fractured bone; guard status unrecorded in 5/6 combined charts (barring guard-prevalence extrapolation). Hospital costs totaled 143,447–149,674 EUR (6,332 + 6,982 + 130,133–136,360 EUR; 90.7%–91.1% from Pt 3’s secondary blast)"
+      },
+      {
+        "label": "HSE HSG17, OPSS & OSHA Standards",
+        "value": "UK HSE HSG17 (Safety in the Use of Abrasive Wheels), UK OPSS Alerts PSA2/PSA5 (banning toothed wood-saw & chainsaw discs), and US OSHA 29 CFR 1910.215: locked guard, disc RPM >= spindle RPM, 3-yr resinoid expiry check, zero side-grinding on cut-off discs, clamped work, spark/fuel clearance, and ANSI Z87+ / EN 166 B visor over goggles"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · ANGLE-GRINDER SHATTER OR KICKBACK INJURY",
+      "subhead": "Kill spindle power, check for fuel sparks, pad impaled shards in place, and shield the eye without pressure.",
+      "steps": [
+        {
+          "action": "KILL POWER AND CHECK FOR SPARK-IGNITED FIRES",
+          "detail": "Release the trigger, unplug the cord or pull the battery pack immediately, extinguish smoldering clothing or sawdust, and check bystanders—shattered wheels throw fragments across the entire room."
+        },
+        {
+          "action": "NEVER PULL IMPALED WHEEL SHARDS FROM FACE OR LIMBS",
+          "detail": "Apply firm sterile pressure around—never directly onto—embedded disc fragments in the face, neck, orbit, chest, or joints; pulling a shard unleashes tamponaded arterial bleeding."
+        },
+        {
+          "action": "TAPE A RIGID SHIELD OVER ANY SUSPECTED EYE INJURY",
+          "detail": "If grit or a kickback laceration reaches the eyelids or brow, rest a rigid eye shield or inverted paper cup rim on the surrounding facial bones with zero gauze pressure on the eyeball."
+        },
+        {
+          "action": "PRESERVE AVULSED TISSUE ON SLUSH—AND BRING THE DISC LABEL",
+          "detail": "Wrap severed digits or tissue flaps in saline-moistened gauze inside a sealed bag resting on ice-water slush (never bare ice), and photograph the wheel hub label so surgeons know whether fiberglass, resin, wood, or ferromagnetic steel is embedded."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Maxillofacial Series",
+        "label": "Carter LM, Wales CJ, Varley I, Telfer MR (2008) — Penetrating facial injury from angle grinder use: management and prevention (Head Face Med 4:1 · PMID 18215305 · PMC2263029 · doi: 10.1186/1746-160X-4-1)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2263029/"
+      },
+      {
+        "type": "Companion Orthopedic Series",
+        "label": "Curran MG, Clesham K, Irwin S, Hughes A, Kennedy M (2021) — Angle grinder injuries in orthopedics: A case series and review of the literature (Trauma Case Rep 32:100413 · PMID 33665309 · PMC7900576 · doi: 10.1016/j.tcr.2021.100413)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900576/"
+      },
+      {
+        "type": "Workshop Engineering Guidance",
+        "label": "UK Health and Safety Executive — Safety in the Use of Abrasive Wheels (HSG17, 3rd ed.) & UK OPSS Alerts PSA2/PSA5",
+        "url": "https://www.hse.gov.uk/pubns/books/hsg17.htm"
+      },
+      {
+        "type": "Occupational Regulation",
+        "label": "U.S. OSHA 29 CFR 1910.215 — Abrasive Wheel Machinery Guarding & Speed Standards",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.215"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3018 Verbatim Transcript in Google Drive (9,278 words)",
+        "url": "https://drive.google.com/file/d/1HPLs5F3fvvV-fw80YHVkSIP2co70dyhV/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3018 Audio Stream — The Wheel Without the Guard (53:21)",
+        "url": "https://drive.google.com/file/d/1aWVJ_vFeGc_6_2e-5SPtjtZ_o-Fen3ED/view"
+      }
+    ],
+    "relatedSlugs": [
+      "cloth-the-machine-caught-entanglement",
+      "artery-in-the-other-hand-hammer",
+      "driveway-ied-truck-tire"
+    ]
+  },
+  "barb-beneath-the-current-stingray": {
+    "slug": "barb-beneath-the-current-stingray",
+    "fileNo": "273",
+    "partId": "outdoors",
+    "partLabel": "Part IV · The Gym, Trail & Vacation",
+    "title": "45°C Denatures the Venom, 60°C Cooks Your Foot—and the Bacteria Waiting Under Both",
+    "deck": "Why backward-pointing teeth leave radiolucent venom sheaths behind on plain X-rays, how one journal typo could add a third-degree scald to an ischemic ulcer, and why Amazon rivers behave differently from Seal Beach surf.",
+    "byline": "Compiled from Ep 3019 (PREV_1141) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Necrotizing freshwater Potamotrygonidae stingray ulcers complicated by severe leukocytosis (WBC 30 x 10^3/uL), CRP up to 178.01 mg/L, cephalexin treatment failure, and prolonged 31-day to 6-month tissue reconstruction",
+      "mechanism": "Bilateral retroserrated vasodentine spines lacerate tissue on withdrawal and shear off radiolucent integumentary venom sheaths releasing vasoconstrictive, proteolytic toxins (serotonin, 5'-nucleotidase, phosphodiesterase, hyaluronidase), creating ischemic necrotic beds colonized by freshwater Aeromonas/Gram-negative rods or marine Vibrio species",
+      "manner": "Amazonian Clinical Series & 393-Patient Prospective Surf Cohort",
+      "avoidability": "High (stingray shuffle, tested 43–45°C soak & Aeromonas/Vibrio follow-up)",
+      "falseReassurance": "“Hotter water works faster—plus the ER X-ray saw no bone fragment and urgent care already gave me three days of cephalexin.”"
+    },
+    "looksLike": "A sharp river-bottom or surf puncture you can ‘cure’ either by pouring scalding 60°C kettle water or folk remedies onto it—or by trusting three days of leftover cephalexin once the first afternoon’s pain fades",
+    "actuallyIs": "A two-act injury: thermolabile vasoconstrictive venom softened by safe 43–45°C water today, followed days later by retained radiolucent spine sheath debris and cephalexin-resistant Aeromonas or Vibrio necrosis",
+    "sections": [
+      {
+        "heading": "Two Fishermen in Roraima, One Failed Cephalexin Bottle, and −125 mmHg of Foam",
+        "paragraphs": [
+          "Step straight down onto river silt in the Amazon basin and a camouflaged freshwater stingray (Potamotrygonidae) whips its tail upward in a reflex arc that ends Act One in a tenth of a second and starts Act Two forty-eight hours later. In Janio Nattrodt, Roberto Carbonell, Manuela Pucca, and colleagues’ March 2025 Frontiers in Medicine report from Boa Vista, Roraima (where neither bedside vitals, lab reference intervals, culture species, nor X-rays were printed), Case 1—a 59-year-old fisherman with hypertension and type 2 diabetes—took a sting on his left outer ankle and dutifully swallowed 3 days of urgent-care oral cephalexin. By day 6 he reached the hospital with a spreading necrotic ulcer and C-reactive protein at 178.01 mg/L (WBC 13.18 × 10^3/µL). Eighteen days of intravenous ciprofloxacin plus clindamycin, surgical debridement, and collagenase dressings cut his CRP by 90.2% (to 17.46 mg/L), yet closing that open ankle ulcer by secondary intention still took six full months after discharge.",
+          "Case 2 had youth and zero comorbidities on his side—and deteriorated even faster. Just 48 hours after a stingray struck his right inner ankle and dorsal foot, the healthy 29-year-old fisherman arrived febrile and in agony with flaccid central necrosis, frank pus, a white blood cell count of 30 × 10^3/µL (94.8% neutrophils), and CRP at 159.51 mg/L. Clinicians escalated antibiotics to piperacillin-tazobactam, debrided dead tissue on hospital day 11, applied continuous −125 mmHg negative-pressure wound therapy across an open-pore foam dressing for 8 days to drain edema and mechanically tug fibroblasts into a clean granulation bed, and placed an autologous split-thickness skin graft on day 23—cutting CRP by 97.2% (to 4.41 mg/L) before discharge on day 31."
+        ]
+      },
+      {
+        "heading": "Why First-Gen Cephalosporins Bounce Off River Mud—and Catching a Dangerous 60°C Print Slip",
+        "paragraphs": [
+          "Anatomy explains why stingray wounds rot from the inside out. The spine’s bilateral retroserrated teeth slide in smoothly and saw tissue on withdrawal, stripping off the ray’s fragile venom-producing integumentary sheath inside the wound. While protein toxins—serotonin, 5'-nucleotidase, phosphodiesterase, proteases—clamp microvessels shut into ischemic necrosis (89.2% of hospitalized patients in a 10-year Belém series required debridement), freshwater mucus and river mud seed Aeromonas hydrophila and Gram-negative bacilli carrying inducible chromosomal beta-lactamases that laugh at first-generation cephalosporins like cephalexin, whereas saltwater stings seed Vibrio vulnificus, Photobacterium damselae, and Mycobacterium marinum. Folk poultices of urine, coffee grounds, or chewed herbs merely pack extra bacteria into vasoconstricted tissue—and plain X-rays routinely miss weakly mineralized cartilaginous spine tips and 100% of retained venom sheaths, requiring high-resolution ultrasound or MRI whenever pain lingers.",
+          "Reading primary literature critically also means catching dangerous numbers before they scald a patient. Nattrodt’s Introduction prints ‘approximately 60°C’ for hot-water immersion—a temperature that causes full-thickness human skin burns in roughly five seconds, especially in a venom-numbed or diabetic foot! Verified toxicology and StatPearls guidance cap immersion strictly at non-scalding 43–45°C (110–113°F) for 30 to 90 minutes, always tested first on an uninjured hand or forearm."
+        ]
+      },
+      {
+        "heading": "393 Seal Beach Stings, Shifting Denominators, and Two Clocks From Surf to Riverbank",
+        "paragraphs": [
+          "Before concluding every stingray poke ends under a skin graft, compare Roraima’s tertiary referral ward with Robert Katzer, Carl Schultz, Kevin Pham, and Micaela Sotelo’s 2022 prospective cohort of 393 consecutive round-stingray (Urobatis halleri) victims soaked immediately at Seal Beach lifeguard headquarters. Watching denominators prevents misreading follow-up math: 313 of 393 (79.6%) completed the 1-week phone check and 279 (71.0%) completed 1 month (29.0% lost). Among 311 reporting location, 97.7% (304/311) struck the wading limb—foot 232 (74.6%; Abstract prints a 234 slip), toe 47 (15.1%), ankle 25 (8.0%). Just over half (163/313 = 52.1%) were pain-free by week 1, 93.5% (261/279) resolved or improved by month 1, 82.7% (259/313) took zero antibiotics, 2 foreign bodies came out, and zero patients needed IV antibiotics or admission—though ambulance transfers were excluded up front, clean Pacific surf carries far less organic necrosis than warm Amazonian Potamotrygonidae venom, and Table 4’s link between oral antibiotics and month-1 pain (P < .001) reflects confounding by indication (sicker feet got pills).",
+          "So survival splits cleanly across two windows. In the first 60 minutes, exit the shallows, control bleeding beside any visible spine without pulling neck, chest, abdominal, joint, or deep vascular barbs, rinse with clean water or saline (never urine), soak peripheral limb stings in tested 43–45°C water, and seek urgent care immediately for trunk/deep wounds, diabetes, immunocompromise, or systemic symptoms—then re-check days 3–14 for secondary infection needing fluoroquinolone/doxycycline/piperacillin-tazobactam-class coverage and ultrasound. Before stepping in, shuffle your feet across sand, probe murky riverbeds with a wading stick in ankle-armored boots, and use long-handled dehookers on deck."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · TEST THE WATER ON YOUR GOOD HAND AND WATCH DAYS 3 TO 14",
+        "heading": "Denaturing Venom Safely Without Cooking Skin or Missing Retained Sheaths",
+        "bullets": [
+          "Cap hot-water immersion at 43–45°C (110–113°F): Always test bath temperature on an uninjured hand first—never pour 60°C kettle water onto a venom-numbed or diabetic foot, and never apply urine, mud, or herbal poultices.",
+          "Never yank spines from the trunk, neck, groin, or joints: Retroserrated teeth shred vessels on withdrawal; pad deep or proximal spines in situ for surgical extraction.",
+          "Do not trust plain X-rays or cephalexin if redness spreads: Retained venom sheaths and cartilaginous tips are radiolucent (ask for ultrasound or MRI), and freshwater Aeromonas / marine Vibrio ignore standard cephalexin.",
+          "Do the stingray shuffle before you wade: Slide feet forward so buried rays bolt ahead of your toes, use wading sticks and puncture-resistant ankle boots in tropical rivers, and handle landed rays with long-handled dehookers."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "Amazonian NPWT Series (Nattrodt 2025)",
+        "value": "Nattrodt JJM et al. (2025), Front Med 12:1536540 (PMID 40130256 · PMC11931577 · doi: 10.3389/fmed.2025.1536540) · Case 1 (59M diabetic fisherman, Mucajaí): worsened after 3 d oral cephalexin; day-6 necrotic ankle ulcer, WBC 13.18x10^3/uL, CRP 178.01 -> 17.46 mg/L (-90.2%) on 18 d IV ciprofloxacin+clindamycin & collagenase, needing 6 mo secondary closure"
+      },
+      {
+        "label": "Case 2 Rapid Necrosis & −125 mmHg Vacuum",
+        "value": "Case 2 (healthy 29M fisherman, Amajari): admitted 48 h post-sting with fever, pus, central necrosis, WBC 30x10^3/uL (94.8% NEU), CRP 159.51 mg/L; escalated to piperacillin-tazobactam, day-11 debridement, 8 d continuous −125 mmHg NPWT foam, day-23 autologous skin graft, CRP 4.41 mg/L (-97.2%), discharged day 31"
+      },
+      {
+        "label": "60°C Scald Error & Radiolucent Sheath Trap",
+        "value": "Nattrodt’s Introduction prints ‘approximately 60°C’—a third-degree burn hazard corrected to 43–45°C (110–113°F) tested on an uninjured limb. Plain X-rays detect calcified vasodentine fragments but miss weakly mineralized cartilage tips and 100% of sheared venom sheaths (use ultrasound/MRI)"
+      },
+      {
+        "label": "Seal Beach Prospective Cohort (Katzer 2022)",
+        "value": "Katzer RJ, Schultz C, Pham K, Sotelo MA (2022), Prehosp Disaster Med (PMID 35392997 · PMC9118052 · doi: 10.1017/S1049023X22000565) · 393 consecutive Urobatis halleri stings soaked at lifeguard station: 313/393 (79.6%) completed wk 1; 279/393 (71.0%) completed mo 1; 304/311 (97.7%) struck lower limb (foot 74.6%, toe 15.1%, ankle 8.0%)"
+      },
+      {
+        "label": "Natural History & Indication Confounding",
+        "value": "Pain-free in 163/313 (52.1%) at wk 1; resolved/improved in 261/279 (93.5%) at mo 1 (5.4% unchanged). 245/313 (78.3%) needed no doctor, 259/313 (82.7%) took no antibiotics, 2 foreign bodies removed, 0 admissions (ambulance transfers excluded; Table 4 antibiotic-pain link P<.001 reflects indication bias)"
+      },
+      {
+        "label": "StatPearls (2026) & CDC Yellow Book Rules",
+        "value": "Charnigo et al., StatPearls Stingray Sting (updated Sept 14, 2026) & CDC Yellow Book: 30–90 min soak at 43–45°C, clean water/saline irrigation, tetanus update, non-removal of proximal/trunk/joint barbs, and targeted Aeromonas (freshwater) or Vibrio (saltwater) therapy for high-risk hosts or evolving cellulitis"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · FRESHWATER OR MARINE STINGRAY ENVENOMATION",
+      "subhead": "Wade out safely, test 43–45°C water on an unhurt hand, leave deep barbs alone, and track days 3–14.",
+      "steps": [
+        {
+          "action": "EXIT THE WATER AND STABILIZE ANY DEEP OR TRUNK SPINE",
+          "detail": "Sit down onshore immediately; apply pressure beside bleeding punctures, and NEVER pull a spine impaled in the neck, chest, abdomen, groin, joint space, or deep calf—pad it in place for surgeons."
+        },
+        {
+          "action": "SOAK DISTAL LIMB STINGS IN TESTED 43–45°C (110–113°F) WATER",
+          "detail": "Rinse surface sand with clean water or saline (never urine or mud), dip your uninjured hand first to confirm the water is hot-tub warm rather than scalding, and immerse 30–90 minutes to denature thermolabile venom."
+        },
+        {
+          "action": "SEEK IMMEDIATE CARE FOR HIGH-RISK HOSTS OR RETAINED BARBS",
+          "detail": "Go straight to medical care for diabetes, immunocompromise, deep/joint punctures, systemic symptoms (dizziness, nausea, cramps, breathing trouble), or visible/suspected retained spine fragments."
+        },
+        {
+          "action": "ESCALATE BEYOND CEPHALEXIN IF PUS OR ULCERS APPEAR",
+          "detail": "Inspect daily through day 14: worsening redness, pus, fever, or necrotic skin demands ultrasound/MRI for radiolucent sheath debris and antibiotics covering Aeromonas (freshwater) or Vibrio (saltwater)."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Amazonian Series",
+        "label": "Nattrodt JJM et al. (2025) — Case report: Clinical management of freshwater stingray wounds using negative pressure therapy (Front Med 12:1536540 · PMID 40130256 · PMC11931577 · doi: 10.3389/fmed.2025.1536540)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11931577/"
+      },
+      {
+        "type": "Prospective Beach Cohort",
+        "label": "Katzer RJ, Schultz C, Pham K, Sotelo MA (2022) — The Natural History of Stingray Injuries (Prehosp Disaster Med · PMID 35392997 · PMC9118052 · doi: 10.1017/S1049023X22000565)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9118052/"
+      },
+      {
+        "type": "Clinical Toxicology Reference",
+        "label": "Charnigo A, Thiele G, Kong EL, Regina AC — Stingray Sting, StatPearls (NCBI Bookshelf NBK539785, updated Sept 14, 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK539785/"
+      },
+      {
+        "type": "Travel & Marine Medicine Guidance",
+        "label": "U.S. CDC Yellow Book — Marine Envenomations & Waterborne Vibrio/Aeromonas Wound Care",
+        "url": "https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/zoonotic-exposures-bites-stings-scratches-other-hazards"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3019 Verbatim Transcript in Google Drive (7,885 words)",
+        "url": "https://drive.google.com/file/d/1u1Wbfs0Mq6tqRh3TzzbkpbC8NlWWVggJ/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3019 Audio Stream — The Barb Beneath the Current (46:28)",
+        "url": "https://drive.google.com/file/d/1SOcGIQd-LsEyIgqtPiQMYU7-70sDPKH3/view"
+      }
+    ],
+    "relatedSlugs": [
+      "shark-strikes-car-jacks-pepper-myths",
+      "lesson-after-the-rescue-drowning",
+      "wounds-and-failing-circulation-sporotrichosis"
+    ]
+  },
+  "clear-bottle-on-counter-perchloroethylene": {
+    "slug": "clear-bottle-on-counter-perchloroethylene",
+    "fileNo": "274",
+    "partId": "kitchen",
+    "partLabel": "Part II · The Kitchen & Dining Table",
+    "title": "GCS 3 in Fifty Minutes, Self-Extubated at 3 A.M.—and the Water Bottle Full of Dry-Cleaning Fluid",
+    "deck": "Why narrow bottle necks defeat smell, how two-compartment exhalation physics beat a scary 144-hour textbook number, and why drinking milk after a chlorinated solvent accelerates poisoning.",
+    "byline": "Compiled from Ep 3020 (PREV_1142) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Fulminant GCS 3 central nervous system narcosis, snoring airway obstruction, transient hypoxic respiratory failure (PaO2:FiO2 117), and supraventricular arrhythmias 50 minutes after a single accidental sip of decanted perchloroethylene",
+      "mechanism": "Noncaustic, highly lipophilic tetrachloroethylene (C2Cl4; density 1.62 g/cm3, log Kow 3.4) crosses gut mucosa without burning the mouth and partitions ~2,500:1 into brain lipids while sensitizing myocardium to endogenous catecholamines—before 97–99% clears unchanged via alveolar exhalation",
+      "manner": "Survivor ICU Trial & 2,213-Subject Drinking-Water Cohort",
+      "avoidability": "High (zero beverage-bottle decanting & no milk/emesis after ingestion)",
+      "falseReassurance": "“It’s crystal clear in a mineral-water bottle, her mouth isn’t burned, and a glass of whole milk will coat her stomach.”"
+    },
+    "looksLike": "An ordinary plastic water bottle sitting on a shop counter—followed 50 minutes later by an irreversible stroke-like GCS 3 coma in an 89-year-old cardiac patient facing a quoted ‘six-day half-life’",
+    "actuallyIs": "Reversible lipophilic CNS anesthesia from a single sip of tetrachloroethylene (partitioning ~2,500:1 into brain lipids while 97–99% exhales unchanged through the lungs)—waking alert at 12 hours under a time-limited ICU trial",
+    "sections": [
+      {
+        "heading": "One Sip in Milan, an Unburned Mouth, and the Ethics of a Time-Limited ICU Trial",
+        "paragraphs": [
+          "At age 89, the woman in Alessandro Tarditi, Thomas Langer, and colleagues’ October 2022 Journal of Medical Case Reports study was living independently in Milan, having retired from running her own dry-cleaning shop just one year earlier despite a prosthetic aortic valve and triple coronary bypass grafts. Visiting her family’s laundry, she picked up a plastic water bottle into which someone had carelessly poured colorless perchloroethylene (tetrachloroethylene, C2Cl4). Because a narrow drinking-bottle neck traps heavy vapors away from the nostrils—and age plus decades around dry-cleaning machines blunt olfactory warning—she never smelled its sweet, chloroform-like odor until taste stopped her mid-sip. Within 10 minutes she grew drowsy; by minute 50 at Niguarda Hospital she was in deep GCS 3 coma, snoring at 34 breaths/min with heart rate 51/min, blood pressure 115/55 mmHg, pH 7.38, lactate 2.4 mmol/L, and zero mucosal burns.",
+          "Facing an 89-year-old cardiac patient in deepest coma, no antidote, unknown ingested volume, and poison-control literature quoting a grim 144-hour biological half-life, fatalistic triage might have written her off. Instead, clinicians chose a structured time-limited ICU trial. Intubated smoothly, she weathered transient severe hypoxemia (4-hour PaO2 70 mmHg on FiO2 0.6, P/F 117, rebounding to 155 mmHg / P/F 258 three hours later) and two 5-hour runs of supraventricular tachycardia. Then, at 3:00 a.m.—just 12 hours after swallowing—she opened her eyes, pulled out her own breathing tube, coughed strongly, left the ICU in under 24 hours, and went home on day 5 without a scratch of liver or kidney failure (day-1 headspace GC-MS: unchanged blood PCE 9.45 ng/mL, urine 25.5 ng/mg)."
+        ]
+      },
+      {
+        "heading": "Why She Woke Up in 12 Hours Instead of Six Days—and Why Milk Is Liquid Kindling",
+        "paragraphs": [
+          "How did an octogenarian shake off a ‘144-hour’ poison before sunrise? Because that famous 144-hour figure came from Ikeda and Imamura’s 1973 chronic occupational inhalation study measuring slow urinary trichloroacetic acid metabolites leaking out of saturated body fat! After a single acute sip, tetrachloroethylene behaves like a classic volatile anesthetic: high lipophilicity (log Kow 3.4) drives rapid gut absorption and ~2,500:1 brain-lipid partitioning, plunging consciousness to GCS 3 without scorching throat tissue. Yet only 1% to 3% ever undergoes hepatic CYP450 oxidation to trichloroacetic/dichloroacetic acids or renal glutathione cleavage, whereas 97% to 99% exhales unchanged straight out of the lungs—matching Köppel’s 1985 acute two-compartment blood kinetics (a brisk 160-minute central washout phase ahead of a 33-hour fat tail) amplified by mechanical ventilation.",
+          "Two kitchen-table first-aid myths turn survivable narcosis lethal. Inducing vomiting pulls low-viscosity solvent back across a rapidly obtunding gag reflex into chemical aspiration pneumonitis, while giving milk, cooking oil, butter, or alcohol dissolves nonpolar C2Cl4 in the gut lumen and speeds systemic absorption—all while chlorinated hydrocarbons sensitize the heart to adrenaline surges, turning fright or hypoxia into supraventricular or ventricular arrhythmias."
+        ]
+      },
+      {
+        "heading": "660 Miles of Vinyl-Lined Cape Cod Pipes and the One Rule for Every Countertop",
+        "paragraphs": [
+          "Tetrachloroethylene’s knack for sneaking into drinking water also rewrote environmental epidemiology. Between 1968 and the early 1980s, Massachusetts towns installed ~660 miles of asbestos-cement pipes sprayed inside with a vinyl-toluene-PCE slurry; by 1980, low-flow dead-end pipes still carried 1,600 to 7,750 µg/L of PCE against a 5 µg/L safety limit. When Lisa Gallagher, Ann Aschengrau, and colleagues (Environmental Health, 2011) re-analyzed 920 breast-cancer cases and 1,293 controls (N = 2,213 geocoded subjects) by replacing hand-calculated Webler-Brown pipe estimates with EPANET 2.0 hydraulic flow modeling, 715 of 1,810 women previously labeled ‘unexposed’ (39.5%) turned out to have been drinking leached PCE—lifting 0-latency exposed controls to 50.1% and cases to 48.8% (ever/never OR 0.95; >90th-percentile OR 1.20, smoothing RDD > 35 AORs 1.3–2.0), while Judith Schreiber’s 2002 apartment air study caught subtle visual-contrast-sensitivity losses in families living above dry cleaners (778 µg/m3 indoor air).",
+          "Whether PCE arrives by dead-end water main or a reused mineral-water bottle, prevention splits cleanly into two non-negotiable habits: in the first minute after an ingestion, never induce vomiting, give zero milk/fats/fluids to anyone drowsy, roll the patient onto their side in ventilated air (PCE vapor is 5.7× heavier than air), and bring the exact bottle and original SDS to emergency crews; before anyone gets thirsty, enforce an absolute ban on decanting cleaners, solvents, degreasers, automotive fluids, or pesticides into water, soda, or juice bottles."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · A NARROW BOTTLE NECK HIDES SWEET CHLORINATED VAPORS",
+        "heading": "Protecting the Airway Without Milk Today and Retiring Reused Beverage Bottles Forever",
+        "bullets": [
+          "Never pour solvents or cleaners into beverage bottles: Colorless liquids mimic water and narrow bottle necks block warning odors until swallowing begins.",
+          "Ban induced vomiting, milk, oils, and alcohol after ingestion: Vomiting drives solvent into the lungs as chemical pneumonitis, and dietary fats accelerate gut absorption of lipophilic C2Cl4.",
+          "Guard the airway early and watch cardiac rhythm: Drowsiness can progress to GCS 3 coma inside an hour, and chlorinated solvents sensitize myocardium to catecholamine-driven arrhythmias.",
+          "Bring the container and avoid premature fatalism: An unburned mouth does not rule out severe CNS depression—and mechanical ventilation plus pulmonary exhalation can reverse deep solvent coma overnight."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "Milan Ingestion Case (Tarditi 2022)",
+        "value": "Tarditi A et al. (2022), J Med Case Rep 16:388 (PMID 36284328 · PMC9597952 · doi: 10.1186/s13256-022-03631-0) · Autonomous 89F retired dry cleaner (AVR, triple CABG, HTN) drank 1 sip of perchloroethylene (C2Cl4) decanted into a water bottle; drowsy at 10 min, Niguarda ED at 50 min in GCS 3 coma, RR 34 snoring, HR 51, BP 115/55, SpO2 96%, pH 7.38, lactate 2.4 mmol/L"
+      },
+      {
+        "label": "Time-Limited ICU Trial & 12-Hour Awakening",
+        "value": "Intubated smoothly; 4-h PaO2 70 mmHg on FiO2 0.6 (P/F 117) rose to 155 mmHg (P/F 258); two 5-h SVT episodes treated; woke alert & self-extubated at 12 h (3:00 a.m.), ICU discharge <24 h, home day 5 with zero hepatorenal injury. Day-1 headspace GC-MS: unchanged blood PCE 9.45 ng/mL, urine 25.5 ng/mg"
+      },
+      {
+        "label": "Two-Compartment Exhalation vs. 144-Hour Trap",
+        "value": "PCE (1.62 g/cm3, water solubility 0.015 g/100 mL, log Kow 3.4) partitions ~2,500:1 into brain lipids, yet 97–99% exits unchanged via lungs (1–3% CYP450/glutathione metabolism). Köppel (1985) acute central blood t1/2 = 160 min (peripheral 33 h) explains 12-h recovery vs. Ikeda & Imamura (1973) 144-h chronic urinary metabolite t1/2"
+      },
+      {
+        "label": "Cape Cod Pipe Cohort Math (Gallagher 2011)",
+        "value": "Gallagher LG et al. (2011), Environ Health 10:47 (PMID 21600013 · PMC3125233 · doi: 10.1186/1476-069X-10-47) · ~660 miles vinyl-lined pipes (up to 7,750 ug/L PCE vs. 5 ug/L MCL); N = 2,213 geocoded women (920 cases, 1,293 controls). EPANET 2.0 reclassified 715/1,810 = 39.5% of manually ‘unexposed’ subjects as exposed"
+      },
+      {
+        "label": "Exposure Odds & Co-Located Vapor Effects",
+        "value": "0-latency ever/never OR = (449x645)/(471x648) = 0.95 (~1.0); >90th percentile OR = (56x645)/(471x64) = 1.20 (AOR 1.3; smoothing RDD>35 AORs 1.3–2.0; 75/88 = 85% water validation, rho 0.65 vs. 0.54). Schreiber (2002) found visual-contrast-sensitivity deficits in 17 apartment residents above dry cleaners (mean 778 ug/m3)"
+      },
+      {
+        "label": "ATSDR & ILO/WHO Emergency Rules",
+        "value": "ATSDR Tetrachloroethylene MMG (CAS 127-18-4) & ILO/WHO ICSC 0076: never induce vomiting, never administer milk/oils/fats/alcohol, position laterally for airway protection, ventilate heavy vapors (5.7x air), monitor ECG for catecholamine arrhythmias, and keep solvents strictly in original labeled containers"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · DECANTED SOLVENT OR DRY-CLEANING FLUID INGESTION",
+      "subhead": "No vomiting, no milk, side-lying airway protection, and seal the bottle for the ICU team.",
+      "steps": [
+        {
+          "action": "NEVER INDUCE VOMITING AND NEVER GIVE MILK OR OILS",
+          "detail": "Give nothing by mouth if any drowsiness begins: gagging aspirates solvent into the lungs, and milk, butter, or cooking oil speeds intestinal absorption of fat-soluble chlorinated hydrocarbons."
+        },
+        {
+          "action": "ROLL ONTO THE SIDE AND VENTILATE LOW-LYING VAPORS",
+          "detail": "Call emergency services and Poison Control immediately, place a sleepy patient in the lateral recovery position before snoring airway collapse sets in, and open doors/windows (vapors are 5.7× heavier than air)."
+        },
+        {
+          "action": "WASH SKIN SPILLS AND PACK THE EXACT CONTAINER",
+          "detail": "Flush any spilled liquid off skin or clothing with soap and water, cap the drinking bottle securely, and photograph or bring the original shop drum label/SDS."
+        },
+        {
+          "action": "BAN REUSED WATER BOTTLES IN SHOPS, GARAGES, AND LAUNDRIES",
+          "detail": "Keep every spot remover, degreaser, thinner, and cleaner locked in its original hazard-labeled container far from counters, fridges, and drinking cups."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Clinical Report",
+        "label": "Tarditi A et al. (2022) — Acute perchloroethylene intoxication in an elderly woman: a case report (J Med Case Rep 16:388 · PMID 36284328 · PMC9597952 · doi: 10.1186/s13256-022-03631-0)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9597952/"
+      },
+      {
+        "type": "Environmental Epidemiology Cohort",
+        "label": "Gallagher LG, Vieira VM, Ozonoff D, Webster TF, Aschengrau A (2011) — Risk of breast cancer following exposure to tetrachloroethylene-contaminated drinking water in Cape Cod, Massachusetts (Environ Health 10:47 · PMID 21600013 · PMC3125233 · doi: 10.1186/1476-069X-10-47)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3125233/"
+      },
+      {
+        "type": "Medical Toxicology Guidance",
+        "label": "CDC/ATSDR — Medical Management Guidelines for Tetrachloroethylene (Perchloroethylene, CAS 127-18-4)",
+        "url": "https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=261&toxid=48"
+      },
+      {
+        "type": "Chemical Safety Card",
+        "label": "ILO/WHO International Chemical Safety Card ICSC 0076 — Tetrachloroethylene",
+        "url": "https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_version=2&p_card_id=0076"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3020 Verbatim Transcript in Google Drive (7,836 words)",
+        "url": "https://drive.google.com/file/d/1g84tPMcmJbyC2F77kk4sgU19TVCEgcz6/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3020 Audio Stream — The Clear Bottle on the Counter (48:30)",
+        "url": "https://drive.google.com/file/d/1nslUhRS2NxqQzMFJ_pPvriAtsIt3_ZwB/view"
+      }
+    ],
+    "relatedSlugs": [
+      "lactate-that-was-not-lactate-antifreeze",
+      "room-not-safe-to-finish",
+      "laundry-pod-unhurt-mouth"
+    ]
+  },
+  "bone-beyond-the-scope-fish-bone": {
+    "slug": "bone-beyond-the-scope-fish-bone",
+    "fileNo": "275",
+    "partId": "kitchen",
+    "partLabel": "Part II · The Kitchen & Dining Table",
+    "title": "Clean Scope on Day One, Paralyzed Vocal Cord on Day Seven—and the 2.5 cm Fish Bone Outside the Pipe",
+    "deck": "Why an intact mucosal wall fools flexible cameras, how right recurrent laryngeal nerve anatomy spared swallowing while silencing the voice, and why dentures turn older diners into 60-year-old esophageal outliers.",
+    "byline": "Compiled from Ep 3021 (PREV_1143) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Delayed complete right vocal cord paralysis 7 days after fish-bone ingestion from extraluminal migration of a 2.5 cm bone into the right tracheoesophageal groove at the thoracic inlet",
+      "mechanism": "Swallowing peristalsis and cervical muscle contraction drive sharp bones completely through the cervical esophageal wall, allowing mucosal pinpoint entry sites to seal over out of endoscopic sight while perineural edema compresses the right recurrent laryngeal nerve",
+      "manner": "Transcervical Surgical Recovery & 286-Patient Upper-GI Cohort",
+      "avoidability": "High (zero rice/bread boluses, low-threshold CT after negative scope & plate deboning)",
+      "falseReassurance": "“The ENT camera saw nothing in my throat last Tuesday, I’ve been eating regular meals all week, and a big ball of sticky rice pushes fish bones down anyway.”"
+    },
+    "looksLike": "A phantom scratch after dinner because an outside laryngoscopy saw zero bone on day one—followed a week later by sudden hoarseness without fever or swallowing pain",
+    "actuallyIs": "An intact 2.5 cm fish bone driven completely outside the esophageal lumen into the right tracheoesophageal groove at the thoracic inlet, compressing the right recurrent laryngeal nerve behind spotless mucosa",
+    "sections": [
+      {
+        "heading": "Seven Days of Normal Meals in Tianjin—Until His Right Vocal Cord Stopped Moving",
+        "paragraphs": [
+          "On March 19, 2024, a 49-year-old man swallowed a fish bone and did the sensible thing: he went for a laryngoscopy. When the scope found no definitive foreign body, he went home and ate normal meals for an entire week, noticing only occasional lancinating twinges on the right side of his face and mild swallowing awareness—no fever, no drooling, no chest pain, no choking (neither blood counts nor vitals were printed in Zheng Shi, Yang Zha, and Chunmiao Liu’s February 2026 International Journal of Emergency Medicine report). Then on March 26—day seven—his voice abruptly went hoarse. Repeat flexible laryngoscopy at Tianjin Medical University Baodi Hospital showed complete paralysis of his right vocal cord above a crystal-clear airway and throat lumen.",
+          "Right-sided vocal cord paralysis frequently triggers an automatic thyroid ultrasound while skipping the lower neck and chest, because the right recurrent laryngeal nerve loops higher around the subclavian artery than the left nerve’s deep aortic-arch detour. Listening to the week-old dinner clue instead, clinicians ordered a cervicothoracic CT—and spotted a bright linear spike angling outside the right esophageal wall at the thoracic inlet. On day 12 at Peking Union Medical College Hospital, surgeons dissected between the thyroid gland and carotid sheath into the right tracheoesophageal groove, found clean perineural edema without pus, and lifted out an intact 2.5 cm fish bone with just 5 mL of blood loss. Because the higher superior laryngeal nerve stayed untouched (preventing aspiration), decompressing the motor fibers restored normal bilateral vocal cord motion and a clean CT at one year."
+        ]
+      },
+      {
+        "heading": "Why Cameras See Empty Hallways, X-Rays Miss 68%, and Barium Coats the Crime Scene",
+        "paragraphs": [
+          "How does a 2.5-centimeter spear vanish from an endoscope? Every swallow—especially a heavy bolus of sticky rice, bread, or banana meant to ‘push the bone down’—turns pharyngeal and esophageal peristalsis into a hydraulic ram that drives needle-sharp spines straight through the thin muscular wall into extraluminal neck spaces (the tracheoesophageal groove, prevertebral fascia, thyroid lobe, or carotid sheath). Once the tail clears the mucosa, tiny entry punctures close over in hours, leaving subsequent scopes staring at innocent pink wallpaper.",
+          "Plain lateral neck X-rays are scarcely better: overlapping cervical vertebrae, laryngeal cartilages, and variable fish-species calcium leave plain radiographs at roughly 32% sensitivity—missing 68% of real bones even though 90% lodge above the hyoid—while swallowing barium chalk coats the mucosa, obscures endoscopy, and hides faint bones. Noncontrast thin-slice helical CT (1 to 1.5 mm multiplanar reconstructions, viewed on bone windows so IV contrast doesn’t let an extraluminal bone masquerade as a blood vessel) hits ~100% sensitivity at 93.7% specificity. Even then, Ting Ting Yew and colleagues’ 2024 Malaysian extraluminal series proved 4 of 4 migrated bones (1.5–3.1 cm) were missed initially and needed repeat 1-mm CTs—including one fractured 4-piece bone causing pneumomediastinum and another unleashing 80 mL of bilateral submandibular pus."
+        ]
+      },
+      {
+        "heading": "88 Scope-Negative Patients in Jinju, 75% Hidden on CT, and the Denture Blind Spot",
+        "paragraphs": [
+          "Jin Pyeong Kim and colleagues’ 2015 cohort of 286 consecutive fish-bone patients at Gyeongsang National University Hospital nails down the exact conditional math. Laryngoscopy caught and extracted 198 of 286 bones (69.23%) high up in the tonsils (40.4%), tongue base (29.3%), valleculae (28.3%), or pyriform sinus (2.0%) among younger diners (mean age 31.0 years). Instead of sending the remaining 88 scope-negative patients (30.77%) home reassured, clinicians scanned every single one with noncontrast 3-mm/1.5-mm CT—uncovering hidden esophageal bones in 66 of 88 scope-negative patients: a whopping 75.0% hit rate (23.08% of the whole cohort), where plain X-rays at 32% sensitivity would have missed ~45 of those 66 cases! Notice who landed in that esophageal group: mean age nearly doubled to 60.4 years (0 of 66 were 49 or younger, P < 0.001), 98.5% (65/66) wedged in the upper esophagus, fish stew led in men (34.8%) vs. baked fish in women (25.8%), and unsedated transnasal esophagoscopy retrieved 55 of 65 safely.",
+          "Why the 30-year age jump? Upper dentures roof over palatal touch receptors that warn younger tongues about hidden spines before the swallow reflex fires, while murky stew broths hide rib and gill bones on the spoon. Two simple habits break the chain: the second a bone pricks your throat, put down your fork—never swallow rice, bread, bananas, or vinegar, never poke blindly with fingers or chopsticks, and insist on thin-slice neck-to-thoracic-inlet CT whenever pain, shooting ear/facial twinges, neck swelling, or hoarseness outlasts a negative scope; before serving, debone fish under bright light on the plate (especially stews for children, older adults, and denture wearers) and chew small bites upright without table distractions."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · A CLEAN THROAT CAMERA NEVER CLEARS THE SPACE OUTSIDE THE WALL",
+        "heading": "Retiring the Sticky-Rice Myth and Scanning Past a Negative Scope",
+        "bullets": [
+          "Never swallow rice balls, bread, bananas, or vinegar: Heavy food boluses act as pistons driving sharp bones deeper or straight through the esophageal wall toward the carotid artery, aorta, and laryngeal nerves; household vinegar dissolves zero bone on the way down.",
+          "Demand thin-slice CT when symptoms outlast a negative scope: In Kim et al. (2015), 75.0% (66/88) of laryngoscopy-negative patients harbored esophageal bones on CT—and plain neck X-rays miss roughly two-thirds.",
+          "Treat delayed hoarseness, shooting facial pain, or fever as migration clues: Extraluminal bones leave healed mucosa inside the lumen while compressing nerves or brewing deep neck abscesses days later; avoid barium swallows before endoscopy/CT.",
+          "Respect the denture palate shield and murky stews: Acrylic upper dentures mask palatal bone sensation, driving esophageal lodging mean age from 31 to 60 years—debone stews and fillets on a bright plate before bites enter the mouth."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "Tianjin RLN Paralysis Case (Shi 2026)",
+        "value": "Shi Z, Zha Y, Liu C (2026), Int J Emerg Med 19:80 (PMID 41735831 · PMC13040845 · doi: 10.1186/s12245-026-01147-8) · 49M had negative outside laryngoscopy on day 1 after fish bone ingestion, resumed normal meals with occasional right facial lancinating pain, and developed sudden complete right vocal cord paralysis on day 7"
+      },
+      {
+        "label": "Thoracic-Inlet CT & Transcervical Rescue",
+        "value": "Cervicothoracic CT showed a linear hyperdense bone outside the right esophageal wall at the thoracic inlet; day-12 open neck exploration into the right tracheoesophageal groove found perineural edema without abscess and extracted a 2.5 cm fish bone (5 mL blood loss), with full vocal-cord recovery at 1 year"
+      },
+      {
+        "label": "Jinju 286-Patient Cohort Math (Kim 2015)",
+        "value": "Kim JP et al. (2015), Clin Exp Otorhinolaryngol 8(3):261–267 (PMID 26330922 · PMC4553358 · doi: 10.3342/ceo.2015.8.3.261) · Laryngoscopy removed 198/286 = 69.23% oral/pharyngeal bones (tonsil 40.4%, tongue base 29.3%, valleculae 28.3%; mean age 31.0 yr). Noncontrast CT on all 88 scope-negative patients caught 66 esophageal bones = 75.0% conditional yield!"
+      },
+      {
+        "label": "Age Doubling, Stew Vehicles & X-Ray Gap",
+        "value": "Esophageal group mean age jumped to 60.4 ± 10.0 yr (0/66 <=49 yr, P<0.001; upper dentures blunt palatal touch); 65/66 (98.5%) upper esophagus; stew 34.8% (men) vs. baked 25.8% (women). Plain X-ray sensitivity is ~32% (~45 of 66 missed) vs. ~100% thin-slice CT sensitivity; unsedated TNE extracted 55/65 (84.6%)"
+      },
+      {
+        "label": "Serial 1-mm MPR Extraluminal Series (Yew 2024)",
+        "value": "Yew TT, Tang IP, Lim LY et al. (2024), J Med Case Rep 18:382 (PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5) · 4/4 extraluminal cervical fish bones (1.5–3.1 cm, ages 50–70) missed initially, requiring serial 1-mm MPR CTs (including 4-segment fracture + pneumomediastinum and 80 mL bilateral submandibular abscess)"
+      },
+      {
+        "label": "ESGE & Hong Kong Clinical Guidelines",
+        "value": "ESGE Upper-GI Foreign Body Guideline (Endoscopy 2016) & Hong Kong Adventist / Elderly Health Service guidance: stop eating immediately, zero rice/bread/vinegar boluses or blind finger probing, avoid barium contrast, obtain thin-slice CT for persistent symptoms after negative scope, and debone fish on the plate"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · SUSPECTED SWALLOWED OR STUCK FISH BONE",
+      "subhead": "Put down the rice bowl, keep fingers out of the throat, and don’t let one negative camera close the case.",
+      "steps": [
+        {
+          "action": "STOP EATING IMMEDIATELY—NO RICE, BREAD, OR VINEGAR",
+          "detail": "Spit out the remaining mouthful gently and cough lightly once; never swallow sticky rice, bread crusts, bananas, or vinegar, which ram sharp spines deeper into or completely through the esophageal wall."
+        },
+        {
+          "action": "NEVER PROBE BLINDLY WITH FINGERS, TWEEZERS, OR CHOPSTICKS",
+          "detail": "Gagging and blind poking lacerate pharyngeal mucosa, snap fragile bones, and push tonsillar or vallecular spines downward into the esophagus."
+        },
+        {
+          "action": "INSIST ON THIN-SLICE CT IF SYMPTOMS OUTLAST A CLEAN SCOPE",
+          "detail": "If sharp pain, drooling, blood-flecked saliva, facial/neck shooting pain, chest ache, fever, or sudden hoarseness persists—even days after a negative laryngoscopy or X-ray—request noncontrast neck-to-thoracic-inlet CT."
+        },
+        {
+          "action": "DEBONE STEWS ON A BRIGHT PLATE—ESPECIALLY WITH DENTURES",
+          "detail": "Separate rib, gill, and spine bones visually on the plate before serving children, older adults, or anyone wearing upper dentures that cover palatal touch sensors."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Surgical Case Report",
+        "label": "Shi Z, Zha Y, Liu C (2026) — Right vocal cord paralysis caused by a fish bone - a case report (Int J Emerg Med 19:80 · PMID 41735831 · PMC13040845 · doi: 10.1186/s12245-026-01147-8)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040845/"
+      },
+      {
+        "type": "286-Patient Diagnostic Cohort",
+        "label": "Kim JP, Kwon OJ, Shim HS, Kim RB, Kim JH, Woo SH (2015) — Analysis of Clinical Feature and Management of Fish Bone Ingestion of Upper Gastrointestinal Tract (Clin Exp Otorhinolaryngol 8(3):261–267 · PMID 26330922 · PMC4553358 · doi: 10.3342/ceo.2015.8.3.261)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553358/"
+      },
+      {
+        "type": "Extraluminal Serial CT Series",
+        "label": "Yew TT, Tang IP, Lim LY, Cheah Y, Yew SL (2024) — Guide to extraluminal fish bone retrieval with serial computed tomography scans: a case series (J Med Case Rep 18:382 · PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11325708/"
+      },
+      {
+        "type": "Endoscopy Clinical Guideline",
+        "label": "Birk M et al., ESGE Clinical Guideline — Removal of foreign bodies in the upper gastrointestinal tract in adults (Endoscopy 2016 · doi: 10.1055/s-0042-100456)",
+        "url": "https://doi.org/10.1055/s-0042-100456"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3021 Verbatim Transcript in Google Drive (8,515 words)",
+        "url": "https://drive.google.com/file/d/1k_BrcXfHuV6ZuIJtGJsOHfvS2z_pW9zl/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3021 Audio Stream — The Bone Beyond the Scope (49:00)",
+        "url": "https://drive.google.com/file/d/1iqf4SqUHjbM_xWXyVUaMRqdReoPHeUPY/view"
+      }
+    ],
+    "relatedSlugs": [
+      "wire-behind-the-pain",
+      "small-stick-persistent-pain",
+      "piece-the-camera-couldnt-see-eoe"
+    ]
+  },
+  "four-days-faster-than-flask-capnocytophaga": {
+    "slug": "four-days-faster-than-flask-capnocytophaga",
+    "fileNo": "276",
+    "partId": "hospital",
+    "partLabel": "Part V · “The First Test Looked Normal”",
+    "title": "Afebrile, Intact Spleen, Negative Blood Cultures on Day Three—and the 19-Hour Dog-Bite Sequencer",
+    "deck": "Why penta-acylated lipid A skips the fever alarm, how human DNA inside a Toxoplasma reference genome nearly photobombed metagenomics, and what 18 years of Finnish bloodstream isolates proved about Serovars A, B, and C.",
+    "byline": "Compiled from Ep 3022 (PREV_1144) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Fulminant afebrile Capnocytophaga canimorsus (capsular Serotype D) septic shock, disseminated intravascular coagulation / thrombotic thrombocytopenic purpura (platelets 13 x 10^9/L), acute hepatitis, and bilateral renal cortical necrosis in an immunocompetent 62-year-old woman",
+      "mechanism": "Penta-acylated hybrid lipid A lacking 4'-phosphate (~100-fold weaker human TLR4/MD-2 activation than E. coli LPS), surface N-glycan deglycosylation of phagocytes/IgG, and capsular complement resistance enable stealthy bacteremia while capnophilic slow growth stalls automated culture flasks for 4–6+ days",
+      "manner": "19-Hour Metagenomic ICU Rescue & 18-Year Bloodstream Cohort",
+      "avoidability": "High (soap-and-water wash, early bite review & urgent triage pet-contact disclosure)",
+      "falseReassurance": "“I still have my spleen, I don’t even have a fever, it was just my own healthy family dog six days ago, and the hospital’s blood cultures have been negative for 72 hours.”"
+    },
+    "looksLike": "A minor household dog nip on an immunocompetent 62-year-old woman’s hand, followed two days later by ‘stomach flu’ without a fever—and negative ICU blood cultures for four straight days",
+    "actuallyIs": "Fulminant Capnocytophaga canimorsus Serotype D septic shock, TTP, and bilateral renal cortical necrosis (PLT 13 x 10^9/L, CRP 359 mg/L)—caught in 19 hours by whole-blood Nanopore sequencing 5.46 days ahead of MALDI-TOF",
+    "sections": [
+      {
+        "heading": "No Fever, an Intact Spleen, Platelets at 13—and Silent Culture Bottles on Day Three",
+        "paragraphs": [
+          "Six days before reaching Royal Brisbane and Women’s Hospital ICU (day 0 in Seweryn Bialasiewicz, Krispin Hajkowicz, and colleagues’ July 2019 BMC Infectious Diseases timeline), a 62-year-old woman took a hand bite from her own dog. She had zero alcohol abuse, zero HIV or marrow disease, and a completely intact spleen without Howell-Jolly bodies. Two days post-bite (day −4) she developed vomiting, diarrhea, abdominal pain, and confusion; when she reached her regional ER on day −1, her thermometer read afebrile—even as her blood pressure sagged to 90/60 mmHg (pulse 110/min), petechiae stippled her face and trunk, CRP hit 359 mg/L, platelets crashed to 13 × 10^9/L (PT 39 s, APTT 122 s, AST 1,199, ALT 869, creatinine 234 µmol/L, lactate 4.2 mmol/L), and abdominal CT revealed bilateral renal cortical necrosis and adrenal edema.",
+          "Two bedside clues pointed past ordinary gastroenteritis: peripheral blood smear caught vacuolated neutrophils stuffed with long intracellular Gram-negative rods, yet ventilated on inotropes at day 3, her automated blood-culture bottles remained stubbornly negative. Running a 10-minute library prep and 18-hour Oxford Nanopore MinION sequence directly on leftover day-0 EDTA whole blood identified Capnocytophaga canimorsus in 19 hours total—beating day-4 flask positivity and day-6.25 (150-hour) MALDI-TOF identification by 131 hours (5.46 days, or 7.9× faster), guiding HUS de-escalation, gallbladder drainage, day-3 extubation, day-31 discharge, and full dialysis liberation at ~7 weeks."
+        ]
+      },
+      {
+        "heading": "Stealth Lipid A, the 150-Fold Whole-Blood Secret, and a Toxoplasma Ghost in the Database",
+        "paragraphs": [
+          "Why did an afebrile patient harbor millions of bloodstream bacteria while flasks slept? Capnocytophaga canimorsus is a fastidious capnophile demanding 5% CO2 and enriched agar, while biologically wearing an invisibility cloak: as Simon Ittig’s work showed, its penta-acylated hybrid lipid A lacks a 4'-phosphate group, firing human TLR4/MD-2 receptors roughly 100-fold more weakly than E. coli endotoxin, while surface deglycosylation enzymes shave sugar chains off human IgG and phagocytes. Droplet digital PCR exposed a second trap for molecular labs that routinely spin blood down to cell-free plasma: day-0 whole blood held 5.33 × 10^6 genome copies/mL versus just 3.54 × 10^4 in plasma—a 150.6-fold intracellular enrichment inside neutrophils (meaning plasma throws away >99% of bacterial template, and post-antibiotic day-5 blood plunged >25,000-fold to ~2.1 × 10^2 copies/mL!).",
+          "Even 19-hour metagenomics demanded human forensic skepticism. Out of 17,552 Nanopore reads (98.6% human DNA), the raw pipeline’s #1 microbial hit was actually Toxoplasma gondii (43 reads vs. 17 C. canimorsus reads)—unmasked by alignment inspection, negative PCR, and negative serology as stray human DNA contaminating public T. gondii reference assemblies! Conversely, day-6 subculture still proved essential to detect beta-lactamase production and confirm phenotypic MICs (0.032 mg/L amoxicillin-clavulanate; 0.064 mg/L ceftriaxone), while hybrid sequencing matched her dog’s oral swab to rare capsular Serotype D."
+        ]
+      },
+      {
+        "heading": "73 Finnish Bloodstream Isolates, 90.4% Immunocompetent Hosts, and Two Rules Without Dog Panic",
+        "paragraphs": [
+          "Estelle Hess, Francesco Renzi, Panu Karhunen, and colleagues’ 18-year Helsinki cohort (Emerging Infectious Diseases, 2018; 73 typed bloodstream isolates from 2000–2017) shatters the ‘asplenia-only’ stereotype while explaining why up to 74% of healthy dogs carry C. canimorsus harmlessly. Only 7 of 73 patients (9.6%) were immunocompromised—and just 2 of 73 (2.7%) had prior splenectomy (both survived!)—meaning 66 of 73 (90.4%) were non-immunocompromised adults (smoking 62.5%, alcohol 36.7%; 50.7% bitten, 20.5% non-bite saliva contact, 35.7% needing HDU/ICU, 4.1% 30-day mortality, 8.2% amputations). Why don’t millions of dog licks cause daily sepsis? Capsular serotyping solved the paradox: Serovars A (23.3%), B (38.4%), and C (30.1%) accounted for 67 of 73 (91.8%) human bloodstream infections versus just 4 of 52 (7.69%) healthy dog oral strains—an 11.9-fold virulence bottleneck, with 80% (4/5) of rare non-ABC human cases (like Brisbane’s Serotype D) requiring a direct bite inoculation.",
+          "Healthy family dogs need zero stigma—just two disciplined habits anchored in U.S. CDC guidance: whenever stomach upset, chills, confusion, blisters, or purple/pinpoint skin spots appear within 1 to 14 days (typically 3–5 days) of any dog or cat bite, scratch, or open-skin lick, announce the animal contact at ER triage even if afebrile so teams inspect peripheral blood smears, draw pre-antibiotic whole blood, alert microbiology for extended CO2/molecular testing, and start beta-lactamase-stable therapy (never leftover home amoxicillin or cephalexin); upstream, wash bites and scratches immediately with soap and running water, cover cuts against pet saliva, and maintain a standing physician action plan if you have asplenia (30–60× mortality risk), liver disease, or immunosuppression."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · ZERO FEVER AND A HEALTHY SPLEEN NEVER RULE OUT CAPNOCYTOPHAGA",
+        "heading": "Disclosing Pet Contact at Triage Today and Washing Every Bite First Minute",
+        "bullets": [
+          "Never wait for a fever after a bite or broken-skin lick: Stealth lipid A lets fulminant DIC, TTP, and organ necrosis erupt in afebrile, immunocompetent adults (90.4% of Helsinki cases were non-immunocompromised).",
+          "Announce dog or cat exposure in sentence one at triage: Early disclosure prompts peripheral blood-film inspection for intracellular rods, pre-antibiotic EDTA whole-blood saving (150× richer than plasma), 5% CO2 incubation, and beta-lactamase-stable antibiotics.",
+          "Never self-treat bites with leftover plain amoxicillin or cephalexin: Beta-lactamase-producing strains require clinician-directed beta-lactamase-inhibitor or third-generation cephalosporin/carbapenem regimens.",
+          "Wash immediately with soap and water—and pre-plan for asplenia: Irrigate every bite or scratch right away, keep open hand cuts bandaged around pets without fearing healthy dogs, and seek same-day care for any bite if asplenic, cirrhotic, or immunocompromised."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "Brisbane Nanopore ICU Case (Bialasiewicz 2019)",
+        "value": "Bialasiewicz S et al. (2019), BMC Infect Dis 19:660 (PMID 31340776 · PMC6657077 · doi: 10.1186/s12879-019-4173-2) · Immunocompetent 62F (intact spleen, HIV−, no alcohol) bitten on hand by own dog (d-6); GI illness/confusion d-4; afebrile at regional ED d-1 with BP 90/60, petechiae, CRP 359 mg/L, PLT 13x10^9/L, Cr 234 umol/L, AST 1,199, bilateral renal cortical necrosis & intracellular rods on smear"
+      },
+      {
+        "label": "19 Hours vs. 6.25 Days & 150× Whole-Blood Math",
+        "value": "Automated blood cultures stayed negative through d3 (positive d4; MALDI-TOF subculture ID at d6.25 = 150 h). Rapid 1D MinION sequencing on d0 EDTA whole blood identified C. canimorsus in 19 h (131 h / 5.46 d faster; 7.89× speedup). ddPCR proved d0 whole blood held 5.33x10^6 vs. plasma 3.54x10^4 copies/mL (150.6× neutrophil enrichment)"
+      },
+      {
+        "label": "Toxoplasma Reference Ghost & Phenotypic MICs",
+        "value": "Raw metagenomic top hit T. gondii (43 reads vs. 17 C. canimorsus) proved a false positive from human DNA contaminating T. gondii reference genomes; d6 subculture confirmed beta-lactamase production (amoxicillin-clavulanate MIC 0.032 mg/L, ceftriaxone 0.064 mg/L) and matched dog oral Serotype D"
+      },
+      {
+        "label": "18-Year Helsinki Cohort (Hess 2018)",
+        "value": "Hess E, Renzi F, Karhunen P et al. (2018), Emerg Infect Dis 24(12):2195–2201 (PMID 30457520 · PMC6256374 · doi: 10.3201/eid2412.172060) · 73/78 blood isolates typed: Serovars A (23.3%), B (38.4%), C (30.1%) = 67/73 (91.8%) human bloodstream vs. 4/52 (7.69%) healthy dog oral strains (11.9× virulence enrichment)"
+      },
+      {
+        "label": "Host Myth-Busting & Outcome Rates",
+        "value": "Only 7/73 (9.6%) were immunocompromised (splenectomy 2/73 = 2.7%, both survived) -> 66/73 (90.4%) non-immunocompromised! Exposure: bitten 50.7%, non-bite contact 20.5%, unknown 28.8% (4/5 = 80% rare non-ABC serovars had bites). 25/70 (35.7%) needed HDU/ICU, 30-d mortality 4.1%, amputations 8.2%"
+      },
+      {
+        "label": "U.S. CDC Capnocytophaga Guidance (2025)",
+        "value": "CDC About Capnocytophaga & HCP Clinical Overview (Aug 26, 2025): immediate soap-and-water irrigation, broken-skin barriers, urgent triage disclosure for any systemic/GI/purpuric symptoms 1–14 d post-contact, pre-antibiotic smear/cultures, and standing rapid-care plans for asplenic (30–60× mortality risk) or hepatic patients"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · DOG OR CAT BITE, SCRATCH, OR POST-BITE ILLNESS",
+      "subhead": "Flush with soap and water today—and lead with the animal clue if ‘stomach flu’ hits within two weeks.",
+      "steps": [
+        {
+          "action": "IRRIGATE BITES AND SCRATCHES IMMEDIATELY WITH SOAP AND WATER",
+          "detail": "Wash any dog or cat bite, scratch, or licked hand cut thoroughly under running water with soap right away, and get prompt clinician assessment for deep hand punctures or high-risk health conditions."
+        },
+        {
+          "action": "DO NOT WAIT FOR A FEVER IF GI UPSET OR RASH APPEARS DAYS 1–14",
+          "detail": "Vomiting, diarrhea, stomach pain, chills, confusion, dark blisters, or pinpoint purple petechiae within two weeks of pet contact is an emergency—even with a normal temperature and an intact spleen."
+        },
+        {
+          "action": "TELL ER TRIAGE ABOUT THE PET EXPOSURE IN SENTENCE ONE",
+          "detail": "Early disclosure prompts stat peripheral blood-smear review for intracellular rods, pre-antibiotic whole-blood collection, extended CO2/molecular lab alerts, and beta-lactamase-stable empiric therapy."
+        },
+        {
+          "action": "COVER CUTS AND KEEP A STANDING PLAN FOR ASPLENIA OR LIVER DISEASE",
+          "detail": "Bandage cracked skin against pet saliva without fearing healthy pets, never self-dose leftover home antibiotics, and seek same-day medical care after any animal bite if asplenic or immunocompromised."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Metagenomic ICU Report",
+        "label": "Bialasiewicz S et al. (2019) — Rapid diagnosis of Capnocytophaga canimorsus septic shock in an immunocompetent individual using real-time Nanopore sequencing: a case report (BMC Infect Dis 19:660 · PMID 31340776 · PMC6657077 · doi: 10.1186/s12879-019-4173-2)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657077/"
+      },
+      {
+        "type": "18-Year Serovar & Host Cohort",
+        "label": "Hess E, Renzi F, Karhunen P et al. (2018) — Capnocytophaga canimorsus Capsular Serovar and Disease Severity, Helsinki Hospital District, Finland, 2000–2017 (Emerg Infect Dis 24(12):2195–2201 · PMID 30457520 · PMC6256374 · doi: 10.3201/eid2412.172060)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6256374/"
+      },
+      {
+        "type": "Lipid A Stealth Mechanism",
+        "label": "Ittig S et al. (2012) — A bacterial type III-like system or endotoxic stealth: Capnocytophaga canimorsus lipid A structure and human TLR4 evasion (PLOS Pathog 8(5):e1002667 · PMID 22570611 · PMC3342949)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3342949/"
+      },
+      {
+        "type": "Public Health & Clinical Guidance",
+        "label": "U.S. CDC — Clinical Overview of Capnocytophaga (updated Aug 26, 2025)",
+        "url": "https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3022 Verbatim Transcript in Google Drive (9,991 words)",
+        "url": "https://drive.google.com/file/d/1A3K4SXZZovP1LHlf02x_JEwwZQ0AcKP3/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3022 Audio Stream — Four Days Faster Than the Flask (1:01:18)",
+        "url": "https://drive.google.com/file/d/1HAfwdhq7eRZNB9CqWl-8pLpdbVSUlwDR/view"
+      }
+    ],
+    "relatedSlugs": [
+      "infection-culture-could-not-grow",
+      "count-and-unfinished-recovery-ttp",
+      "patient-in-other-clinic-leptospirosis"
+    ]
+  },
+  "when-water-moves-the-clock-adipocere": {
+    "slug": "when-water-moves-the-clock-adipocere",
+    "fileNo": "277",
+    "partId": "outdoors",
+    "partLabel": "Part IV · The Gym, Trail & Vacation",
+    "title": "Why Moving Across a Waterline Breaks the Time-of-Death Equation—and How ‘Grave Wax’ Saved a Tattoo 350 km Away",
+    "deck": "How rising floodwaters accelerate sloughing while receding shorelines freeze surface scores into leathery shells, and how Clostridium enzymes cast wounds and tattoos in insoluble calcium soap.",
+    "byline": "Compiled from Ep 3023 (PREV_1145) · Peer-Reviewed Forensic Ledger",
+    "readTime": "5 min read",
+    "toeTag": {
+      "cause": "Severe postmortem-interval (PMI) misestimation when remains cross between subaerial land and freshwater—contrasted with antemortem wound and tattoo preservation via rapid tropical adipocere saponification",
+      "mechanism": "Land-to-water submergence rehydrates desiccated tissues to accelerate sloughing (Day-14 STBS 27.71–32.08), whereas water-to-land stranding bakes wet skin into a mummified shell masking internal larval decay (degrading logADD R^2 to 0.48); meanwhile anaerobic bacterial hydrogenation converts unsaturated adipose fatty acids into insoluble palmitic/stearic soaps",
+      "manner": "Controlled Johannesburg Transition Study & 3-Case Medico-Legal Series",
+      "avoidability": "High (non-disturbance of shoreline scenes, waterline logging & multi-modal ID)",
+      "falseReassurance": "“Pull the body up onto dry bank grass before police arrive—and one standard Accumulated Degree-Day chart will give the family an exact date of death.”"
+    },
+    "looksLike": "A single textbook Accumulated Degree-Day formula that pinpoints an exact day of death along a receding reservoir—or a sea-battered body 350 km downcoast too decomposed to preserve wounds or identity",
+    "actuallyIs": "Divergent two-environment taphonomy (land-to-water surging to 79–92% skeletonization while water-to-land desiccates into R^2 = 0.48 leathery crusts)—paired with waxy adipocere saponification locking in stab tracks and tattoos",
+    "sections": [
+      {
+        "heading": "Twelve Shorelines in Johannesburg—and the Day-Eight Score Drop That Fooled the Equation",
+        "paragraphs": [
+          "Real bodies along rivers, storm drains, and reservoirs rarely stay politely in one element: flash floods swallow dry banks, dam releases strand submerged victims on hot mud, and well-meaning hikers haul shoreline discoveries onto dry grass. To measure what crossing a waterline actually does to forensic clocks, Alexandra Helen Lindsay, Lawrence Hill, and Craig Adam Keyes (International Journal of Legal Medicine, June 2026) tracked 12 farm-donated natural-death juvenile piglets (1.5–6 kg, under University of the Witwatersrand ethics waiver) across 14 austral-summer days at the Johannesburg Forensic Pathology Service lot—moving five from 7 days of shaded land into 30-liter freshwater tubs, moving five from 7 days of freshwater onto shaded concrete, and holding static land and water controls alongside hourly Maxim iButton temperature loggers.",
+          "At Day 7, right before crossing the boundary, both groups sat at virtually identical Standardized Total Body Scores: 17.4 (49.7% of the 35-point scale) on land versus 17.5 (raw aquatic TADS 12.0/24 = 50.0%) in water. Seven days later, their clocks had split into two different universes (p <= 0.001). Remains moved from land into water rehydrated, macerated, and sloughed rapidly to STBS 27.71–32.08 (79.2–91.7% of scale, beating the 26.00 static terrestrial control while keeping tight logADD linearity, R^2 = 0.70–0.93). Remains moved from water onto warm concrete did the opposite: Day 8 showed an immediate apparent score drop (a mathematical scale-switch artifact from aquatic TADS to terrestrial ATBS, not miraculous biological healing!), followed by rapid surface baking into dark leathery mummified crusts (Day-14 STBS 19.5–25.5) while trapped maggots kept hollowing out the interior—crashing logADD R^2 as low as 0.48 (leaving 52% of variance unexplained) and proving why adult human cases need explicit bounds rather than 1.5–6 kg piglet point-estimates."
+        ]
+      },
+      {
+        "heading": "Nature’s Waterproof Plaster Cast: Two-Day Grave Wax and a Forearm Cross 350 Kilometers Away",
+        "paragraphs": [
+          "Water and wet soil do not always erase evidence; under warm, moist, oxygen-poor conditions, chemistry sometimes casts the body in soap. First named adipocere by Antoine François de Fourcroy in Paris in 1789 (and synthesized biochemically in Leticia Caballero-Moreno and colleagues’ 2024 review), ‘grave wax’ forms when intrinsic lipases and anaerobic bacteria led by Clostridium perfringens hydrolyze 90–99% adipose triglycerides into free fatty acids, then hydrogenate liquid unsaturated oleic, linoleic, and palmitoleic acids into rigid saturated palmitic, stearic, myristic, and 10-hydroxystearic acids that bind calcium, sodium, and magnesium into an insoluble waxy armor.",
+          "Temperate textbooks often claim adipocere takes weeks to months, yet U. Aravindan, M. Senthil Kumaran, R. Rajesh, and colleagues’ May 2025 Cureus autopsy series from tropical South India proved how fast warm waterlogged microenvironments work. In Case 1, a 75-year-old murder victim dismembered into eight pieces and sacked in a waterlogged dump yard formed whole-body whitish soft adipocere within just ~2 days (PMI 2–3 days)—preserving his facial features and crisp single-edged margins on three antemortem stab wounds distinct from postmortem cuts. In Case 2, 10–12 days under damp sand and tarpaulin preserved both a clavicular surgical scar and an occipital C1–C2 chop wound with antemortem trabecular bone bleeding. And in Case 3, a 50-year-old Kerala fisherman washed ashore ~350 km away 10 days after his boat capsized arrived with an exposed skull and scavenged fingers, yet yellowish-white waxy adipocere preserved a ventral right forearm cross tattoo alongside a wrist sacred thread—guiding inter-district identification backed by molar-tooth DNA and bone-marrow diatom checks."
+        ]
+      },
+      {
+        "heading": "Why Dragging a Body Ten Feet Wrecks Both Clocks—and Giving Families Honest Answers",
+        "paragraphs": [
+          "Put Johannesburg’s broken regression lines beside Kerala’s 350-kilometer drift and U.S. National Institute of Justice 2024 Death Investigation rules snap into focus across two real-world decisions. First, in the opening minutes when kayak paddlers, anglers, or first responders spot remains along a bank or floodline, once absence of life is clear, never drag submerged remains onto dry sun-baked concrete, never rinse silt or larvae off skin, and never strip wet tarpaulins before scene investigators photograph exact high-water marks, substrate contact, shade, and both air and water temperatures—because shifting a wet body into dry air starts the exact mummified-crust artifact Lindsay’s team measured, while rough hauling tears fragile soft adipocere wound margins.",
+          "Second, inside the mortuary and family conference room, single-environment ADD tables must never be overstated as stopwatch times of death whenever flood gauges, dam releases, tides, or scavenging suggest a transition. Honest forensic medicine triangulates dam/weather logs, entomological succession, preserved adipocere wound vitality, and gold-standard scientific identification—dental radiographs, fingerprints, orthopedic hardware, and molar/petrous DNA rather than grief-stricken visual guesses alone—giving missing-person families transparent interval bounds that survive courtroom scrutiny."
+        ]
+      },
+      {
+        "kicker": "RED FLAGS · NEVER DRAG SHORELINE REMAINS OR QUOTE ONE EQUATION ACROSS TWO WORLDS",
+        "heading": "Preserving the Waterline Boundary Today and Triangulating Honest Timelines Tomorrow",
+        "bullets": [
+          "Secure shoreline scenes in place once death is clear: Pulling submerged remains onto dry banks triggers rapid leathery crusting, alters arthropod/scavenger evidence, and tears fragile soft-adipocere wound edges.",
+          "Log water, air, and flood-gauge history together: Record exact waterline height, shade, water/soil temperature, and municipal dam or rainfall records before water-bag recovery and refrigerated transport.",
+          "Never plug two-environment cases into a static ADD formula: Crossing from water to land dropped logADD R^2 to 0.48 in controlled trials—report transparent PMI intervals, never false single-hour precision.",
+          "Check adipocere for hidden wounds and confirm ID scientifically: Even when tropical grave wax forms in 2–14 days and preserves tattoos or scars, always back visual leads with dental, radiographic, fingerprint, or molar/bone DNA verification."
+        ],
+        "paragraphs": []
+      }
+    ],
+    "ledger": [
+      {
+        "label": "Johannesburg Transition Study (Lindsay 2026)",
+        "value": "Lindsay AH, Hill L, Keyes CA (2026), Int J Legal Med 140:3677–3688 (PMID 42364017 · PMC13658479 · doi: 10.1007/s00414-026-03887-x) · 12 juvenile Sus scrofa domesticus remains (1.5–6 kg) tracked 14 summer days: n=5 land->water (Day 7 transfer), n=5 water->land, plus static controls; ATBS (max 35) & Heaton TADS (max 24) standardized via STBS = (x/24)x35"
+      },
+      {
+        "label": "Divergent Post-Transition Trajectories",
+        "value": "Comparable Day-7 pre-transition STBS (17.4 land->water vs. 17.5 water->land) split sharply by Day 14 (p<=0.001): land->water surged to 27.71–32.08 via maceration/sloughing (exceeding 26.00 land control; logADD R^2 = 0.70–0.93), while water->land crusted into mummified shells at 19.5–25.5 with degraded logADD R^2 = 0.48–0.79 (up to 52% unexplained variance)"
+      },
+      {
+        "label": "Adipocere Saponification Biochemistry",
+        "value": "Caballero-Moreno L et al. (2024), Int J Mol Sci 25(2):984 (PMID 38256058 · PMC10816357 · doi: 10.3390/ijms25020984) · Coined by Fourcroy (1789): 90–99% adipose triglycerides undergo lipase + anaerobic Clostridium perfringens hydrolysis and hydrogenation of oleic/linoleic/palmitoleic acids into saturated palmitic/stearic/10-hydroxystearic soaps"
+      },
+      {
+        "label": "South Indian Adipocere Autopsies (Aravindan 2025)",
+        "value": "Aravindan U, Senthil Kumaran M, Rajesh R et al. (2025), Cureus 17(5):e84283 (PMID 40524989 · PMC12169358 · doi: 10.7759/cureus.84283) · Case 1 (75M dismembered into 8 pieces in waterlogged dump): whole-body soft adipocere formed in ~2 days, preserving 3 single-edged antemortem stab wounds distinct from postmortem cuts"
+      },
+      {
+        "label": "C1–C2 Chop Vitality & 350 km Tattoo Lead",
+        "value": "Case 2 (40–50M buried 10–12 d under damp sand/tarpaulin): adipocere preserved clavicular scar & occipital C1–C2 chop wound with antemortem bony blood infiltration. Case 3 (50M Kerala fisherman washed ashore ~350 km away at 10–14 d): waxy adipocere preserved right forearm cross tattoo & wrist thread alongside molar-tooth DNA"
+      },
+      {
+        "label": "U.S. NIJ 2024 Scene & Identification Standards",
+        "value": "National Institute of Justice — Death Investigation: A Guide for the Scene Investigator (NCJ 308955, July 2024): preserve shoreline/submerged context until scaled photography and water/air temperature logging, recover in water bags to cold storage, and verify visual/tattoo leads via dental, fingerprint, radiographic, or DNA identification"
+      }
+    ],
+    "survivalCard": {
+      "headline": "FIRST 60 SECONDS · DISCOVERING SHORELINE, FLOODLINE, OR WATERWAY REMAINS",
+      "subhead": "Ensure personal water safety, leave the waterline undisturbed, and protect every chronological clue.",
+      "steps": [
+        {
+          "action": "KEEP BYSTANDERS OUT OF CURRENTS AND CALL AUTHORITIES FROM SHORE",
+          "detail": "Never wade into swift currents, flood channels, or steep riprap banks; drop a GPS pin and landmark description for emergency dispatch immediately."
+        },
+        {
+          "action": "NEVER DRAG SUBMERGED OR STRANDED REMAINS ONTO DRY GROUND",
+          "detail": "Once death is unmistakable, leave remains, wrappings, and debris untouched at the waterline—moving wet tissue into dry sun triggers rapid surface crusting and damages soft adipocere wound margins."
+        },
+        {
+          "action": "NOTE WATERLINE MARKS, SHADE, AND RECENT DAM OR RAIN SHIFTS",
+          "detail": "Take no intrusive close-up photos for social media, but tell investigators whether water levels just rose or receded—crossing between water and air invalidates single-formula degree-day clocks."
+        },
+        {
+          "action": "BACK PRESERVED SCARS OR TATTOOS WITH SCIENTIFIC DNA/DENTAL ID",
+          "detail": "Share missing-person dental charts, surgical hardware records, and family reference swabs with the medical examiner so preserved adipocere visual clues are locked in by primary scientific identification."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "type": "Primary Taphonomy Study",
+        "label": "Lindsay AH, Hill L, Keyes CA (2026) — Decomposition dynamics across sequential environments: subaerial and freshwater aquatic transitions (Int J Legal Med 140:3677–3688 · PMID 42364017 · PMC13658479 · doi: 10.1007/s00414-026-03887-x)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658479/"
+      },
+      {
+        "type": "Human Adipocere Autopsy Series",
+        "label": "Aravindan U, Senthil Kumaran M, Rajesh R, Aravinth R, Manigandan G (2025) — Forensic Significance of Adipocere Formation in Various Scenarios: A Case Series (Cureus 17(5):e84283 · PMID 40524989 · PMC12169358 · doi: 10.7759/cureus.84283)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12169358/"
+      },
+      {
+        "type": "Adipocere Biochemistry Review",
+        "label": "Caballero-Moreno L, Luna A, Legaz I, Sessa F (2024) — Adipocere Formation in Forensic Medicine: Biochemical Mechanisms and Medico-Legal Implications (Int J Mol Sci 25(2):984 · PMID 38256058 · PMC10816357 · doi: 10.3390/ijms25020984)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816357/"
+      },
+      {
+        "type": "Scene Investigation Standard",
+        "label": "U.S. National Institute of Justice — Death Investigation: A Guide for the Scene Investigator, 2024 (NCJ 308955)",
+        "url": "https://nij.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024"
+      },
+      {
+        "type": "Podcast Transcript",
+        "label": "Ep 3023 Verbatim Transcript in Google Drive (9,914 words)",
+        "url": "https://drive.google.com/file/d/1myR9gPSJbmsqGfzl1J8KOYQLLSZMNDWn/view"
+      },
+      {
+        "type": "Companion Audio",
+        "label": "Ep 3023 Audio Stream — When the Water Moves the Clock (1:01:35)",
+        "url": "https://drive.google.com/file/d/1hp8fuFLYQSXgMuPuoLD2g-iQSMuMFn8g/view"
+      }
+    ],
+    "relatedSlugs": [
+      "lesson-after-the-rescue-drowning",
+      "bubbles-after-the-net-turtles",
+      "shower-that-became-a-pool"
+    ]
   }
 }

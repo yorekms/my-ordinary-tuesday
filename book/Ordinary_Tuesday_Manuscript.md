@@ -1,13 +1,13 @@
 # How Not to Die on an Ordinary Tuesday
 ### True Stories From the Autopsy Table, Deceptive Normal Tests, and the 60-Second Moves That Keep You Alive
 
-*Matthew Yorek / Deep Dive Forensic Network · Working Manuscript (271 Chapters · 2026-11-26)*
+*Matthew Yorek / Deep Dive Forensic Network · Working Manuscript (277 Chapters · 2026-11-28)*
 
 ---
 
 ## Table of Contents
 
-### Part I: The Garage, Backyard & Hardware Store (38 Chapters)
+### Part I: The Garage, Backyard & Hardware Store (39 Chapters)
 - **Chapter 1** — The 15,000-Volt Craft Table *(File № 001 · Ep 901)*
 - **Chapter 2** — The IED Parked in Your Driveway *(File № 002 · Ep 901)*
 - **Chapter 3** — When Furniture and Gravity Hold a Grudge *(File № 003 · Ep 901)*
@@ -46,249 +46,255 @@
 - **Chapter 36** — Seven Millimeters of Silence, Four Millimeters of Ice—and the Artery in the Other Hand *(File № 217 · Ep 2770)*
 - **Chapter 37** — ‘Clerk’ on the Chart, ‘Sarcoidosis’ on the Biopsy—and Beryllium Behind the Brain Lesions *(File № 227 · Ep 2901)*
 - **Chapter 38** — 97% Oxygen on Paper, Unswollen Throat—and the Eight-Hour Acid Fuse in the Alveoli *(File № 270 · Ep 3016)*
+- **Chapter 39** — 288 Kilometers per Hour at Cheek Level—and the Guard Your Neighbor Borrowed *(File № 272 · Ep 3018)*
 
-### Part II: The Kitchen & Dining Table (22 Chapters)
-- **Chapter 39** — The Wire Behind the Pain *(File № 008 · Ep 2283)*
-- **Chapter 40** — The Lunch That Looked Like an Allergy *(File № 009 · Ep 1171)*
-- **Chapter 41** — The Room That Was Not Safe to Finish *(File № 010 · Ep 2282)*
-- **Chapter 42** — The Herbal Tea That Stole Potassium *(File № 011 · Ep C112)*
-- **Chapter 43** — Wild Garlic's Lethal Lookalike *(File № 012 · Ep C115)*
-- **Chapter 44** — The Leftover Pasta and the Home-Canned Jar *(File № 013 · Ep C126)*
-- **Chapter 45** — The Fruit That Breaks Your Liver's Hangover Switch (and the Gut That Brews IPA) *(File № 014 · Ep 2330)*
-- **Chapter 46** — The Toothpick That Walked Out of Her Stomach and Into Her Liver *(File № 082 · Ep 2309)*
-- **Chapter 47** — 120 Over 70, 98% Oxygen, and a Hole in the Chest *(File № 090 · Ep 2318)*
-- **Chapter 48** — The Heart Attack Made of Banana *(File № 098 · Ep 2607)*
-- **Chapter 49** — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back *(File № 117 · Ep 2041)*
-- **Chapter 50** — The Fresh Reef Fish That Made Ice Water Burn Like Fire *(File № 118 · Ep C122)*
-- **Chapter 51** — The Artisanal Honey That Drops Your Heart to 38 Beats a Minute *(File № 119 · Ep 2323)*
-- **Chapter 52** — The Herbal Root Soup That Locks Your Heart's Floodgates Open *(File № 120 · Ep C136)*
-- **Chapter 53** — His Vomiting Stopped at Hour Eight—While His Liver Hit 11,578 *(File № 183 · Ep 2706)*
-- **Chapter 54** — 0.38 Billionths of a Gram—and the Freezer Leftovers That Renamed the Snapper *(File № 184 · Ep 2707)*
-- **Chapter 55** — Six Days After the Garnish: The Hiccups That Mimicked a Stroke *(File № 188 · Ep 2711)*
-- **Chapter 56** — When the Canary in the Coal Mine Is Breakfast *(File № 199 · Ep 2751)*
-- **Chapter 57** — Normal Lactate, Clean Brain MRI—and the Mirror-Image Acid Behind the Well *(File № 222 · Ep 2776)*
-- **Chapter 58** — A 16.6 Hemoglobin, a Spotless Teen Throat—and Two Stomachs Torn Open by −195 °C Fog *(File № 250 · Ep 2916)*
-- **Chapter 59** — The Bowl on the Counter, the Boiling Pot—and the Toxin That Locked the Mitochondria *(File № 266 · Ep 3012)*
-- **Chapter 60** — One Skillet of Wild Greens, Three Spoonfuls, and the Forty-Hour Ventilator Split *(File № 269 · Ep 3015)*
+### Part II: The Kitchen & Dining Table (24 Chapters)
+- **Chapter 40** — The Wire Behind the Pain *(File № 008 · Ep 2283)*
+- **Chapter 41** — The Lunch That Looked Like an Allergy *(File № 009 · Ep 1171)*
+- **Chapter 42** — The Room That Was Not Safe to Finish *(File № 010 · Ep 2282)*
+- **Chapter 43** — The Herbal Tea That Stole Potassium *(File № 011 · Ep C112)*
+- **Chapter 44** — Wild Garlic's Lethal Lookalike *(File № 012 · Ep C115)*
+- **Chapter 45** — The Leftover Pasta and the Home-Canned Jar *(File № 013 · Ep C126)*
+- **Chapter 46** — The Fruit That Breaks Your Liver's Hangover Switch (and the Gut That Brews IPA) *(File № 014 · Ep 2330)*
+- **Chapter 47** — The Toothpick That Walked Out of Her Stomach and Into Her Liver *(File № 082 · Ep 2309)*
+- **Chapter 48** — 120 Over 70, 98% Oxygen, and a Hole in the Chest *(File № 090 · Ep 2318)*
+- **Chapter 49** — The Heart Attack Made of Banana *(File № 098 · Ep 2607)*
+- **Chapter 50** — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back *(File № 117 · Ep 2041)*
+- **Chapter 51** — The Fresh Reef Fish That Made Ice Water Burn Like Fire *(File № 118 · Ep C122)*
+- **Chapter 52** — The Artisanal Honey That Drops Your Heart to 38 Beats a Minute *(File № 119 · Ep 2323)*
+- **Chapter 53** — The Herbal Root Soup That Locks Your Heart's Floodgates Open *(File № 120 · Ep C136)*
+- **Chapter 54** — His Vomiting Stopped at Hour Eight—While His Liver Hit 11,578 *(File № 183 · Ep 2706)*
+- **Chapter 55** — 0.38 Billionths of a Gram—and the Freezer Leftovers That Renamed the Snapper *(File № 184 · Ep 2707)*
+- **Chapter 56** — Six Days After the Garnish: The Hiccups That Mimicked a Stroke *(File № 188 · Ep 2711)*
+- **Chapter 57** — When the Canary in the Coal Mine Is Breakfast *(File № 199 · Ep 2751)*
+- **Chapter 58** — Normal Lactate, Clean Brain MRI—and the Mirror-Image Acid Behind the Well *(File № 222 · Ep 2776)*
+- **Chapter 59** — A 16.6 Hemoglobin, a Spotless Teen Throat—and Two Stomachs Torn Open by −195 °C Fog *(File № 250 · Ep 2916)*
+- **Chapter 60** — The Bowl on the Counter, the Boiling Pot—and the Toxin That Locked the Mitochondria *(File № 266 · Ep 3012)*
+- **Chapter 61** — One Skillet of Wild Greens, Three Spoonfuls, and the Forty-Hour Ventilator Split *(File № 269 · Ep 3015)*
+- **Chapter 62** — GCS 3 in Fifty Minutes, Self-Extubated at 3 A.M.—and the Water Bottle Full of Dry-Cleaning Fluid *(File № 274 · Ep 3020)*
+- **Chapter 63** — Clean Scope on Day One, Paralyzed Vocal Cord on Day Seven—and the 2.5 cm Fish Bone Outside the Pipe *(File № 275 · Ep 3021)*
 
 ### Part III: Medicine Cabinet Roulette (43 Chapters)
-- **Chapter 61** — The Toothache That Turned the Blood Chocolate-Brown *(File № 015 · Ep 2252)*
-- **Chapter 62** — Medicine Cabinet Roulette: Sleep Aids, Caffeine Rebound & Whippets *(File № 016 · Ep 903)*
-- **Chapter 63** — The Ten-Year Prescription *(File № 017 · Ep 2289)*
-- **Chapter 64** — The Cream and the Missing Stress Response *(File № 018 · Ep 2293)*
-- **Chapter 65** — The Bottle That Wasn't a Feed *(File № 019 · Ep 2253)*
-- **Chapter 66** — The Heart Medicine and the Ketones *(File № 020 · Ep 2249)*
-- **Chapter 67** — The Mouth That Looked Unhurt *(File № 021 · Ep 2245)*
-- **Chapter 68** — Turquoise Organs, Smoked Stomach Pills & Veterinary Vapor *(File № 048 · Ep 914)*
-- **Chapter 69** — Sub-Lethal Meth, Zero-Ethanol Comas & the Five-Day Brain Fuse *(File № 049 · Ep 915)*
-- **Chapter 70** — Silent Push-Pin Choking, Hive-Free Shock & Bloodless Ruptures *(File № 051 · Ep 917)*
-- **Chapter 71** — The Cultural Hall Pass Called “Sleeping It Off” *(File № 057 · Ep 2233)*
-- **Chapter 72** — Therapeutic Level, Normal Liver—and 284 Micromoles of Ammonia in the Brain *(File № 068 · Ep 2246)*
-- **Chapter 73** — The “Healing” Fair Bracelet That Tested at 17,000 ppm Lead *(File № 069 · Ep 2250)*
-- **Chapter 74** — Two Back-Pain Pills, Zero Working Drain, and a GCS-8 Coma *(File № 076 · Ep 2300)*
-- **Chapter 75** — Fifteen Months of Bladder Pills, Half a Lung Left *(File № 079 · Ep 2306)*
-- **Chapter 76** — Two Clinics, One Root, Zero Potassium *(File № 085 · Ep 2312)*
-- **Chapter 77** — The Ear-Infection Pill That Pulled the Cardiac Brake *(File № 087 · Ep 2315)*
-- **Chapter 78** — The Battery That Made It to the Stomach—After Melting the Aorta *(File № 103 · Ep 2612)*
-- **Chapter 79** — The 106-Degree Bath That Wrung Out a Fentanyl Patch *(File № 121 · Ep C113)*
-- **Chapter 80** — The Over-the-Counter Sleep Aid That Melted Muscle After the Mind Cleared *(File № 122 · Ep 2029)*
-- **Chapter 81** — The Overdose That Hadn't Arrived Yet: Why Extended-Release Bupropion Bites Hours Later *(File № 123 · Ep 1493)*
-- **Chapter 82** — The Antibiotic That Kept Rewiring the Gut Eleven Days After the Last Pill *(File № 124 · Ep 1408)*
-- **Chapter 83** — The Gas-Station 'Brain Booster' That Stops Breathing and Ghosts the Opioid Screen *(File № 125 · Ep 2115)*
-- **Chapter 84** — The Test That Flags a Bagel—and Misses a 93-MME Gas-Station Opioid *(File № 126 · Ep 2254)*
-- **Chapter 85** — The Gas-Station 'Royal Honey' That Crashes Blood Pressure and Paints Traffic Lights Neon Blue *(File № 127 · Ep 2258)*
-- **Chapter 86** — The Slimming Herb That Permanently Carved Its Initials Into Human DNA *(File № 128 · Ep 2141)*
-- **Chapter 87** — When a Stomach Bug or One Wrong Pill Turns Common Diabetes Meds Into Biochemical Bombs *(File № 129 · Ep C129)*
-- **Chapter 88** — 58 Millimeters of Mercury—and the Shattered Eye That Read 14 *(File № 130 · Ep 1150)*
-- **Chapter 89** — The Hair-and-Nails Vitamin That Spoofed a Multi-Million-Dollar Lab *(File № 141 · Ep 2625)*
-- **Chapter 90** — She Took Every Vitamin on Schedule—And Her Brain Ran Out of Spark Plugs Anyway *(File № 147 · Ep 2631)*
-- **Chapter 91** — Blood Sugar 44, Zero Diabetes—and the Multivitamin That Turned Insulin Into a Time Bomb *(File № 156 · Ep 2640)*
-- **Chapter 92** — Five-and-a-Half Liters Behind a Bolted Kidney Dam *(File № 168 · Ep 2652)*
-- **Chapter 93** — Ferritin 1,426, Undetectable Vitamin C—and the 18th-Century Ghost Behind a Limp *(File № 185 · Ep 2708)*
-- **Chapter 94** — Expensive Urine—and the Glass Shards That Poured Concrete Over Both Kidneys *(File № 191 · Ep 2714)*
-- **Chapter 95** — 98% on the Finger, 4.5 Hemoglobin—and the Denture Paste That Starved Her Marrow *(File № 209 · Ep 2761)*
-- **Chapter 96** — A Perfect 7.40 Blood pH, Ordinary Painkillers—and 932 Units of Rogue Acid in an Empty Warehouse *(File № 236 · Ep 2907)*
-- **Chapter 97** — Vision Rebounding to 20/60 While the Optic Nerve Kept Thinning—Three Years Into a Daily Pill *(File № 243 · Ep 2914)*
-- **Chapter 98** — A Textbook Celiac Biopsy, Negative Antibodies—and the Four-Year Blood Pressure Pill Flattening His Gut *(File № 245 · Ep 2917)*
-- **Chapter 99** — Zero Mouth Blisters, 3,340 Eosinophils—and the Gene That Was Never the Diagnosis *(File № 248 · Ep 2920)*
-- **Chapter 100** — A Negative Cardiac MRI, a 10% Pump—and Garbage Trucks on Strike Inside Her Heart Cells *(File № 252 · Ep 2923)*
-- **Chapter 101** — 88% on the Breathing Test, Zero Cough—and the Iron Pill That Burned a Lung From Inside *(File № 261 · Ep 3007)*
-- **Chapter 102** — No Palpable Lump, an 8.3% A1c—and the Invisible Insulin Sponge Behind a Hypoglycemic Coma *(File № 264 · Ep 3010)*
-- **Chapter 103** — 60/40 Shock After the Vomiting Stopped—and the Desert Gourd’s Chemical Trap *(File № 267 · Ep 3013)*
+- **Chapter 64** — The Toothache That Turned the Blood Chocolate-Brown *(File № 015 · Ep 2252)*
+- **Chapter 65** — Medicine Cabinet Roulette: Sleep Aids, Caffeine Rebound & Whippets *(File № 016 · Ep 903)*
+- **Chapter 66** — The Ten-Year Prescription *(File № 017 · Ep 2289)*
+- **Chapter 67** — The Cream and the Missing Stress Response *(File № 018 · Ep 2293)*
+- **Chapter 68** — The Bottle That Wasn't a Feed *(File № 019 · Ep 2253)*
+- **Chapter 69** — The Heart Medicine and the Ketones *(File № 020 · Ep 2249)*
+- **Chapter 70** — The Mouth That Looked Unhurt *(File № 021 · Ep 2245)*
+- **Chapter 71** — Turquoise Organs, Smoked Stomach Pills & Veterinary Vapor *(File № 048 · Ep 914)*
+- **Chapter 72** — Sub-Lethal Meth, Zero-Ethanol Comas & the Five-Day Brain Fuse *(File № 049 · Ep 915)*
+- **Chapter 73** — Silent Push-Pin Choking, Hive-Free Shock & Bloodless Ruptures *(File № 051 · Ep 917)*
+- **Chapter 74** — The Cultural Hall Pass Called “Sleeping It Off” *(File № 057 · Ep 2233)*
+- **Chapter 75** — Therapeutic Level, Normal Liver—and 284 Micromoles of Ammonia in the Brain *(File № 068 · Ep 2246)*
+- **Chapter 76** — The “Healing” Fair Bracelet That Tested at 17,000 ppm Lead *(File № 069 · Ep 2250)*
+- **Chapter 77** — Two Back-Pain Pills, Zero Working Drain, and a GCS-8 Coma *(File № 076 · Ep 2300)*
+- **Chapter 78** — Fifteen Months of Bladder Pills, Half a Lung Left *(File № 079 · Ep 2306)*
+- **Chapter 79** — Two Clinics, One Root, Zero Potassium *(File № 085 · Ep 2312)*
+- **Chapter 80** — The Ear-Infection Pill That Pulled the Cardiac Brake *(File № 087 · Ep 2315)*
+- **Chapter 81** — The Battery That Made It to the Stomach—After Melting the Aorta *(File № 103 · Ep 2612)*
+- **Chapter 82** — The 106-Degree Bath That Wrung Out a Fentanyl Patch *(File № 121 · Ep C113)*
+- **Chapter 83** — The Over-the-Counter Sleep Aid That Melted Muscle After the Mind Cleared *(File № 122 · Ep 2029)*
+- **Chapter 84** — The Overdose That Hadn't Arrived Yet: Why Extended-Release Bupropion Bites Hours Later *(File № 123 · Ep 1493)*
+- **Chapter 85** — The Antibiotic That Kept Rewiring the Gut Eleven Days After the Last Pill *(File № 124 · Ep 1408)*
+- **Chapter 86** — The Gas-Station 'Brain Booster' That Stops Breathing and Ghosts the Opioid Screen *(File № 125 · Ep 2115)*
+- **Chapter 87** — The Test That Flags a Bagel—and Misses a 93-MME Gas-Station Opioid *(File № 126 · Ep 2254)*
+- **Chapter 88** — The Gas-Station 'Royal Honey' That Crashes Blood Pressure and Paints Traffic Lights Neon Blue *(File № 127 · Ep 2258)*
+- **Chapter 89** — The Slimming Herb That Permanently Carved Its Initials Into Human DNA *(File № 128 · Ep 2141)*
+- **Chapter 90** — When a Stomach Bug or One Wrong Pill Turns Common Diabetes Meds Into Biochemical Bombs *(File № 129 · Ep C129)*
+- **Chapter 91** — 58 Millimeters of Mercury—and the Shattered Eye That Read 14 *(File № 130 · Ep 1150)*
+- **Chapter 92** — The Hair-and-Nails Vitamin That Spoofed a Multi-Million-Dollar Lab *(File № 141 · Ep 2625)*
+- **Chapter 93** — She Took Every Vitamin on Schedule—And Her Brain Ran Out of Spark Plugs Anyway *(File № 147 · Ep 2631)*
+- **Chapter 94** — Blood Sugar 44, Zero Diabetes—and the Multivitamin That Turned Insulin Into a Time Bomb *(File № 156 · Ep 2640)*
+- **Chapter 95** — Five-and-a-Half Liters Behind a Bolted Kidney Dam *(File № 168 · Ep 2652)*
+- **Chapter 96** — Ferritin 1,426, Undetectable Vitamin C—and the 18th-Century Ghost Behind a Limp *(File № 185 · Ep 2708)*
+- **Chapter 97** — Expensive Urine—and the Glass Shards That Poured Concrete Over Both Kidneys *(File № 191 · Ep 2714)*
+- **Chapter 98** — 98% on the Finger, 4.5 Hemoglobin—and the Denture Paste That Starved Her Marrow *(File № 209 · Ep 2761)*
+- **Chapter 99** — A Perfect 7.40 Blood pH, Ordinary Painkillers—and 932 Units of Rogue Acid in an Empty Warehouse *(File № 236 · Ep 2907)*
+- **Chapter 100** — Vision Rebounding to 20/60 While the Optic Nerve Kept Thinning—Three Years Into a Daily Pill *(File № 243 · Ep 2914)*
+- **Chapter 101** — A Textbook Celiac Biopsy, Negative Antibodies—and the Four-Year Blood Pressure Pill Flattening His Gut *(File № 245 · Ep 2917)*
+- **Chapter 102** — Zero Mouth Blisters, 3,340 Eosinophils—and the Gene That Was Never the Diagnosis *(File № 248 · Ep 2920)*
+- **Chapter 103** — A Negative Cardiac MRI, a 10% Pump—and Garbage Trucks on Strike Inside Her Heart Cells *(File № 252 · Ep 2923)*
+- **Chapter 104** — 88% on the Breathing Test, Zero Cough—and the Iron Pill That Burned a Lung From Inside *(File № 261 · Ep 3007)*
+- **Chapter 105** — No Palpable Lump, an 8.3% A1c—and the Invisible Insulin Sponge Behind a Hypoglycemic Coma *(File № 264 · Ep 3010)*
+- **Chapter 106** — 60/40 Shock After the Vomiting Stopped—and the Desert Gourd’s Chemical Trap *(File № 267 · Ep 3013)*
 
-### Part IV: The Gym, Trail & Vacation (30 Chapters)
-- **Chapter 104** — The Pain That Outlasted the Class *(File № 022 · Ep 2291)*
-- **Chapter 105** — The Meal and the Match *(File № 023 · Ep 2286)*
-- **Chapter 106** — Struck by a 20-Kilogram Missile With Fins (and the Cold-Water Lung Flood) *(File № 024 · Ep 902)*
-- **Chapter 107** — The Eye That Would Not Clear *(File № 025 · Ep 2304)*
-- **Chapter 108** — After the Flash, One Side Would Not Move *(File № 026 · Ep 2251)*
-- **Chapter 109** — Fangs, Stingers & the Painless Bite You Sleep Through *(File № 027 · Ep 909)*
-- **Chapter 110** — Paradoxical Undressing & the Heat That Comes Back After Cooling *(File № 028 · Ep 2248)*
-- **Chapter 111** — When Safety Gear Flips Sides: Belt Fulcrums, Helmet Rings, and Day-One Clots *(File № 043 · Ep 908)*
-- **Chapter 112** — Liquid Blades, Slipped Car Jacks & the 180-Second Shark Bleed *(File № 052 · Ep 918)*
-- **Chapter 113** — The Pool With Too Many Watchers—and the Blood That Turned to Acid *(File № 071 · Ep 2287)*
-- **Chapter 114** — The Barbed Grass Seed Marching Beside His Heart *(File № 084 · Ep 2311)*
-- **Chapter 115** — Sweater Weather Outside, 112°F Behind the Glass *(File № 096 · Ep 2605)*
-- **Chapter 116** — The Metal Staircase That Keeps Driving After You Hit the Floor *(File № 143 · Ep 2627)*
-- **Chapter 117** — The Blunt Spear, the Normal White Count, and the Enzyme Nobody Checked *(File № 155 · Ep 2639)*
-- **Chapter 118** — The Glass-Coated Tripwire Stretched Across Traffic *(File № 167 · Ep 2651)*
-- **Chapter 119** — 96% Oxygen, a Strong Wrist Pulse—and Bone Scissors Under the Collarbone *(File № 180 · Ep 2703)*
-- **Chapter 120** — Ventilator, IVIG, Plasma Exchange—and the Apple-Seed Culprit Under the Matted Hair *(File № 181 · Ep 2704)*
-- **Chapter 121** — Drinking Water Is Not Sinus Water—And the Fungal Test That Hauled Up an Amoeba *(File № 182 · Ep 2705)*
-- **Chapter 122** — The Giant Marshmallow That Locked the Skull and Folded the Neck *(File № 187 · Ep 2710)*
-- **Chapter 123** — Clear Water, Roaring Pump, Missing Cover *(File № 197 · Ep 2720)*
-- **Chapter 124** — The Stencil Built by Sleeves, Sap, and Sunlight *(File № 200 · Ep 2752)*
-- **Chapter 125** — Zero Clots on CT, 13.8 Hemoglobin—and a Dying Spleen at Sea Level *(File № 203 · Ep 2755)*
-- **Chapter 126** — GCS 15, ‘Short of Breath’—and Thirteen Broken Ribs Under a Farm Gate *(File № 212 · Ep 2764)*
-- **Chapter 127** — 98% Oxygen, Sharp Pinprick—and a Silent Substation Inside His Spine *(File № 220 · Ep 2774)*
-- **Chapter 128** — One Centimeter Between His Teeth, Spotless Blood Work—and a Ghost Cutting the Brake Lines *(File № 225 · Ep 2779)*
-- **Chapter 129** — Zero External Scratches, Lactate at 27.4—and the Sea Turtle That Swam Home With the Bends *(File № 241 · Ep 2912)*
-- **Chapter 130** — Singed Feathers Under a Power Pole—and the Fresh Metal Pellets Hiding Inside the Burn *(File № 246 · Ep 2918)*
-- **Chapter 131** — Three Parasites per Thousand Red Cells, Room Air Comfort—and an Immune System Bombing Its Own Fleet *(File № 263 · Ep 3009)*
-- **Chapter 132** — Unbroken Skin, Sliced Viscera—and the Sudden Vagal Cliff in a Safe Harness *(File № 268 · Ep 3014)*
-- **Chapter 133** — Thirty Seconds of Walking Without a Pulse—and the Verdict That Flipped a Month Later *(File № 271 · Ep 3017)*
+### Part IV: The Gym, Trail & Vacation (32 Chapters)
+- **Chapter 107** — The Pain That Outlasted the Class *(File № 022 · Ep 2291)*
+- **Chapter 108** — The Meal and the Match *(File № 023 · Ep 2286)*
+- **Chapter 109** — Struck by a 20-Kilogram Missile With Fins (and the Cold-Water Lung Flood) *(File № 024 · Ep 902)*
+- **Chapter 110** — The Eye That Would Not Clear *(File № 025 · Ep 2304)*
+- **Chapter 111** — After the Flash, One Side Would Not Move *(File № 026 · Ep 2251)*
+- **Chapter 112** — Fangs, Stingers & the Painless Bite You Sleep Through *(File № 027 · Ep 909)*
+- **Chapter 113** — Paradoxical Undressing & the Heat That Comes Back After Cooling *(File № 028 · Ep 2248)*
+- **Chapter 114** — When Safety Gear Flips Sides: Belt Fulcrums, Helmet Rings, and Day-One Clots *(File № 043 · Ep 908)*
+- **Chapter 115** — Liquid Blades, Slipped Car Jacks & the 180-Second Shark Bleed *(File № 052 · Ep 918)*
+- **Chapter 116** — The Pool With Too Many Watchers—and the Blood That Turned to Acid *(File № 071 · Ep 2287)*
+- **Chapter 117** — The Barbed Grass Seed Marching Beside His Heart *(File № 084 · Ep 2311)*
+- **Chapter 118** — Sweater Weather Outside, 112°F Behind the Glass *(File № 096 · Ep 2605)*
+- **Chapter 119** — The Metal Staircase That Keeps Driving After You Hit the Floor *(File № 143 · Ep 2627)*
+- **Chapter 120** — The Blunt Spear, the Normal White Count, and the Enzyme Nobody Checked *(File № 155 · Ep 2639)*
+- **Chapter 121** — The Glass-Coated Tripwire Stretched Across Traffic *(File № 167 · Ep 2651)*
+- **Chapter 122** — 96% Oxygen, a Strong Wrist Pulse—and Bone Scissors Under the Collarbone *(File № 180 · Ep 2703)*
+- **Chapter 123** — Ventilator, IVIG, Plasma Exchange—and the Apple-Seed Culprit Under the Matted Hair *(File № 181 · Ep 2704)*
+- **Chapter 124** — Drinking Water Is Not Sinus Water—And the Fungal Test That Hauled Up an Amoeba *(File № 182 · Ep 2705)*
+- **Chapter 125** — The Giant Marshmallow That Locked the Skull and Folded the Neck *(File № 187 · Ep 2710)*
+- **Chapter 126** — Clear Water, Roaring Pump, Missing Cover *(File № 197 · Ep 2720)*
+- **Chapter 127** — The Stencil Built by Sleeves, Sap, and Sunlight *(File № 200 · Ep 2752)*
+- **Chapter 128** — Zero Clots on CT, 13.8 Hemoglobin—and a Dying Spleen at Sea Level *(File № 203 · Ep 2755)*
+- **Chapter 129** — GCS 15, ‘Short of Breath’—and Thirteen Broken Ribs Under a Farm Gate *(File № 212 · Ep 2764)*
+- **Chapter 130** — 98% Oxygen, Sharp Pinprick—and a Silent Substation Inside His Spine *(File № 220 · Ep 2774)*
+- **Chapter 131** — One Centimeter Between His Teeth, Spotless Blood Work—and a Ghost Cutting the Brake Lines *(File № 225 · Ep 2779)*
+- **Chapter 132** — Zero External Scratches, Lactate at 27.4—and the Sea Turtle That Swam Home With the Bends *(File № 241 · Ep 2912)*
+- **Chapter 133** — Singed Feathers Under a Power Pole—and the Fresh Metal Pellets Hiding Inside the Burn *(File № 246 · Ep 2918)*
+- **Chapter 134** — Three Parasites per Thousand Red Cells, Room Air Comfort—and an Immune System Bombing Its Own Fleet *(File № 263 · Ep 3009)*
+- **Chapter 135** — Unbroken Skin, Sliced Viscera—and the Sudden Vagal Cliff in a Safe Harness *(File № 268 · Ep 3014)*
+- **Chapter 136** — Thirty Seconds of Walking Without a Pulse—and the Verdict That Flipped a Month Later *(File № 271 · Ep 3017)*
+- **Chapter 137** — 45°C Denatures the Venom, 60°C Cooks Your Foot—and the Bacteria Waiting Under Both *(File № 273 · Ep 3019)*
+- **Chapter 138** — Why Moving Across a Waterline Breaks the Time-of-Death Equation—and How ‘Grave Wax’ Saved a Tattoo 350 km Away *(File № 277 · Ep 3023)*
 
-### Part V: “The First Test Looked Normal” (83 Chapters)
-- **Chapter 134** — The One-Finger Fix That Stops a Fatal Bathroom Bleed *(File № 029 · Ep 905)*
-- **Chapter 135** — The Cast That Hid a Flesh-Eating Fire *(File № 030 · Ep 905)*
-- **Chapter 136** — The Headache After the Birth *(File № 031 · Ep 2600)*
-- **Chapter 137** — The Negative Test and the Blood in the Abdomen *(File № 032 · Ep 2298)*
-- **Chapter 138** — The Blood Flow That Did Not Clear the Testicle *(File № 033 · Ep 2295)*
-- **Chapter 139** — The Fall Beneath the Scalp *(File № 034 · Ep 2232)*
-- **Chapter 140** — Symptoms You Never Sleep Off: Left Shoulder Pain, Dry Retching & Drop-Attack Headaches *(File № 035 · Ep 2292)*
-- **Chapter 141** — Unbruised Chests, Silent Plumbing, and Hearts on a Fuse *(File № 042 · Ep 907)*
-- **Chapter 142** — Vanishing Poisons, Fake Bullets, and the Machine That Hallucinated Evidence *(File № 044 · Ep 910)*
-- **Chapter 143** — When Heart Valves Go Touring and Medical Sprays Inject Air *(File № 045 · Ep 911)*
-- **Chapter 144** — Sixty-Second Silicone Casts and the Myth of ‘Minimally Invasive’ *(File № 046 · Ep 912)*
-- **Chapter 145** — Pinpoint Gut Fire Hoses, Lying Blood Counts, and the Eleven-Day Sauna Stomach *(File № 047 · Ep 913)*
-- **Chapter 146** — Calcified Heart Toothpaste, Telescoping Arteries & 380-Gram Traps *(File № 050 · Ep 916)*
-- **Chapter 147** — The Umbrella Syringe, False Lung Floats & Shattered Forensic Rules *(File № 054 · Ep 920)*
-- **Chapter 148** — The Wax Block That Reopened a Family Tree *(File № 055 · Ep 2230)*
-- **Chapter 149** — The Warning Lights Flashing Inside the Brain’s Plumbing *(File № 058 · Ep 2234)*
-- **Chapter 150** — The Empty Hallway and the Locked Safe *(File № 060 · Ep 2236)*
-- **Chapter 151** — The Footprints That Looked Like Asphyxia—Not the Drug *(File № 061 · Ep 2237)*
-- **Chapter 152** — The Skin Cancer That Never Metastasized—and Still Killed *(File № 062 · Ep 2238)*
-- **Chapter 153** — The Headache That Shifted on the Stairs *(File № 063 · Ep 2239)*
-- **Chapter 154** — The Aorta That Popped—and the Labs That Refused to Speak *(File № 064 · Ep 2240)*
-- **Chapter 155** — One Placenta, Three Lives, and the Valve That Went One Way *(File № 065 · Ep 2241)*
-- **Chapter 156** — The 9-Centimeter Colon With Textbook Vitals *(File № 066 · Ep 2243)*
-- **Chapter 157** — The Painless Flash You Blamed on the Laser *(File № 073 · Ep 2294)*
-- **Chapter 158** — The Breaking Fever That Hid a Collapsing Spine *(File № 075 · Ep 2297)*
-- **Chapter 159** — The Tidy Tonsils Sitting Above a Walnut-Sized Airway Trap *(File № 077 · Ep 2301)*
-- **Chapter 160** — The 135/95 Baby and the Telescoping Gut *(File № 078 · Ep 2302)*
-- **Chapter 161** — Two Years Later, His Stomach Moved Upstairs *(File № 080 · Ep 2307)*
-- **Chapter 162** — Three Clear Visits, a Sodium of 114, and a Bleeding Pea-Sized Gland *(File № 083 · Ep 2310)*
-- **Chapter 163** — The Overdose Inside the Plastic Tube *(File № 088 · Ep 2316)*
-- **Chapter 164** — The Sore Throat That Boarded the Jugular *(File № 091 · Ep 2319)*
-- **Chapter 165** — The Internal Hemorrhage With a Resting Pulse of 67 *(File № 093 · Ep 2601)*
-- **Chapter 166** — The Clear CT Angiogram Six Days Before Open-Heart Surgery *(File № 104 · Ep 2613)*
-- **Chapter 167** — The Negative Legionella Test That Only Hunted One Serogroup *(File № 107 · Ep 2616)*
-- **Chapter 168** — The Recovering Platelet Count That Hid an Unfinished Immune Attack *(File № 110 · Ep 2619)*
-- **Chapter 169** — Twisted Stomachs, Button Batteries, and Symptoms You Never Sleep Off *(File № 112 · Ep 906)*
-- **Chapter 170** — The Lethal Potassium That Happened Inside the Hospital Wall *(File № 131 · Ep 1149)*
-- **Chapter 171** — The Pristine Esophagus Hiding 169 Immune Cells Under the Lens *(File № 132 · Ep 1151)*
-- **Chapter 172** — The Operating-Room Furnace That Starts Before the Fever *(File № 133 · Ep 2042)*
-- **Chapter 173** — Cold Copper Pennies, 90 Seconds to Flatline, and a Bag of Soybean Oil *(File № 134 · Ep 2074)*
-- **Chapter 174** — 99% Oxygen on the Finger, Cherry-Red Veins, and the Burgundy Cure That Broke the Lab *(File № 135 · Ep 2064)*
-- **Chapter 175** — The Sneeze That Painted a Fake Retinal Detachment *(File № 138 · Ep 2622)*
-- **Chapter 176** — The Clean ECG, the Blank Left Wall, and the One-Door Heart *(File № 144 · Ep 2628)*
-- **Chapter 177** — 29,000 PSI Around a Two-Month-Old Finger—And the Belt That Stayed After the Hair Left *(File № 146 · Ep 2630)*
-- **Chapter 178** — The Clear Day-One Organs, the Two-Year Traffic Jam, and the Scar Built by a Seatbelt *(File № 149 · Ep 2633)*
-- **Chapter 179** — Two Blood Thinners, a Fire Alarm in the Test Tube, and the 61-Unit Autoimmune Gremlin *(File № 150 · Ep 2634)*
-- **Chapter 180** — 220 Over 135, Soaking the Gown—and a Smug Resting Pulse of 75 *(File № 153 · Ep 2637)*
-- **Chapter 181** — The Redacted Lower Denture and the 130-Hounsfield Ghost in the Throat *(File № 158 · Ep 2642)*
-- **Chapter 182** — 9,000 Platelets, Massive Clots—and the Invisible Syringe Flush That Lit the Fuse *(File № 159 · Ep 2643)*
-- **Chapter 183** — Dry Kitchen Floor, Burst Pipe Behind the Wall *(File № 162 · Ep 2646)*
-- **Chapter 184** — Ninety-Seven Percent Oxygen and the Scanner They Had to Skip *(File № 165 · Ep 2649)*
-- **Chapter 185** — Zero Pain, Zero Broken Bones—and Air Inside the Skull *(File № 170 · Ep 2654)*
-- **Chapter 186** — The Burglar Inside the Lungs—and the Silent Alarm Wire *(File № 171 · Ep 2655)*
-- **Chapter 187** — ALT Under Five, a Math Typo in Print—and 11,406 Micrograms of Copper *(File № 174 · Ep 2658)*
-- **Chapter 188** — 58% Sludge in the Veins, Rising Tide in the Lungs—and a Day-10 Name *(File № 177 · Ep 2700)*
-- **Chapter 189** — Two Perfectly Matching Labels—Both Attached to the Wrong Human *(File № 179 · Ep 2702)*
-- **Chapter 190** — Zero X-Rays—and Twenty-Five Minutes Inside a Magnetic Water Hammer *(File № 192 · Ep 2715)*
-- **Chapter 191** — Two Broken Blueprints, One Shattered Blood Count, and the Mother’s Normal 6.0 *(File № 198 · Ep 2750)*
-- **Chapter 192** — The Valve Infection That Refused to Grow in a Dish *(File № 201 · Ep 2753)*
-- **Chapter 193** — Clear Lungs, 333 Antibodies—and 20 Ruined Filters Out of 21 *(File № 204 · Ep 2756)*
-- **Chapter 194** — 68 Micromoles of Cholestanol—and the Childhood Diarrhea Nobody Mentioned *(File № 207 · Ep 2759)*
-- **Chapter 195** — ALT of 51, ‘Juvenile’ on the Chart—and Two Sisters Carrying 4,340 Ferritin *(File № 210 · Ep 2762)*
-- **Chapter 196** — ‘Allergic Sinusitis,’ Negative Cultures—and 7,810 White Cells Inside Her Skull *(File № 215 · Ep 2768)*
-- **Chapter 197** — Seven Different Diagnoses, Zero Itch—and Twenty Years of a Swollen Colon *(File № 216 · Ep 2769)*
-- **Chapter 198** — Zero Fever, Sterile Cultures—and Three Brain Abscesses That Skipped the Lungs *(File № 218 · Ep 2771)*
-- **Chapter 199** — Zero Hives, 123 Tryptase—and the Skin Prep Sitting Beside the Anesthesia *(File № 219 · Ep 2773)*
-- **Chapter 200** — Negative Antibody Test, 8.7 Million Copies—and the Fever Ahead of the Camera *(File № 223 · Ep 2777)*
-- **Chapter 201** — Potassium 1.8, QTc 516—and the Hour-36 Rebound After He Walked Again *(File № 226 · Ep 2780)*
-- **Chapter 202** — Clean Blood Work, No Bird-Beak on X-Ray—and Ten Failed Swallows Inside a Sealed Balloon *(File № 228 · Ep 2902)*
-- **Chapter 203** — Two Inconclusive Swabs, One Blank Culture Cell—and Ninety-Four Days From a Single Mouse-Tail Prick *(File № 230 · Ep 2767)*
-- **Chapter 204** — A 10.1% A1c, an 89 After Breakfast—and the Silent Molecule That Fooled the Coin Sorter *(File № 233 · Ep 2904)*
-- **Chapter 205** — 97% Oxygen on the Finger, ‘Crazy Paving’ on CT—and the Marathoner Whose Air Sacs Overflowed *(File № 234 · Ep 2905)*
-- **Chapter 206** — Fifty Years, Three Holes in the Bladder—and the Strings Still Sitting Right on Schedule *(File № 237 · Ep 2908)*
-- **Chapter 207** — ALA at 76.4, ‘Normal’ DNA—and the 22% Genetic Whisper Hiding Inside a 2017 Graph *(File № 239 · Ep 2910)*
-- **Chapter 208** — Rebound to 98%, Pink Froth in Recovery—and the Thoracic Vacuum That Flooded Healthy Lungs *(File № 240 · Ep 2911)*
-- **Chapter 209** — Creatinine at 7.54, Cystatin C Barely Moving—and the Urine That Walked Back Into the Blood *(File № 242 · Ep 2913)*
-- **Chapter 210** — A 10-Centimeter ‘Ovarian Cyst,’ Spotless Blood Work—and the Surgical Towel Walled Off for Two Years *(File № 247 · Ep 2919)*
-- **Chapter 211** — Pristine Bladder Wallpaper, 95% of a Failing Total—and the Fibrotic Python Outside the Pipe *(File № 251 · Ep 2922)*
-- **Chapter 212** — Normal Calcium, a ‘Normal’ Urine Test—and the Benign Foot Nodule That Snapped Both Thighs *(File № 254 · Ep 3000)*
-- **Chapter 213** — Normal Spinal-Tap Pressure, Five Days of Steroids—and the Pelvic Pipe Suffocating His Back *(File № 255 · Ep 3001)*
-- **Chapter 214** — Inner-Ear Vertigo on the Chart, Half-Empty Blood—and the Stomach Lining Flooding Her Ankles *(File № 256 · Ep 3003)*
-- **Chapter 215** — Negative DNA, a 25% Heart—and the Black Metallic Fluid Hiding Inside a Revised Hip *(File № 257 · Ep 3004)*
-- **Chapter 216** — Zero Visual Complaints, Normal Cortisol—and the 23-Millimeter Tumor Behind His Tight Shoes *(File № 260 · Ep 3006)*
+### Part V: “The First Test Looked Normal” (84 Chapters)
+- **Chapter 139** — The One-Finger Fix That Stops a Fatal Bathroom Bleed *(File № 029 · Ep 905)*
+- **Chapter 140** — The Cast That Hid a Flesh-Eating Fire *(File № 030 · Ep 905)*
+- **Chapter 141** — The Headache After the Birth *(File № 031 · Ep 2600)*
+- **Chapter 142** — The Negative Test and the Blood in the Abdomen *(File № 032 · Ep 2298)*
+- **Chapter 143** — The Blood Flow That Did Not Clear the Testicle *(File № 033 · Ep 2295)*
+- **Chapter 144** — The Fall Beneath the Scalp *(File № 034 · Ep 2232)*
+- **Chapter 145** — Symptoms You Never Sleep Off: Left Shoulder Pain, Dry Retching & Drop-Attack Headaches *(File № 035 · Ep 2292)*
+- **Chapter 146** — Unbruised Chests, Silent Plumbing, and Hearts on a Fuse *(File № 042 · Ep 907)*
+- **Chapter 147** — Vanishing Poisons, Fake Bullets, and the Machine That Hallucinated Evidence *(File № 044 · Ep 910)*
+- **Chapter 148** — When Heart Valves Go Touring and Medical Sprays Inject Air *(File № 045 · Ep 911)*
+- **Chapter 149** — Sixty-Second Silicone Casts and the Myth of ‘Minimally Invasive’ *(File № 046 · Ep 912)*
+- **Chapter 150** — Pinpoint Gut Fire Hoses, Lying Blood Counts, and the Eleven-Day Sauna Stomach *(File № 047 · Ep 913)*
+- **Chapter 151** — Calcified Heart Toothpaste, Telescoping Arteries & 380-Gram Traps *(File № 050 · Ep 916)*
+- **Chapter 152** — The Umbrella Syringe, False Lung Floats & Shattered Forensic Rules *(File № 054 · Ep 920)*
+- **Chapter 153** — The Wax Block That Reopened a Family Tree *(File № 055 · Ep 2230)*
+- **Chapter 154** — The Warning Lights Flashing Inside the Brain’s Plumbing *(File № 058 · Ep 2234)*
+- **Chapter 155** — The Empty Hallway and the Locked Safe *(File № 060 · Ep 2236)*
+- **Chapter 156** — The Footprints That Looked Like Asphyxia—Not the Drug *(File № 061 · Ep 2237)*
+- **Chapter 157** — The Skin Cancer That Never Metastasized—and Still Killed *(File № 062 · Ep 2238)*
+- **Chapter 158** — The Headache That Shifted on the Stairs *(File № 063 · Ep 2239)*
+- **Chapter 159** — The Aorta That Popped—and the Labs That Refused to Speak *(File № 064 · Ep 2240)*
+- **Chapter 160** — One Placenta, Three Lives, and the Valve That Went One Way *(File № 065 · Ep 2241)*
+- **Chapter 161** — The 9-Centimeter Colon With Textbook Vitals *(File № 066 · Ep 2243)*
+- **Chapter 162** — The Painless Flash You Blamed on the Laser *(File № 073 · Ep 2294)*
+- **Chapter 163** — The Breaking Fever That Hid a Collapsing Spine *(File № 075 · Ep 2297)*
+- **Chapter 164** — The Tidy Tonsils Sitting Above a Walnut-Sized Airway Trap *(File № 077 · Ep 2301)*
+- **Chapter 165** — The 135/95 Baby and the Telescoping Gut *(File № 078 · Ep 2302)*
+- **Chapter 166** — Two Years Later, His Stomach Moved Upstairs *(File № 080 · Ep 2307)*
+- **Chapter 167** — Three Clear Visits, a Sodium of 114, and a Bleeding Pea-Sized Gland *(File № 083 · Ep 2310)*
+- **Chapter 168** — The Overdose Inside the Plastic Tube *(File № 088 · Ep 2316)*
+- **Chapter 169** — The Sore Throat That Boarded the Jugular *(File № 091 · Ep 2319)*
+- **Chapter 170** — The Internal Hemorrhage With a Resting Pulse of 67 *(File № 093 · Ep 2601)*
+- **Chapter 171** — The Clear CT Angiogram Six Days Before Open-Heart Surgery *(File № 104 · Ep 2613)*
+- **Chapter 172** — The Negative Legionella Test That Only Hunted One Serogroup *(File № 107 · Ep 2616)*
+- **Chapter 173** — The Recovering Platelet Count That Hid an Unfinished Immune Attack *(File № 110 · Ep 2619)*
+- **Chapter 174** — Twisted Stomachs, Button Batteries, and Symptoms You Never Sleep Off *(File № 112 · Ep 906)*
+- **Chapter 175** — The Lethal Potassium That Happened Inside the Hospital Wall *(File № 131 · Ep 1149)*
+- **Chapter 176** — The Pristine Esophagus Hiding 169 Immune Cells Under the Lens *(File № 132 · Ep 1151)*
+- **Chapter 177** — The Operating-Room Furnace That Starts Before the Fever *(File № 133 · Ep 2042)*
+- **Chapter 178** — Cold Copper Pennies, 90 Seconds to Flatline, and a Bag of Soybean Oil *(File № 134 · Ep 2074)*
+- **Chapter 179** — 99% Oxygen on the Finger, Cherry-Red Veins, and the Burgundy Cure That Broke the Lab *(File № 135 · Ep 2064)*
+- **Chapter 180** — The Sneeze That Painted a Fake Retinal Detachment *(File № 138 · Ep 2622)*
+- **Chapter 181** — The Clean ECG, the Blank Left Wall, and the One-Door Heart *(File № 144 · Ep 2628)*
+- **Chapter 182** — 29,000 PSI Around a Two-Month-Old Finger—And the Belt That Stayed After the Hair Left *(File № 146 · Ep 2630)*
+- **Chapter 183** — The Clear Day-One Organs, the Two-Year Traffic Jam, and the Scar Built by a Seatbelt *(File № 149 · Ep 2633)*
+- **Chapter 184** — Two Blood Thinners, a Fire Alarm in the Test Tube, and the 61-Unit Autoimmune Gremlin *(File № 150 · Ep 2634)*
+- **Chapter 185** — 220 Over 135, Soaking the Gown—and a Smug Resting Pulse of 75 *(File № 153 · Ep 2637)*
+- **Chapter 186** — The Redacted Lower Denture and the 130-Hounsfield Ghost in the Throat *(File № 158 · Ep 2642)*
+- **Chapter 187** — 9,000 Platelets, Massive Clots—and the Invisible Syringe Flush That Lit the Fuse *(File № 159 · Ep 2643)*
+- **Chapter 188** — Dry Kitchen Floor, Burst Pipe Behind the Wall *(File № 162 · Ep 2646)*
+- **Chapter 189** — Ninety-Seven Percent Oxygen and the Scanner They Had to Skip *(File № 165 · Ep 2649)*
+- **Chapter 190** — Zero Pain, Zero Broken Bones—and Air Inside the Skull *(File № 170 · Ep 2654)*
+- **Chapter 191** — The Burglar Inside the Lungs—and the Silent Alarm Wire *(File № 171 · Ep 2655)*
+- **Chapter 192** — ALT Under Five, a Math Typo in Print—and 11,406 Micrograms of Copper *(File № 174 · Ep 2658)*
+- **Chapter 193** — 58% Sludge in the Veins, Rising Tide in the Lungs—and a Day-10 Name *(File № 177 · Ep 2700)*
+- **Chapter 194** — Two Perfectly Matching Labels—Both Attached to the Wrong Human *(File № 179 · Ep 2702)*
+- **Chapter 195** — Zero X-Rays—and Twenty-Five Minutes Inside a Magnetic Water Hammer *(File № 192 · Ep 2715)*
+- **Chapter 196** — Two Broken Blueprints, One Shattered Blood Count, and the Mother’s Normal 6.0 *(File № 198 · Ep 2750)*
+- **Chapter 197** — The Valve Infection That Refused to Grow in a Dish *(File № 201 · Ep 2753)*
+- **Chapter 198** — Clear Lungs, 333 Antibodies—and 20 Ruined Filters Out of 21 *(File № 204 · Ep 2756)*
+- **Chapter 199** — 68 Micromoles of Cholestanol—and the Childhood Diarrhea Nobody Mentioned *(File № 207 · Ep 2759)*
+- **Chapter 200** — ALT of 51, ‘Juvenile’ on the Chart—and Two Sisters Carrying 4,340 Ferritin *(File № 210 · Ep 2762)*
+- **Chapter 201** — ‘Allergic Sinusitis,’ Negative Cultures—and 7,810 White Cells Inside Her Skull *(File № 215 · Ep 2768)*
+- **Chapter 202** — Seven Different Diagnoses, Zero Itch—and Twenty Years of a Swollen Colon *(File № 216 · Ep 2769)*
+- **Chapter 203** — Zero Fever, Sterile Cultures—and Three Brain Abscesses That Skipped the Lungs *(File № 218 · Ep 2771)*
+- **Chapter 204** — Zero Hives, 123 Tryptase—and the Skin Prep Sitting Beside the Anesthesia *(File № 219 · Ep 2773)*
+- **Chapter 205** — Negative Antibody Test, 8.7 Million Copies—and the Fever Ahead of the Camera *(File № 223 · Ep 2777)*
+- **Chapter 206** — Potassium 1.8, QTc 516—and the Hour-36 Rebound After He Walked Again *(File № 226 · Ep 2780)*
+- **Chapter 207** — Clean Blood Work, No Bird-Beak on X-Ray—and Ten Failed Swallows Inside a Sealed Balloon *(File № 228 · Ep 2902)*
+- **Chapter 208** — Two Inconclusive Swabs, One Blank Culture Cell—and Ninety-Four Days From a Single Mouse-Tail Prick *(File № 230 · Ep 2767)*
+- **Chapter 209** — A 10.1% A1c, an 89 After Breakfast—and the Silent Molecule That Fooled the Coin Sorter *(File № 233 · Ep 2904)*
+- **Chapter 210** — 97% Oxygen on the Finger, ‘Crazy Paving’ on CT—and the Marathoner Whose Air Sacs Overflowed *(File № 234 · Ep 2905)*
+- **Chapter 211** — Fifty Years, Three Holes in the Bladder—and the Strings Still Sitting Right on Schedule *(File № 237 · Ep 2908)*
+- **Chapter 212** — ALA at 76.4, ‘Normal’ DNA—and the 22% Genetic Whisper Hiding Inside a 2017 Graph *(File № 239 · Ep 2910)*
+- **Chapter 213** — Rebound to 98%, Pink Froth in Recovery—and the Thoracic Vacuum That Flooded Healthy Lungs *(File № 240 · Ep 2911)*
+- **Chapter 214** — Creatinine at 7.54, Cystatin C Barely Moving—and the Urine That Walked Back Into the Blood *(File № 242 · Ep 2913)*
+- **Chapter 215** — A 10-Centimeter ‘Ovarian Cyst,’ Spotless Blood Work—and the Surgical Towel Walled Off for Two Years *(File № 247 · Ep 2919)*
+- **Chapter 216** — Pristine Bladder Wallpaper, 95% of a Failing Total—and the Fibrotic Python Outside the Pipe *(File № 251 · Ep 2922)*
+- **Chapter 217** — Normal Calcium, a ‘Normal’ Urine Test—and the Benign Foot Nodule That Snapped Both Thighs *(File № 254 · Ep 3000)*
+- **Chapter 218** — Normal Spinal-Tap Pressure, Five Days of Steroids—and the Pelvic Pipe Suffocating His Back *(File № 255 · Ep 3001)*
+- **Chapter 219** — Inner-Ear Vertigo on the Chart, Half-Empty Blood—and the Stomach Lining Flooding Her Ankles *(File № 256 · Ep 3003)*
+- **Chapter 220** — Negative DNA, a 25% Heart—and the Black Metallic Fluid Hiding Inside a Revised Hip *(File № 257 · Ep 3004)*
+- **Chapter 221** — Zero Visual Complaints, Normal Cortisol—and the 23-Millimeter Tumor Behind His Tight Shoes *(File № 260 · Ep 3006)*
+- **Chapter 222** — Afebrile, Intact Spleen, Negative Blood Cultures on Day Three—and the 19-Hour Dog-Bite Sequencer *(File № 276 · Ep 3022)*
 
 ### Part VI: Bonus: How Not to Accidentally Off Your Dog or Cat (55 Chapters)
-- **Chapter 217** — The Bouquet and the Silent Bladder *(File № 036 · Ep 2247)*
-- **Chapter 218** — The Hair Treatment That Reached the Cat *(File № 037 · Ep 2314)*
-- **Chapter 219** — The Flea Treatment That Was for the Dog *(File № 038 · Ep 2305)*
-- **Chapter 220** — The Gum and the Second Emergency *(File № 039 · Ep 2290)*
-- **Chapter 221** — The Grapes, the Unfinished Recovery & the Puppy With the Twisted Stomach *(File № 040 · Ep 2602)*
-- **Chapter 222** — The Blurry JPEG That Nearly Convicted a Dog’s Kidneys *(File № 059 · Ep 2235)*
-- **Chapter 223** — The Five-Inch Lamb Rib Hiding Behind Perfect Blood Work *(File № 067 · Ep 2244)*
-- **Chapter 224** — The Floating Uterus That Photobombed an Intestinal X-Ray *(File № 074 · Ep 2296)*
-- **Chapter 225** — The Female Cat Who Broke the Blocked-Bladder Stereotype *(File № 081 · Ep 2308)*
-- **Chapter 226** — Drowning on Dry Land After the Lamp Cord *(File № 089 · Ep 2317)*
-- **Chapter 227** — The Mushroom That Fired the Wrong Smoke Alarm *(File № 092 · Ep 2320)*
-- **Chapter 228** — The Bowel Prep That Handcuffed the Calcium *(File № 099 · Ep 2608)*
-- **Chapter 229** — The Autumn Helicopter Seeds That Shut Off a Horse's Engine *(File № 102 · Ep 2611)*
-- **Chapter 230** — Three Drops of 'All-Natural' Oil and an 80-Gram Coma *(File № 105 · Ep 2614)*
-- **Chapter 231** — The Sago Palm, the Mild Liver Enzyme, and the Herniating Brain *(File № 108 · Ep 2617)*
-- **Chapter 232** — The Rabbit With 'Mild Gas,' Normal Kidney Blood Tests, and a Twisted Liver Lobe *(File № 111 · Ep 2620)*
-- **Chapter 233** — The Fourteen-Pound Puppy Who Broke the Bloat Stereotype *(File № 113 · Ep 2299)*
-- **Chapter 234** — The Normal Hour-4 Clotting Test—and the Vitamin K That Kills *(File № 136 · Ep 2092)*
-- **Chapter 235** — The Cloudy Eye That Exposed the Healthier-Looking Sister *(File № 139 · Ep 2623)*
-- **Chapter 236** — The Seizure That Vanished by Tuesday Morning *(File № 142 · Ep 2626)*
-- **Chapter 237** — The Solitary Gecko, the Normal Total Calcium, and the Zero-Difference Hormone Implant *(File № 145 · Ep 2629)*
-- **Chapter 238** — The 336-Gram Patient, the Neck “Lymph Node,” and Two Independent Cancers Sharing One Throat *(File № 148 · Ep 2632)*
-- **Chapter 239** — Normal Heart Walls on the Screen—And a 5-to-1 Glucose Cliff in a Seven-Month-Old Kitten *(File № 151 · Ep 2635)*
-- **Chapter 240** — The Head Tilt That Refused a Single Test—and the Footprint Without a Boot *(File № 154 · Ep 2638)*
-- **Chapter 241** — The Diaper Cream That Rusted a Dog’s Hemoglobin From the Inside Out *(File № 157 · Ep 2641)*
-- **Chapter 242** — The ‘Pet-Friendly’ Snail Bait, the 91.8% Illusion, and Day Twelve After Discharge *(File № 160 · Ep 2644)*
-- **Chapter 243** — The Missing Hip Joint Hiding Behind an Old Bone Label *(File № 163 · Ep 2647)*
-- **Chapter 244** — The Antibiotic That Zipped a Cat’s Esophagus Shut *(File № 166 · Ep 2650)*
-- **Chapter 245** — Slightly Brighter—at a Fourteen-Percent Blood Count *(File № 169 · Ep 2653)*
-- **Chapter 246** — Purring Engine, Bent Axle—and a 0.7-Millimeter Bone Canal *(File № 172 · Ep 2656)*
-- **Chapter 247** — Eight Inches Beneath the Scales—and Three Percentages From One Lab *(File № 175 · Ep 2659)*
-- **Chapter 248** — Deadbolts Don’t Stop a Variant: 39°C on the Thermometer, 1,741 in the Liver *(File № 178 · Ep 2701)*
-- **Chapter 249** — The Cattle Pellet That Punched a Hole in a Horse’s Water Tower *(File № 190 · Ep 2713)*
-- **Chapter 250** — The Extrusion Press Behind the Eyeball: When Rabbit Teeth Tunnel Through the Skull *(File № 193 · Ep 2716)*
-- **Chapter 251** — Drowning From the Inside in Crystal-Clear Water *(File № 196 · Ep 2719)*
-- **Chapter 252** — One Kilogram Removed, One Metabolic Factory Still Running *(File № 202 · Ep 2754)*
-- **Chapter 253** — Crystal-Clear Water, Sub-Zero Freeze—and 974 Nanograms of Benthic Venom *(File № 205 · Ep 2757)*
-- **Chapter 254** — 94.5 mmHg Inside the Right Heart—and Nine Swimmers in a Warm Funnel *(File № 208 · Ep 2760)*
-- **Chapter 255** — 523 DNA Footprints, 2,836 Without a Slide—and the Living-Room Supercontinent *(File № 211 · Ep 2763)*
-- **Chapter 256** — 58,318 Reads, Seven Reads, Zero—and One Untested Parrot in Shanghai *(File № 213 · Ep 2765)*
-- **Chapter 257** — Seven Symptom-Free Days, a Coded Macaw—and the Feeding Tube Inside Her Stomach *(File № 214 · Ep 2766)*
-- **Chapter 258** — Flawless Pacemaker, Pulse of 44—and a Six-Centimeter Clot in the Right Heart *(File № 221 · Ep 2775)*
-- **Chapter 259** — Normal White Count, Two Stomach Magnets—and the Copper Wire That Refused to Stick *(File № 224 · Ep 2778)*
-- **Chapter 260** — Cleared on X-Ray, Still in Surgery—and the 20 Healthy Horses Carrying Sand *(File № 229 · Ep 2903)*
-- **Chapter 261** — A 21% Blood Count, a Healed Throat Lining—and the Hidden Attic Behind a Horse’s Nosebleed *(File № 231 · Ep 2772)*
-- **Chapter 262** — Zero External Bleeding, Clotting Maxed at 999 Seconds—and Rippling Legs After Two Tiny Eye Punctures *(File № 232 · Ep 2900)*
-- **Chapter 263** — 82 Grams, Zero Blood Panels—and Three Blue Stains Inside a 14-Year-Old Sugar Glider’s Liver *(File № 235 · Ep 2906)*
-- **Chapter 264** — A Fat-Plugged Pipe, 227-Sodium Blood—and Why Flooding the Water Trough Makes the Brain Explode *(File № 238 · Ep 2909)*
-- **Chapter 265** — A Normal Blood Test, a 21,587 Muscle Wreck—and the Skeletons Quietly Dissolving to Keep the Lights On *(File № 244 · Ep 2915)*
-- **Chapter 266** — Quarantined, Vaccinated, Silently Dead—and Two Different Pathogens Sharing the Same Ruined Gut *(File № 249 · Ep 2921)*
-- **Chapter 267** — Spotless Blood Work, Clean Urine—and the 6-Millimeter Cell Cluster Hijacking an 11-Year-Old Cat *(File № 253 · Ep 2924)*
-- **Chapter 268** — Spotless Exam, Wagging Tail—and the Two DNA Copies Behind a Labrador’s Sudden Collapse *(File № 258 · Ep 3005)*
-- **Chapter 269** — Pale Gums, Hijacked Macrophages—and the Forest Fungus That Learned to Live at 37°C *(File № 259 · Ep 3002)*
-- **Chapter 270** — Ammonia at 598, Zero Seizures—and a Stomach Vein Detouring Straight Into a Cat’s Lung *(File № 262 · Ep 3008)*
-- **Chapter 271** — 70/50 Shock, Silent Blood Cultures—and the Missing Clue Filing Away in a Vet Clinic *(File № 265 · Ep 3011)*
+- **Chapter 223** — The Bouquet and the Silent Bladder *(File № 036 · Ep 2247)*
+- **Chapter 224** — The Hair Treatment That Reached the Cat *(File № 037 · Ep 2314)*
+- **Chapter 225** — The Flea Treatment That Was for the Dog *(File № 038 · Ep 2305)*
+- **Chapter 226** — The Gum and the Second Emergency *(File № 039 · Ep 2290)*
+- **Chapter 227** — The Grapes, the Unfinished Recovery & the Puppy With the Twisted Stomach *(File № 040 · Ep 2602)*
+- **Chapter 228** — The Blurry JPEG That Nearly Convicted a Dog’s Kidneys *(File № 059 · Ep 2235)*
+- **Chapter 229** — The Five-Inch Lamb Rib Hiding Behind Perfect Blood Work *(File № 067 · Ep 2244)*
+- **Chapter 230** — The Floating Uterus That Photobombed an Intestinal X-Ray *(File № 074 · Ep 2296)*
+- **Chapter 231** — The Female Cat Who Broke the Blocked-Bladder Stereotype *(File № 081 · Ep 2308)*
+- **Chapter 232** — Drowning on Dry Land After the Lamp Cord *(File № 089 · Ep 2317)*
+- **Chapter 233** — The Mushroom That Fired the Wrong Smoke Alarm *(File № 092 · Ep 2320)*
+- **Chapter 234** — The Bowel Prep That Handcuffed the Calcium *(File № 099 · Ep 2608)*
+- **Chapter 235** — The Autumn Helicopter Seeds That Shut Off a Horse's Engine *(File № 102 · Ep 2611)*
+- **Chapter 236** — Three Drops of 'All-Natural' Oil and an 80-Gram Coma *(File № 105 · Ep 2614)*
+- **Chapter 237** — The Sago Palm, the Mild Liver Enzyme, and the Herniating Brain *(File № 108 · Ep 2617)*
+- **Chapter 238** — The Rabbit With 'Mild Gas,' Normal Kidney Blood Tests, and a Twisted Liver Lobe *(File № 111 · Ep 2620)*
+- **Chapter 239** — The Fourteen-Pound Puppy Who Broke the Bloat Stereotype *(File № 113 · Ep 2299)*
+- **Chapter 240** — The Normal Hour-4 Clotting Test—and the Vitamin K That Kills *(File № 136 · Ep 2092)*
+- **Chapter 241** — The Cloudy Eye That Exposed the Healthier-Looking Sister *(File № 139 · Ep 2623)*
+- **Chapter 242** — The Seizure That Vanished by Tuesday Morning *(File № 142 · Ep 2626)*
+- **Chapter 243** — The Solitary Gecko, the Normal Total Calcium, and the Zero-Difference Hormone Implant *(File № 145 · Ep 2629)*
+- **Chapter 244** — The 336-Gram Patient, the Neck “Lymph Node,” and Two Independent Cancers Sharing One Throat *(File № 148 · Ep 2632)*
+- **Chapter 245** — Normal Heart Walls on the Screen—And a 5-to-1 Glucose Cliff in a Seven-Month-Old Kitten *(File № 151 · Ep 2635)*
+- **Chapter 246** — The Head Tilt That Refused a Single Test—and the Footprint Without a Boot *(File № 154 · Ep 2638)*
+- **Chapter 247** — The Diaper Cream That Rusted a Dog’s Hemoglobin From the Inside Out *(File № 157 · Ep 2641)*
+- **Chapter 248** — The ‘Pet-Friendly’ Snail Bait, the 91.8% Illusion, and Day Twelve After Discharge *(File № 160 · Ep 2644)*
+- **Chapter 249** — The Missing Hip Joint Hiding Behind an Old Bone Label *(File № 163 · Ep 2647)*
+- **Chapter 250** — The Antibiotic That Zipped a Cat’s Esophagus Shut *(File № 166 · Ep 2650)*
+- **Chapter 251** — Slightly Brighter—at a Fourteen-Percent Blood Count *(File № 169 · Ep 2653)*
+- **Chapter 252** — Purring Engine, Bent Axle—and a 0.7-Millimeter Bone Canal *(File № 172 · Ep 2656)*
+- **Chapter 253** — Eight Inches Beneath the Scales—and Three Percentages From One Lab *(File № 175 · Ep 2659)*
+- **Chapter 254** — Deadbolts Don’t Stop a Variant: 39°C on the Thermometer, 1,741 in the Liver *(File № 178 · Ep 2701)*
+- **Chapter 255** — The Cattle Pellet That Punched a Hole in a Horse’s Water Tower *(File № 190 · Ep 2713)*
+- **Chapter 256** — The Extrusion Press Behind the Eyeball: When Rabbit Teeth Tunnel Through the Skull *(File № 193 · Ep 2716)*
+- **Chapter 257** — Drowning From the Inside in Crystal-Clear Water *(File № 196 · Ep 2719)*
+- **Chapter 258** — One Kilogram Removed, One Metabolic Factory Still Running *(File № 202 · Ep 2754)*
+- **Chapter 259** — Crystal-Clear Water, Sub-Zero Freeze—and 974 Nanograms of Benthic Venom *(File № 205 · Ep 2757)*
+- **Chapter 260** — 94.5 mmHg Inside the Right Heart—and Nine Swimmers in a Warm Funnel *(File № 208 · Ep 2760)*
+- **Chapter 261** — 523 DNA Footprints, 2,836 Without a Slide—and the Living-Room Supercontinent *(File № 211 · Ep 2763)*
+- **Chapter 262** — 58,318 Reads, Seven Reads, Zero—and One Untested Parrot in Shanghai *(File № 213 · Ep 2765)*
+- **Chapter 263** — Seven Symptom-Free Days, a Coded Macaw—and the Feeding Tube Inside Her Stomach *(File № 214 · Ep 2766)*
+- **Chapter 264** — Flawless Pacemaker, Pulse of 44—and a Six-Centimeter Clot in the Right Heart *(File № 221 · Ep 2775)*
+- **Chapter 265** — Normal White Count, Two Stomach Magnets—and the Copper Wire That Refused to Stick *(File № 224 · Ep 2778)*
+- **Chapter 266** — Cleared on X-Ray, Still in Surgery—and the 20 Healthy Horses Carrying Sand *(File № 229 · Ep 2903)*
+- **Chapter 267** — A 21% Blood Count, a Healed Throat Lining—and the Hidden Attic Behind a Horse’s Nosebleed *(File № 231 · Ep 2772)*
+- **Chapter 268** — Zero External Bleeding, Clotting Maxed at 999 Seconds—and Rippling Legs After Two Tiny Eye Punctures *(File № 232 · Ep 2900)*
+- **Chapter 269** — 82 Grams, Zero Blood Panels—and Three Blue Stains Inside a 14-Year-Old Sugar Glider’s Liver *(File № 235 · Ep 2906)*
+- **Chapter 270** — A Fat-Plugged Pipe, 227-Sodium Blood—and Why Flooding the Water Trough Makes the Brain Explode *(File № 238 · Ep 2909)*
+- **Chapter 271** — A Normal Blood Test, a 21,587 Muscle Wreck—and the Skeletons Quietly Dissolving to Keep the Lights On *(File № 244 · Ep 2915)*
+- **Chapter 272** — Quarantined, Vaccinated, Silently Dead—and Two Different Pathogens Sharing the Same Ruined Gut *(File № 249 · Ep 2921)*
+- **Chapter 273** — Spotless Blood Work, Clean Urine—and the 6-Millimeter Cell Cluster Hijacking an 11-Year-Old Cat *(File № 253 · Ep 2924)*
+- **Chapter 274** — Spotless Exam, Wagging Tail—and the Two DNA Copies Behind a Labrador’s Sudden Collapse *(File № 258 · Ep 3005)*
+- **Chapter 275** — Pale Gums, Hijacked Macrophages—and the Forest Fungus That Learned to Live at 37°C *(File № 259 · Ep 3002)*
+- **Chapter 276** — Ammonia at 598, Zero Seizures—and a Stomach Vein Detouring Straight Into a Cat’s Lung *(File № 262 · Ep 3008)*
+- **Chapter 277** — 70/50 Shock, Silent Blood Cultures—and the Missing Clue Filing Away in a Vet Clinic *(File № 265 · Ep 3011)*
 
 ---
 
@@ -2786,10 +2792,75 @@ Copenhagen’s chronic lung comorbidities and Yangzhou’s acid plume converge o
 - **Companion Audio:** [Ep 3016 Audio Stream — Eight Hours After the Brief Cough (47:53)](https://drive.google.com/file/d/1VC7_qE54SqkSZcMqn0qRXgUgFCLbNu92/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3016 Audio](https://drive.google.com/file/d/1VC7_qE54SqkSZcMqn0qRXgUgFCLbNu92/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3016_PREV_1138_Eight_Hours_After_the_Brief_Cough.m4a)
+## Chapter 39 (File № 272) — 288 Kilometers per Hour at Cheek Level—and the Guard Your Neighbor Borrowed
+
+*How omega-squared centrifugal physics turns oversized resinoid discs into shrapnel, why wood planks launch grinders straight up the sighting line, and why plain X-rays miss fiberglass and timber grit.*
+
+- **Part:** Part I · The Garage, Backyard & Hardware Store
+- **Companion Episode:** Ep 3018 (53:21, 9,278 spoken words)
+- **Looks Like:** A quick five-minute flagstone or timber trim—made ‘easier’ by taking off the annoying metal guard so a wider wheel or toothed wood blade fits on the spindle
+- **Actually Is:** An 80 m/s (288 km/h) unshielded projectile launcher aligned straight up the parasagittal plane into your lips, jaw, and orbit—plus a shower of sparks waiting for the nearest fuel vapor
+- **Cause / Mechanism / Manner:** Penetrating parasagittal maxillofacial fractures with right globe rupture (Carter Case 3) and open non-dominant hand fractures complicated by secondary fuel-tank blast trauma (Curran Case 3) | At 13,300 RPM, a 115 mm abrasive rim travels at 80.1 m/s (~288 km/h); removing the guard to mount a larger lower-RPM wheel doubles tangential velocity and quadruples centrifugal stress (proportional to omega^2), while timber/masonry kerf pinch hurls the unguarded wheel upward along the operator’s sighting axis | UK Maxillofacial & Irish Orthopedic Case Series + National Surveillance
+- **Avoidability:** High (locked guard, disc RPM >= spindle RPM, zero wood blades & visor) | **False Reassurance:** “The wider cut-off wheel fits fine once I take the guard off—and I’m wearing regular shop glasses while I trim this plank.”
+
+### Three Faces in Yorkshire and the Neighbor Who Never Put the Guard Back On
+
+Workshop disasters rarely announce themselves with dramatic mechanical groans; usually they begin with a helpful neighbor and four missing screws. In Lachlan Carter, Craig Wales, Iain Varley, and Martin Telfer’s January 2008 Head & Face Medicine series from Yorkshire, three men arrived with the unmistakable forensic signature first described by Thurner and Pollak: curvilinear soft-tissue loss packed simultaneously with shattered abrasive-wheel grit and fragments of whatever material the blade just bit. Neither admission vitals, lab panels, millimeter wheel diameters, nor preoperative radiographs were printed in the five-page report, so the surgical record stands starkly on anatomy alone. Case 1, a left-handed 26-year-old man, had his abrasive wheel shatter at high speed, driving grit-laden wounds into his right upper lip, nasal base, and left cheek before saline debridement, margin excision, and layered repair under local anaesthetic healed cleanly by 12 months. Case 2, a right-handed 40-year-old man, tried cutting a wooden plank; the wheel pinched and kicked back into his right upper lip, philtrum, and nasal tip, embedding both wheel grit and wood splinters requiring general-anaesthetic debridement.
+
+Case 3 paid the full tax on a missing guard. A right-handed 43-year-old man borrowed back an angle grinder whose safety guard had been removed by a neighbor and left off. When the bare wheel struck the edge of a flagstone, it kicked straight upward along a right parasagittal line from chin through lips, cheek, and supraorbital ridge—fracturing his right mandibular parasymphysis, right maxilla, and supraorbital rim while penetrating his right globe. Surgeons plated his jaw and maxilla, excised contaminated margins, and had to enucleate his ruptured right eye before prosthetic fitting months later.
+
+### 288 Kilometers per Hour on the Rim—and Why Plain Films Miss Half the Shrapnel
+
+Portable angle grinders spin roughly three times faster than circular saws: 6,000 to 15,000 revolutions per minute. Do the rim arithmetic on a standard 115 mm (4.5-inch) cut-off wheel turning at 13,300 RPM: pi × 0.115 m × (13,300 ÷ 60 s) equals 80.08 m/s, or 288 km/h—the exact 80 m/s structural ceiling of resinoid-bonded fiberglass abrasive discs. Unscrewing the guard so a 230 mm disc (rated ~6,000–6,600 RPM) fits onto a 13,300 RPM spindle doubles rim velocity toward 160 m/s and quadruples outward centrifugal tensile stress, turning moisture-aged, dropped, or side-loaded resin into supersonic shrapnel. Worse, wood fibers clamp high-RPM rims without a circular saw’s baseplate shoe, riving geometry, or retracting lower guard; because operators lean forward sighting down the kerf, kickback climbs straight into the face.
+
+Emergency imaging carries its own booby traps. Plain radiographs and thin-slice CT readily map facial fractures and radiopaque metal or stone grit, yet organic resinoid binders, fiberglass mesh, and wood splinters can hide completely on plain X-rays—requiring meticulous surgical exploration and saline debridement to prevent foreign-body granulomas and tattooing. Conversely, microscopic ferromagnetic filings near a lacerated eyelid forbid any orbital MRI until metallic shards are definitively ruled out.
+
+### 15,121 UK Injuries, 94.2% of the Surge in the Face, and One Spark Near a Fuel Tank
+
+National numbers confirm that Yorkshire’s operating theater was no fluke. Across UK Royal Society for the Prevention of Accidents HASS/LASS surveillance quoted in Carter’s Table 1—ranking angle grinders the third most dangerous tool overall—15,121 injuries occurred between 2000 and 2002 (5,040 per year in Table 1 versus a rounded 5,400 in prose). Facial strikes climbed from 2,714 of 4,382 (61.9%) in 2000 and 2,945 of 4,712 (62.5%) in 2001 to 4,264 of 6,027 (70.7%) in 2002: 9,923 facial injuries in total (65.6% facial vs. 34.4% non-facial). While all grinder injuries rose 37.5% (+1,645), facial trauma jumped 57.1% (+1,550)—accounting for 1,550 ÷ 1,645 = 94.2% of the entire national increase.
+
+Below the neck, M. G. Curran and colleagues’ 2021 Trauma Case Reports series from Ireland logged three orthopedic admissions inside three months: a left-handed 58-year-old man who sliced his non-dominant right brachioradialis muscle, a bootless left-handed 49-year-old man whose bouncing blade severed his right extensor hallucis longus tendon with a bone chip, and a right-handed 65-year-old man who fractured four bones in his stabilizing left hand just before grinder sparks ignited a nearby fuel tank—blowing both lower legs into open comminuted tibial-fibular fractures requiring 5 admissions, 141 hospital days, 4 operations, infected-hardware removal, and an 8-month pulmonary embolism (driving 130,133–136,360 EUR, or ~91%, of the cohort’s 143,447–149,674 EUR hospital bill). Two timelines keep every digit and eyeball intact: after any strike, cut power, check sparks, apply direct pressure around—never on—impaled shards or lacerated globes (rigid eye shield over orbital rims; avulsed tissue in saline-damp gauze inside a sealed bag on ice-water slush, never bare ice); before any cut, enforce HSE HSG17, OPSS PSA2/PSA5, and OSHA 1910.215—guard locked on, disc RPM matching or exceeding tool RPM within its 3-year expiry, zero toothed wood/chainsaw blades, clamped work out of the rotation plane, fuel cleared, and an impact-rated visor over goggles.
+
+### RED FLAGS · NEVER BORROW AN UNGUARDED GRINDER OR FIT A TOOTHED BLADE — Stabilizing Impaled Shrapnel Today and Six Pre-Start Checks Tomorrow
+
+- Never pull embedded disc shards or press a cut eye: Stabilize impaled wheel fragments in situ, tape a rigid shield resting on the bony orbital rim without gauze pressure on the globe, and bag avulsed tissue in saline-damp gauze over ice-water slush.
+- Keep the guard locked and verify RPM + 3-year expiry: Never remove the guard to fit a wider wheel; verify stamped disc RPM meets or exceeds spindle RPM and discard cracked, wet, or expired resinoid wheels.
+- Ban toothed wood and chainsaw discs completely: UK OPSS PSA2/PSA5 alerts prohibit circular wood-saw and chainsaw attachments on angle grinders because kerf binding hurls 10,000+ RPM teeth upward into the face and stabilizing arm.
+- Clear fuel cans, clamp the work, and wear a visor over goggles: Stand out of the wheel’s plane with a two-handed grip, wear steel-toe boots and an ANSI Z87+ / EN 166 B face shield over sealed goggles, and banish gasoline or solvent vapors from spark range.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · ANGLE-GRINDER SHATTER OR KICKBACK INJURY
+*Kill spindle power, check for fuel sparks, pad impaled shards in place, and shield the eye without pressure.*
+
+1. **KILL POWER AND CHECK FOR SPARK-IGNITED FIRES:** Release the trigger, unplug the cord or pull the battery pack immediately, extinguish smoldering clothing or sawdust, and check bystanders—shattered wheels throw fragments across the entire room.
+2. **NEVER PULL IMPALED WHEEL SHARDS FROM FACE OR LIMBS:** Apply firm sterile pressure around—never directly onto—embedded disc fragments in the face, neck, orbit, chest, or joints; pulling a shard unleashes tamponaded arterial bleeding.
+3. **TAPE A RIGID SHIELD OVER ANY SUSPECTED EYE INJURY:** If grit or a kickback laceration reaches the eyelids or brow, rest a rigid eye shield or inverted paper cup rim on the surrounding facial bones with zero gauze pressure on the eyeball.
+4. **PRESERVE AVULSED TISSUE ON SLUSH—AND BRING THE DISC LABEL:** Wrap severed digits or tissue flaps in saline-moistened gauze inside a sealed bag resting on ice-water slush (never bare ice), and photograph the wheel hub label so surgeons know whether fiberglass, resin, wood, or ferromagnetic steel is embedded.
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **UK Maxillofacial Series (Carter 2008)** | Carter LM, Wales CJ, Varley I, Telfer MR (2008), Head Face Med 4:1 (PMID 18215305 · PMC2263029 · doi: 10.1186/1746-160X-4-1) · 3 men (26M shattered wheel -> lip/nasal/cheek grit wounds; 40M wood-plank kickback -> lip/philtrum/nasal grit + wood debris; 43M flagstone kickback after neighbor removed guard -> parasagittal chin-to-supraorbital wound, parasymphysis/maxilla/supraorbital fractures & right globe enucleation) |
+| **Rotational Rim & Imaging Physics** | 115 mm disc at 13,300 RPM reaches pi x 0.115 x (13,300/60) = 80.08 m/s (~288 km/h, bonded-wheel limit). Mounting a 230 mm (~6,600 RPM) wheel on a high-RPM unguarded spindle doubles rim speed and quadruples centrifugal stress (omega^2). Plain X-rays/CT show fractures and metal/stone grit but can miss radiolucent wood, resinoid binder, or fiberglass mesh; metal filings bar orbital MRI until excluded |
+| **UK RoSPA Surveillance Math (2000–2002)** | Carter Table 1 (HASS/LASS, 3rd most dangerous tool): 2,714/4,382 (61.9%) facial in 2000; 2,945/4,712 (62.5%) in 2001; 4,264/6,027 (70.7%) in 2002 -> pooled 9,923/15,121 = 65.6% facial vs. 5,198/15,121 = 34.4% non-facial. Total injuries rose +37.5% (+1,645) while facial rose +57.1% (+1,550), driving 1,550/1,645 = 94.2% of the national surge |
+| **Irish Orthopedic & Blast Series (Curran 2021)** | Curran MG et al. (2021), Trauma Case Rep 32:100413 (PMID 33665309 · PMC7900576 · doi: 10.1016/j.tcr.2021.100413) · 3 men in 3 mo: 58M left-handed cut right brachioradialis; 49M bootless cut right EHL tendon + bone chip; 65M right-handed suffered open left-hand fractures followed by spark-ignited fuel-tank explosion causing bilateral open tibial-fibular fractures (5 stays, 141 days, 4 ops, 8-mo PE) |
+| **Non-Dominant Arm & Cost Skew** | 2/2 (100%) upper-limb cuts struck the non-dominant stabilizing arm; 2/3 (66.7%) cut muscle/tendon and 2/3 fractured bone; guard status unrecorded in 5/6 combined charts (barring guard-prevalence extrapolation). Hospital costs totaled 143,447–149,674 EUR (6,332 + 6,982 + 130,133–136,360 EUR; 90.7%–91.1% from Pt 3’s secondary blast) |
+| **HSE HSG17, OPSS & OSHA Standards** | UK HSE HSG17 (Safety in the Use of Abrasive Wheels), UK OPSS Alerts PSA2/PSA5 (banning toothed wood-saw & chainsaw discs), and US OSHA 29 CFR 1910.215: locked guard, disc RPM >= spindle RPM, 3-yr resinoid expiry check, zero side-grinding on cut-off discs, clamped work, spark/fuel clearance, and ANSI Z87+ / EN 166 B visor over goggles |
+
+### Primary Sources & Companion Links
+
+- **Primary Maxillofacial Series:** [Carter LM, Wales CJ, Varley I, Telfer MR (2008) — Penetrating facial injury from angle grinder use: management and prevention (Head Face Med 4:1 · PMID 18215305 · PMC2263029 · doi: 10.1186/1746-160X-4-1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2263029/)
+- **Companion Orthopedic Series:** [Curran MG, Clesham K, Irwin S, Hughes A, Kennedy M (2021) — Angle grinder injuries in orthopedics: A case series and review of the literature (Trauma Case Rep 32:100413 · PMID 33665309 · PMC7900576 · doi: 10.1016/j.tcr.2021.100413)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7900576/)
+- **Workshop Engineering Guidance:** [UK Health and Safety Executive — Safety in the Use of Abrasive Wheels (HSG17, 3rd ed.) & UK OPSS Alerts PSA2/PSA5](https://www.hse.gov.uk/pubns/books/hsg17.htm)
+- **Occupational Regulation:** [U.S. OSHA 29 CFR 1910.215 — Abrasive Wheel Machinery Guarding & Speed Standards](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.215)
+- **Podcast Transcript:** [Ep 3018 Verbatim Transcript in Google Drive (9,278 words)](https://drive.google.com/file/d/1HPLs5F3fvvV-fw80YHVkSIP2co70dyhV/view)
+- **Companion Audio:** [Ep 3018 Audio Stream — The Wheel Without the Guard (53:21)](https://drive.google.com/file/d/1aWVJ_vFeGc_6_2e-5SPtjtZ_o-Fen3ED/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3018 Audio](https://drive.google.com/file/d/1aWVJ_vFeGc_6_2e-5SPtjtZ_o-Fen3ED/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3018_PREV_1140_The_Wheel_Without_the_Guard.m4a)
 # Part II: The Kitchen & Dining Table
 *Ordinary meals, sneaky chemistry, and cleaning bottles that hate each other.*
 
-## Chapter 39 (File № 008) — The Wire Behind the Pain
+## Chapter 40 (File № 008) — The Wire Behind the Pain
 
 *How a stray metal bristle from a backyard grill brush can sew its way straight out of your small intestine—without tasting like steel, triggering vomiting, or leaving a drop of blood in the toilet.*
 
@@ -2857,7 +2928,7 @@ The second trap kicks in when you actually DO feel a sharp prick in your throat 
 - **Podcast Transcript:** [Ep 2283 Verbatim Transcript in Google Drive (10,260 words)](https://drive.google.com/file/d/1JkUTWn6hFRWMDptT1lU8-0QSfYmdQhmr/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2283 Audio](https://drive.google.com/file/d/1ETs9W9DbXSrgslE1yeUo3HfcqUETVsMo/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2283_PREV_946_The_Wire_Behind_the_Pain.m4a)
-## Chapter 40 (File № 009) — The Lunch That Looked Like an Allergy
+## Chapter 41 (File № 009) — The Lunch That Looked Like an Allergy
 
 *You did not suddenly develop a terrifying adult seafood allergy at noon—a quiet break in the cold chain turned harmless tuna amino acids into a massive, heat-proof dose of histamine.*
 
@@ -2922,7 +2993,7 @@ Because scombroid masquerades so convincingly as IgE-mediated seafood anaphylaxi
 - **CDC Food Safety:** [CDC Yellow Book — Food Poisoning from Marine Toxins (Scombroid / Histamine)](https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/food-poisoning-from-marine-toxins)
 - **Companion Audio (Google Drive):** [Stream Ep 1171 Audio](https://drive.google.com/file/d/19JZbLprHjCKjhwYvqFfyEHj_GNAE0MdN/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/The_Lunch_That_Looked_Like_an_Allergy_Scombroid_Histamine_Tuna_Outbreak_and_Traceback.m4a)
-## Chapter 41 (File № 010) — The Room That Was Not Safe to Finish
+## Chapter 42 (File № 010) — The Room That Was Not Safe to Finish
 
 *Mixing two brightly colored bottles under your sink does not make super-cleaner—it turns an enclosed bathroom into a chemical trench where your own lung moisture brews hydrochloric acid.*
 
@@ -2988,7 +3059,7 @@ Even worse is the DIY chemistry instinct—pouring vinegar, baking soda, or a th
 - **Podcast Transcript:** [Ep 2282 Verbatim Transcript in Google Drive (6,177 words)](https://drive.google.com/file/d/1sy6IHZt043Ug15EPb_h3l7qmmZZVAq8q/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2282 Audio](https://drive.google.com/file/d/1EtMsmGFd6Y4BPV5TpiZzF5GL7gK-oTBq/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2282_PREV_945_The_Room_That_Was_Not_Safe_to_Finish.m4a)
-## Chapter 42 (File № 011) — The Herbal Tea That Stole Potassium
+## Chapter 43 (File № 011) — The Herbal Tea That Stole Potassium
 
 *Real black licorice root knocks out a single kidney gatekeeper enzyme—tricking your own stress hormone into draining potassium until your muscles lock up and your heart twists into arrest.*
 
@@ -3052,7 +3123,7 @@ In the ICU, rescuing this patient required central-line potassium replacement, i
 - **Podcast Transcript:** [Ep C112 Verbatim Transcript in Google Drive (8,569 words)](https://drive.google.com/file/d/1o1TCuWR0CvFyjavx1BTqOnt1pRdDQPsS/view)
 - **Companion Audio (Google Drive):** [Stream Ep C112 Audio](https://drive.google.com/file/d/1Wjy8Lp7LmwQ-UkutUW70B4Ui79WVbxox/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-archive/How_Licorice_Tea_Caused_Sudden_Paralysis.m4a)
-## Chapter 43 (File № 012) — Wild Garlic's Lethal Lookalike
+## Chapter 44 (File № 012) — Wild Garlic's Lethal Lookalike
 
 *Every spring, foragers harvest bright green woodland leaves for pesto—and a few accidentally pick autumn crocus, packing a tricyclic alkaloid that freezes cell division solid across the entire body.*
 
@@ -3114,7 +3185,7 @@ Phase 2 (roughly 24 to 72 hours post-ingestion) is where the floor drops out: bo
 - **Toxicology Reference:** [NCBI StatPearls — Colchicine Toxicity (Tubulin Arrest & 3-Phase Clinical Course)](https://www.ncbi.nlm.nih.gov/books/NBK531462/)
 - **Companion Audio (Google Drive):** [Stream Ep C115 Audio](https://drive.google.com/file/d/1osZW7F_ssOzrDIsuO5Wu-PkdZA665n02/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Wild_Garlic_Mistakes_and_Lethal_Colchicine_Mitotic_Arrest.m4a)
-## Chapter 44 (File № 013) — The Leftover Pasta and the Home-Canned Jar
+## Chapter 45 (File № 013) — The Leftover Pasta and the Home-Canned Jar
 
 *Why microwaving room-temperature rice or pasta until it steams won't touch a heat-proof mitochondrial assassin—and how low-acid home canning breeds the deadliest biological neurotoxin on Earth.*
 
@@ -3177,7 +3248,7 @@ Put cooked rice and pasta in shallow containers inside the refrigerator promptly
 - **Food Safety:** [USDA FSIS — Leftovers and Food Safety (2-Hour Refrigeration Rule)](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)
 - **Companion Audio (Google Drive):** [Stream Ep C126 Audio](https://drive.google.com/file/d/1FfyehNlnWL_xfI7HuV5cTWrpVTxAkK8-/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Home_Canned_Botulism_and_Reheated_Rice_Liver_Shock.m4a)
-## Chapter 45 (File № 014) — The Fruit That Breaks Your Liver's Hangover Switch (and the Gut That Brews IPA)
+## Chapter 46 (File № 014) — The Fruit That Breaks Your Liver's Hangover Switch (and the Gut That Brews IPA)
 
 *Why chasing durian with rum chemically jams a three-cysteine trap inside your liver mitochondria—plus the bizarre forensic cases where a sober driver's own intestines brewed a 200+ mg/dL DUI.*
 
@@ -3244,7 +3315,7 @@ Both stories carry the same humbling reminder: your kitchen counter and your gut
 - **Podcast Transcript:** [Ep 2330 Durian Transcript (9,628 words) · Ep 2321 Auto-Brewery Transcript (9,596 words)](https://drive.google.com/file/d/1zDZ0VX6OxKbUjUNB5X9XFD3v-nfVXwGQ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2330 Audio](https://drive.google.com/file/d/1X0jr8dcnec3oEijtKOsdRJJyDKYtr411/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2330_VICE_30_Why_Southeast_Asia_Bans_Durian_on_Subways_Why_Mixing_It_With_R.m4a)
-## Chapter 46 (File № 082) — The Toothpick That Walked Out of Her Stomach and Into Her Liver
+## Chapter 47 (File № 082) — The Toothpick That Walked Out of Her Stomach and Into Her Liver
 
 *Why a sharp wooden splinter can slip past your throat unfelt, let the stomach seal the exit door behind it, vanish on plain X-rays, and build a sepsis-triggering liver abscess beneath a completely soft belly.*
 
@@ -3306,7 +3377,7 @@ What DOES stack the odds against you is folk first aid. Current guidance from th
 - **Companion Audio:** [Ep 2309 Audio Stream — The Small Stick and the Persistent Pain (44:04)](https://drive.google.com/file/d/1Hu-53Y3LOiFojV7x2KrYJGNvc-r2qaz5/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2309 Audio](https://drive.google.com/file/d/1Hu-53Y3LOiFojV7x2KrYJGNvc-r2qaz5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2309_PREV_972_The_Small_Stick_and_the_Persistent_Pain.m4a)
-## Chapter 47 (File № 090) — 120 Over 70, 98% Oxygen, and a Hole in the Chest
+## Chapter 48 (File № 090) — 120 Over 70, 98% Oxygen, and a Hole in the Chest
 
 *Why ordinary vomiting can blow a full-thickness rupture straight through a healthy esophagus with zero blood in the bowl—while textbook vital signs cheerfully mask a chest filling with stomach acid.*
 
@@ -3370,7 +3441,7 @@ Beware statistical shortcuts when reading older Boerhaave numbers. A 2007 retros
 - **Companion Audio:** [Ep 2318 Audio Stream — The Chest Pain After the Vomiting (42:54)](https://drive.google.com/file/d/1wSNDlYyiUz47XGPHgIbCUInMH1bAyd6w/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2318 Audio](https://drive.google.com/file/d/1wSNDlYyiUz47XGPHgIbCUInMH1bAyd6w/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2318_PREV_981_The_Chest_Pain_After_the_Vomiting.m4a)
-## Chapter 48 (File № 098) — The Heart Attack Made of Banana
+## Chapter 49 (File № 098) — The Heart Attack Made of Banana
 
 *Why silent choking at a dinner table looks identical to a sudden coronary, why soft pasty food and bananas kill sober and medicated adults alike, and why sticking a blind finger down a throat turns rescue into a cork-packer.*
 
@@ -3434,7 +3505,7 @@ If they lose consciousness, lower them safely and start CPR beginning with chest
 - **Companion Audio:** [Ep 2607 Audio Stream — The Meal That Blocked the Airway (42:09)](https://drive.google.com/file/d/1Ocg7xXUcNNP71_SMpN2U5PLbMdbpmvie/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2607 Audio](https://drive.google.com/file/d/1Ocg7xXUcNNP71_SMpN2U5PLbMdbpmvie/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2607_PREV_991_The_Meal_That_Blocked_the_Airway.m4a)
-## Chapter 49 (File № 117) — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back
+## Chapter 50 (File № 117) — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back
 
 *How a centrifuge tossed 99.1% of a patient's lead into the biohazard bin—and why a charming low-fired ceramic pitcher filled with pH 2.4 citrus quietly wired heavy metal straight into bone.*
 
@@ -3497,7 +3568,7 @@ An adult radial nerve suffers a reversible metabolic traffic jam; a toddler's de
 - **Companion Audio:** [Ep 2041 Audio Stream — The Glaze in the Pitcher and the Lone Pair That Stopped Heme (58:26)](https://drive.google.com/file/d/1C03bZ9IT7y83YwGlhMtOF_FPMkXL7X63/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2041 Audio](https://drive.google.com/file/d/1C03bZ9IT7y83YwGlhMtOF_FPMkXL7X63/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2041_HP_166_The_Glaze_in_the_Pitcher_and_the_Lone_Pair_That_Stopped_Heme.m4a)
-## Chapter 50 (File № 118) — The Fresh Reef Fish That Made Ice Water Burn Like Fire
+## Chapter 51 (File № 118) — The Fresh Reef Fish That Made Ice Water Burn Like Fire
 
 *Why a pristine, piping-hot reef barracuda can rewire your pain fibers so a cold glass of water feels like a red-hot stove—and why one beer three months later can wake the toxin back up.*
 
@@ -3562,7 +3633,7 @@ Surviving the acute night, however, does not evict the tenant. Because ciguatoxi
 - **Direct Audio:** [Ep C122 Direct 256 kbps .m4a Audio Release (GitHub)](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/When_Ice_Water_Burns_in_Ciguatera_Fish_Poisoning.m4a)
 - **Companion Audio (Google Drive):** [Stream Ep C122 Audio](https://drive.google.com/file/d/1BafKubaQ471M2kiZLG7ytKsN5aj1G-68/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/When_Ice_Water_Burns_in_Ciguatera_Fish_Poisoning.m4a)
-## Chapter 51 (File № 119) — The Artisanal Honey That Drops Your Heart to 38 Beats a Minute
+## Chapter 52 (File № 119) — The Artisanal Honey That Drops Your Heart to 38 Beats a Minute
 
 *How a throat-tingling spoonful of unblended Black Sea rhododendron honey flattens Greek hoplites, tricks ER monitors into mimicking a massive heart attack, and flips back to normal sixty seconds after half a milligram of atropine.*
 
@@ -3629,7 +3700,7 @@ Because waggle dances recruit ~80 percent of one colony into one rhododendron ra
 - **Podcast Transcript:** [Ep 2323 Verbatim Transcript in Google Drive (8,645 words)](https://drive.google.com/file/d/1XVNKpLYbk-aRWuicCc6QyWNKy29temGE/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2323 Audio](https://drive.google.com/file/d/1J0oMxV1w6qvg6A07i4cCsFl6z0AjH8Zc/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2323_VICE_23_Xenophon_s_Poisoned_Army_Black_Sea_Mad_Honey.m4a)
-## Chapter 52 (File № 120) — The Herbal Root Soup That Locks Your Heart's Floodgates Open
+## Chapter 53 (File № 120) — The Herbal Root Soup That Locks Your Heart's Floodgates Open
 
 *Why monkshood aconitine paints the exact same alternating sawtooth rhythm on an ICU monitor as prescription digoxin—then laughs at DigiFab, shrugs off the defibrillator, and erases itself in a warm autopsy tube.*
 
@@ -3694,7 +3765,7 @@ Even when forensic teams suspect monkshood, postmortem redistribution turns raw 
 - **Direct Audio:** [Ep C136 Direct 256 kbps .m4a Audio Release (GitHub)](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/How_Monkshood_Aconitine_Freezes_Cardiac_Channels_Open.m4a)
 - **Companion Audio (Google Drive):** [Stream Ep C136 Audio](https://drive.google.com/file/d/1nCaSrowIPfJsJOkuV48RU8XwqTt1Z0rK/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/How_Monkshood_Aconitine_Freezes_Cardiac_Channels_Open.m4a)
-## Chapter 53 (File № 183) — His Vomiting Stopped at Hour Eight—While His Liver Hit 11,578
+## Chapter 54 (File № 183) — His Vomiting Stopped at Hour Eight—While His Liver Hit 11,578
 
 *Inside the 2021 Austrian alpine chalet fried-rice-balls cluster where one teaspoon triggered a warning nobody recognized, four diners went home in days, and tandem mass spectrometry weighed a heat-proof peptide ring inside a failing human liver.*
 
@@ -3761,7 +3832,7 @@ Unlike generic leftover pasta reminders, the Austrian chalet proves the cold cha
 - **Companion Audio:** [Ep 2706 Audio Stream — The Toxin Reheating Could Not Undo (42:53)](https://drive.google.com/file/d/1uRjF-IxPkdnOF1ptizkdKeN1ulqg5HEW/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2706 Audio](https://drive.google.com/file/d/1uRjF-IxPkdnOF1ptizkdKeN1ulqg5HEW/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2706_PREV_1051_The_Toxin_Reheating_Could_Not_Undo.m4a)
-## Chapter 54 (File № 184) — 0.38 Billionths of a Gram—and the Freezer Leftovers That Renamed the Snapper
+## Chapter 55 (File № 184) — 0.38 Billionths of a Gram—and the Freezer Leftovers That Renamed the Snapper
 
 *How nine jumbled freezer remnants from a Sabah family dinner let COI DNA barcoding and single-quadrupole mass spectrometry revise the peer-reviewed identity of a toxic snapper—long after bedside clinicians kept a crashing heart alive without a single human toxin assay.*
 
@@ -3828,7 +3899,7 @@ Finally, separate your seafood physics cleanly. In Velut and colleagues’ 2019 
 - **Histamine Contrast:** [Velut et al. (2019) — Histamine food poisoning linked to fresh yellowfin tuna from Reunion Island (Euro Surveill · PMID 31164189 · PMC6549462)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6549462/)
 - **Companion Audio (Google Drive):** [Stream Ep 2707 Audio](https://drive.google.com/file/d/1ZqWM_GtXvfMl-PZ6jAJ6u2HkkpEuGGzT/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2707_PREV_1052_The_Fish_Had_Two_Identities.m4a)
-## Chapter 55 (File № 188) — Six Days After the Garnish: The Hiccups That Mimicked a Stroke
+## Chapter 56 (File № 188) — Six Days After the Garnish: The Hiccups That Mimicked a Stroke
 
 *Why a cocktail-rim tropical fruit can sit silently for nearly a week, why aggressive daily dialysis risked tossing out the paramedics alongside the rioters, and why a clean MRI five months later missed an electrical storm.*
 
@@ -3891,7 +3962,7 @@ The National Kidney Foundation draws one clean, blame-free boundary: people with
 - **Podcast Transcript:** [Ep 2711 Verbatim Transcript in Google Drive (8,573 words)](https://drive.google.com/file/d/1uUi0vgCnh4HBuspnA8XU4x1maeIxXWwi/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2711 Audio](https://drive.google.com/file/d/13khiwdUUIsUyyUEC3wZJhckh3tiFEgLV/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2711_PREV_1056_The_Fruit_the_Kidneys_Could_Not_Clear.m4a)
-## Chapter 56 (File № 199) — When the Canary in the Coal Mine Is Breakfast
+## Chapter 57 (File № 199) — When the Canary in the Coal Mine Is Breakfast
 
 *How two California hen necropsies turned cancer and blunt trauma into human food-chain alerts, why wet-weight eggs cannot be compared to dry dirt, and why you cannot set a kitchen timer to declare contaminated eggs safe.*
 
@@ -3955,7 +4026,7 @@ On the human and yard side, treat lead-positive hens as a shared-environment ala
 - **Companion Audio:** [Ep 2751 Audio Stream — The Eggs Carried the Yard’s History (42:27)](https://drive.google.com/file/d/1otvBmRIovSVqjWdOkyUORCwVm5nP4IKT/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2751 Audio](https://drive.google.com/file/d/1otvBmRIovSVqjWdOkyUORCwVm5nP4IKT/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2751_PREV_1067_The_Eggs_Carried_the_Yard_s_History.m4a)
-## Chapter 57 (File № 222) — Normal Lactate, Clean Brain MRI—and the Mirror-Image Acid Behind the Well
+## Chapter 58 (File № 222) — Normal Lactate, Clean Brain MRI—and the Mirror-Image Acid Behind the Well
 
 *Why routine hospital lactate assays act like a left-handed glove ignoring right-handed gut acid, why clear well water with ‘not detected’ E. coli is never certified sterile, and why plain water worsens short-bowel dehydration.*
 
@@ -4022,7 +4093,7 @@ At the kitchen tap, CDC private-well guidance draws a bright boundary: unlike mu
 - **Companion Audio:** [Ep 2776 Audio Stream — The Well and the Other Lactate (43:44)](https://drive.google.com/file/d/1NSlvSmRggcya0msyp28OtvNYs9e9acbp/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2776 Audio](https://drive.google.com/file/d/1NSlvSmRggcya0msyp28OtvNYs9e9acbp/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2776_PREV_1092_The_Well_and_the_Other_Lactate.m4a)
-## Chapter 58 (File № 250) — A 16.6 Hemoglobin, a Spotless Teen Throat—and Two Stomachs Torn Open by −195 °C Fog
+## Chapter 59 (File № 250) — A 16.6 Hemoglobin, a Spotless Teen Throat—and Two Stomachs Torn Open by −195 °C Fog
 
 *Why a normal blood count never clears a perforated organ, why an unburned mouth offers zero safety guarantee, and why waiting for theatrical fog to vanish is touching a stove coil the second it stops glowing red.*
 
@@ -4085,7 +4156,7 @@ That uncertainty drives two blunt survival paths grounded in National Capital Po
 - **Companion Audio:** [Ep 2916 Audio Stream — The Gas Beyond the Stomach (44:56)](https://drive.google.com/file/d/1L0d_t7YeIB-yz4OL2Ewp4_j9bmhZfhHI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2916 Audio](https://drive.google.com/file/d/1L0d_t7YeIB-yz4OL2Ewp4_j9bmhZfhHI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2916_PREV_1113_The_Gas_Beyond_the_Stomach.m4a)
-## Chapter 59 (File № 266) — The Bowl on the Counter, the Boiling Pot—and the Toxin That Locked the Mitochondria
+## Chapter 60 (File № 266) — The Bowl on the Counter, the Boiling Pot—and the Toxin That Locked the Mitochondria
 
 *Why rolling heat executes the bacterial chef while sparing its odorless tricarboxylic poison, how jamming a single inner-membrane doorway starves oxygenated organs, and why safety ends days before the burner clicks on.*
 
@@ -4149,7 +4220,7 @@ Paired with Hong Kong Centre for Food Safety Issue 213, two rules govern surviva
 - **Companion Audio:** [Ep 3012 Audio Stream — The Mushroom That Outlasted the Boiling (43:40)](https://drive.google.com/file/d/1md1P-p83AKQjRfRHwt70zQRgpEMCQTjZ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3012 Audio](https://drive.google.com/file/d/1md1P-p83AKQjRfRHwt70zQRgpEMCQTjZ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3012_PREV_1134_The_Mushroom_That_Outlasted_the_Boiling.m4a)
-## Chapter 60 (File № 269) — One Skillet of Wild Greens, Three Spoonfuls, and the Forty-Hour Ventilator Split
+## Chapter 61 (File № 269) — One Skillet of Wild Greens, Three Spoonfuls, and the Forty-Hour Ventilator Split
 
 *Why sautéing wild hemlock in oil and tomato paste disarmed human taste buds instead of plant alkaloids, how bedside physiology beat missing lab tests, and why accidental foragers survive 32 times more mild mistakes until a recipe masks the bitterness.*
 
@@ -4213,10 +4284,140 @@ Two biological guardrails explain that 32-fold mercy: accidental foragers wander
 - **Companion Audio:** [Ep 3015 Audio Stream — Three Spoonfuls at the Same Table (57:51)](https://drive.google.com/file/d/1X-omE9JCgn7wnxUzZAVZNfDjsJ9YVBY1/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3015 Audio](https://drive.google.com/file/d/1X-omE9JCgn7wnxUzZAVZNfDjsJ9YVBY1/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3015_PREV_1137_Three_Spoonfuls_at_the_Same_Table.m4a)
+## Chapter 62 (File № 274) — GCS 3 in Fifty Minutes, Self-Extubated at 3 A.M.—and the Water Bottle Full of Dry-Cleaning Fluid
+
+*Why narrow bottle necks defeat smell, how two-compartment exhalation physics beat a scary 144-hour textbook number, and why drinking milk after a chlorinated solvent accelerates poisoning.*
+
+- **Part:** Part II · The Kitchen & Dining Table
+- **Companion Episode:** Ep 3020 (48:30, 7,836 spoken words)
+- **Looks Like:** An ordinary plastic water bottle sitting on a shop counter—followed 50 minutes later by an irreversible stroke-like GCS 3 coma in an 89-year-old cardiac patient facing a quoted ‘six-day half-life’
+- **Actually Is:** Reversible lipophilic CNS anesthesia from a single sip of tetrachloroethylene (partitioning ~2,500:1 into brain lipids while 97–99% exhales unchanged through the lungs)—waking alert at 12 hours under a time-limited ICU trial
+- **Cause / Mechanism / Manner:** Fulminant GCS 3 central nervous system narcosis, snoring airway obstruction, transient hypoxic respiratory failure (PaO2:FiO2 117), and supraventricular arrhythmias 50 minutes after a single accidental sip of decanted perchloroethylene | Noncaustic, highly lipophilic tetrachloroethylene (C2Cl4; density 1.62 g/cm3, log Kow 3.4) crosses gut mucosa without burning the mouth and partitions ~2,500:1 into brain lipids while sensitizing myocardium to endogenous catecholamines—before 97–99% clears unchanged via alveolar exhalation | Survivor ICU Trial & 2,213-Subject Drinking-Water Cohort
+- **Avoidability:** High (zero beverage-bottle decanting & no milk/emesis after ingestion) | **False Reassurance:** “It’s crystal clear in a mineral-water bottle, her mouth isn’t burned, and a glass of whole milk will coat her stomach.”
+
+### One Sip in Milan, an Unburned Mouth, and the Ethics of a Time-Limited ICU Trial
+
+At age 89, the woman in Alessandro Tarditi, Thomas Langer, and colleagues’ October 2022 Journal of Medical Case Reports study was living independently in Milan, having retired from running her own dry-cleaning shop just one year earlier despite a prosthetic aortic valve and triple coronary bypass grafts. Visiting her family’s laundry, she picked up a plastic water bottle into which someone had carelessly poured colorless perchloroethylene (tetrachloroethylene, C2Cl4). Because a narrow drinking-bottle neck traps heavy vapors away from the nostrils—and age plus decades around dry-cleaning machines blunt olfactory warning—she never smelled its sweet, chloroform-like odor until taste stopped her mid-sip. Within 10 minutes she grew drowsy; by minute 50 at Niguarda Hospital she was in deep GCS 3 coma, snoring at 34 breaths/min with heart rate 51/min, blood pressure 115/55 mmHg, pH 7.38, lactate 2.4 mmol/L, and zero mucosal burns.
+
+Facing an 89-year-old cardiac patient in deepest coma, no antidote, unknown ingested volume, and poison-control literature quoting a grim 144-hour biological half-life, fatalistic triage might have written her off. Instead, clinicians chose a structured time-limited ICU trial. Intubated smoothly, she weathered transient severe hypoxemia (4-hour PaO2 70 mmHg on FiO2 0.6, P/F 117, rebounding to 155 mmHg / P/F 258 three hours later) and two 5-hour runs of supraventricular tachycardia. Then, at 3:00 a.m.—just 12 hours after swallowing—she opened her eyes, pulled out her own breathing tube, coughed strongly, left the ICU in under 24 hours, and went home on day 5 without a scratch of liver or kidney failure (day-1 headspace GC-MS: unchanged blood PCE 9.45 ng/mL, urine 25.5 ng/mg).
+
+### Why She Woke Up in 12 Hours Instead of Six Days—and Why Milk Is Liquid Kindling
+
+How did an octogenarian shake off a ‘144-hour’ poison before sunrise? Because that famous 144-hour figure came from Ikeda and Imamura’s 1973 chronic occupational inhalation study measuring slow urinary trichloroacetic acid metabolites leaking out of saturated body fat! After a single acute sip, tetrachloroethylene behaves like a classic volatile anesthetic: high lipophilicity (log Kow 3.4) drives rapid gut absorption and ~2,500:1 brain-lipid partitioning, plunging consciousness to GCS 3 without scorching throat tissue. Yet only 1% to 3% ever undergoes hepatic CYP450 oxidation to trichloroacetic/dichloroacetic acids or renal glutathione cleavage, whereas 97% to 99% exhales unchanged straight out of the lungs—matching Köppel’s 1985 acute two-compartment blood kinetics (a brisk 160-minute central washout phase ahead of a 33-hour fat tail) amplified by mechanical ventilation.
+
+Two kitchen-table first-aid myths turn survivable narcosis lethal. Inducing vomiting pulls low-viscosity solvent back across a rapidly obtunding gag reflex into chemical aspiration pneumonitis, while giving milk, cooking oil, butter, or alcohol dissolves nonpolar C2Cl4 in the gut lumen and speeds systemic absorption—all while chlorinated hydrocarbons sensitize the heart to adrenaline surges, turning fright or hypoxia into supraventricular or ventricular arrhythmias.
+
+### 660 Miles of Vinyl-Lined Cape Cod Pipes and the One Rule for Every Countertop
+
+Tetrachloroethylene’s knack for sneaking into drinking water also rewrote environmental epidemiology. Between 1968 and the early 1980s, Massachusetts towns installed ~660 miles of asbestos-cement pipes sprayed inside with a vinyl-toluene-PCE slurry; by 1980, low-flow dead-end pipes still carried 1,600 to 7,750 µg/L of PCE against a 5 µg/L safety limit. When Lisa Gallagher, Ann Aschengrau, and colleagues (Environmental Health, 2011) re-analyzed 920 breast-cancer cases and 1,293 controls (N = 2,213 geocoded subjects) by replacing hand-calculated Webler-Brown pipe estimates with EPANET 2.0 hydraulic flow modeling, 715 of 1,810 women previously labeled ‘unexposed’ (39.5%) turned out to have been drinking leached PCE—lifting 0-latency exposed controls to 50.1% and cases to 48.8% (ever/never OR 0.95; >90th-percentile OR 1.20, smoothing RDD > 35 AORs 1.3–2.0), while Judith Schreiber’s 2002 apartment air study caught subtle visual-contrast-sensitivity losses in families living above dry cleaners (778 µg/m3 indoor air).
+
+Whether PCE arrives by dead-end water main or a reused mineral-water bottle, prevention splits cleanly into two non-negotiable habits: in the first minute after an ingestion, never induce vomiting, give zero milk/fats/fluids to anyone drowsy, roll the patient onto their side in ventilated air (PCE vapor is 5.7× heavier than air), and bring the exact bottle and original SDS to emergency crews; before anyone gets thirsty, enforce an absolute ban on decanting cleaners, solvents, degreasers, automotive fluids, or pesticides into water, soda, or juice bottles.
+
+### RED FLAGS · A NARROW BOTTLE NECK HIDES SWEET CHLORINATED VAPORS — Protecting the Airway Without Milk Today and Retiring Reused Beverage Bottles Forever
+
+- Never pour solvents or cleaners into beverage bottles: Colorless liquids mimic water and narrow bottle necks block warning odors until swallowing begins.
+- Ban induced vomiting, milk, oils, and alcohol after ingestion: Vomiting drives solvent into the lungs as chemical pneumonitis, and dietary fats accelerate gut absorption of lipophilic C2Cl4.
+- Guard the airway early and watch cardiac rhythm: Drowsiness can progress to GCS 3 coma inside an hour, and chlorinated solvents sensitize myocardium to catecholamine-driven arrhythmias.
+- Bring the container and avoid premature fatalism: An unburned mouth does not rule out severe CNS depression—and mechanical ventilation plus pulmonary exhalation can reverse deep solvent coma overnight.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · DECANTED SOLVENT OR DRY-CLEANING FLUID INGESTION
+*No vomiting, no milk, side-lying airway protection, and seal the bottle for the ICU team.*
+
+1. **NEVER INDUCE VOMITING AND NEVER GIVE MILK OR OILS:** Give nothing by mouth if any drowsiness begins: gagging aspirates solvent into the lungs, and milk, butter, or cooking oil speeds intestinal absorption of fat-soluble chlorinated hydrocarbons.
+2. **ROLL ONTO THE SIDE AND VENTILATE LOW-LYING VAPORS:** Call emergency services and Poison Control immediately, place a sleepy patient in the lateral recovery position before snoring airway collapse sets in, and open doors/windows (vapors are 5.7× heavier than air).
+3. **WASH SKIN SPILLS AND PACK THE EXACT CONTAINER:** Flush any spilled liquid off skin or clothing with soap and water, cap the drinking bottle securely, and photograph or bring the original shop drum label/SDS.
+4. **BAN REUSED WATER BOTTLES IN SHOPS, GARAGES, AND LAUNDRIES:** Keep every spot remover, degreaser, thinner, and cleaner locked in its original hazard-labeled container far from counters, fridges, and drinking cups.
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **Milan Ingestion Case (Tarditi 2022)** | Tarditi A et al. (2022), J Med Case Rep 16:388 (PMID 36284328 · PMC9597952 · doi: 10.1186/s13256-022-03631-0) · Autonomous 89F retired dry cleaner (AVR, triple CABG, HTN) drank 1 sip of perchloroethylene (C2Cl4) decanted into a water bottle; drowsy at 10 min, Niguarda ED at 50 min in GCS 3 coma, RR 34 snoring, HR 51, BP 115/55, SpO2 96%, pH 7.38, lactate 2.4 mmol/L |
+| **Time-Limited ICU Trial & 12-Hour Awakening** | Intubated smoothly; 4-h PaO2 70 mmHg on FiO2 0.6 (P/F 117) rose to 155 mmHg (P/F 258); two 5-h SVT episodes treated; woke alert & self-extubated at 12 h (3:00 a.m.), ICU discharge <24 h, home day 5 with zero hepatorenal injury. Day-1 headspace GC-MS: unchanged blood PCE 9.45 ng/mL, urine 25.5 ng/mg |
+| **Two-Compartment Exhalation vs. 144-Hour Trap** | PCE (1.62 g/cm3, water solubility 0.015 g/100 mL, log Kow 3.4) partitions ~2,500:1 into brain lipids, yet 97–99% exits unchanged via lungs (1–3% CYP450/glutathione metabolism). Köppel (1985) acute central blood t1/2 = 160 min (peripheral 33 h) explains 12-h recovery vs. Ikeda & Imamura (1973) 144-h chronic urinary metabolite t1/2 |
+| **Cape Cod Pipe Cohort Math (Gallagher 2011)** | Gallagher LG et al. (2011), Environ Health 10:47 (PMID 21600013 · PMC3125233 · doi: 10.1186/1476-069X-10-47) · ~660 miles vinyl-lined pipes (up to 7,750 ug/L PCE vs. 5 ug/L MCL); N = 2,213 geocoded women (920 cases, 1,293 controls). EPANET 2.0 reclassified 715/1,810 = 39.5% of manually ‘unexposed’ subjects as exposed |
+| **Exposure Odds & Co-Located Vapor Effects** | 0-latency ever/never OR = (449x645)/(471x648) = 0.95 (~1.0); >90th percentile OR = (56x645)/(471x64) = 1.20 (AOR 1.3; smoothing RDD>35 AORs 1.3–2.0; 75/88 = 85% water validation, rho 0.65 vs. 0.54). Schreiber (2002) found visual-contrast-sensitivity deficits in 17 apartment residents above dry cleaners (mean 778 ug/m3) |
+| **ATSDR & ILO/WHO Emergency Rules** | ATSDR Tetrachloroethylene MMG (CAS 127-18-4) & ILO/WHO ICSC 0076: never induce vomiting, never administer milk/oils/fats/alcohol, position laterally for airway protection, ventilate heavy vapors (5.7x air), monitor ECG for catecholamine arrhythmias, and keep solvents strictly in original labeled containers |
+
+### Primary Sources & Companion Links
+
+- **Primary Clinical Report:** [Tarditi A et al. (2022) — Acute perchloroethylene intoxication in an elderly woman: a case report (J Med Case Rep 16:388 · PMID 36284328 · PMC9597952 · doi: 10.1186/s13256-022-03631-0)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9597952/)
+- **Environmental Epidemiology Cohort:** [Gallagher LG, Vieira VM, Ozonoff D, Webster TF, Aschengrau A (2011) — Risk of breast cancer following exposure to tetrachloroethylene-contaminated drinking water in Cape Cod, Massachusetts (Environ Health 10:47 · PMID 21600013 · PMC3125233 · doi: 10.1186/1476-069X-10-47)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3125233/)
+- **Medical Toxicology Guidance:** [CDC/ATSDR — Medical Management Guidelines for Tetrachloroethylene (Perchloroethylene, CAS 127-18-4)](https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=261&toxid=48)
+- **Chemical Safety Card:** [ILO/WHO International Chemical Safety Card ICSC 0076 — Tetrachloroethylene](https://chemicalsafety.ilo.org/dyn/icsc/showcard.display?p_version=2&p_card_id=0076)
+- **Podcast Transcript:** [Ep 3020 Verbatim Transcript in Google Drive (7,836 words)](https://drive.google.com/file/d/1g84tPMcmJbyC2F77kk4sgU19TVCEgcz6/view)
+- **Companion Audio:** [Ep 3020 Audio Stream — The Clear Bottle on the Counter (48:30)](https://drive.google.com/file/d/1nslUhRS2NxqQzMFJ_pPvriAtsIt3_ZwB/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3020 Audio](https://drive.google.com/file/d/1nslUhRS2NxqQzMFJ_pPvriAtsIt3_ZwB/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3020_PREV_1142_The_Clear_Bottle_on_the_Counter.m4a)
+## Chapter 63 (File № 275) — Clean Scope on Day One, Paralyzed Vocal Cord on Day Seven—and the 2.5 cm Fish Bone Outside the Pipe
+
+*Why an intact mucosal wall fools flexible cameras, how right recurrent laryngeal nerve anatomy spared swallowing while silencing the voice, and why dentures turn older diners into 60-year-old esophageal outliers.*
+
+- **Part:** Part II · The Kitchen & Dining Table
+- **Companion Episode:** Ep 3021 (49:00, 8,515 spoken words)
+- **Looks Like:** A phantom scratch after dinner because an outside laryngoscopy saw zero bone on day one—followed a week later by sudden hoarseness without fever or swallowing pain
+- **Actually Is:** An intact 2.5 cm fish bone driven completely outside the esophageal lumen into the right tracheoesophageal groove at the thoracic inlet, compressing the right recurrent laryngeal nerve behind spotless mucosa
+- **Cause / Mechanism / Manner:** Delayed complete right vocal cord paralysis 7 days after fish-bone ingestion from extraluminal migration of a 2.5 cm bone into the right tracheoesophageal groove at the thoracic inlet | Swallowing peristalsis and cervical muscle contraction drive sharp bones completely through the cervical esophageal wall, allowing mucosal pinpoint entry sites to seal over out of endoscopic sight while perineural edema compresses the right recurrent laryngeal nerve | Transcervical Surgical Recovery & 286-Patient Upper-GI Cohort
+- **Avoidability:** High (zero rice/bread boluses, low-threshold CT after negative scope & plate deboning) | **False Reassurance:** “The ENT camera saw nothing in my throat last Tuesday, I’ve been eating regular meals all week, and a big ball of sticky rice pushes fish bones down anyway.”
+
+### Seven Days of Normal Meals in Tianjin—Until His Right Vocal Cord Stopped Moving
+
+On March 19, 2024, a 49-year-old man swallowed a fish bone and did the sensible thing: he went for a laryngoscopy. When the scope found no definitive foreign body, he went home and ate normal meals for an entire week, noticing only occasional lancinating twinges on the right side of his face and mild swallowing awareness—no fever, no drooling, no chest pain, no choking (neither blood counts nor vitals were printed in Zheng Shi, Yang Zha, and Chunmiao Liu’s February 2026 International Journal of Emergency Medicine report). Then on March 26—day seven—his voice abruptly went hoarse. Repeat flexible laryngoscopy at Tianjin Medical University Baodi Hospital showed complete paralysis of his right vocal cord above a crystal-clear airway and throat lumen.
+
+Right-sided vocal cord paralysis frequently triggers an automatic thyroid ultrasound while skipping the lower neck and chest, because the right recurrent laryngeal nerve loops higher around the subclavian artery than the left nerve’s deep aortic-arch detour. Listening to the week-old dinner clue instead, clinicians ordered a cervicothoracic CT—and spotted a bright linear spike angling outside the right esophageal wall at the thoracic inlet. On day 12 at Peking Union Medical College Hospital, surgeons dissected between the thyroid gland and carotid sheath into the right tracheoesophageal groove, found clean perineural edema without pus, and lifted out an intact 2.5 cm fish bone with just 5 mL of blood loss. Because the higher superior laryngeal nerve stayed untouched (preventing aspiration), decompressing the motor fibers restored normal bilateral vocal cord motion and a clean CT at one year.
+
+### Why Cameras See Empty Hallways, X-Rays Miss 68%, and Barium Coats the Crime Scene
+
+How does a 2.5-centimeter spear vanish from an endoscope? Every swallow—especially a heavy bolus of sticky rice, bread, or banana meant to ‘push the bone down’—turns pharyngeal and esophageal peristalsis into a hydraulic ram that drives needle-sharp spines straight through the thin muscular wall into extraluminal neck spaces (the tracheoesophageal groove, prevertebral fascia, thyroid lobe, or carotid sheath). Once the tail clears the mucosa, tiny entry punctures close over in hours, leaving subsequent scopes staring at innocent pink wallpaper.
+
+Plain lateral neck X-rays are scarcely better: overlapping cervical vertebrae, laryngeal cartilages, and variable fish-species calcium leave plain radiographs at roughly 32% sensitivity—missing 68% of real bones even though 90% lodge above the hyoid—while swallowing barium chalk coats the mucosa, obscures endoscopy, and hides faint bones. Noncontrast thin-slice helical CT (1 to 1.5 mm multiplanar reconstructions, viewed on bone windows so IV contrast doesn’t let an extraluminal bone masquerade as a blood vessel) hits ~100% sensitivity at 93.7% specificity. Even then, Ting Ting Yew and colleagues’ 2024 Malaysian extraluminal series proved 4 of 4 migrated bones (1.5–3.1 cm) were missed initially and needed repeat 1-mm CTs—including one fractured 4-piece bone causing pneumomediastinum and another unleashing 80 mL of bilateral submandibular pus.
+
+### 88 Scope-Negative Patients in Jinju, 75% Hidden on CT, and the Denture Blind Spot
+
+Jin Pyeong Kim and colleagues’ 2015 cohort of 286 consecutive fish-bone patients at Gyeongsang National University Hospital nails down the exact conditional math. Laryngoscopy caught and extracted 198 of 286 bones (69.23%) high up in the tonsils (40.4%), tongue base (29.3%), valleculae (28.3%), or pyriform sinus (2.0%) among younger diners (mean age 31.0 years). Instead of sending the remaining 88 scope-negative patients (30.77%) home reassured, clinicians scanned every single one with noncontrast 3-mm/1.5-mm CT—uncovering hidden esophageal bones in 66 of 88 scope-negative patients: a whopping 75.0% hit rate (23.08% of the whole cohort), where plain X-rays at 32% sensitivity would have missed ~45 of those 66 cases! Notice who landed in that esophageal group: mean age nearly doubled to 60.4 years (0 of 66 were 49 or younger, P < 0.001), 98.5% (65/66) wedged in the upper esophagus, fish stew led in men (34.8%) vs. baked fish in women (25.8%), and unsedated transnasal esophagoscopy retrieved 55 of 65 safely.
+
+Why the 30-year age jump? Upper dentures roof over palatal touch receptors that warn younger tongues about hidden spines before the swallow reflex fires, while murky stew broths hide rib and gill bones on the spoon. Two simple habits break the chain: the second a bone pricks your throat, put down your fork—never swallow rice, bread, bananas, or vinegar, never poke blindly with fingers or chopsticks, and insist on thin-slice neck-to-thoracic-inlet CT whenever pain, shooting ear/facial twinges, neck swelling, or hoarseness outlasts a negative scope; before serving, debone fish under bright light on the plate (especially stews for children, older adults, and denture wearers) and chew small bites upright without table distractions.
+
+### RED FLAGS · A CLEAN THROAT CAMERA NEVER CLEARS THE SPACE OUTSIDE THE WALL — Retiring the Sticky-Rice Myth and Scanning Past a Negative Scope
+
+- Never swallow rice balls, bread, bananas, or vinegar: Heavy food boluses act as pistons driving sharp bones deeper or straight through the esophageal wall toward the carotid artery, aorta, and laryngeal nerves; household vinegar dissolves zero bone on the way down.
+- Demand thin-slice CT when symptoms outlast a negative scope: In Kim et al. (2015), 75.0% (66/88) of laryngoscopy-negative patients harbored esophageal bones on CT—and plain neck X-rays miss roughly two-thirds.
+- Treat delayed hoarseness, shooting facial pain, or fever as migration clues: Extraluminal bones leave healed mucosa inside the lumen while compressing nerves or brewing deep neck abscesses days later; avoid barium swallows before endoscopy/CT.
+- Respect the denture palate shield and murky stews: Acrylic upper dentures mask palatal bone sensation, driving esophageal lodging mean age from 31 to 60 years—debone stews and fillets on a bright plate before bites enter the mouth.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · SUSPECTED SWALLOWED OR STUCK FISH BONE
+*Put down the rice bowl, keep fingers out of the throat, and don’t let one negative camera close the case.*
+
+1. **STOP EATING IMMEDIATELY—NO RICE, BREAD, OR VINEGAR:** Spit out the remaining mouthful gently and cough lightly once; never swallow sticky rice, bread crusts, bananas, or vinegar, which ram sharp spines deeper into or completely through the esophageal wall.
+2. **NEVER PROBE BLINDLY WITH FINGERS, TWEEZERS, OR CHOPSTICKS:** Gagging and blind poking lacerate pharyngeal mucosa, snap fragile bones, and push tonsillar or vallecular spines downward into the esophagus.
+3. **INSIST ON THIN-SLICE CT IF SYMPTOMS OUTLAST A CLEAN SCOPE:** If sharp pain, drooling, blood-flecked saliva, facial/neck shooting pain, chest ache, fever, or sudden hoarseness persists—even days after a negative laryngoscopy or X-ray—request noncontrast neck-to-thoracic-inlet CT.
+4. **DEBONE STEWS ON A BRIGHT PLATE—ESPECIALLY WITH DENTURES:** Separate rib, gill, and spine bones visually on the plate before serving children, older adults, or anyone wearing upper dentures that cover palatal touch sensors.
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **Tianjin RLN Paralysis Case (Shi 2026)** | Shi Z, Zha Y, Liu C (2026), Int J Emerg Med 19:80 (PMID 41735831 · PMC13040845 · doi: 10.1186/s12245-026-01147-8) · 49M had negative outside laryngoscopy on day 1 after fish bone ingestion, resumed normal meals with occasional right facial lancinating pain, and developed sudden complete right vocal cord paralysis on day 7 |
+| **Thoracic-Inlet CT & Transcervical Rescue** | Cervicothoracic CT showed a linear hyperdense bone outside the right esophageal wall at the thoracic inlet; day-12 open neck exploration into the right tracheoesophageal groove found perineural edema without abscess and extracted a 2.5 cm fish bone (5 mL blood loss), with full vocal-cord recovery at 1 year |
+| **Jinju 286-Patient Cohort Math (Kim 2015)** | Kim JP et al. (2015), Clin Exp Otorhinolaryngol 8(3):261–267 (PMID 26330922 · PMC4553358 · doi: 10.3342/ceo.2015.8.3.261) · Laryngoscopy removed 198/286 = 69.23% oral/pharyngeal bones (tonsil 40.4%, tongue base 29.3%, valleculae 28.3%; mean age 31.0 yr). Noncontrast CT on all 88 scope-negative patients caught 66 esophageal bones = 75.0% conditional yield! |
+| **Age Doubling, Stew Vehicles & X-Ray Gap** | Esophageal group mean age jumped to 60.4 ± 10.0 yr (0/66 <=49 yr, P<0.001; upper dentures blunt palatal touch); 65/66 (98.5%) upper esophagus; stew 34.8% (men) vs. baked 25.8% (women). Plain X-ray sensitivity is ~32% (~45 of 66 missed) vs. ~100% thin-slice CT sensitivity; unsedated TNE extracted 55/65 (84.6%) |
+| **Serial 1-mm MPR Extraluminal Series (Yew 2024)** | Yew TT, Tang IP, Lim LY et al. (2024), J Med Case Rep 18:382 (PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5) · 4/4 extraluminal cervical fish bones (1.5–3.1 cm, ages 50–70) missed initially, requiring serial 1-mm MPR CTs (including 4-segment fracture + pneumomediastinum and 80 mL bilateral submandibular abscess) |
+| **ESGE & Hong Kong Clinical Guidelines** | ESGE Upper-GI Foreign Body Guideline (Endoscopy 2016) & Hong Kong Adventist / Elderly Health Service guidance: stop eating immediately, zero rice/bread/vinegar boluses or blind finger probing, avoid barium contrast, obtain thin-slice CT for persistent symptoms after negative scope, and debone fish on the plate |
+
+### Primary Sources & Companion Links
+
+- **Primary Surgical Case Report:** [Shi Z, Zha Y, Liu C (2026) — Right vocal cord paralysis caused by a fish bone - a case report (Int J Emerg Med 19:80 · PMID 41735831 · PMC13040845 · doi: 10.1186/s12245-026-01147-8)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13040845/)
+- **286-Patient Diagnostic Cohort:** [Kim JP, Kwon OJ, Shim HS, Kim RB, Kim JH, Woo SH (2015) — Analysis of Clinical Feature and Management of Fish Bone Ingestion of Upper Gastrointestinal Tract (Clin Exp Otorhinolaryngol 8(3):261–267 · PMID 26330922 · PMC4553358 · doi: 10.3342/ceo.2015.8.3.261)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4553358/)
+- **Extraluminal Serial CT Series:** [Yew TT, Tang IP, Lim LY, Cheah Y, Yew SL (2024) — Guide to extraluminal fish bone retrieval with serial computed tomography scans: a case series (J Med Case Rep 18:382 · PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11325708/)
+- **Endoscopy Clinical Guideline:** [Birk M et al., ESGE Clinical Guideline — Removal of foreign bodies in the upper gastrointestinal tract in adults (Endoscopy 2016 · doi: 10.1055/s-0042-100456)](https://doi.org/10.1055/s-0042-100456)
+- **Podcast Transcript:** [Ep 3021 Verbatim Transcript in Google Drive (8,515 words)](https://drive.google.com/file/d/1k_BrcXfHuV6ZuIJtGJsOHfvS2z_pW9zl/view)
+- **Companion Audio:** [Ep 3021 Audio Stream — The Bone Beyond the Scope (49:00)](https://drive.google.com/file/d/1iqf4SqUHjbM_xWXyVUaMRqdReoPHeUPY/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3021 Audio](https://drive.google.com/file/d/1iqf4SqUHjbM_xWXyVUaMRqdReoPHeUPY/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3021_PREV_1143_The_Bone_Beyond_the_Scope.m4a)
 # Part III: Medicine Cabinet Roulette
 *Over-the-counter does not mean over-the-physics.*
 
-## Chapter 61 (File № 015) — The Toothache That Turned the Blood Chocolate-Brown
+## Chapter 64 (File № 015) — The Toothache That Turned the Blood Chocolate-Brown
 
 *How three days of drugstore numbing gel quietly rusted a healthy 29-year-old’s hemoglobin, why two different hospital monitors lied to his face, and the blue dye that reset him in fifteen minutes.*
 
@@ -4285,7 +4486,7 @@ Emergency clinicians and a medical toxicologist gave him intravenous methylene b
 - **Podcast Transcript:** [Ep 2252 Verbatim Transcript in Google Drive (6,891 words)](https://drive.google.com/file/d/1pYQ8hk7Gm3JgSbonoL3Nx2qqMakKm3qN/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2252 Audio](https://drive.google.com/file/d/1-wiLbLaVJbaGQh7vSSMtXROhHMIiuE0H/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2252_PREV_943_The_Toothache_That_Changed_the_Blood.m4a)
-## Chapter 62 (File № 016) — Medicine Cabinet Roulette: Sleep Aids, Caffeine Rebound & Whippets
+## Chapter 65 (File № 016) — Medicine Cabinet Roulette: Sleep Aids, Caffeine Rebound & Whippets
 
 *Why a five-dollar bottle of sleep pills can jam your heart's electrical reset switch, how 12.1 grams of caffeine stages a lethal encore ten hours after dialysis, and why a single relapse balloon of laughing gas rusts fresh vitamin B₁₂ on contact.*
 
@@ -4350,7 +4551,7 @@ Two weeks later he was found dead in bed surrounded by 20 empty 'Exotic Whip' cy
 - **Podcast Transcript:** [Ep 903 Verbatim Transcript in Google Drive (9,900 words)](https://drive.google.com/file/d/1Fjl8F0mYX44zk-RH59BiYZjHj9E5m078/view)
 - **Companion Audio (Google Drive):** [Stream Ep 903 Audio](https://drive.google.com/file/d/1TQ1EnI9Z-AlmZ0OSxc_cHP3oJGcZ5LgN/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/How_Everyday_Sleep_Aids_Caffeine_Rebound_and_Nitrous_Turn_Lethal.m4a)
-## Chapter 63 (File № 017) — The Ten-Year Prescription
+## Chapter 66 (File № 017) — The Ten-Year Prescription
 
 *Why ten peaceful years on lisinopril buy zero immunity against midnight throat closure, why your lips can look completely normal while your airway narrows to a straw, and why Benadryl brings a squirt gun to a bradykinin fire.*
 
@@ -4414,7 +4615,7 @@ One bedside subtlety deserves flashing neon tape: clinicians withheld intramuscu
 - **Podcast Transcript:** [Ep 2289 Verbatim Transcript in Google Drive (7,488 words)](https://drive.google.com/file/d/1v1Gs0m9kHQj3dZAE4fO55eVWkHHky2Ll/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2289 Audio](https://drive.google.com/file/d/1-ophIMxGqlz6UWsedvU-7bRocVKxYTDs/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2289_PREV_952_The_Ten_Year_Prescription.m4a)
-## Chapter 64 (File № 018) — The Cream and the Missing Stress Response
+## Chapter 67 (File № 018) — The Cream and the Missing Stress Response
 
 *How super-potent skin creams cross fissured psoriatic skin to put your adrenal furnace to sleep—and why a man with a blood pressure of 67/47 stayed wide awake while his lab table contradicted the textbook.*
 
@@ -4478,7 +4679,7 @@ Medicine has known this trap since a 1952 JAMA report documented fatal postopera
 - **Podcast Transcript:** [Ep 2293 Verbatim Transcript in Google Drive (7,322 words)](https://drive.google.com/file/d/1YFWV-nolFTnUWq0HqM5j2RCZAMvObciM/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2293 Audio](https://drive.google.com/file/d/1sPp7tVz8ivYw37BxTu_B7b77WibvOS67/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2293_PREV_956_The_Cream_and_the_Missing_Stress_Response.m4a)
-## Chapter 65 (File № 019) — The Bottle That Wasn't a Feed
+## Chapter 68 (File № 019) — The Bottle That Wasn't a Feed
 
 *How plain water—whether poured from a cute 'baby-labeled' bottle or the kitchen tap—dilutes an infant's blood sodium until osmosis swells brain cells inside a rigid skull, even while a head CT prints normal.*
 
@@ -4539,7 +4740,7 @@ One piece of 1994 history belongs straight in the shredder: the original report 
 - **Podcast Transcript:** [Ep 2253 Verbatim Transcript in Google Drive (7,048 words)](https://drive.google.com/file/d/1OxrDFEmtNtn9ePditKmsGvMzNXZRwju3/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2253 Audio](https://drive.google.com/file/d/12759v8rmB0PBKB27BScCw1Kkd1KLwav8/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2253_PREV_944_The_Bottle_That_Wasn_t_a_Feed.m4a)
-## Chapter 66 (File № 020) — The Heart Medicine and the Ketones
+## Chapter 69 (File № 020) — The Heart Medicine and the Ketones
 
 *How a fall, fractured ribs, and a modern heart-failure pill plunged a non-diabetic 83-year-old into 6,500 µmol/L ketoacidosis—while her blood glucose sat peacefully at 124 mg/dL and her kidneys kept dumping sugar for eight days after her last pill.*
 
@@ -4601,7 +4802,7 @@ Clinicians stopped dapagliflozin and rescued her with supervised IV fluids and I
 - **Podcast Transcript:** [Ep 2249 Verbatim Transcript in Google Drive (8,736 words)](https://drive.google.com/file/d/1xSMEhKFoRO_Owvrz6raZb7N8nGo3ULqL/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2249 Audio](https://drive.google.com/file/d/1g91gCSxew_7sd_IAvwBZVoEIxK0fJYhN/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2249_PREV_940_The_Heart_Medicine_and_the_Ketones.m4a)
-## Chapter 67 (File № 021) — The Mouth That Looked Unhurt
+## Chapter 70 (File № 021) — The Mouth That Looked Unhurt
 
 *Why a toddler's pink, unblistered tongue can conceal a blood pH of 7.28 and a lactate of 13.5 mmol/L after biting a concentrated laundry pod—and why aesthetic Pinterest glass jars defeat two layers of child safety at once.*
 
@@ -4665,7 +4866,7 @@ Prevention starts by destroying the Instagram laundry-room aesthetic: decanting 
 - **Podcast Transcript:** [Ep 2245 Verbatim Transcript in Google Drive (9,208 words)](https://drive.google.com/file/d/1fKNvDQDYMUXsa282zly6qLagiL1YDIkv/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2245 Audio](https://drive.google.com/file/d/1mZ75XrkUx3-ai5efT7Y-zwEyb0XwdMyU/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2245_PREV_936_The_Mouth_That_Looked_Unhurt.m4a)
-## Chapter 68 (File № 048) — Turquoise Organs, Smoked Stomach Pills & Veterinary Vapor
+## Chapter 71 (File № 048) — Turquoise Organs, Smoked Stomach Pills & Veterinary Vapor
 
 *Why a lighter turns a harmless cramp tablet into brain-crossing scopolamine, how ICU methylene blue paints organs turquoise in room air, and why a clean car hides a genetic sodium-channel ambush.*
 
@@ -4730,7 +4931,7 @@ Even modern mass spectrometry can convict the innocent when human context goes m
 - **Podcast Transcript:** [Ep 914 Verbatim Transcript in Google Drive (3,656 words)](https://drive.google.com/file/d/1i8E0WmdA8oAdsOJKym5zVjsOj4g0XzNT/view)
 - **Companion Audio (Google Drive):** [Stream Ep 914 Audio](https://drive.google.com/file/d/1b_Rv60pdGIAofCzq6FuPR0-IcyLyCslV/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Green_and_Blue_Autopsy_Organs_Smoked_Pills_and_Anesthetic_Traps.m4a)
-## Chapter 69 (File № 049) — Sub-Lethal Meth, Zero-Ethanol Comas & the Five-Day Brain Fuse
+## Chapter 72 (File № 049) — Sub-Lethal Meth, Zero-Ethanol Comas & the Five-Day Brain Fuse
 
 *Why giving insulin to a seizing diabetic acts like water on a grease fire, how rubbing alcohol flips the fomepizole playbook upside down, and how a party pill hides from hospital urine screens until Day 5.*
 
@@ -4793,7 +4994,7 @@ His routine hospital urine amphetamine screen came back stone-cold negative; onl
 - **Podcast Transcript:** [Ep 915 Verbatim Transcript in Google Drive (9,547 words)](https://drive.google.com/file/d/1ZY_DvewftSwtveKJDIxjYqNzX1PyAqLk/view)
 - **Companion Audio (Google Drive):** [Stream Ep 915 Audio](https://drive.google.com/file/d/1DPAGdcTTfCM52xTd11V8FYqtB0FM9Z44/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Meth_Gut_Infarction_Rubbing_Alcohol_Lies_and_Synthetic_Hallucinogens.m4a)
-## Chapter 70 (File № 051) — Silent Push-Pin Choking, Hive-Free Shock & Bloodless Ruptures
+## Chapter 73 (File № 051) — Silent Push-Pin Choking, Hive-Free Shock & Bloodless Ruptures
 
 *Why a 10-mm clear plastic tack silences a toddler's cough reflex completely, how anaphylaxis kills before a single hive appears, and why a term uterus can burst without shedding a drop of external blood.*
 
@@ -4856,7 +5057,7 @@ First-trimester pregnancy hides even better behind triage stereotypes. In a 2021
 - **Podcast Transcript:** [Ep 917 Verbatim Transcript in Google Drive (8,317 words)](https://drive.google.com/file/d/1sj7Tcd3DLOjIgPLCtaMOXDEWp5RGodHM/view)
 - **Companion Audio (Google Drive):** [Stream Ep 917 Audio](https://drive.google.com/file/d/17kBfls9B5EQq2EKB1Db1zssVQz4ir3-U/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Silent_Push_Pin_Choking_Anaphylaxis_Myths_and_Maternal_Emergencies.m4a)
-## Chapter 71 (File № 057) — The Cultural Hall Pass Called “Sleeping It Off”
+## Chapter 74 (File № 057) — The Cultural Hall Pass Called “Sleeping It Off”
 
 *Why an unarousable drinker isn’t resting—they’re losing brainstem autopilot—and why cold showers, black coffee, and even the recovery position fail once breathing slows.*
 
@@ -4922,7 +5123,7 @@ Meanwhile, every folk “sober-up” cure deserves immediate retirement. Black c
 - **Podcast Transcript:** [Ep 2233 Verbatim Transcript in Google Drive (8,363 words)](https://drive.google.com/file/d/1JlndBNbpc6sLSO4_7mMMMiFSwH6Iaxsm/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2233 Audio](https://drive.google.com/file/d/1ixMPFxRaGjVaFczOY7itREeV97vHNlnv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2233_PREV_924_The_Night_That_Was_Not_Sleep.m4a)
-## Chapter 72 (File № 068) — Therapeutic Level, Normal Liver—and 284 Micromoles of Ammonia in the Brain
+## Chapter 75 (File № 068) — Therapeutic Level, Normal Liver—and 284 Micromoles of Ammonia in the Brain
 
 *How sodium valproate quietly locks the liver's ammonia-disposal switch without killing a single liver cell—and why one partner saying 'this is not his usual post-seizure fog' broke a wall of green checkmarks.*
 
@@ -4986,7 +5187,7 @@ Current FDA DailyMed prescribing guidance (Divalproex ER v3.1, September 2026) w
 - **Companion Audio:** [Ep 2246 Audio Stream — The Level That Looked Reassuring (58:56)](https://drive.google.com/file/d/1N_S8Wr4Xbof9svD4MgsYGvi-TtN091-N/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2246 Audio](https://drive.google.com/file/d/1N_S8Wr4Xbof9svD4MgsYGvi-TtN091-N/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2246_PREV_937_The_Level_That_Looked_Reassuring.m4a)
-## Chapter 73 (File № 069) — The “Healing” Fair Bracelet That Tested at 17,000 ppm Lead
+## Chapter 76 (File № 069) — The “Healing” Fair Bracelet That Tested at 17,000 ppm Lead
 
 *How a routine nine-month checkup caught a 41 µg/dL blood lead spike with zero sirens—why peeling 1926 window paint wasn't the culprit, and why the CDC had to issue an erratum stripping off the marketing fairy dust.*
 
@@ -5049,7 +5250,7 @@ Here sits the darkest irony of the fairground booth: the FDA strongly warns agai
 - **Podcast Transcript:** [Ep 2250 Verbatim Transcript in Google Drive (8,269 words)](https://drive.google.com/file/d/1wGA-wSWs_JaR9vsq4JA-N7TtP4lchk1q/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2250 Audio](https://drive.google.com/file/d/1pDbe70BIZh8iGHydA9bY2Oan3vRfEcg7/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2250_PREV_941_The_Bracelet_That_Became_a_Blood_Test.m4a)
-## Chapter 74 (File № 076) — Two Back-Pain Pills, Zero Working Drain, and a GCS-8 Coma
+## Chapter 77 (File № 076) — Two Back-Pain Pills, Zero Working Drain, and a GCS-8 Coma
 
 *Why a routine muscle relaxer turns into a locked-in brain brake when kidneys are offline, how a clean head CT and reactive pupils disguise chemical coma, and why waiting for tomorrow’s dialysis appointment can turn fatal.*
 
@@ -5111,7 +5312,7 @@ That leaves two iron rules for families navigating kidney disease. First, never 
 - **Podcast Transcript:** [Ep 2300 Verbatim Transcript in Google Drive (12,158 words)](https://drive.google.com/file/d/1ppZu88jTnFHbp2Oo3FiuH0_Hq4LdaZyn/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2300 Audio](https://drive.google.com/file/d/1xga-uXXrJ2b68Tb9gl_Vw1WvYg-tC5Ym/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2300_PREV_963_The_New_Tablet_and_the_Missing_Clearance.m4a)
-## Chapter 75 (File № 079) — Fifteen Months of Bladder Pills, Half a Lung Left
+## Chapter 78 (File № 079) — Fifteen Months of Bladder Pills, Half a Lung Left
 
 *Why a daily UTI-prevention antibiotic taken cleanly for over a year quietly scarred a 70-year-old’s air-blood barrier—and why normal spirometry and a normal lung biopsy still couldn’t hide a 38% gas-transfer crash.*
 
@@ -5173,7 +5374,7 @@ Medicine has known this pill can bite for over four decades: a 1981 Swedish Adve
 - **Podcast Transcript:** [Ep 2306 Verbatim Transcript in Google Drive (8,107 words)](https://drive.google.com/file/d/1SaM4XWTZLQ4sB2Hv-lkVy1eEH7M4udOc/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2306 Audio](https://drive.google.com/file/d/1gFKswKiUw6p9Ao3GrOl1fW44XGBfl-rl/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2306_PREV_969_The_Breathlessness_and_the_Long_Prescription.m4a)
-## Chapter 76 (File № 085) — Two Clinics, One Root, Zero Potassium
+## Chapter 79 (File № 085) — Two Clinics, One Root, Zero Potassium
 
 *How two differently named herbal prescriptions quietly doubled up on licorice root, fired the kidney's cortisol bouncer, and sent an 89-year-old woman's heart into pulseless electrical chaos.*
 
@@ -5237,7 +5438,7 @@ On Day 8, potassium slipped back to 2.5 mEq/L, paroxysmal atrial fibrillation sp
 - **Companion Audio:** [Ep 2312 Audio Stream — The Shared Root in Two Prescriptions (50:49)](https://drive.google.com/file/d/1vfnk25KxTaWlQols8C_fQY31eQs0c6tQ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2312 Audio](https://drive.google.com/file/d/1vfnk25KxTaWlQols8C_fQY31eQs0c6tQ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2312_PREV_975_The_Shared_Root_in_Two_Prescriptions.m4a)
-## Chapter 77 (File № 087) — The Ear-Infection Pill That Pulled the Cardiac Brake
+## Chapter 80 (File № 087) — The Ear-Infection Pill That Pulled the Cardiac Brake
 
 *How a routine seven-day antibiotic collided with two everyday heart drugs inside fragile kidneys, triggered a self-feeding BRASH feedback loop, and dropped a man's pulse to 20 beats a minute.*
 
@@ -5301,7 +5502,7 @@ Two statistical and charting traps still trip patients and doctors alike. First,
 - **Companion Audio:** [Ep 2315 Audio Stream — The New Antibiotic and the Slowing Heart (1:00:08)](https://drive.google.com/file/d/1a7epa6ulUgc0xqOygyaQIalxBosvNJEe/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2315 Audio](https://drive.google.com/file/d/1a7epa6ulUgc0xqOygyaQIalxBosvNJEe/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2315_PREV_978_The_New_Antibiotic_and_the_Slowing_Heart.m4a)
-## Chapter 78 (File № 103) — The Battery That Made It to the Stomach—After Melting the Aorta
+## Chapter 81 (File № 103) — The Battery That Made It to the Stomach—After Melting the Aorta
 
 *Why an X-ray showing a swallowed lithium coin safely inside a toddler's stomach is a photograph of the hotel door, not the highway wreckage behind it—and why 'dead' batteries still manufacture drain cleaner inside wet tissue.*
 
@@ -5364,7 +5565,7 @@ Nor does new federal legislation like Reese's Law retroactively screw shut the f
 - **Companion Audio:** [Ep 2612 Audio Stream — The Battery Was Already in the Stomach (50:24)](https://drive.google.com/file/d/1bupOyUO77PlbfHIq_y9zDIxIsWzD8zk1/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2612 Audio](https://drive.google.com/file/d/1bupOyUO77PlbfHIq_y9zDIxIsWzD8zk1/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2612_PREV_996_The_Battery_Was_Already_in_the_Stomach.m4a)
-## Chapter 79 (File № 121) — The 106-Degree Bath That Wrung Out a Fentanyl Patch
+## Chapter 82 (File № 121) — The 106-Degree Bath That Wrung Out a Fentanyl Patch
 
 *Why a prescribed 75-microgram-per-hour pain sticker turns a steaming bathtub into a 9.4-ng/mL opioid overdose—and why peeling the patch off still leaves a seventeen-hour trap hiding inside your skin.*
 
@@ -5429,7 +5630,7 @@ Peeling off a patch stops fresh drug from entering the sponge; it never wrings o
 - **Direct Audio:** [Ep C113 Direct 256 kbps .m4a Audio Release (GitHub)](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-archive/How_Hot_Baths_Turn_Fentanyl_Patches_Deadly.m4a)
 - **Companion Audio (Google Drive):** [Stream Ep C113 Audio](https://drive.google.com/file/d/1jMN3mz_VcwwJCUPzbntn7ZPIJMjypjoU/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-archive/How_Hot_Baths_Turn_Fentanyl_Patches_Deadly.m4a)
-## Chapter 80 (File № 122) — The Over-the-Counter Sleep Aid That Melted Muscle After the Mind Cleared
+## Chapter 83 (File № 122) — The Over-the-Counter Sleep Aid That Melted Muscle After the Mind Cleared
 
 *Why a reassuring Day-1 CK of 180 and a lucid Day-2 conversation can still hide tea-brown myoglobinuria, a 22,800-U/L muscle breakdown, and a urine screen falsely yelling 'methadone.'*
 
@@ -5495,7 +5696,7 @@ Regulatory history also deserves clean boundaries. On August 9, 1999, the FDA fo
 - **Direct Audio:** [Ep 2029 Direct 256 kbps .m4a Audio Release (GitHub)](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2029_HP_154_The_Sleep_Aid_and_the_Dark_Urine.m4a)
 - **Companion Audio (Google Drive):** [Stream Ep 2029 Audio](https://drive.google.com/file/d/1kYbTwS13umE14QNs0ZDz2mfVcGRkjvKS/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2029_HP_154_The_Sleep_Aid_and_the_Dark_Urine.m4a)
-## Chapter 81 (File № 123) — The Overdose That Hadn't Arrived Yet: Why Extended-Release Bupropion Bites Hours Later
+## Chapter 84 (File № 123) — The Overdose That Hadn't Arrived Yet: Why Extended-Release Bupropion Bites Hours Later
 
 *How a microscopic polymer osmotic shell hides a catastrophic seizure and cardiac collapse behind a chatty Hour-2 ER exam—and why the textbook wide-QRS antidote changes the ECG by a useless two milliseconds.*
 
@@ -5560,7 +5761,7 @@ Every toxicology reflex reaches for hypertonic sodium bicarbonate—the classic 
 - **Companion Audio:** [Ep 1493 Audio Stream — The Overdose That Hadn't Arrived Yet (45:05)](https://drive.google.com/file/d/1HF0t8nQjYNbgrSxr7BVpfwHIjW4O3HkI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 1493 Audio](https://drive.google.com/file/d/1HF0t8nQjYNbgrSxr7BVpfwHIjW4O3HkI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Pharmacology_Pilot_123_The_Overdose_That_Hadnt_Arrived_Yet.m4a)
-## Chapter 82 (File № 124) — The Antibiotic That Kept Rewiring the Gut Eleven Days After the Last Pill
+## Chapter 85 (File № 124) — The Antibiotic That Kept Rewiring the Gut Eleven Days After the Last Pill
 
 *Why crossing rifampin off a hospital chart does not shut down the extra CYP3A4 enzyme factories it forced your gut to build—and how a kidney transplant patient's blood drug level surged tenfold while doctors were actively cutting his dose.*
 
@@ -5627,7 +5828,7 @@ Genetics widened the gulf: she was a CYP3A5 expresser running a second cousin en
 - **Podcast Transcript:** [Ep 1408 Verbatim Transcript in Google Drive (7,372 words)](https://drive.google.com/file/d/12BlShNE5FiSERyQBJlGpxe60Svy9HkPH/view)
 - **Companion Audio (Google Drive):** [Stream Ep 1408 Audio](https://drive.google.com/file/d/1umIMFmx3jGS50DVNJAY_voJLT0QNGJRV/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/The_Level_That_Rose_After_the_Last_Pill_Delayed_Absorption_Pharmacobezoars_and_Serial_Levels.m4a)
-## Chapter 83 (File № 125) — The Gas-Station 'Brain Booster' That Stops Breathing and Ghosts the Opioid Screen
+## Chapter 86 (File № 125) — The Gas-Station 'Brain Booster' That Stops Breathing and Ghosts the Opioid Screen
 
 *How a 1970s French antidepressant masquerading as convenience-store 'cognitive support' turns off brainstem breathing through the µ-opioid receptor—while sliding straight past hospital urine screens and routine pulse oximeters.*
 
@@ -5692,7 +5893,7 @@ Science also marks what remains unseen: no experimental cryo-EM structure shows 
 - **Podcast Transcript:** [Ep 2115 Verbatim Transcript in Google Drive (7,564 words)](https://drive.google.com/file/d/13kdrUUuVrcOLmFZoSqU4hztYVQvEVsyf/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2115 Audio](https://drive.google.com/file/d/1etbWVz7DqImh5qa5saeU_EigAf8Nk9ui/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2115_HP_207_The_Antidepressant_the_Opioid_Screen_Missed.m4a)
-## Chapter 84 (File № 126) — The Test That Flags a Bagel—and Misses a 93-MME Gas-Station Opioid
+## Chapter 87 (File № 126) — The Test That Flags a Bagel—and Misses a 93-MME Gas-Station Opioid
 
 *Why America's workplace drug-testing net once condemned nearly nine innocent pastry eaters for every real heroin user—yet remains 100% blind to concentrated gas-station kratom tablets packing 31 morphine-milligram equivalents per chew.*
 
@@ -5755,7 +5956,7 @@ Yet naloxone rescues only the lungs, not the liver or heart. Parent mitragynine 
 - **Podcast Transcript:** [Ep 2254 Verbatim Transcript in Google Drive (9,903 words)](https://drive.google.com/file/d/10gmCsbFDkEX4LOiagUhIFo76OGjabUaQ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2254 Audio](https://drive.google.com/file/d/1j-9k7VWol8Ygfz5Oa3ktSuRzj7Bf6hu8/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2254_VICE_06_The_Poppy_Seed_Bagel_Defense_the_2_000_ng_mL_Cutoff_Gas_Statio.m4a)
-## Chapter 85 (File № 127) — The Gas-Station 'Royal Honey' That Crashes Blood Pressure and Paints Traffic Lights Neon Blue
+## Chapter 88 (File № 127) — The Gas-Station 'Royal Honey' That Crashes Blood Pressure and Paints Traffic Lights Neon Blue
 
 *Why bees do not synthesize 150-milligram doses of Viagra—and how counterfeit checkout-counter honey packets ambush heart patients on nitroglycerin while jamming the retina's twin light-processing enzyme into electric cyan vision.*
 
@@ -5822,7 +6023,7 @@ Both halves of Ep 2258 enforce one ruthless forensic rule: labels and mirrors li
 - **Podcast Transcript:** [Ep 2258 Verbatim Transcript in Google Drive (11,828 words)](https://drive.google.com/file/d/1oXBlWFSiHXtguoisO0oRlRax855v_VMH/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2258 Audio](https://drive.google.com/file/d/1olzJdgqt7WARCi0Z-_PlpSe_uYgTcVlk/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2258_VICE_10_Why_Freezing_Your_Forehead_Lifts_Your_Mood_How_Gas_Station_Roy.m4a)
-## Chapter 86 (File № 128) — The Slimming Herb That Permanently Carved Its Initials Into Human DNA
+## Chapter 89 (File № 128) — The Slimming Herb That Permanently Carved Its Initials Into Human DNA
 
 *How a phonetic root swap in a 1990s Brussels diet clinic slipped an ancient Roman childbirth herb into weight-loss pills—strangling kidneys in 90 days, seeding cancer in 18 of 39 surgical patients, and blasting 150 mutations per megabase into the genome.*
 
@@ -5887,7 +6088,7 @@ In 2007, Arthur Grollman and colleagues solved a decades-old riddle along Europe
 - **Podcast Transcript:** [Ep 2141 Verbatim Transcript in Google Drive (5,788 words)](https://drive.google.com/file/d/1IUOyZRqKPKxW6GSCkp10O7P6aKbtHnAN/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2141 Audio](https://drive.google.com/file/d/1Y9OASZuVfjq0b3cJfGIB5FqGRGqSC3Ip/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2141_EXT_ANC_176_The_Remedy_That_Left_a_Mark_in_DNA.m4a)
-## Chapter 87 (File № 129) — When a Stomach Bug or One Wrong Pill Turns Common Diabetes Meds Into Biochemical Bombs
+## Chapter 90 (File № 129) — When a Stomach Bug or One Wrong Pill Turns Common Diabetes Meds Into Biochemical Bombs
 
 *Why swallowing routine metformin through a dehydrating virus chokes every mitochondrial furnace in the body—and why a single 'Lazarus' sugar shot for a glyburide mistake triggers an even deeper coma an hour later.*
 
@@ -5950,7 +6151,7 @@ Imagine an 82-year-old non-diabetic man accidentally swallowing his spouse's sin
 - **Companion Audio:** [Ep C129 Audio Stream — Why Common Diabetes Pills Turn Deadly (42:41)](https://drive.google.com/file/d/1NaIGe_pEUaGlBnmY4ECUz8hGSNAtcsUJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep C129 Audio](https://drive.google.com/file/d/1NaIGe_pEUaGlBnmY4ECUz8hGSNAtcsUJ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-archive/Why_Common_Diabetes_Pills_Turn_Deadly.m4a)
-## Chapter 88 (File № 130) — 58 Millimeters of Mercury—and the Shattered Eye That Read 14
+## Chapter 91 (File № 130) — 58 Millimeters of Mercury—and the Shattered Eye That Read 14
 
 *Why a migraine pill pushed a 29-year-old woman’s eye pressure nearly triple the normal ceiling yet reversed in five days—while a traumatized cat’s textbook 10 and 14 mmHg hid a burst globe and a shattered lens.*
 
@@ -6014,7 +6215,7 @@ Even without trauma, instruments color reality. In a 2024 Veterinary World study
 - **Podcast Transcript:** [Ep 1150 Verbatim Transcript in Google Drive (7,642 words)](https://drive.google.com/file/d/1JLbaeaOX99UcuIeYLdLls04wHPwfVLtg/view)
 - **Companion Audio (Google Drive):** [Stream Ep 1150 Audio](https://drive.google.com/file/d/1UVe0v3bMvCkf1kHuuk6gRcv5g0TFwjJv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/The_Pressure_Behind_the_Reading_Human_Angle_Closure_Feline_Ocular_Trauma_and_Tonometry_H052_V033.m4a)
-## Chapter 89 (File № 141) — The Hair-and-Nails Vitamin That Spoofed a Multi-Million-Dollar Lab
+## Chapter 92 (File № 141) — The Hair-and-Nails Vitamin That Spoofed a Multi-Million-Dollar Lab
 
 *How 200 milligrams of legal vitamin B7 sabotaged a Roche analyzer’s streptavidin superglue to fake a raging thyroid storm, why 39% of biotin-dependent assays broke in JAMA testing, and why the FDA’s sharpest alarm isn’t about your thyroid—it’s about missing a dying heart.*
 
@@ -6081,7 +6282,7 @@ The remedy is neither lab paranoia nor amateur supplement experiments. Never del
 - **Podcast Transcript:** [Ep 2625 Verbatim Transcript in Google Drive (6,008 words)](https://drive.google.com/file/d/1sbxnrebDtnPJbGVk7R5tl04kRRWkGwKV/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2625 Audio](https://drive.google.com/file/d/1wYGcqep3zj38KMru8p19FuKsuSIqC_t0/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2625_PREV_1009_The_Thyroid_That_Changed_in_the_Test.m4a)
-## Chapter 90 (File № 147) — She Took Every Vitamin on Schedule—And Her Brain Ran Out of Spark Plugs Anyway
+## Chapter 93 (File № 147) — She Took Every Vitamin on Schedule—And Her Brain Ran Out of Spark Plugs Anyway
 
 *Why carrying abundant stored calories never protects a brain missing vitamin B1, how an active bladder infection accidentally blocked an unnecessary steroid detour, and why a normal MRI still flips a coin on Wernicke’s encephalopathy.*
 
@@ -6148,7 +6349,7 @@ Modern UK guidance verified in November 2026 leaves zero ambiguity about timing.
 - **Podcast Transcript:** [Ep 2631 Verbatim Transcript in Google Drive (6,099 words)](https://drive.google.com/file/d/14lYGhh_DRrJ9erNLUPI5oBUgVTGEqb1Q/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2631 Audio](https://drive.google.com/file/d/1LjKH-LdlSHP6XI-wjYX-3ee8PdNEadHS/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2631_PREV_1015_The_Vitamin_the_Brain_Could_Not_Spare.m4a)
-## Chapter 91 (File № 156) — Blood Sugar 44, Zero Diabetes—and the Multivitamin That Turned Insulin Into a Time Bomb
+## Chapter 94 (File № 156) — Blood Sugar 44, Zero Diabetes—and the Multivitamin That Turned Insulin Into a Time Bomb
 
 *Why a clean CT scan and negative general autoimmune screen missed Hirata disease, why dividing C-peptide by insulin is mathematical nonsense, and why 100% HLA-DR4 in a Lancet study does not mean genetic destiny.*
 
@@ -6211,7 +6412,7 @@ Because hospital care saves lives rather than running single-variable experiment
 - **Podcast Transcript:** [Ep 2640 Verbatim Transcript in Google Drive (7,435 words)](https://drive.google.com/file/d/1-VLRv-I9HrObbafH7FsjUDfwYGvR_c__/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2640 Audio](https://drive.google.com/file/d/17yNW1G3rGgy7yRwOPnamDhVtX8WoLZdM/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2640_PREV_1024_The_Antibody_and_the_Falling_Glucose.m4a)
-## Chapter 92 (File № 168) — Five-and-a-Half Liters Behind a Bolted Kidney Dam
+## Chapter 95 (File № 168) — Five-and-a-Half Liters Behind a Bolted Kidney Dam
 
 *Why 'anti-diuretic' bolts the water gates shut without adding salt, why a three-week-old normal sodium is a ghost, and how a urine sample drawn after 3% saline started made a closed dam look wide open.*
 
@@ -6278,7 +6479,7 @@ DailyMed oral desmopressin labels already warn plainly of water intoxication, hy
 - **Podcast Transcript:** [Ep 2652 Verbatim Transcript in Google Drive (7,869 words)](https://drive.google.com/file/d/1DFi0eMOf0TH8zKbBv9CXBO9dU-7Ubl8N/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2652 Audio](https://drive.google.com/file/d/1EbyLx30kuQ8Q67a3zBGdzI1EAlQKbbhO/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2652_PREV_1036_The_Sample_Taken_After_the_Crisis.m4a)
-## Chapter 93 (File № 185) — Ferritin 1,426, Undetectable Vitamin C—and the 18th-Century Ghost Behind a Limp
+## Chapter 96 (File № 185) — Ferritin 1,426, Undetectable Vitamin C—and the 18th-Century Ghost Behind a Limp
 
 *Why a seven-year-old girl’s femur X-ray cried cancer while her ferritin hit nine times normal, why James Lind’s famous 1747 citrus pair was never a modern 100% cure statistic, and why ‘picky eating’ tough love drives sensory-restricted children straight toward deficiency.*
 
@@ -6345,7 +6546,7 @@ Today’s clinical lessons belong in NHS limping, scurvy, and NHS Autism Central
 - **Companion Audio:** [Ep 2708 Audio Stream — The Scaffold Her Body Could Not Build (37:07)](https://drive.google.com/file/d/19DYK7RzREKjqhUQMv5dV4N60FcleyOhP/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2708 Audio](https://drive.google.com/file/d/19DYK7RzREKjqhUQMv5dV4N60FcleyOhP/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2708_PREV_1053_The_Scaffold_Her_Body_Could_Not_Build.m4a)
-## Chapter 94 (File № 191) — Expensive Urine—and the Glass Shards That Poured Concrete Over Both Kidneys
+## Chapter 97 (File № 191) — Expensive Urine—and the Glass Shards That Poured Concrete Over Both Kidneys
 
 *Why human metabolism is a chemical factory rather than a passive pipe, why ammonia breath arrived without a twinge of urinary pain, and why 40% urinary responders in a feeding trial means crowded traffic—not 40% kidney failure.*
 
@@ -6408,7 +6609,7 @@ NIH Vitamin C guidance (updated July 31, 2025) and NHS acute kidney injury (Marc
 - **Companion Audio:** [Ep 2714 Audio Stream — The Vitamin That Left Crystals (1:06:20)](https://drive.google.com/file/d/1elV--WQ1P8-TN4A7-ZMHdGmzP1c-eA74/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2714 Audio](https://drive.google.com/file/d/1elV--WQ1P8-TN4A7-ZMHdGmzP1c-eA74/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2714_PREV_1059_The_Vitamin_That_Left_Crystals.m4a)
-## Chapter 95 (File № 209) — 98% on the Finger, 4.5 Hemoglobin—and the Denture Paste That Starved Her Marrow
+## Chapter 98 (File № 209) — 98% on the Finger, 4.5 Hemoglobin—and the Denture Paste That Starved Her Marrow
 
 *Why a glowing pulse oximeter counts how full the trucks are instead of how many trucks exist, how an intestinal defense sponge kidnaps copper, and why normal blood counts arrive before empty mineral tanks refill.*
 
@@ -6475,7 +6676,7 @@ In the dental chair, official FDA guidance (September 4, 2018) draws a fair, bio
 - **Companion Audio:** [Ep 2761 Audio Stream — The Adhesive Behind the Marrow (1:00:22)](https://drive.google.com/file/d/1IcU5WLsy87LouP95GHA2PXWFs1iCGuKz/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2761 Audio](https://drive.google.com/file/d/1IcU5WLsy87LouP95GHA2PXWFs1iCGuKz/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2761_PREV_1077_The_Adhesive_Behind_the_Marrow.m4a)
-## Chapter 96 (File № 236) — A Perfect 7.40 Blood pH, Ordinary Painkillers—and 932 Units of Rogue Acid in an Empty Warehouse
+## Chapter 99 (File № 236) — A Perfect 7.40 Blood pH, Ordinary Painkillers—and 932 Units of Rogue Acid in an Empty Warehouse
 
 *Why falling albumin hides rogue acid on an electrolyte ledger, how missing cysteine traps therapeutic paracetamol in an ATP-draining loop, and why a normal repeat urine test is never a green light to restart the pill.*
 
@@ -6540,7 +6741,7 @@ For slower declines in chronic care, trigger a blame-free professional medicatio
 - **Companion Audio:** [Ep 2907 Audio Stream — The Acid in the Recycling Loop (56:56)](https://drive.google.com/file/d/117O2DZLqrVPgNkkzMp36-vmtfaqCZ8vq/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2907 Audio](https://drive.google.com/file/d/117O2DZLqrVPgNkkzMp36-vmtfaqCZ8vq/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2907_PREV_1104_The_Acid_in_the_Recycling_Loop.m4a)
-## Chapter 97 (File № 243) — Vision Rebounding to 20/60 While the Optic Nerve Kept Thinning—Three Years Into a Daily Pill
+## Chapter 100 (File № 243) — Vision Rebounding to 20/60 While the Optic Nerve Kept Thinning—Three Years Into a Daily Pill
 
 *Why a thousand uneventful pill days lull human memory to sleep, how early axonal swelling disguises a sick nerve as borderline normal, and why 168 eyes never equal 168 independent coin flips.*
 
@@ -6603,7 +6804,7 @@ Long-term continuity demands carrying your own context across fragmented clinics
 - **Companion Audio:** [Ep 2914 Audio Stream — The Eye Chart and the Thinning Nerve (51:49)](https://drive.google.com/file/d/1Zh8BhcXbS9Vz8p-iD3CICnvkpRVDUgmw/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2914 Audio](https://drive.google.com/file/d/1Zh8BhcXbS9Vz8p-iD3CICnvkpRVDUgmw/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2914_PREV_1111_The_Eye_Chart_and_the_Thinning_Nerve.m4a)
-## Chapter 98 (File № 245) — A Textbook Celiac Biopsy, Negative Antibodies—and the Four-Year Blood Pressure Pill Flattening His Gut
+## Chapter 101 (File № 245) — A Textbook Celiac Biopsy, Negative Antibodies—and the Four-Year Blood Pressure Pill Flattening His Gut
 
 *Why wet drywall looks identical whether the roof leaked or a pipe burst, why IV fluids rescuing your kidneys never regrow intestinal carpet, and why 22 out of 22 selected Mayo Clinic recoveries never equal a universal 100% cure rate.*
 
@@ -6668,7 +6869,7 @@ Second, when unexplained intestinal injury persists after the acute fluid crisis
 - **Companion Audio:** [Ep 2917 Audio Stream — The Biopsy That Looked Like Celiac Disease (53:16)](https://drive.google.com/file/d/1yUzqo2Rbso_Uc15TrzKJ-XjXYHOun0UJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2917 Audio](https://drive.google.com/file/d/1yUzqo2Rbso_Uc15TrzKJ-XjXYHOun0UJ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2917_PREV_1114_The_Biopsy_That_Looked_Like_Celiac_Disease.m4a)
-## Chapter 99 (File № 248) — Zero Mouth Blisters, 3,340 Eosinophils—and the Gene That Was Never the Diagnosis
+## Chapter 102 (File № 248) — Zero Mouth Blisters, 3,340 Eosinophils—and the Gene That Was Never the Diagnosis
 
 *Why a ten-day delay exposes T-cell clonal expansion, why spotless lips and fading skin rashes still hide worsening liver injury, and why screening 2,910 people in Taiwan worked only because clinics actually intercepted the pill.*
 
@@ -6731,7 +6932,7 @@ Taiwan’s victory was never a bare lab printout—it was clinical wiring that i
 - **Companion Audio:** [Ep 2920 Audio Stream — The Gene That Was Not the Diagnosis (50:55)](https://drive.google.com/file/d/1iFiMQTRhDEZbB5Y52On6hpOvMG-uqMiE/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2920 Audio](https://drive.google.com/file/d/1iFiMQTRhDEZbB5Y52On6hpOvMG-uqMiE/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2920_PREV_1117_The_Gene_That_Was_Not_the_Diagnosis.m4a)
-## Chapter 100 (File № 252) — A Negative Cardiac MRI, a 10% Pump—and Garbage Trucks on Strike Inside Her Heart Cells
+## Chapter 103 (File № 252) — A Negative Cardiac MRI, a 10% Pump—and Garbage Trucks on Strike Inside Her Heart Cells
 
 *How 92 missing pounds and climbing creatinine turned an established lupus medication into a whole-house grid crisis, why a spotless annual eye exam clears zero myocardium, and why rat catheter averages never convert into human risk.*
 
@@ -6796,7 +6997,7 @@ Real-world survival relies on acute escalation and bridging specialist silos. Fa
 - **Companion Audio:** [Ep 2923 Audio Stream — The Storage Inside the Heart Cell (54:00)](https://drive.google.com/file/d/1WEdXLL_iRFWyZ8-z6meYW6fe6YNDw8--/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2923 Audio](https://drive.google.com/file/d/1WEdXLL_iRFWyZ8-z6meYW6fe6YNDw8--/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2923_PREV_1120_The_Storage_Inside_the_Heart_Cell.m4a)
-## Chapter 101 (File № 261) — 88% on the Breathing Test, Zero Cough—and the Iron Pill That Burned a Lung From Inside
+## Chapter 104 (File № 261) — 88% on the Breathing Test, Zero Cough—and the Iron Pill That Burned a Lung From Inside
 
 *An ordinary ferrous sulfate supplement crossed a millimeter-wide anatomical border from esophagus to trachea and turned a 48-year-old woman’s right bronchus into a Fenton-reaction burn site—proving why removing the object never erases the chemical footprint.*
 
@@ -6863,7 +7064,7 @@ Yet the mirror-image mistake is just as foolish: flushing necessary iron pills o
 - **Companion Audio:** [Ep 3007 Audio Stream — The Pill That Dissolved in the Airway (49:56)](https://drive.google.com/file/d/1j7SPSorWGSgrHNlDQgPLbfFioB0t3sCd/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3007 Audio](https://drive.google.com/file/d/1j7SPSorWGSgrHNlDQgPLbfFioB0t3sCd/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3007_PREV_1129_The_Pill_That_Dissolved_in_the_Airway.m4a)
-## Chapter 102 (File № 264) — No Palpable Lump, an 8.3% A1c—and the Invisible Insulin Sponge Behind a Hypoglycemic Coma
+## Chapter 105 (File № 264) — No Palpable Lump, an 8.3% A1c—and the Invisible Insulin Sponge Behind a Hypoglycemic Coma
 
 *Why C-peptide factory receipts proved 60% of an injected dose vanished locally in Case 1, why an 8.3% three-month average never prevents today’s lethal blizzard, and why the UK MHRA warns you to call your doctor before abandoning a thickened site.*
 
@@ -6926,7 +7127,7 @@ Most counterintuitively, fixing the route can be deadlier than finding it. On Se
 - **Companion Audio:** [Ep 3010 Audio Stream — The Deposit Between the Injection and the Blood (50:11)](https://drive.google.com/file/d/1IcajLEvoTw8n23291EnGBFKcXkwcHUD-/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3010 Audio](https://drive.google.com/file/d/1IcajLEvoTw8n23291EnGBFKcXkwcHUD-/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3010_PREV_1132_The_Deposit_Between_the_Injection_and_the_Blood.m4a)
-## Chapter 103 (File № 267) — 60/40 Shock After the Vomiting Stopped—and the Desert Gourd’s Chemical Trap
+## Chapter 106 (File № 267) — 60/40 Shock After the Vomiting Stopped—and the Desert Gourd’s Chemical Trap
 
 *Why stationary desert vines synthesize boil-proof triterpenoids under stress, how plasma depletion makes a bleeding patient’s red-cell count look deceptively robust, and why unexpected bitterness is an instant culinary eject button.*
 
@@ -6993,7 +7194,7 @@ Poison Control and Hong Kong Centre for Food Safety (Issue 172) guidance turn bo
 # Part IV: The Gym, Trail & Vacation
 *Fitness heroics, hostile wildlife, and biology having a bad day outside.*
 
-## Chapter 104 (File № 022) — The Pain That Outlasted the Class
+## Chapter 107 (File № 022) — The Pain That Outlasted the Class
 
 *How sixty minutes on a stationary bike can turn thigh muscle into microscopic wet concrete—and why a totally normal kidney test on Day 3 is no excuse to go home.*
 
@@ -7058,7 +7259,7 @@ Do not try to out-hack rhabdomyolysis from home. Painkillers mute nerve alarms w
 - **Podcast Transcript:** [Ep 2291 Verbatim Transcript in Google Drive (8,593 words)](https://drive.google.com/file/d/1kkBNDQdNIW9ztU1WYmUXJ6vSLpGfvo_W/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2291 Audio](https://drive.google.com/file/d/121KHZIPGGbHTDzAJsmdHM4bTm9_6a1vT/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2291_PREV_954_The_Pain_That_Outlasted_the_Class.m4a)
-## Chapter 105 (File № 023) — The Meal and the Match
+## Chapter 108 (File № 023) — The Meal and the Match
 
 *How a bowl of wheat noodles and an indoor badminton game acted as a two-digit immunological combination lock—dropping an 18-year-old's blood pressure to 80/40 before a single hive appeared.*
 
@@ -7124,7 +7325,7 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 - **Podcast Transcript:** [Ep 2286 Verbatim Transcript in Google Drive (6,784 words)](https://drive.google.com/file/d/1ywr48hx1dFJ0WK78TwSKIRUpjbW3KThG/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2286 Audio](https://drive.google.com/file/d/1twB6EcYUf07N12h7qV1bRp0y3atf4JpG/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2286_PREV_949_The_Meal_and_the_Match.m4a)
-## Chapter 106 (File № 024) — Struck by a 20-Kilogram Missile With Fins (and the Cold-Water Lung Flood)
+## Chapter 109 (File № 024) — Struck by a 20-Kilogram Missile With Fins (and the Cold-Water Lung Flood)
 
 *Why a thumbnail-sized rib graze from a leaping Spanish mackerel hid 950 milliliters of internal bleeding—and why cold-water scuba lungs flood worst on the way back up.*
 
@@ -7191,7 +7392,7 @@ Cold-water diving IPE flips the rescue playbook completely upside down. Because 
 - **Podcast Transcript:** [Ep 902 Verbatim Transcript in Google Drive (3,779 words)](https://drive.google.com/file/d/1ZSyWCTLxvaKclP9D6iVzSa-Z720wo9yj/view)
 - **Companion Audio (Google Drive):** [Stream Ep 902 Audio](https://drive.google.com/file/d/1xS5TWa2FxMYtjMEC66yUYo002X9Fzssp/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Surviving_Freak_Marine_Impacts_Diving_Edema_and_Sauna_Heat.m4a)
-## Chapter 107 (File № 025) — The Eye That Would Not Clear
+## Chapter 110 (File № 025) — The Eye That Would Not Clear
 
 *Why steroid eye drops for 'stubborn pink eye' quietly sent the security guards home while double-walled amoeba cysts tunneled across a 19-year-old's cornea.*
 
@@ -7257,7 +7458,7 @@ Two statistical guardrails keep perspective sharp. First, an odds ratio of 3.84 
 - **Podcast Transcript:** [Ep 2304 Verbatim Transcript in Google Drive (7,682 words)](https://drive.google.com/file/d/1js7br_h50PiWapatkxrgKBR22VUnWCLE/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2304 Audio](https://drive.google.com/file/d/1su-v4pTadMBiMg1DVm_n7NbyvFeGxPgC/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2304_PREV_967_The_Eye_That_Would_Not_Clear.m4a)
-## Chapter 108 (File № 026) — After the Flash, One Side Would Not Move
+## Chapter 111 (File № 026) — After the Flash, One Side Would Not Move
 
 *How a lightning strike knocked a 45-year-old field worker unconscious and paralyzed his entire right side without leaving a single burn mark—and why every bystander must ignore Hollywood lightning myths.*
 
@@ -7323,7 +7524,7 @@ If lightning drops someone nearby, junk the cartoon myth that their body stays e
 - **Podcast Transcript:** [Ep 2251 Verbatim Transcript in Google Drive (8,385 words)](https://drive.google.com/file/d/1-RoOdBGJOmi86EcmhuEmEf9CDhY-P8b9/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2251 Audio](https://drive.google.com/file/d/1eSRiDz50RNDdT2ydsqeMbKx9XLzq1nfn/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2251_PREV_942_After_the_Flash_One_Side_Would_Not_Move.m4a)
-## Chapter 109 (File № 027) — Fangs, Stingers & the Painless Bite You Sleep Through
+## Chapter 112 (File № 027) — Fangs, Stingers & the Painless Bite You Sleep Through
 
 *Why a single vineyard sting overwhelmed an immediate EpiPen without leaving a welt on the skin—and how one nocturnal banded krait silently killed three sleepers while mimicking a viper in the morgue.*
 
@@ -7390,7 +7591,7 @@ In snake country, bury two deadly folk habits forever. Never drink alcohol after
 - **Podcast Transcript:** [Ep 909 Verbatim Transcript in Google Drive (9,511 words)](https://drive.google.com/file/d/1vErQRQpb1VXsFF96iuaXk8SMaLJ6DhUd/view)
 - **Companion Audio (Google Drive):** [Stream Ep 909 Audio](https://drive.google.com/file/d/17v1nZ0jfI3X_3nSP-zlIkovQjCvGARvP/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Bee_Sting_Mastocytosis_Silent_Kraits_and_Travel_Myocarditis.m4a)
-## Chapter 110 (File № 028) — Paradoxical Undressing & the Heat That Comes Back After Cooling
+## Chapter 113 (File № 028) — Paradoxical Undressing & the Heat That Comes Back After Cooling
 
 *Why dying hikers unlace their boots in 10 °F snow while feeling engulfed in fire—and why a 'mild' 38.5 °C ear thermometer after race-day cooling can hide a seizing runner's multi-organ meltdown.*
 
@@ -7457,7 +7658,7 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 - **Podcast Transcript (Cold):** [Ep 1142 Verbatim Transcript in Google Drive (9,100 words)](https://drive.google.com/file/d/1HUNz4nT0SDxfXFKNEH63VuUkMSDosc8h/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2248 Audio](https://drive.google.com/file/d/1mw5mKGeFNGnxVTDgo0IZs1bSPuQc4-h5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2248_PREV_939_The_Temperature_That_Came_After_Cooling.m4a)
-## Chapter 111 (File № 043) — When Safety Gear Flips Sides: Belt Fulcrums, Helmet Rings, and Day-One Clots
+## Chapter 114 (File № 043) — When Safety Gear Flips Sides: Belt Fulcrums, Helmet Rings, and Day-One Clots
 
 *Why a displaced three-point belt tears the abdominal aorta inside an intact car cabin, how a full-face chin bar pops a skull like a bottle cap under an uncut scalp, and why clear leg veins never clear a post-crash lung clot.*
 
@@ -7522,7 +7723,7 @@ Blast physics offer the same invisible lesson. After an extension-cord welding s
 - **Podcast Transcript:** [Ep 908 Verbatim Transcript in Google Drive (3,417 words)](https://drive.google.com/file/d/14ql_UDJvlhS8j5bTrAAA0HpCfdelGsUx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 908 Audio](https://drive.google.com/file/d/1gmSv4siIczCaEJyRk9P3_fFirI5f7Fwt/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Seatbelt_Geometry_Helmet_Biomechanics_and_High_Speed_Crash_Survival.m4a)
-## Chapter 112 (File № 052) — Liquid Blades, Slipped Car Jacks & the 180-Second Shark Bleed
+## Chapter 115 (File № 052) — Liquid Blades, Slipped Car Jacks & the 180-Second Shark Bleed
 
 *How a 'non-lethal' pyrotechnic pepper gun severed both walls of an iliac artery, why a purple crushed face tricked surgeons into cracking a healthy chest, and why brooms never break a stray dog's jaw lock.*
 
@@ -7585,7 +7786,7 @@ On land, canine attacks fool both rescuers and crime labs. Di Nunzio and colleag
 - **Podcast Transcript:** [Ep 918 Verbatim Transcript in Google Drive (3,492 words)](https://drive.google.com/file/d/1irZUuPSC0BDWYO_940rInX6Rzbj6pG_G/view)
 - **Companion Audio (Google Drive):** [Stream Ep 918 Audio](https://drive.google.com/file/d/1joqpJlCAloMj0pgRgTpd6SShV5oc7gNr/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Shark_Femoral_Strikes_Dog_Packs_Car_Jacks_and_Pepper_Jet_Myths.m4a)
-## Chapter 113 (File № 071) — The Pool With Too Many Watchers—and the Blood That Turned to Acid
+## Chapter 116 (File № 071) — The Pool With Too Many Watchers—and the Blood That Turned to Acid
 
 *Why a tiled indoor swimming lesson can lull every adult on deck into assuming someone else is watching, how pH 6.67 and 95 minutes of CPR rewrote one teenager’s odds, and why a beating heart on the pool deck is never medical clearance.*
 
@@ -7649,7 +7850,7 @@ Nor should miracle machinery breed complacency. In Fiedler’s separate ten-year
 - **Podcast Transcript:** [Ep 2287 Verbatim Transcript in Google Drive (7,862 words)](https://drive.google.com/file/d/1ckBh0M-lcWl4TtS6Ak9Xze8nI534_B6i/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2287 Audio](https://drive.google.com/file/d/1Ky3mLRLBSce_fFjF5vpatZznnYh41Kex/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2287_PREV_950_The_Lesson_After_the_Rescue.m4a)
-## Chapter 114 (File № 084) — The Barbed Grass Seed Marching Beside His Heart
+## Chapter 117 (File № 084) — The Barbed Grass Seed Marching Beside His Heart
 
 *Why a dry meadow’s one-way botanical harpoon can slip invisibly into a dog’s chest, survive negative fluid cultures and normal Doppler readings, and wrap the heart in 700 milliliters of crushing fluid.*
 
@@ -7711,7 +7912,7 @@ PDSA (July 2020) and Blue Cross (March 2023) guidance translates that botanical 
 - **Companion Audio:** [Ep 2311 Audio Stream — The Awn Beside the Heart (37:47)](https://drive.google.com/file/d/1pjMUj-sNqyl1aHkO-gEM6k5C36Ttcoc-/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2311 Audio](https://drive.google.com/file/d/1pjMUj-sNqyl1aHkO-gEM6k5C36Ttcoc-/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2311_PREV_974_The_Awn_Beside_the_Heart.m4a)
-## Chapter 115 (File № 096) — Sweater Weather Outside, 112°F Behind the Glass
+## Chapter 118 (File № 096) — Sweater Weather Outside, 112°F Behind the Glass
 
 *Why a parked vehicle acts as a one-way infrared trap even on a crisp 72°F morning, why sweat-soaked clothes and a post-discovery temperature of 40.3°C never rule out heatstroke, and why a GPS 'arrived' ping is not a safe handoff.*
 
@@ -7775,7 +7976,7 @@ Preventing the tragedy means admitting human memory fails when routines shift—
 - **Companion Audio:** [Ep 2605 Audio Stream — The Van That Was Not Empty (44:17)](https://drive.google.com/file/d/1qp48Bz2TrN3LmpM3oZgfz7Wi8VATb3rc/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2605 Audio](https://drive.google.com/file/d/1qp48Bz2TrN3LmpM3oZgfz7Wi8VATb3rc/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2605_PREV_989_The_Van_That_Was_Not_Empty.m4a)
-## Chapter 116 (File № 143) — The Metal Staircase That Keeps Driving After You Hit the Floor
+## Chapter 119 (File № 143) — The Metal Staircase That Keeps Driving After You Hit the Floor
 
 *Why 76% of escalator casualties at a Swiss Level 1 trauma center required hospital admission, why one of two deaths was a heart attack before the fall while the other was blunt skull trauma, and why bystanders must never invent mechanical failures they did not witness.*
 
@@ -7840,7 +8041,7 @@ If someone does fall or get caught, call emergency services and facility staff i
 - **Podcast Transcript:** [Ep 2627 Verbatim Transcript in Google Drive (6,926 words)](https://drive.google.com/file/d/115mw-a_p1GB10PeUM-N0JGNPlVGLLtix/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2627 Audio](https://drive.google.com/file/d/1LjMw4MJjVF7aAX5XqE2Rf_ptE67Zodl6/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2627_PREV_1011_The_Step_That_Kept_Moving.m4a)
-## Chapter 117 (File № 155) — The Blunt Spear, the Normal White Count, and the Enzyme Nobody Checked
+## Chapter 120 (File № 155) — The Blunt Spear, the Normal White Count, and the Enzyme Nobody Checked
 
 *Why saying ‘fell off a bike’ at triage can hide a Grade III pancreatic rupture, why identical triple-normal enzyme spikes split into 48 ICU days versus a smoother ward stay, and why losing the pancreas tail often costs your spleen for life.*
 
@@ -7903,7 +8104,7 @@ Both survivors also paid a permanent anatomical tax. Because the splenic artery 
 - **Podcast Transcript:** [Ep 2639 Verbatim Transcript in Google Drive (8,693 words)](https://drive.google.com/file/d/16Z9bUtn9OOKZhPmYeAgdfDG4T5rtovxJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2639 Audio](https://drive.google.com/file/d/1bOHNzrlpdV1x-UEg_rWSwNw89WN6-fp_/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2639_PREV_1023_The_Handlebar_and_the_Hidden_Duct.m4a)
-## Chapter 118 (File № 167) — The Glass-Coated Tripwire Stretched Across Traffic
+## Chapter 121 (File № 167) — The Glass-Coated Tripwire Stretched Across Traffic
 
 *Why a festival string coated in glass powder turns a neighborhood commute into a silent razor wire, why a clean neck-vessel CT still missed torn muscles underneath, and why homemade bumper armor is a public-health dodge.*
 
@@ -7970,7 +8171,7 @@ If contact still happens, NHS cuts-and-grazes guidance (reviewed April 2026) def
 - **Podcast Transcript:** [Ep 2651 Verbatim Transcript in Google Drive (7,244 words)](https://drive.google.com/file/d/1miJ01Y67vwzXHr_XN_k4fZUetABx-lEs/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2651 Audio](https://drive.google.com/file/d/1vS0hvmH72VeNNXYpXBV4wEclz8zelciv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2651_PREV_1035_The_Thread_Across_the_Road.m4a)
-## Chapter 119 (File № 180) — 96% Oxygen, a Strong Wrist Pulse—and Bone Scissors Under the Collarbone
+## Chapter 122 (File № 180) — 96% Oxygen, a Strong Wrist Pulse—and Bone Scissors Under the Collarbone
 
 *Why a healthy 32-year-old swimmer’s arm kept ballooning on modern anticoagulation, why her spotless thrombophilia blood work never spotted the clogged drain, and why sometimes the chemistry is fine while the skeleton is pinching the pipe.*
 
@@ -8037,7 +8238,7 @@ Symptomatic Paget-Schroetter syndrome strikes only an estimated 1 to 2 per 100,0
 - **Companion Audio:** [Ep 2703 Audio Stream — The Vein Beneath the First Rib (1:00:59)](https://drive.google.com/file/d/1R5LmbFLZCSzJZjGFRHi_7kjCnlQoUgP3/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2703 Audio](https://drive.google.com/file/d/1R5LmbFLZCSzJZjGFRHi_7kjCnlQoUgP3/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2703_PREV_1048_The_Vein_Beneath_the_First_Rib.m4a)
-## Chapter 120 (File № 181) — Ventilator, IVIG, Plasma Exchange—and the Apple-Seed Culprit Under the Matted Hair
+## Chapter 123 (File № 181) — Ventilator, IVIG, Plasma Exchange—and the Apple-Seed Culprit Under the Matted Hair
 
 *How a four-year-old’s alert brain stayed trapped behind failing lungs and drooping eyelids through a normal CT, contrast MRI, IVIG, and plasma exchange—until one repeated scalp exam found an American dog tick hiding in plain sight.*
 
@@ -8104,7 +8305,7 @@ CDC prevention guidance (dated August 28, 2024; verified November 21, 2026) keep
 - **Companion Audio:** [Ep 2704 Audio Stream — The Paralysis Beneath the Hair (45:12)](https://drive.google.com/file/d/19p_epezm4hgT9NtcKXYtJzn0Hp9w-A0a/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2704 Audio](https://drive.google.com/file/d/19p_epezm4hgT9NtcKXYtJzn0Hp9w-A0a/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2704_PREV_1049_The_Paralysis_Beneath_the_Hair.m4a)
-## Chapter 121 (File № 182) — Drinking Water Is Not Sinus Water—And the Fungal Test That Hauled Up an Amoeba
+## Chapter 124 (File № 182) — Drinking Water Is Not Sinus Water—And the Fungal Test That Hauled Up an Amoeba
 
 *Why stomach acid digests what the olfactory nerve escorts straight to the brain, how a lab technician refusing to force a label unlocked an accidental cross-kingdom PCR discovery, and why adding table salt to holiday tap water sterilizes nothing.*
 
@@ -8171,7 +8372,7 @@ Biology explains the hazard cleanly. Chlorine fluctuates in warm building pipes,
 - **Companion Audio:** [Ep 2705 Audio Stream — The Water Had Another Route (39:15)](https://drive.google.com/file/d/18H5AaiD8p1tG95LHTHGFvq838A0A3jic/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2705 Audio](https://drive.google.com/file/d/18H5AaiD8p1tG95LHTHGFvq838A0A3jic/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2705_PREV_1050_The_Water_Had_Another_Route.m4a)
-## Chapter 122 (File № 187) — The Giant Marshmallow That Locked the Skull and Folded the Neck
+## Chapter 125 (File № 187) — The Giant Marshmallow That Locked the Skull and Folded the Neck
 
 *Why grippy foam blocks act like a vice rather than a slide, why 76.1 milliseconds of neck compression mimics a hydraulic press, and why moving your wrists never rules out a complete spinal cord injury below.*
 
@@ -8233,7 +8434,7 @@ The American Academy of Pediatrics (updated September 3, 2024) advises children 
 - **Companion Audio:** [Ep 2710 Audio Stream — The Foam Was Not a Neck Safeguard (51:17)](https://drive.google.com/file/d/1uMANJ23TNskyzTXxqJc1pS_TX92AHXwX/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2710 Audio](https://drive.google.com/file/d/1uMANJ23TNskyzTXxqJc1pS_TX92AHXwX/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2710_PREV_1055_The_Foam_Was_Not_a_Neck_Safeguard.m4a)
-## Chapter 123 (File № 197) — Clear Water, Roaring Pump, Missing Cover
+## Chapter 126 (File № 197) — Clear Water, Roaring Pump, Missing Cover
 
 *Why a 40-centimeter grate imprint on a teenager’s back and a trapped foot under a watchful mother’s eyes dismantle “just watch your kids,” and why 70.8% of surveyed UK pool-holiday operators never inspected a single drain.*
 
@@ -8299,7 +8500,7 @@ If entrapment occurs, shout explicitly that pool equipment is trapping someone�
 - **Companion Audio:** [Ep 2720 Audio Stream — The Pool Had Another Hazard (42:32)](https://drive.google.com/file/d/1BNUpyg8VBTk7sURVLi8k8tnf3S02mUPb/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2720 Audio](https://drive.google.com/file/d/1BNUpyg8VBTk7sURVLi8k8tnf3S02mUPb/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2720_PREV_1065_The_Pool_Had_Another_Hazard.m4a)
-## Chapter 124 (File № 200) — The Stencil Built by Sleeves, Sap, and Sunlight
+## Chapter 127 (File № 200) — The Stencil Built by Sleeves, Sap, and Sunlight
 
 *Why phytophotodermatitis is neither a heat burn nor a poison-ivy allergy, why 23 mothers tried to scrub a 1984 lime outbreak off as stubborn dirt, and why dividing by zero is undefined—not “infinite risk.”*
 
@@ -8363,7 +8564,7 @@ Upstream prevention does not mean banning limes from summer camp—eating citrus
 - **Companion Audio:** [Ep 2752 Audio Stream — The Sun Completed the Exposure (50:32)](https://drive.google.com/file/d/126_ZAobHbGbChy4Jx8NPKozVTkXnWv94/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2752 Audio](https://drive.google.com/file/d/126_ZAobHbGbChy4Jx8NPKozVTkXnWv94/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2752_PREV_1068_The_Sun_Completed_the_Exposure.m4a)
-## Chapter 125 (File № 203) — Zero Clots on CT, 13.8 Hemoglobin—and a Dying Spleen at Sea Level
+## Chapter 128 (File № 203) — Zero Clots on CT, 13.8 Hemoglobin—and a Dying Spleen at Sea Level
 
 *Why an unblocked main artery never clears a microscopic bottleneck, what a 40% HbS fraction actually measures, and why driving down the mountain never reverses dead tissue.*
 
@@ -8430,7 +8631,7 @@ Long-term, knowledge replaces panic with planning. The CDC Yellow Book tags sick
 - **Companion Audio:** [Ep 2755 Audio Stream — The Spleen After the Ascent (54:58)](https://drive.google.com/file/d/1lFnYIfSg3S5nPptKcbqVYKdjmcULfrL7/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2755 Audio](https://drive.google.com/file/d/1lFnYIfSg3S5nPptKcbqVYKdjmcULfrL7/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2755_PREV_1071_The_Spleen_After_the_Ascent.m4a)
-## Chapter 126 (File № 212) — GCS 15, ‘Short of Breath’—and Thirteen Broken Ribs Under a Farm Gate
+## Chapter 129 (File № 212) — GCS 15, ‘Short of Breath’—and Thirteen Broken Ribs Under a Farm Gate
 
 *Why alertness and steady blood pressure never inventory internal wreckage, why an unperformed ultrasound isn’t a negative result, and how local newspapers missed one in three fatal cattle incidents.*
 
@@ -8497,7 +8698,7 @@ Upstream prevention belongs on Britain’s Health and Safety Executive (HSE) liv
 - **Companion Audio:** [Ep 2764 Audio Stream — The Gate Between the Farmer and the Cow (44:45)](https://drive.google.com/file/d/1rqAlMCOZjye5nw0Du64_FlCMXGaUgHIF/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2764 Audio](https://drive.google.com/file/d/1rqAlMCOZjye5nw0Du64_FlCMXGaUgHIF/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2764_PREV_1080_The_Gate_Between_the_Farmer_and_the_Cow.m4a)
-## Chapter 127 (File № 220) — 98% Oxygen, Sharp Pinprick—and a Silent Substation Inside His Spine
+## Chapter 130 (File № 220) — 98% Oxygen, Sharp Pinprick—and a Silent Substation Inside His Spine
 
 *Why perfect blood pressure and sharp pinprick sensation never clear a failing spinal cord, how one mosquito-borne virus executes two incompatible nerve attacks, and why kitchen-oil repellents fail the biology test.*
 
@@ -8564,7 +8765,7 @@ Upstream, 2026 CDC and EPA guidance is blunt: no licensed human WNV vaccine or p
 - **Companion Audio:** [Ep 2774 Audio Stream — The Weakness Inside the Spinal Cord (44:21)](https://drive.google.com/file/d/13Nyfek1X1IDRosZTWMcs_xbsWMxcdjUO/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2774 Audio](https://drive.google.com/file/d/13Nyfek1X1IDRosZTWMcs_xbsWMxcdjUO/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2774_PREV_1090_The_Weakness_Inside_the_Spinal_Cord.m4a)
-## Chapter 128 (File № 225) — One Centimeter Between His Teeth, Spotless Blood Work—and a Ghost Cutting the Brake Lines
+## Chapter 131 (File № 225) — One Centimeter Between His Teeth, Spotless Blood Work—and a Ghost Cutting the Brake Lines
 
 *Why tetanus leaves zero fingerprints on a metabolic panel, why surviving the disease still buys zero immunity, and how seven of nine California care-seekers fell through the prophylaxis net.*
 
@@ -8631,7 +8832,7 @@ Upstream, protection is a document and a plan. Ask a clinician to review verifie
 - **Companion Audio:** [Ep 2779 Audio Stream — The Jaw and the Missing Protection (42:12)](https://drive.google.com/file/d/1Fj1fwAYgavJw5eJr1nbSZpKHlukLWJv0/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2779 Audio](https://drive.google.com/file/d/1Fj1fwAYgavJw5eJr1nbSZpKHlukLWJv0/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2779_PREV_1095_The_Jaw_and_the_Missing_Protection.m4a)
-## Chapter 129 (File № 241) — Zero External Scratches, Lactate at 27.4—and the Sea Turtle That Swam Home With the Bends
+## Chapter 132 (File № 241) — Zero External Scratches, Lactate at 27.4—and the Sea Turtle That Swam Home With the Bends
 
 *Why holding a single breath never makes an ancient diver immune to Henry’s law, how a snapping flipper can signal agonizing bubbles rather than grit, and why counting rescues at the boat’s rail cooks the conservation books.*
 
@@ -8696,7 +8897,7 @@ On the water, U.S. NOAA public guidance (explicitly U.S. regional policy, not gl
 - **Companion Audio:** [Ep 2912 Audio Stream — The Bubbles After the Net (56:44)](https://drive.google.com/file/d/1NMlyhQ0_CSe71cUR18JILhV-PwDXGZmH/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2912 Audio](https://drive.google.com/file/d/1NMlyhQ0_CSe71cUR18JILhV-PwDXGZmH/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2912_PREV_1109_The_Bubbles_After_the_Net.m4a)
-## Chapter 130 (File № 246) — Singed Feathers Under a Power Pole—and the Fresh Metal Pellets Hiding Inside the Burn
+## Chapter 133 (File № 246) — Singed Feathers Under a Power Pole—and the Fresh Metal Pellets Hiding Inside the Burn
 
 *Why X-ray attenuation outvotes naked-eye burns, how one hundred and seventy-five eagles in two different papers became a statistical ambush, and why a brightly colored wire diverter never stops a rifle.*
 
@@ -8759,7 +8960,7 @@ Once professionals take custody, the rule is simple: match prevention to the dia
 - **Companion Audio:** [Ep 2918 Audio Stream — The Burn Marks and the Pellets (47:28)](https://drive.google.com/file/d/1HIM4o5ck4evrdTK1W0fQ0Fmfsx_LBrNB/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2918 Audio](https://drive.google.com/file/d/1HIM4o5ck4evrdTK1W0fQ0Fmfsx_LBrNB/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2918_PREV_1115_The_Burn_Marks_and_the_Pellets.m4a)
-## Chapter 131 (File № 263) — Three Parasites per Thousand Red Cells, Room Air Comfort—and an Immune System Bombing Its Own Fleet
+## Chapter 134 (File № 263) — Three Parasites per Thousand Red Cells, Room Air Comfort—and an Immune System Bombing Its Own Fleet
 
 *Why an 8.5% reticulocyte percentage can lie without an absolute count, how a ‘wanted poster’ antibody test differs from a destructive ‘GPS tracker’ DAT, and why 97.7% inter-lab PCR agreement still lets dormant parasites slip past.*
 
@@ -8822,7 +9023,7 @@ That split defines the Tale of Two Clocks: erratic organism detection versus mon
 - **Companion Audio:** [Ep 3009 Audio Stream — The Parasite and the Antibody (57:26)](https://drive.google.com/file/d/1Z8kULszAr_o4R0i0C5KBMmtKT3hSWo-l/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3009 Audio](https://drive.google.com/file/d/1Z8kULszAr_o4R0i0C5KBMmtKT3hSWo-l/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3009_PREV_1131_The_Parasite_and_the_Antibody.m4a)
-## Chapter 132 (File № 268) — Unbroken Skin, Sliced Viscera—and the Sudden Vagal Cliff in a Safe Harness
+## Chapter 135 (File № 268) — Unbroken Skin, Sliced Viscera—and the Sudden Vagal Cliff in a Safe Harness
 
 *Two separate ways a vertical line turns lethal—blunt internal shear beneath intact skin without a harness, and a three-minute vagal plunge when you hang still inside a good one—plus why propping rescued climbers upright had physiology backward for fifty years.*
 
@@ -8887,7 +9088,7 @@ ICAR MedCom 2023 and OSHA 29 CFR 1926.502(d) establish two survival rulesets. Fi
 - **Companion Audio:** [Ep 3014 Audio Stream — The Harness and the Sudden Drop (48:39)](https://drive.google.com/file/d/1Gima2ogJnhGolmDBiB37DZ0FAmeutp6M/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3014 Audio](https://drive.google.com/file/d/1Gima2ogJnhGolmDBiB37DZ0FAmeutp6M/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3014_PREV_1136_The_Harness_and_the_Sudden_Drop.m4a)
-## Chapter 133 (File № 271) — Thirty Seconds of Walking Without a Pulse—and the Verdict That Flipped a Month Later
+## Chapter 136 (File № 271) — Thirty Seconds of Walking Without a Pulse—and the Verdict That Flipped a Month Later
 
 *Why residual cerebral oxygen lets a quivering heart walk across the pitch, how acute resuscitation labs camouflage chronic heart muscle disease at discharge, and why chest pads never replace a two-minute AED.*
 
@@ -8952,10 +9153,140 @@ Against the 15 drowning, trauma, and lightning arrests—where 10 of 15 (66.7%, 
 - **Companion Audio:** [Ep 3017 Audio Stream — Thirty Seconds on the Pitch, One Month in the Clinic (1:04:50)](https://drive.google.com/file/d/1OWBG03LHRJlScNfJXIV16IcaAw__7n5F/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3017 Audio](https://drive.google.com/file/d/1OWBG03LHRJlScNfJXIV16IcaAw__7n5F/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3017_PREV_1139_Thirty_Seconds_on_the_Pitch_One_Month_in_the_Clinic.m4a)
+## Chapter 137 (File № 273) — 45°C Denatures the Venom, 60°C Cooks Your Foot—and the Bacteria Waiting Under Both
+
+*Why backward-pointing teeth leave radiolucent venom sheaths behind on plain X-rays, how one journal typo could add a third-degree scald to an ischemic ulcer, and why Amazon rivers behave differently from Seal Beach surf.*
+
+- **Part:** Part IV · The Gym, Trail & Vacation
+- **Companion Episode:** Ep 3019 (46:28, 7,885 spoken words)
+- **Looks Like:** A sharp river-bottom or surf puncture you can ‘cure’ either by pouring scalding 60°C kettle water or folk remedies onto it—or by trusting three days of leftover cephalexin once the first afternoon’s pain fades
+- **Actually Is:** A two-act injury: thermolabile vasoconstrictive venom softened by safe 43–45°C water today, followed days later by retained radiolucent spine sheath debris and cephalexin-resistant Aeromonas or Vibrio necrosis
+- **Cause / Mechanism / Manner:** Necrotizing freshwater Potamotrygonidae stingray ulcers complicated by severe leukocytosis (WBC 30 x 10^3/uL), CRP up to 178.01 mg/L, cephalexin treatment failure, and prolonged 31-day to 6-month tissue reconstruction | Bilateral retroserrated vasodentine spines lacerate tissue on withdrawal and shear off radiolucent integumentary venom sheaths releasing vasoconstrictive, proteolytic toxins (serotonin, 5'-nucleotidase, phosphodiesterase, hyaluronidase), creating ischemic necrotic beds colonized by freshwater Aeromonas/Gram-negative rods or marine Vibrio species | Amazonian Clinical Series & 393-Patient Prospective Surf Cohort
+- **Avoidability:** High (stingray shuffle, tested 43–45°C soak & Aeromonas/Vibrio follow-up) | **False Reassurance:** “Hotter water works faster—plus the ER X-ray saw no bone fragment and urgent care already gave me three days of cephalexin.”
+
+### Two Fishermen in Roraima, One Failed Cephalexin Bottle, and −125 mmHg of Foam
+
+Step straight down onto river silt in the Amazon basin and a camouflaged freshwater stingray (Potamotrygonidae) whips its tail upward in a reflex arc that ends Act One in a tenth of a second and starts Act Two forty-eight hours later. In Janio Nattrodt, Roberto Carbonell, Manuela Pucca, and colleagues’ March 2025 Frontiers in Medicine report from Boa Vista, Roraima (where neither bedside vitals, lab reference intervals, culture species, nor X-rays were printed), Case 1—a 59-year-old fisherman with hypertension and type 2 diabetes—took a sting on his left outer ankle and dutifully swallowed 3 days of urgent-care oral cephalexin. By day 6 he reached the hospital with a spreading necrotic ulcer and C-reactive protein at 178.01 mg/L (WBC 13.18 × 10^3/µL). Eighteen days of intravenous ciprofloxacin plus clindamycin, surgical debridement, and collagenase dressings cut his CRP by 90.2% (to 17.46 mg/L), yet closing that open ankle ulcer by secondary intention still took six full months after discharge.
+
+Case 2 had youth and zero comorbidities on his side—and deteriorated even faster. Just 48 hours after a stingray struck his right inner ankle and dorsal foot, the healthy 29-year-old fisherman arrived febrile and in agony with flaccid central necrosis, frank pus, a white blood cell count of 30 × 10^3/µL (94.8% neutrophils), and CRP at 159.51 mg/L. Clinicians escalated antibiotics to piperacillin-tazobactam, debrided dead tissue on hospital day 11, applied continuous −125 mmHg negative-pressure wound therapy across an open-pore foam dressing for 8 days to drain edema and mechanically tug fibroblasts into a clean granulation bed, and placed an autologous split-thickness skin graft on day 23—cutting CRP by 97.2% (to 4.41 mg/L) before discharge on day 31.
+
+### Why First-Gen Cephalosporins Bounce Off River Mud—and Catching a Dangerous 60°C Print Slip
+
+Anatomy explains why stingray wounds rot from the inside out. The spine’s bilateral retroserrated teeth slide in smoothly and saw tissue on withdrawal, stripping off the ray’s fragile venom-producing integumentary sheath inside the wound. While protein toxins—serotonin, 5'-nucleotidase, phosphodiesterase, proteases—clamp microvessels shut into ischemic necrosis (89.2% of hospitalized patients in a 10-year Belém series required debridement), freshwater mucus and river mud seed Aeromonas hydrophila and Gram-negative bacilli carrying inducible chromosomal beta-lactamases that laugh at first-generation cephalosporins like cephalexin, whereas saltwater stings seed Vibrio vulnificus, Photobacterium damselae, and Mycobacterium marinum. Folk poultices of urine, coffee grounds, or chewed herbs merely pack extra bacteria into vasoconstricted tissue—and plain X-rays routinely miss weakly mineralized cartilaginous spine tips and 100% of retained venom sheaths, requiring high-resolution ultrasound or MRI whenever pain lingers.
+
+Reading primary literature critically also means catching dangerous numbers before they scald a patient. Nattrodt’s Introduction prints ‘approximately 60°C’ for hot-water immersion—a temperature that causes full-thickness human skin burns in roughly five seconds, especially in a venom-numbed or diabetic foot! Verified toxicology and StatPearls guidance cap immersion strictly at non-scalding 43–45°C (110–113°F) for 30 to 90 minutes, always tested first on an uninjured hand or forearm.
+
+### 393 Seal Beach Stings, Shifting Denominators, and Two Clocks From Surf to Riverbank
+
+Before concluding every stingray poke ends under a skin graft, compare Roraima’s tertiary referral ward with Robert Katzer, Carl Schultz, Kevin Pham, and Micaela Sotelo’s 2022 prospective cohort of 393 consecutive round-stingray (Urobatis halleri) victims soaked immediately at Seal Beach lifeguard headquarters. Watching denominators prevents misreading follow-up math: 313 of 393 (79.6%) completed the 1-week phone check and 279 (71.0%) completed 1 month (29.0% lost). Among 311 reporting location, 97.7% (304/311) struck the wading limb—foot 232 (74.6%; Abstract prints a 234 slip), toe 47 (15.1%), ankle 25 (8.0%). Just over half (163/313 = 52.1%) were pain-free by week 1, 93.5% (261/279) resolved or improved by month 1, 82.7% (259/313) took zero antibiotics, 2 foreign bodies came out, and zero patients needed IV antibiotics or admission—though ambulance transfers were excluded up front, clean Pacific surf carries far less organic necrosis than warm Amazonian Potamotrygonidae venom, and Table 4’s link between oral antibiotics and month-1 pain (P < .001) reflects confounding by indication (sicker feet got pills).
+
+So survival splits cleanly across two windows. In the first 60 minutes, exit the shallows, control bleeding beside any visible spine without pulling neck, chest, abdominal, joint, or deep vascular barbs, rinse with clean water or saline (never urine), soak peripheral limb stings in tested 43–45°C water, and seek urgent care immediately for trunk/deep wounds, diabetes, immunocompromise, or systemic symptoms—then re-check days 3–14 for secondary infection needing fluoroquinolone/doxycycline/piperacillin-tazobactam-class coverage and ultrasound. Before stepping in, shuffle your feet across sand, probe murky riverbeds with a wading stick in ankle-armored boots, and use long-handled dehookers on deck.
+
+### RED FLAGS · TEST THE WATER ON YOUR GOOD HAND AND WATCH DAYS 3 TO 14 — Denaturing Venom Safely Without Cooking Skin or Missing Retained Sheaths
+
+- Cap hot-water immersion at 43–45°C (110–113°F): Always test bath temperature on an uninjured hand first—never pour 60°C kettle water onto a venom-numbed or diabetic foot, and never apply urine, mud, or herbal poultices.
+- Never yank spines from the trunk, neck, groin, or joints: Retroserrated teeth shred vessels on withdrawal; pad deep or proximal spines in situ for surgical extraction.
+- Do not trust plain X-rays or cephalexin if redness spreads: Retained venom sheaths and cartilaginous tips are radiolucent (ask for ultrasound or MRI), and freshwater Aeromonas / marine Vibrio ignore standard cephalexin.
+- Do the stingray shuffle before you wade: Slide feet forward so buried rays bolt ahead of your toes, use wading sticks and puncture-resistant ankle boots in tropical rivers, and handle landed rays with long-handled dehookers.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · FRESHWATER OR MARINE STINGRAY ENVENOMATION
+*Wade out safely, test 43–45°C water on an unhurt hand, leave deep barbs alone, and track days 3–14.*
+
+1. **EXIT THE WATER AND STABILIZE ANY DEEP OR TRUNK SPINE:** Sit down onshore immediately; apply pressure beside bleeding punctures, and NEVER pull a spine impaled in the neck, chest, abdomen, groin, joint space, or deep calf—pad it in place for surgeons.
+2. **SOAK DISTAL LIMB STINGS IN TESTED 43–45°C (110–113°F) WATER:** Rinse surface sand with clean water or saline (never urine or mud), dip your uninjured hand first to confirm the water is hot-tub warm rather than scalding, and immerse 30–90 minutes to denature thermolabile venom.
+3. **SEEK IMMEDIATE CARE FOR HIGH-RISK HOSTS OR RETAINED BARBS:** Go straight to medical care for diabetes, immunocompromise, deep/joint punctures, systemic symptoms (dizziness, nausea, cramps, breathing trouble), or visible/suspected retained spine fragments.
+4. **ESCALATE BEYOND CEPHALEXIN IF PUS OR ULCERS APPEAR:** Inspect daily through day 14: worsening redness, pus, fever, or necrotic skin demands ultrasound/MRI for radiolucent sheath debris and antibiotics covering Aeromonas (freshwater) or Vibrio (saltwater).
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **Amazonian NPWT Series (Nattrodt 2025)** | Nattrodt JJM et al. (2025), Front Med 12:1536540 (PMID 40130256 · PMC11931577 · doi: 10.3389/fmed.2025.1536540) · Case 1 (59M diabetic fisherman, Mucajaí): worsened after 3 d oral cephalexin; day-6 necrotic ankle ulcer, WBC 13.18x10^3/uL, CRP 178.01 -> 17.46 mg/L (-90.2%) on 18 d IV ciprofloxacin+clindamycin & collagenase, needing 6 mo secondary closure |
+| **Case 2 Rapid Necrosis & −125 mmHg Vacuum** | Case 2 (healthy 29M fisherman, Amajari): admitted 48 h post-sting with fever, pus, central necrosis, WBC 30x10^3/uL (94.8% NEU), CRP 159.51 mg/L; escalated to piperacillin-tazobactam, day-11 debridement, 8 d continuous −125 mmHg NPWT foam, day-23 autologous skin graft, CRP 4.41 mg/L (-97.2%), discharged day 31 |
+| **60°C Scald Error & Radiolucent Sheath Trap** | Nattrodt’s Introduction prints ‘approximately 60°C’—a third-degree burn hazard corrected to 43–45°C (110–113°F) tested on an uninjured limb. Plain X-rays detect calcified vasodentine fragments but miss weakly mineralized cartilage tips and 100% of sheared venom sheaths (use ultrasound/MRI) |
+| **Seal Beach Prospective Cohort (Katzer 2022)** | Katzer RJ, Schultz C, Pham K, Sotelo MA (2022), Prehosp Disaster Med (PMID 35392997 · PMC9118052 · doi: 10.1017/S1049023X22000565) · 393 consecutive Urobatis halleri stings soaked at lifeguard station: 313/393 (79.6%) completed wk 1; 279/393 (71.0%) completed mo 1; 304/311 (97.7%) struck lower limb (foot 74.6%, toe 15.1%, ankle 8.0%) |
+| **Natural History & Indication Confounding** | Pain-free in 163/313 (52.1%) at wk 1; resolved/improved in 261/279 (93.5%) at mo 1 (5.4% unchanged). 245/313 (78.3%) needed no doctor, 259/313 (82.7%) took no antibiotics, 2 foreign bodies removed, 0 admissions (ambulance transfers excluded; Table 4 antibiotic-pain link P<.001 reflects indication bias) |
+| **StatPearls (2026) & CDC Yellow Book Rules** | Charnigo et al., StatPearls Stingray Sting (updated Sept 14, 2026) & CDC Yellow Book: 30–90 min soak at 43–45°C, clean water/saline irrigation, tetanus update, non-removal of proximal/trunk/joint barbs, and targeted Aeromonas (freshwater) or Vibrio (saltwater) therapy for high-risk hosts or evolving cellulitis |
+
+### Primary Sources & Companion Links
+
+- **Primary Amazonian Series:** [Nattrodt JJM et al. (2025) — Case report: Clinical management of freshwater stingray wounds using negative pressure therapy (Front Med 12:1536540 · PMID 40130256 · PMC11931577 · doi: 10.3389/fmed.2025.1536540)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11931577/)
+- **Prospective Beach Cohort:** [Katzer RJ, Schultz C, Pham K, Sotelo MA (2022) — The Natural History of Stingray Injuries (Prehosp Disaster Med · PMID 35392997 · PMC9118052 · doi: 10.1017/S1049023X22000565)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9118052/)
+- **Clinical Toxicology Reference:** [Charnigo A, Thiele G, Kong EL, Regina AC — Stingray Sting, StatPearls (NCBI Bookshelf NBK539785, updated Sept 14, 2026)](https://www.ncbi.nlm.nih.gov/books/NBK539785/)
+- **Travel & Marine Medicine Guidance:** [U.S. CDC Yellow Book — Marine Envenomations & Waterborne Vibrio/Aeromonas Wound Care](https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/zoonotic-exposures-bites-stings-scratches-other-hazards)
+- **Podcast Transcript:** [Ep 3019 Verbatim Transcript in Google Drive (7,885 words)](https://drive.google.com/file/d/1u1Wbfs0Mq6tqRh3TzzbkpbC8NlWWVggJ/view)
+- **Companion Audio:** [Ep 3019 Audio Stream — The Barb Beneath the Current (46:28)](https://drive.google.com/file/d/1SOcGIQd-LsEyIgqtPiQMYU7-70sDPKH3/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3019 Audio](https://drive.google.com/file/d/1SOcGIQd-LsEyIgqtPiQMYU7-70sDPKH3/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3019_PREV_1141_The_Barb_Beneath_the_Current.m4a)
+## Chapter 138 (File № 277) — Why Moving Across a Waterline Breaks the Time-of-Death Equation—and How ‘Grave Wax’ Saved a Tattoo 350 km Away
+
+*How rising floodwaters accelerate sloughing while receding shorelines freeze surface scores into leathery shells, and how Clostridium enzymes cast wounds and tattoos in insoluble calcium soap.*
+
+- **Part:** Part IV · The Gym, Trail & Vacation
+- **Companion Episode:** Ep 3023 (1:01:35, 9,914 spoken words)
+- **Looks Like:** A single textbook Accumulated Degree-Day formula that pinpoints an exact day of death along a receding reservoir—or a sea-battered body 350 km downcoast too decomposed to preserve wounds or identity
+- **Actually Is:** Divergent two-environment taphonomy (land-to-water surging to 79–92% skeletonization while water-to-land desiccates into R^2 = 0.48 leathery crusts)—paired with waxy adipocere saponification locking in stab tracks and tattoos
+- **Cause / Mechanism / Manner:** Severe postmortem-interval (PMI) misestimation when remains cross between subaerial land and freshwater—contrasted with antemortem wound and tattoo preservation via rapid tropical adipocere saponification | Land-to-water submergence rehydrates desiccated tissues to accelerate sloughing (Day-14 STBS 27.71–32.08), whereas water-to-land stranding bakes wet skin into a mummified shell masking internal larval decay (degrading logADD R^2 to 0.48); meanwhile anaerobic bacterial hydrogenation converts unsaturated adipose fatty acids into insoluble palmitic/stearic soaps | Controlled Johannesburg Transition Study & 3-Case Medico-Legal Series
+- **Avoidability:** High (non-disturbance of shoreline scenes, waterline logging & multi-modal ID) | **False Reassurance:** “Pull the body up onto dry bank grass before police arrive—and one standard Accumulated Degree-Day chart will give the family an exact date of death.”
+
+### Twelve Shorelines in Johannesburg—and the Day-Eight Score Drop That Fooled the Equation
+
+Real bodies along rivers, storm drains, and reservoirs rarely stay politely in one element: flash floods swallow dry banks, dam releases strand submerged victims on hot mud, and well-meaning hikers haul shoreline discoveries onto dry grass. To measure what crossing a waterline actually does to forensic clocks, Alexandra Helen Lindsay, Lawrence Hill, and Craig Adam Keyes (International Journal of Legal Medicine, June 2026) tracked 12 farm-donated natural-death juvenile piglets (1.5–6 kg, under University of the Witwatersrand ethics waiver) across 14 austral-summer days at the Johannesburg Forensic Pathology Service lot—moving five from 7 days of shaded land into 30-liter freshwater tubs, moving five from 7 days of freshwater onto shaded concrete, and holding static land and water controls alongside hourly Maxim iButton temperature loggers.
+
+At Day 7, right before crossing the boundary, both groups sat at virtually identical Standardized Total Body Scores: 17.4 (49.7% of the 35-point scale) on land versus 17.5 (raw aquatic TADS 12.0/24 = 50.0%) in water. Seven days later, their clocks had split into two different universes (p <= 0.001). Remains moved from land into water rehydrated, macerated, and sloughed rapidly to STBS 27.71–32.08 (79.2–91.7% of scale, beating the 26.00 static terrestrial control while keeping tight logADD linearity, R^2 = 0.70–0.93). Remains moved from water onto warm concrete did the opposite: Day 8 showed an immediate apparent score drop (a mathematical scale-switch artifact from aquatic TADS to terrestrial ATBS, not miraculous biological healing!), followed by rapid surface baking into dark leathery mummified crusts (Day-14 STBS 19.5–25.5) while trapped maggots kept hollowing out the interior—crashing logADD R^2 as low as 0.48 (leaving 52% of variance unexplained) and proving why adult human cases need explicit bounds rather than 1.5–6 kg piglet point-estimates.
+
+### Nature’s Waterproof Plaster Cast: Two-Day Grave Wax and a Forearm Cross 350 Kilometers Away
+
+Water and wet soil do not always erase evidence; under warm, moist, oxygen-poor conditions, chemistry sometimes casts the body in soap. First named adipocere by Antoine François de Fourcroy in Paris in 1789 (and synthesized biochemically in Leticia Caballero-Moreno and colleagues’ 2024 review), ‘grave wax’ forms when intrinsic lipases and anaerobic bacteria led by Clostridium perfringens hydrolyze 90–99% adipose triglycerides into free fatty acids, then hydrogenate liquid unsaturated oleic, linoleic, and palmitoleic acids into rigid saturated palmitic, stearic, myristic, and 10-hydroxystearic acids that bind calcium, sodium, and magnesium into an insoluble waxy armor.
+
+Temperate textbooks often claim adipocere takes weeks to months, yet U. Aravindan, M. Senthil Kumaran, R. Rajesh, and colleagues’ May 2025 Cureus autopsy series from tropical South India proved how fast warm waterlogged microenvironments work. In Case 1, a 75-year-old murder victim dismembered into eight pieces and sacked in a waterlogged dump yard formed whole-body whitish soft adipocere within just ~2 days (PMI 2–3 days)—preserving his facial features and crisp single-edged margins on three antemortem stab wounds distinct from postmortem cuts. In Case 2, 10–12 days under damp sand and tarpaulin preserved both a clavicular surgical scar and an occipital C1–C2 chop wound with antemortem trabecular bone bleeding. And in Case 3, a 50-year-old Kerala fisherman washed ashore ~350 km away 10 days after his boat capsized arrived with an exposed skull and scavenged fingers, yet yellowish-white waxy adipocere preserved a ventral right forearm cross tattoo alongside a wrist sacred thread—guiding inter-district identification backed by molar-tooth DNA and bone-marrow diatom checks.
+
+### Why Dragging a Body Ten Feet Wrecks Both Clocks—and Giving Families Honest Answers
+
+Put Johannesburg’s broken regression lines beside Kerala’s 350-kilometer drift and U.S. National Institute of Justice 2024 Death Investigation rules snap into focus across two real-world decisions. First, in the opening minutes when kayak paddlers, anglers, or first responders spot remains along a bank or floodline, once absence of life is clear, never drag submerged remains onto dry sun-baked concrete, never rinse silt or larvae off skin, and never strip wet tarpaulins before scene investigators photograph exact high-water marks, substrate contact, shade, and both air and water temperatures—because shifting a wet body into dry air starts the exact mummified-crust artifact Lindsay’s team measured, while rough hauling tears fragile soft adipocere wound margins.
+
+Second, inside the mortuary and family conference room, single-environment ADD tables must never be overstated as stopwatch times of death whenever flood gauges, dam releases, tides, or scavenging suggest a transition. Honest forensic medicine triangulates dam/weather logs, entomological succession, preserved adipocere wound vitality, and gold-standard scientific identification—dental radiographs, fingerprints, orthopedic hardware, and molar/petrous DNA rather than grief-stricken visual guesses alone—giving missing-person families transparent interval bounds that survive courtroom scrutiny.
+
+### RED FLAGS · NEVER DRAG SHORELINE REMAINS OR QUOTE ONE EQUATION ACROSS TWO WORLDS — Preserving the Waterline Boundary Today and Triangulating Honest Timelines Tomorrow
+
+- Secure shoreline scenes in place once death is clear: Pulling submerged remains onto dry banks triggers rapid leathery crusting, alters arthropod/scavenger evidence, and tears fragile soft-adipocere wound edges.
+- Log water, air, and flood-gauge history together: Record exact waterline height, shade, water/soil temperature, and municipal dam or rainfall records before water-bag recovery and refrigerated transport.
+- Never plug two-environment cases into a static ADD formula: Crossing from water to land dropped logADD R^2 to 0.48 in controlled trials—report transparent PMI intervals, never false single-hour precision.
+- Check adipocere for hidden wounds and confirm ID scientifically: Even when tropical grave wax forms in 2–14 days and preserves tattoos or scars, always back visual leads with dental, radiographic, fingerprint, or molar/bone DNA verification.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · DISCOVERING SHORELINE, FLOODLINE, OR WATERWAY REMAINS
+*Ensure personal water safety, leave the waterline undisturbed, and protect every chronological clue.*
+
+1. **KEEP BYSTANDERS OUT OF CURRENTS AND CALL AUTHORITIES FROM SHORE:** Never wade into swift currents, flood channels, or steep riprap banks; drop a GPS pin and landmark description for emergency dispatch immediately.
+2. **NEVER DRAG SUBMERGED OR STRANDED REMAINS ONTO DRY GROUND:** Once death is unmistakable, leave remains, wrappings, and debris untouched at the waterline—moving wet tissue into dry sun triggers rapid surface crusting and damages soft adipocere wound margins.
+3. **NOTE WATERLINE MARKS, SHADE, AND RECENT DAM OR RAIN SHIFTS:** Take no intrusive close-up photos for social media, but tell investigators whether water levels just rose or receded—crossing between water and air invalidates single-formula degree-day clocks.
+4. **BACK PRESERVED SCARS OR TATTOOS WITH SCIENTIFIC DNA/DENTAL ID:** Share missing-person dental charts, surgical hardware records, and family reference swabs with the medical examiner so preserved adipocere visual clues are locked in by primary scientific identification.
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **Johannesburg Transition Study (Lindsay 2026)** | Lindsay AH, Hill L, Keyes CA (2026), Int J Legal Med 140:3677–3688 (PMID 42364017 · PMC13658479 · doi: 10.1007/s00414-026-03887-x) · 12 juvenile Sus scrofa domesticus remains (1.5–6 kg) tracked 14 summer days: n=5 land->water (Day 7 transfer), n=5 water->land, plus static controls; ATBS (max 35) & Heaton TADS (max 24) standardized via STBS = (x/24)x35 |
+| **Divergent Post-Transition Trajectories** | Comparable Day-7 pre-transition STBS (17.4 land->water vs. 17.5 water->land) split sharply by Day 14 (p<=0.001): land->water surged to 27.71–32.08 via maceration/sloughing (exceeding 26.00 land control; logADD R^2 = 0.70–0.93), while water->land crusted into mummified shells at 19.5–25.5 with degraded logADD R^2 = 0.48–0.79 (up to 52% unexplained variance) |
+| **Adipocere Saponification Biochemistry** | Caballero-Moreno L et al. (2024), Int J Mol Sci 25(2):984 (PMID 38256058 · PMC10816357 · doi: 10.3390/ijms25020984) · Coined by Fourcroy (1789): 90–99% adipose triglycerides undergo lipase + anaerobic Clostridium perfringens hydrolysis and hydrogenation of oleic/linoleic/palmitoleic acids into saturated palmitic/stearic/10-hydroxystearic soaps |
+| **South Indian Adipocere Autopsies (Aravindan 2025)** | Aravindan U, Senthil Kumaran M, Rajesh R et al. (2025), Cureus 17(5):e84283 (PMID 40524989 · PMC12169358 · doi: 10.7759/cureus.84283) · Case 1 (75M dismembered into 8 pieces in waterlogged dump): whole-body soft adipocere formed in ~2 days, preserving 3 single-edged antemortem stab wounds distinct from postmortem cuts |
+| **C1–C2 Chop Vitality & 350 km Tattoo Lead** | Case 2 (40–50M buried 10–12 d under damp sand/tarpaulin): adipocere preserved clavicular scar & occipital C1–C2 chop wound with antemortem bony blood infiltration. Case 3 (50M Kerala fisherman washed ashore ~350 km away at 10–14 d): waxy adipocere preserved right forearm cross tattoo & wrist thread alongside molar-tooth DNA |
+| **U.S. NIJ 2024 Scene & Identification Standards** | National Institute of Justice — Death Investigation: A Guide for the Scene Investigator (NCJ 308955, July 2024): preserve shoreline/submerged context until scaled photography and water/air temperature logging, recover in water bags to cold storage, and verify visual/tattoo leads via dental, fingerprint, radiographic, or DNA identification |
+
+### Primary Sources & Companion Links
+
+- **Primary Taphonomy Study:** [Lindsay AH, Hill L, Keyes CA (2026) — Decomposition dynamics across sequential environments: subaerial and freshwater aquatic transitions (Int J Legal Med 140:3677–3688 · PMID 42364017 · PMC13658479 · doi: 10.1007/s00414-026-03887-x)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13658479/)
+- **Human Adipocere Autopsy Series:** [Aravindan U, Senthil Kumaran M, Rajesh R, Aravinth R, Manigandan G (2025) — Forensic Significance of Adipocere Formation in Various Scenarios: A Case Series (Cureus 17(5):e84283 · PMID 40524989 · PMC12169358 · doi: 10.7759/cureus.84283)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12169358/)
+- **Adipocere Biochemistry Review:** [Caballero-Moreno L, Luna A, Legaz I, Sessa F (2024) — Adipocere Formation in Forensic Medicine: Biochemical Mechanisms and Medico-Legal Implications (Int J Mol Sci 25(2):984 · PMID 38256058 · PMC10816357 · doi: 10.3390/ijms25020984)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10816357/)
+- **Scene Investigation Standard:** [U.S. National Institute of Justice — Death Investigation: A Guide for the Scene Investigator, 2024 (NCJ 308955)](https://nij.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024)
+- **Podcast Transcript:** [Ep 3023 Verbatim Transcript in Google Drive (9,914 words)](https://drive.google.com/file/d/1myR9gPSJbmsqGfzl1J8KOYQLLSZMNDWn/view)
+- **Companion Audio:** [Ep 3023 Audio Stream — When the Water Moves the Clock (1:01:35)](https://drive.google.com/file/d/1hp8fuFLYQSXgMuPuoLD2g-iQSMuMFn8g/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3023 Audio](https://drive.google.com/file/d/1hp8fuFLYQSXgMuPuoLD2g-iQSMuMFn8g/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3023_PREV_1145_When_the_Water_Moves_the_Clock.m4a)
 # Part V: “The First Test Looked Normal”
 *Routine care gone sideways, one-finger saves, and red flags you never sleep off.*
 
-## Chapter 134 (File № 029) — The One-Finger Fix That Stops a Fatal Bathroom Bleed
+## Chapter 139 (File № 029) — The One-Finger Fix That Stops a Fatal Bathroom Bleed
 
 *Why a 2-millimeter pinhole on an ankle or dialysis arm can mimic a homicide scene in under twenty minutes—and how a fluffy bath towel politely helps gravity finish the job.*
 
@@ -9021,7 +9352,7 @@ Stopping either catastrophe requires replacing polite panic with blunt physics. 
 - **Podcast Transcript:** [Ep 905 Verbatim Transcript in Google Drive (10,519 words)](https://drive.google.com/file/d/1JhtW-iM9De9oXzQqu9AW0Z0WAvi5LQ-T/view)
 - **Companion Audio (Google Drive):** [Stream Ep 905 Audio](https://drive.google.com/file/d/1qXKW0Mz-4H6F_LMJ9R-P4FTNR2BLL73e/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Plaster_Cast_Infections_Varicose_Bleeds_and_Medical_Air_Embolism.m4a)
-## Chapter 135 (File № 030) — The Cast That Hid a Flesh-Eating Fire
+## Chapter 140 (File № 030) — The Cast That Hid a Flesh-Eating Fire
 
 *Why opaque plaster turns a normal wrist X-ray into a sealed black box—plus the pus-free tattoo, the thyroid needle, and the half-milliliter air bubbles that turn routine outpatient care lethal.*
 
@@ -9086,7 +9417,7 @@ Worse still, on the arterial left side of the heart, it takes less than a quarte
 - **Podcast Transcript:** [Ep 905 Verbatim Transcript in Google Drive (10,519 words)](https://drive.google.com/file/d/1JhtW-iM9De9oXzQqu9AW0Z0WAvi5LQ-T/view)
 - **Companion Audio (Google Drive):** [Stream Ep 905 Audio](https://drive.google.com/file/d/1qXKW0Mz-4H6F_LMJ9R-P4FTNR2BLL73e/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Plaster_Cast_Infections_Varicose_Bleeds_and_Medical_Air_Embolism.m4a)
-## Chapter 136 (File № 031) — The Headache After the Birth
+## Chapter 141 (File № 031) — The Headache After the Birth
 
 *Why a normal pregnancy blood pressure, normal ER blood work, and a completely clear first brain CT still missed a massive clot plugging the brain's drainage pipes ten days after delivery.*
 
@@ -9151,7 +9482,7 @@ What keeps a new parent alive is not memorizing MRV physics or trying to diagnos
 - **Podcast Transcript:** [Ep 2600 Verbatim Transcript in Google Drive (6,375 words)](https://drive.google.com/file/d/1ZmaULmxFmU1aQEbUmBIsfV1rwIeCocWl/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2600 Audio](https://drive.google.com/file/d/1DE6MEIekROjEJD_aPZnKUHY9V3tVyZXW/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2600_PREV_984_The_Headache_After_the_Birth.m4a)
-## Chapter 137 (File № 032) — The Negative Test and the Blood in the Abdomen
+## Chapter 142 (File № 032) — The Negative Test and the Blood in the Abdomen
 
 *How a negative urine pregnancy stick, a 56.5% plunge in blood hormone, zero vaginal bleeding, and 'stable' vitals still disguised a ruptured ectopic pregnancy bleeding into the pelvis.*
 
@@ -9216,7 +9547,7 @@ Updated 2026 NICE guidelines for pregnancies of unknown location (recommendation
 - **Podcast Transcript:** [Ep 2298 Verbatim Transcript in Google Drive (8,818 words)](https://drive.google.com/file/d/1Vqh63GOdwdK1TzfeojWoqKds9W1c65pM/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2298 Audio](https://drive.google.com/file/d/1J_PAajGO799fJn0zwHbx4IlEM6rRjwFv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2298_PREV_961_The_Negative_Test_and_the_Blood_in_the_Abdomen.m4a)
-## Chapter 138 (File № 033) — The Blood Flow That Did Not Clear the Testicle
+## Chapter 143 (File № 033) — The Blood Flow That Did Not Clear the Testicle
 
 *How a spermatic cord twisted two full 360-degree turns still flashed arterial blood flow and a 'normal' 0.75 resistive index on Doppler ultrasound—and why 1 in 4 torsions beat the old flow rule.*
 
@@ -9281,7 +9612,7 @@ Second, never read three days of prior tenderness as proof that torsion carries 
 - **Podcast Transcript:** [Ep 2295 Verbatim Transcript in Google Drive (7,249 words)](https://drive.google.com/file/d/1mKRaBEhda9OirjYBnb0Q4dbeEoHdROvP/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2295 Audio](https://drive.google.com/file/d/1FCtuoJgAw-VYje1VyizISk6qf46avFNf/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2295_PREV_958_The_Blood_Flow_That_Did_Not_Clear_the_Testicle.m4a)
-## Chapter 139 (File № 034) — The Fall Beneath the Scalp
+## Chapter 144 (File № 034) — The Fall Beneath the Scalp
 
 *How a two-inch scalp cut over a smooth, unbroken skull concealed a shattered C1 Atlas ring, a snapped C2 peg, and a skull slid backward off the spine—plus why improvised cardboard neck collars make things worse.*
 
@@ -9344,7 +9675,7 @@ One supreme rule overrides even spinal stillness. Under the 2025 Resuscitation C
 - **Podcast Transcript:** [Ep 2232 Verbatim Transcript in Google Drive (6,465 words)](https://drive.google.com/file/d/1RxnFCvc6Hv49sB5J1Bfs1oFI78BsQ5FM/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2232 Audio](https://drive.google.com/file/d/1UlQ0E-pIuzto7wpDYu_KsQL6RVgh1q6N/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2232_PREV_923_The_Fall_Beneath_the_Scalp.m4a)
-## Chapter 140 (File № 035) — Symptoms You Never Sleep Off: Left Shoulder Pain, Dry Retching & Drop-Attack Headaches
+## Chapter 145 (File № 035) — Symptoms You Never Sleep Off: Left Shoulder Pain, Dry Retching & Drop-Attack Headaches
 
 *Three anatomical sirens hiding behind ordinary aches: a normal-sized mono spleen ringing the left shoulder via Kehr's sign, a twisted stomach trapped in Borchardt's triad, and a brain-drain rubber stopper that hates spinal taps.*
 
@@ -9407,7 +9738,7 @@ Mechanically, a third-ventricle colloid cyst behaves like a loose rubber sink st
 - **Podcast Transcript:** [Ep 2292 Verbatim Transcript in Google Drive (9,160 words)](https://drive.google.com/file/d/1V3m0XqUujDLmMnRbbyFkvWWIvkQ_o54m/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2292 Audio](https://drive.google.com/file/d/1vc-NPkc752Of203AMKAi7JodcSRhMdWu/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2292_PREV_955_The_Shoulder_Pain_Without_a_Collision.m4a)
-## Chapter 141 (File № 042) — Unbruised Chests, Silent Plumbing, and Hearts on a Fuse
+## Chapter 146 (File № 042) — Unbruised Chests, Silent Plumbing, and Hearts on a Fuse
 
 *How cartilaginous ribs bruise the back of a teen heart without marking the skin, why a single elbow at end-diastole bursts a ventricle like a water balloon, and how pregnancy or steroids quietly prime an aorta to tear.*
 
@@ -9469,7 +9800,7 @@ Most humbling of all is Roger Byard’s 2023 case: a 39-year-old woman (BMI 36.9
 - **Podcast Transcript:** [Ep 907 Verbatim Transcript in Google Drive (8,836 words)](https://drive.google.com/file/d/1BV92Yy0ly4XO-rfNZbRpPW_yEIOU1cqZ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 907 Audio](https://drive.google.com/file/d/1bT-2UJNdvjhHxEgPGc5xnck1TmeM7zWT/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Silent_Coronary_Anomalies_Blunt_Cardiac_Rupture_and_Aortic_Tears.m4a)
-## Chapter 142 (File № 044) — Vanishing Poisons, Fake Bullets, and the Machine That Hallucinated Evidence
+## Chapter 147 (File № 044) — Vanishing Poisons, Fake Bullets, and the Machine That Hallucinated Evidence
 
 *Why sub-nanogram nitazenes and esterase-eaten cannabinoids erase themselves from standard blood panels—and how benign lung stones, steel search probes, and sloppy electron beams fabricate murders that never happened.*
 
@@ -9532,7 +9863,7 @@ In a companion series (Amadasi et al., 2025b), a 12-year-old girl’s irregular,
 - **Podcast Transcript:** [Ep 910 Verbatim Transcript in Google Drive (3,651 words)](https://drive.google.com/file/d/1FPJDYuwIovqPqwnsoQ6R2BCqJER0ZBo3/view)
 - **Companion Audio (Google Drive):** [Stream Ep 910 Audio](https://drive.google.com/file/d/1vwnLP148pjif1e-41taEEb3RxLw5DwUG/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Nitazene_Traps_Fake_CT_Bullets_Otzi_and_Forensic_Illusions.m4a)
-## Chapter 143 (File № 045) — When Heart Valves Go Touring and Medical Sprays Inject Air
+## Chapter 148 (File № 045) — When Heart Valves Go Touring and Medical Sprays Inject Air
 
 *How a 'contaminant' skin bug liquefies stitches and launches a prosthetic valve down the aorta, why a pizza-sized groin bruise hides an 800-mL chest bleed, and how aerosol sprays bypass intact hearts straight to the brain.*
 
@@ -9595,7 +9926,7 @@ Even 'controlled' operating-room sprays obey the same brutal pressure math. In B
 - **Podcast Transcript:** [Ep 911 Verbatim Transcript in Google Drive (8,457 words)](https://drive.google.com/file/d/1VYQXxMiz2Gm9hECfuOX7upUuXrqeqtgg/view)
 - **Companion Audio (Google Drive):** [Stream Ep 911 Audio](https://drive.google.com/file/d/1M17LR34qF40Po3UP466IYKOIigd4cVdi/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/When_Heart_Valves_Migrate_and_Medical_Sprays_Inject_Air.m4a)
-## Chapter 144 (File № 046) — Sixty-Second Silicone Casts and the Myth of ‘Minimally Invasive’
+## Chapter 149 (File № 046) — Sixty-Second Silicone Casts and the Myth of ‘Minimally Invasive’
 
 *How liquid silicone squeezed past a physically intact airway balloon in 60 seconds, why the classic stethoscope 'whoosh test' flooded a lung with tube feed, and how room air during routine endoscopy triggers instant stroke.*
 
@@ -9658,7 +9989,7 @@ Nor are all tube-and-valve hazards instant. In MacDonald, Langlois, and Byard (2
 - **Podcast Transcript:** [Ep 912 Verbatim Transcript in Google Drive (3,602 words)](https://drive.google.com/file/d/1VOEfOuxP_IJnYJUnDfdpFYJyYUKs1OJC/view)
 - **Companion Audio (Google Drive):** [Stream Ep 912 Audio](https://drive.google.com/file/d/15dkPBCgSILiuECY0t71tPxWvU1gW3uzM/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Silicone_Airway_Plugs_Valve_Bleeds_and_Hospital_Tube_Traps.m4a)
-## Chapter 145 (File № 047) — Pinpoint Gut Fire Hoses, Lying Blood Counts, and the Eleven-Day Sauna Stomach
+## Chapter 150 (File № 047) — Pinpoint Gut Fire Hoses, Lying Blood Counts, and the Eleven-Day Sauna Stomach
 
 *Why a normal first hemoglobin hides over a liter of upper-GI blood, how a 25-year-old’s tearing iliac artery gets silenced with painkillers, and why vegetables sat untouched in a burn patient’s stomach for 264 hours.*
 
@@ -9721,7 +10052,7 @@ Severe stress stalls the gut in bizarre ways across the lifespan. In Gadsby, Tho
 - **Podcast Transcript:** [Ep 913 Verbatim Transcript in Google Drive (9,125 words)](https://drive.google.com/file/d/1JSmnnYhib1rUrd2vP5NeZbDVNIZ0j2fa/view)
 - **Companion Audio (Google Drive):** [Stream Ep 913 Audio](https://drive.google.com/file/d/1mgnIDIJtbBuzW5djmPBO2zLSei7Xjv20/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Pinpoint_Dieulafoy_Arteries_Sauna_Gut_Stasis_and_Abdominal_Apoplexy.m4a)
-## Chapter 146 (File № 050) — Calcified Heart Toothpaste, Telescoping Arteries & 380-Gram Traps
+## Chapter 151 (File № 050) — Calcified Heart Toothpaste, Telescoping Arteries & 380-Gram Traps
 
 *Why clean coronary arteries and normal heart weights hide liquefied calcium invading the AV node, a vomiting-telescoped vessel wall, the smallest lethal tumor in medicine, and an operating-table 'suicide LV.'*
 
@@ -9784,7 +10115,7 @@ Dynamic physiology pulls the same trigger outside the hospital. In biventricular
 - **Podcast Transcript:** [Ep 916 Verbatim Transcript in Google Drive (3,695 words)](https://drive.google.com/file/d/16AdpBg1-ZAk3RHXslQVnIks6n5NPSeCO/view)
 - **Companion Audio (Google Drive):** [Stream Ep 916 Audio](https://drive.google.com/file/d/1i6JGm8DkWI7DP4_0Oj_XmKzpRN6W33rY/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Calcified_Heart_Toothpaste_Telescoping_Arteries_and_Micro_Tumors.m4a)
-## Chapter 147 (File № 054) — The Umbrella Syringe, False Lung Floats & Shattered Forensic Rules
+## Chapter 152 (File № 054) — The Umbrella Syringe, False Lung Floats & Shattered Forensic Rules
 
 *Why methylmercury waits weeks while sneaking into the brain disguised as an amino acid—and how six 'shaken baby' parents, a teen mother with floating stillborn lungs, and prison guards beat broken forensic dogmas.*
 
@@ -9847,7 +10178,7 @@ Thermodynamics misfired just as dangerously in a German cell. Potente and collea
 - **Podcast Transcript:** [Ep 920 Verbatim Transcript in Google Drive (3,721 words)](https://drive.google.com/file/d/16a7893gmsqujUIyr3-fWiNoli2nOuSWW/view)
 - **Companion Audio (Google Drive):** [Stream Ep 920 Audio](https://drive.google.com/file/d/12e2iwRqrKjhGOG82M1IFeMO7NuzjtLDz/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Umbrella_Methylmercury_Shaken_Baby_Mimics_and_Broken_Forensic_Rules.m4a)
-## Chapter 148 (File № 055) — The Wax Block That Reopened a Family Tree
+## Chapter 153 (File № 055) — The Wax Block That Reopened a Family Tree
 
 *Why a textbook clogged-artery autopsy sent two living sisters home reassured—until nine years later a cousin’s cardiac MRI unmasked broken cellular rivets hiding in the same heart.*
 
@@ -9914,7 +10245,7 @@ Nor can anyone extrapolate 5 carriers out of 19 into community prevalence (ascer
 - **Podcast Transcript:** [Ep 2230 Verbatim Transcript in Google Drive (9,308 words)](https://drive.google.com/file/d/1suO7vO-dsEp99dVoA0Rf86oflslU8vKE/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2230 Audio](https://drive.google.com/file/d/10zh-uApolyldqWGC9wwVK4Lhp1Lft9ZT/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2230_PREV_921_The_Autopsy_That_Reached_the_Family.m4a)
-## Chapter 149 (File № 058) — The Warning Lights Flashing Inside the Brain’s Plumbing
+## Chapter 154 (File № 058) — The Warning Lights Flashing Inside the Brain’s Plumbing
 
 *Why sepsis turns blood vessels from lungs to cerebral cortex sticky with inflammatory alarm signals—and why waiting for a lab test or home symptom score can cost the only hour that matters.*
 
@@ -9981,7 +10312,7 @@ For patients and families, the CDC’s recognition prompts—confusion or disori
 - **Podcast Transcript:** [Ep 2234 Verbatim Transcript in Google Drive (6,659 words)](https://drive.google.com/file/d/1KhhWez8V9Zp2Rz9rRg3bEMyID0-4FSwz/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2234 Audio](https://drive.google.com/file/d/1gX1AsON2jxvdglOds5p6X0cvr5ixtNvv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2234_PREV_925_The_Signal_in_the_Vessel_Wall.m4a)
-## Chapter 150 (File № 060) — The Empty Hallway and the Locked Safe
+## Chapter 155 (File № 060) — The Empty Hallway and the Locked Safe
 
 *Why postmortem blood grew nothing while a swab from the aortic valve unmasked a picky bacterium that hollowed a 3-centimeter crater inside a 19-year-old’s heart.*
 
@@ -10046,7 +10377,7 @@ Two practical rules survive the forensic fog. First, under NHS guidance, ordinar
 - **Podcast Transcript:** [Ep 2236 Verbatim Transcript in Google Drive (8,947 words)](https://drive.google.com/file/d/1wptKETUwZ3Gk9fO7DfxvJHLw7Y0_vIhm/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2236 Audio](https://drive.google.com/file/d/1qZNA2_RBOS5zvcG8AIO0zOwLv3Vloa3Q/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2236_PREV_927_The_Specimen_That_Changed_the_Story.m4a)
-## Chapter 151 (File № 061) — The Footprints That Looked Like Asphyxia—Not the Drug
+## Chapter 156 (File № 061) — The Footprints That Looked Like Asphyxia—Not the Drug
 
 *How proton-NMR urine metabolomics read cellular oxygen starvation inside an infant death that looked like SIDS—while mass spectrometry named methadone and reminded families why “child-resistant” caps aren’t locks.*
 
@@ -10112,7 +10443,7 @@ For suspected exposure when someone is still awake and breathing normally, call 
 - **Podcast Transcript:** [Ep 2237 Verbatim Transcript in Google Drive (7,939 words)](https://drive.google.com/file/d/1_KZmCUcVopvS6sTMoatOsvkbyLdq224A/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2237 Audio](https://drive.google.com/file/d/1hHLf0fWFet6KTGg9eEbrHWTaG_UxLhow/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2237_PREV_928_The_Pattern_Was_Not_the_Poison.m4a)
-## Chapter 152 (File № 062) — The Skin Cancer That Never Metastasized—and Still Killed
+## Chapter 157 (File № 062) — The Skin Cancer That Never Metastasized—and Still Killed
 
 *How a giant untreated scalp tumor stayed strictly on the head yet eroded straight through the skull into brain linings and unleashed a fatal clotting avalanche from neck sinus to lungs.*
 
@@ -10178,7 +10509,7 @@ What we can change is the silent paralysis that keeps living people waiting unti
 - **Podcast Transcript:** [Ep 2238 Verbatim Transcript in Google Drive (7,961 words)](https://drive.google.com/file/d/1vXWqQPEOILIBsucS22zh8ucEMfKZLTYB/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2238 Audio](https://drive.google.com/file/d/1F8orVZ1oySV_aMt9V2y5LAzWMnV-UX-n/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2238_PREV_929_The_Lesion_That_Needed_a_Name.m4a)
-## Chapter 153 (File № 063) — The Headache That Shifted on the Stairs
+## Chapter 158 (File № 063) — The Headache That Shifted on the Stairs
 
 *Why a headache that spikes when you bend over or jog down a staircase is not dehydration—and why waiting for the famous meningitis rash against an environmental fungus means waiting for a biological impossibility.*
 
@@ -10242,7 +10573,7 @@ The deadlier misconception lives outside the lab. Public health checklists from 
 - **Podcast Transcript:** [Ep 2239 Verbatim Transcript in Google Drive (7,347 words)](https://drive.google.com/file/d/1bDwuadXATNy0mMNMHBKOl61RMG2gQXeP/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2239 Audio](https://drive.google.com/file/d/1aHHxQRIh7R80L0X_XrnMljWRLIWIzY3t/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2239_PREV_930_The_Headache_That_Needed_a_Second_Question.m4a)
-## Chapter 154 (File № 064) — The Aorta That Popped—and the Labs That Refused to Speak
+## Chapter 159 (File № 064) — The Aorta That Popped—and the Labs That Refused to Speak
 
 *When a 55-millimeter thoracic aorta blows straight into the chest cavity, three syphilis blood tests say no, a tissue stain whispers maybe, and formalin shreds the DNA before PCR can cast a tie-breaking vote.*
 
@@ -10308,7 +10639,7 @@ Real life leaves zero time for that philosophical luxury. When an aortic emergen
 - **Podcast Transcript:** [Ep 2240 Verbatim Transcript in Google Drive (6,325 words)](https://drive.google.com/file/d/1kc5lPG2OqFcNgCTiytoGTz_qY3iDNila/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2240 Audio](https://drive.google.com/file/d/1amOSHKmzfO6XzBxHD1iHBl2xyz_3Q38u/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2240_PREV_931_The_Tests_That_Would_Not_Agree.m4a)
-## Chapter 155 (File № 065) — One Placenta, Three Lives, and the Valve That Went One Way
+## Chapter 160 (File № 065) — One Placenta, Three Lives, and the Valve That Went One Way
 
 *How deep one-way blood bridges inside a shared triplet placenta drained two babies into the third—why a normal morning Doppler cannot certify the evening, and why a $40 home Doppler is a concrete-stadium illusion.*
 
@@ -10372,7 +10703,7 @@ Modern guidelines therefore pair scheduled imaging with maternal vigilance. UK N
 - **Podcast Transcript:** [Ep 2241 Verbatim Transcript in Google Drive (6,622 words)](https://drive.google.com/file/d/1qk4NMQF4qpDZOUbtjYYmZaJThOhSuHvt/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2241 Audio](https://drive.google.com/file/d/17V4pP0__4n_vHGmVD_76imgEhKYieJQj/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2241_PREV_932_The_Placenta_They_Shared.m4a)
-## Chapter 156 (File № 066) — The 9-Centimeter Colon With Textbook Vitals
+## Chapter 161 (File № 066) — The 9-Centimeter Colon With Textbook Vitals
 
 *How acute intermittent porphyria paralyzed a 22-year-old's gut right alongside a real C. diff infection—why normal vitals and yellow urine lie, and why ordering generic 'porphyrins' misses the chemical smoking gun.*
 
@@ -10434,7 +10765,7 @@ Modern care even extends upstream: in the 2020 industry-funded ENVISION trial (9
 - **Podcast Transcript:** [Ep 2243 Verbatim Transcript in Google Drive (9,553 words)](https://drive.google.com/file/d/1DChNOzxJ3C289_fSSjfVSj3Z7WDF9LSm/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2243 Audio](https://drive.google.com/file/d/1ASS7ekmjWS0gXaVG60DoaKSFAFuV0Qm8/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2243_PREV_934_The_Test_Beyond_the_Scan.m4a)
-## Chapter 157 (File № 073) — The Painless Flash You Blamed on the Laser
+## Chapter 162 (File № 073) — The Painless Flash You Blamed on the Laser
 
 *Why a clean morning eye exam is a timestamp rather than a warranty, why reading a phone text cannot clear a peeling peripheral retina, and how seven quiet days turned 8/20 vision into counting fingers at two feet.*
 
@@ -10497,7 +10828,7 @@ Current National Eye Institute (updated November 2025) and NHS guidance (verifie
 - **Podcast Transcript:** [Ep 2294 Verbatim Transcript in Google Drive (8,751 words)](https://drive.google.com/file/d/150F-DJqQ3HnF2gLz0oTBNwZ8BDSjC4ID/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2294 Audio](https://drive.google.com/file/d/1uoS6JXOl4iTiwE3gio67jqA4ny6sdeYU/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2294_PREV_957_The_Flash_After_the_Procedure.m4a)
-## Chapter 158 (File № 075) — The Breaking Fever That Hid a Collapsing Spine
+## Chapter 163 (File № 075) — The Breaking Fever That Hid a Collapsing Spine
 
 *Why clearing bacteria from the bloodstream silences the thermometer while a walled-off epidural abscess keeps crushing leg and bladder nerves—and how intact saddle sensation tricks you into waiting.*
 
@@ -10560,7 +10891,7 @@ Current NHS guidance (reviewed March 2026) and AANS standards (April 2024, check
 - **Podcast Transcript:** [Ep 2297 Verbatim Transcript in Google Drive (6,647 words)](https://drive.google.com/file/d/1q9BNEmWyncjdfM4cS6dqYj4xLGzeMbao/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2297 Audio](https://drive.google.com/file/d/11lCY5BCNW7pOx7wFXd5GjXQGjjdGSwGx/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2297_PREV_960_The_Fever_Was_Not_the_Whole_Story.m4a)
-## Chapter 159 (File № 077) — The Tidy Tonsils Sitting Above a Walnut-Sized Airway Trap
+## Chapter 164 (File № 077) — The Tidy Tonsils Sitting Above a Walnut-Sized Airway Trap
 
 *How a 65-year-old man looked well, lay flat, and held normal room-air oxygen with zero stridor—while a 28-millimeter epiglottic abscess hovered millimeters above his vocal cords.*
 
@@ -10622,7 +10953,7 @@ Remember the final rule from MedlinePlus, CDC, and NHS airway guidance: never an
 - **Podcast Transcript:** [Ep 2301 Verbatim Transcript in Google Drive (6,298 words)](https://drive.google.com/file/d/1wXPgP2SX5HrHjfsxGwVkQjyL0G1582uS/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2301 Audio](https://drive.google.com/file/d/1-BOHCERpJAnZcpk-PQesiGWblN0kzl9b/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2301_PREV_964_The_Throat_That_Looked_Too_Ordinary.m4a)
-## Chapter 160 (File № 078) — The 135/95 Baby and the Telescoping Gut
+## Chapter 165 (File № 078) — The 135/95 Baby and the Telescoping Gut
 
 *Why a 10-month-old with a soft belly, normal kidneys, and a textbook-perfect pH of 7.40 was actually harboring a folded intestine—and why waiting for the “classic” bloody diaper misses more than half of all cases.*
 
@@ -10684,7 +11015,7 @@ If that feels like an unfair outlier, the broader numbers are worse. In Blanch a
 - **Podcast Transcript:** [Ep 2302 Verbatim Transcript in Google Drive (8,599 words)](https://drive.google.com/file/d/1T7I3SF_vtT8Yw_TMQQCT2XPlGS-8GOQ9/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2302 Audio](https://drive.google.com/file/d/1iKjqH5w58gQtzDg2U6SBdVbwwNqHiiR-/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2302_PREV_965_The_Sleepiness_That_Began_in_the_Bowel.m4a)
-## Chapter 161 (File № 080) — Two Years Later, His Stomach Moved Upstairs
+## Chapter 166 (File № 080) — Two Years Later, His Stomach Moved Upstairs
 
 *Why a “clear” trauma CT never grants permanent immunity—and how negative chest pressure quietly suctioned a man’s stomach, spleen, colon, and pancreas straight through a 10-centimeter tear in his diaphragm.*
 
@@ -10746,7 +11077,7 @@ Treat those numbers with forensic discipline. That 80% figure describes anatomy 
 - **Podcast Transcript:** [Ep 2307 Verbatim Transcript in Google Drive (7,872 words)](https://drive.google.com/file/d/1rbl6YK2ZJv-AWlscLm2azrTp46n0RfuF/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2307 Audio](https://drive.google.com/file/d/18o5mSOOt2bonM3Ax7_XkZDE7N7WSX3gZ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2307_PREV_970_The_Old_Injury_and_the_Crowded_Chest.m4a)
-## Chapter 162 (File № 083) — Three Clear Visits, a Sodium of 114, and a Bleeding Pea-Sized Gland
+## Chapter 167 (File № 083) — Three Clear Visits, a Sodium of 114, and a Bleeding Pea-Sized Gland
 
 *Why two negative head CTs missed a bleeding pituitary lesion in a healthy 24-year-old—and how losing cortisol cut the kidneys’ brake line until even 1.6 liters of concentrated saltwater couldn’t stop his sodium from crashing.*
 
@@ -10808,7 +11139,7 @@ Never misread that word. In pituitary apoplexy, as the Society for Endocrinology
 - **Companion Audio:** [Ep 2310 Audio Stream — The Headache That Changed the Chemistry (53:38)](https://drive.google.com/file/d/1lD8qxi1VwMKLqZ_FCrqLqekqfOXW_0yU/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2310 Audio](https://drive.google.com/file/d/1lD8qxi1VwMKLqZ_FCrqLqekqfOXW_0yU/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2310_PREV_973_The_Headache_That_Changed_the_Chemistry.m4a)
-## Chapter 163 (File № 088) — The Overdose Inside the Plastic Tube
+## Chapter 168 (File № 088) — The Overdose Inside the Plastic Tube
 
 *Why a lithium-heparin blood tube can manufacture a terrifying 2.05 mmol/L “overdose” out of thin air—and why catching a lab hallucination still never clears the sick human in the bed.*
 
@@ -10872,7 +11203,7 @@ One final trap lurked in the software: the electronic medical record initially f
 - **Companion Audio:** [Ep 2316 Audio Stream — The Lithium That Came From the Tube (51:54)](https://drive.google.com/file/d/1OfVOXr53nCbnptVnLLJTAsLNlLgcm7Dv/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2316 Audio](https://drive.google.com/file/d/1OfVOXr53nCbnptVnLLJTAsLNlLgcm7Dv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2316_PREV_979_The_Lithium_That_Came_From_the_Tube.m4a)
-## Chapter 164 (File № 091) — The Sore Throat That Boarded the Jugular
+## Chapter 169 (File № 091) — The Sore Throat That Boarded the Jugular
 
 *How a 21-year-old's ordinary throat ache turned into a septic jugular clot firing bacteria into her lungs and thigh—while a spotless 7,900 white blood cell count and 98% oxygen acted like nothing was wrong.*
 
@@ -10936,7 +11267,7 @@ Survival isn't about memorizing Scandinavian decimals; it is about respecting th
 - **Companion Audio:** [Ep 2319 Audio Stream — The Sore Throat That Reached the Bloodstream (42:27)](https://drive.google.com/file/d/1v-jrCglSigh798ToSitvRdhwgfaVlLmH/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2319 Audio](https://drive.google.com/file/d/1v-jrCglSigh798ToSitvRdhwgfaVlLmH/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2319_PREV_982_The_Sore_Throat_That_Reached_the_Bloodstream.m4a)
-## Chapter 165 (File № 093) — The Internal Hemorrhage With a Resting Pulse of 67
+## Chapter 170 (File № 093) — The Internal Hemorrhage With a Resting Pulse of 67
 
 *Why a violent bout of pneumonia coughing on properly prescribed apixaban tore a 17-centimeter bleed down into an 82-year-old’s pelvis—while his skin stayed unbruised, his aPTT printed normal, and his heart refused to speed up.*
 
@@ -11002,7 +11333,7 @@ Per NHS guidance, sudden severe abdominal pain on anticoagulants triggers an imm
 - **Companion Audio:** [Ep 2601 Audio Stream — The Abdominal Pain Without a Wound (49:04)](https://drive.google.com/file/d/1DCNmtPU8SaDGSHif-0T1N97GmsouGQoR/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2601 Audio](https://drive.google.com/file/d/1DCNmtPU8SaDGSHif-0T1N97GmsouGQoR/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2601_PREV_985_The_Abdominal_Pain_Without_a_Wound.m4a)
-## Chapter 166 (File № 104) — The Clear CT Angiogram Six Days Before Open-Heart Surgery
+## Chapter 171 (File № 104) — The Clear CT Angiogram Six Days Before Open-Heart Surgery
 
 *How a high-pressure bruise trapped inside an intact aortic wall impersonated ordinary plaque, cleared a negative D-dimer and a 68% ejection fraction, and then disguised itself as a 39°C bacterial infection.*
 
@@ -11065,7 +11396,7 @@ Population averages save hundreds of patients from unnecessary CT radiation, and
 - **Companion Audio:** [Ep 2613 Audio Stream — The Scan Before the Flap (52:05)](https://drive.google.com/file/d/1OUkUqRxMmleKwM1pz_gwAOL8PQX3ZaOP/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2613 Audio](https://drive.google.com/file/d/1OUkUqRxMmleKwM1pz_gwAOL8PQX3ZaOP/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2613_PREV_997_The_Scan_Before_the_Flap.m4a)
-## Chapter 167 (File № 107) — The Negative Legionella Test That Only Hunted One Serogroup
+## Chapter 172 (File № 107) — The Negative Legionella Test That Only Hunted One Serogroup
 
 *Why setting a trap engineered exclusively for red pickup trucks proves nothing about the blue sedan parked in your lungs—and how 96% oxygen on a reservoir mask plus an afebrile 36.1°C reading disguised fulminant Legionella longbeachae.*
 
@@ -11130,7 +11461,7 @@ Equally instructive is what Kenagy's small study failed to prove: it did not dem
 - **Companion Audio:** [Ep 2616 Audio Stream — The Test With a Smaller Target (65:24)](https://drive.google.com/file/d/1ZEKIf66WZG2vlTTkqjQc1o1346rhR2-E/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2616 Audio](https://drive.google.com/file/d/1ZEKIf66WZG2vlTTkqjQc1o1346rhR2-E/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2616_PREV_1000_The_Test_With_a_Smaller_Target.m4a)
-## Chapter 168 (File № 110) — The Recovering Platelet Count That Hid an Unfinished Immune Attack
+## Chapter 173 (File № 110) — The Recovering Platelet Count That Hid an Unfinished Immune Attack
 
 *How immune TTP clogs tiny blood vessels while bruising the skin at the exact same moment—and why a bouncing platelet count plus feeling completely well disguised a Day-51 relapse waiting four days behind a paused prescription.*
 
@@ -11194,7 +11525,7 @@ Today, surviving TTP runs on two distinct tracks: recognizing acute emergencies 
 - **Companion Audio:** [Ep 2619 Audio Stream — The Count and the Unfinished Recovery (46:06)](https://drive.google.com/file/d/1ECPAn6-7i2Ub35Wdh7Q5Y-62XnEVAScS/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2619 Audio](https://drive.google.com/file/d/1ECPAn6-7i2Ub35Wdh7Q5Y-62XnEVAScS/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2619_PREV_1003_The_Count_and_the_Unfinished_Recovery.m4a)
-## Chapter 169 (File № 112) — Twisted Stomachs, Button Batteries, and Symptoms You Never Sleep Off
+## Chapter 174 (File № 112) — Twisted Stomachs, Button Batteries, and Symptoms You Never Sleep Off
 
 *How a toddler's swallowed battery turns tissue water into caustic lye behind a 'stomach bug' white count—and why medicine's deadliest misses combine brutal closed-space physics with charts that sedate the room.*
 
@@ -11255,7 +11586,7 @@ Even constipation turns biomechanical when volume overwhelms the container. Fore
 - **Direct Audio:** [Ep 906 Direct 256 kbps M4A Release (GitHub)](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Twisted_Stomachs_Button_Batteries_and_Symptoms_Never_to_Sleep_Off.m4a)
 - **Companion Audio (Google Drive):** [Stream Ep 906 Audio](https://drive.google.com/file/d/1LlxcZ-QfKMVd0QS2jWykhsPKPJohqQgu/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-new60/Twisted_Stomachs_Button_Batteries_and_Symptoms_Never_to_Sleep_Off.m4a)
-## Chapter 170 (File № 131) — The Lethal Potassium That Happened Inside the Hospital Wall
+## Chapter 175 (File № 131) — The Lethal Potassium That Happened Inside the Hospital Wall
 
 *Three calibrated lab machines swore a chatting 49-year-old man had a cardiac-arrest potassium of 9.5 mmol/L—exposing how pneumatic tubes shred fragile cells, how a fridge turns donor blood lethal, and why a clean ECG still misses one in four real emergencies.*
 
@@ -11319,7 +11650,7 @@ The monitor stayed disturbingly polite: 25.4%—more than one in four truly hype
 - **Podcast Transcript:** [Ep 1149 Verbatim Transcript in Google Drive (9,337 words)](https://drive.google.com/file/d/1CfZvoD4XeUSPmQa9HnS-oroUk9QcTrrt/view)
 - **Companion Audio (Google Drive):** [Stream Ep 1149 Audio](https://drive.google.com/file/d/1IIjDhVOQI51adOCwlHpNx2_w4VWKtpd5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/The_Potassium_That_Rose_in_the_Tube_Reverse_Pseudohyperkalemia_Pneumatic_Tube_and_Cold_Leak.m4a)
-## Chapter 171 (File № 132) — The Pristine Esophagus Hiding 169 Immune Cells Under the Lens
+## Chapter 176 (File № 132) — The Pristine Esophagus Hiding 169 Immune Cells Under the Lens
 
 *Why a high-definition scope called a woman’s violently spasming esophagus completely normal for fifteen years, why a dog’s terrifying ‘stomach cancer’ vanished in four weeks, and how a millimeter twitch of a microscope stage flips a diagnosis.*
 
@@ -11384,7 +11715,7 @@ Finally, even a flawless biopsy only certifies its exact postal address and dept
 - **Podcast Transcript:** [Ep 1151 Verbatim Transcript in Google Drive (6,658 words)](https://drive.google.com/file/d/1HbE7WUVOLq78uF5i7xbAOCD2PDAphNbo/view)
 - **Companion Audio (Google Drive):** [Stream Ep 1151 Audio](https://drive.google.com/file/d/1QXZwZj8gOC6RwC42arZh-vyFnlrDTZ_R/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/The_Piece_the_Camera_Couldnt_See_Endoscopy_vs_Multilevel_Biopsy_EoE_and_Canine_Gastritis_H047_V036.m4a)
-## Chapter 172 (File № 133) — The Operating-Room Furnace That Starts Before the Fever
+## Chapter 177 (File № 133) — The Operating-Room Furnace That Starts Before the Fever
 
 *Why waiting for high temperature in malignant hyperthermia means arriving late to a muscle meltdown, how a failed 1968 antibiotic slams the RyR1 calcium gate shut using the cell’s own ADP, and why a negative DNA panel never clears a survivor.*
 
@@ -11447,7 +11778,7 @@ Then comes the family’s genetic trap. MH is autosomal dominant—a 50% shot fo
 - **Podcast Transcript:** [Ep 2042 Verbatim Transcript in Google Drive (11,705 words)](https://drive.google.com/file/d/1xPdZMX4GtfaxgW8O2njDjRDIT_GTzvTz/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2042 Audio](https://drive.google.com/file/d/1MD2SjPMBWwXGv7cvSnTlfZIfNX8Up8A7/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2042_HP_167_The_Anesthetic_That_Triggered_the_Furnace_and_the_Hydantoin_That_Shut_th.m4a)
-## Chapter 173 (File № 134) — Cold Copper Pennies, 90 Seconds to Flatline, and a Bag of Soybean Oil
+## Chapter 178 (File № 134) — Cold Copper Pennies, 90 Seconds to Flatline, and a Bag of Soybean Oil
 
 *Why a metallic taste after a routine nerve block can outrun standard CPR in ninety seconds, how a failed 1998 rat experiment accidentally discovered the 20% Intralipid shuttle, and why a standard 1-mg epinephrine push makes cardiac arrest worse.*
 
@@ -11510,7 +11841,7 @@ Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain.
 - **Podcast Transcript:** [Ep 2074 Verbatim Transcript in Google Drive (10,057 words)](https://drive.google.com/file/d/1UQi7FrabDZu79oUah3u6lyYWIq7gAlwx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2074 Audio](https://drive.google.com/file/d/1mhJrgqKScT1njphBiVAMJNaV51XuYqlJ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2074_HP_184_The_Metallic_Taste_Before_Cardiac_Arrest_and_the_Fat_Emulsion_That_Pulle.m4a)
-## Chapter 174 (File № 135) — 99% Oxygen on the Finger, Cherry-Red Veins, and the Burgundy Cure That Broke the Lab
+## Chapter 179 (File № 135) — 99% Oxygen on the Finger, Cherry-Red Veins, and the Burgundy Cure That Broke the Lab
 
 *Why a smoke-inhalation survivor flashed 99% on a pulse oximeter while dying of cyanide and carbon monoxide, why a 1933 poison-cart antidote would have finished him off, and how 5 grams of cobalt turned poison into Vitamin B₁₂—then triggered fake kidney-failure alarms.*
 
@@ -11572,7 +11903,7 @@ Hydroxocobalamin (1,346 Da) absorbs fiercely at 500–550 nm—directly overlapp
 - **Podcast Transcript:** [Ep 2064 Verbatim Transcript in Google Drive (9,539 words)](https://drive.google.com/file/d/1sc8Hy8_TDtv-9y86Vu3jakypqvRRQtnJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2064 Audio](https://drive.google.com/file/d/1fGj8Z8x0xCVhHminXhIpmf9WzARBoPun/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2064_HP_177_The_Cherry_Red_Venous_Blood_and_the_Burgundy_Antidote_That_Fooled_the_La.m4a)
-## Chapter 175 (File № 138) — The Sneeze That Painted a Fake Retinal Detachment
+## Chapter 180 (File № 138) — The Sneeze That Painted a Fake Retinal Detachment
 
 *How an ordinary sneeze launched a pressure wave up valveless neck veins into fragile retinal capillaries, why a painless dark cloud demands immediate ER triage even when the front of the eye looks spotless, and how one anatomical rule unmasked a bedside ultrasound impostor.*
 
@@ -11639,7 +11970,7 @@ Against specialist exams, emergency POCUS logged an eye-popping 96.9% sensitivit
 - **Podcast Transcript:** [Ep 2622 Verbatim Transcript in Google Drive (8,283 words)](https://drive.google.com/file/d/1OFlRzufHSI4dpFKfqiMFnoN6PZuIzu53/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2622 Audio](https://drive.google.com/file/d/1cVLkV5VB655Y-Dmm65t-waeo5c1Mve7Y/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2622_PREV_1006_The_Line_That_Was_Not_the_Retina.m4a)
-## Chapter 176 (File № 144) — The Clean ECG, the Blank Left Wall, and the One-Door Heart
+## Chapter 181 (File № 144) — The Clean ECG, the Blank Left Wall, and the One-Door Heart
 
 *Why a calm 67-bpm pulse and spotless serial ECGs never cancel crushing chest pain, how blood blistering behind arterial wallpaper caused a heart attack in a single-entrance coronary tree, and why FMD screening denominators jump from 31% to 57% depending on who gets checked.*
 
@@ -11704,7 +12035,7 @@ Never drive yourself or let a panicked relative speed you to the ER; an unstable
 - **Podcast Transcript:** [Ep 2628 Verbatim Transcript in Google Drive (8,151 words)](https://drive.google.com/file/d/1WsZtVz5ygb7yjtHnXlebZ_6LQLd2XBbB/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2628 Audio](https://drive.google.com/file/d/1u_CnYOFrgzwmDBfpSj4pMgAOAgTPY1Y5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2628_PREV_1012_One_Entrance_an_Injured_Branch.m4a)
-## Chapter 177 (File № 146) — 29,000 PSI Around a Two-Month-Old Finger—And the Belt That Stayed After the Hair Left
+## Chapter 182 (File № 146) — 29,000 PSI Around a Two-Month-Old Finger—And the Belt That Stayed After the Hair Left
 
 *Why human keratin behaves like self-tightening piano wire inside a warm baby sock, why seeing zero hair proves nothing, and why cutting every strand still left a two-month-old headed for the operating microscope.*
 
@@ -11771,7 +12102,7 @@ Equally clear is what stays locked in the drawer. Never aim scissors, needles, r
 - **Podcast Transcript:** [Ep 2630 Verbatim Transcript in Google Drive (6,547 words)](https://drive.google.com/file/d/1v8SV2_aiveXSuKPmefh81XoR9Wa1lepr/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2630 Audio](https://drive.google.com/file/d/1FUuk1TQxNHIyMD7Kyj1WXGbGn3aqsHFR/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2630_PREV_1014_The_Thread_Beneath_the_Swelling.m4a)
-## Chapter 178 (File № 149) — The Clear Day-One Organs, the Two-Year Traffic Jam, and the Scar Built by a Seatbelt
+## Chapter 183 (File № 149) — The Clear Day-One Organs, the Two-Year Traffic Jam, and the Scar Built by a Seatbelt
 
 *Why a small puddle of free abdominal fluid never meant an all-clear scan, how a helicopter view blamed the wrong stretch of bowel, and what a 117-patient trauma study proves about the seatbelt sign without excusing anyone from buckling up.*
 
@@ -11838,7 +12169,7 @@ After any crash, defeat old-test reassurance. A Day-1 CT captures one millisecon
 - **Podcast Transcript:** [Ep 2633 Verbatim Transcript in Google Drive (8,529 words)](https://drive.google.com/file/d/1FrggEvdY0q1wl0A3xCGM1MeH4SMD1FSv/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2633 Audio](https://drive.google.com/file/d/1c7dCDUPKwe5vi47nd-SFyyLwZ2b7KBYx/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2633_PREV_1017_The_Injury_That_Outlasted_the_Crash.m4a)
-## Chapter 179 (File № 150) — Two Blood Thinners, a Fire Alarm in the Test Tube, and the 61-Unit Autoimmune Gremlin
+## Chapter 184 (File № 150) — Two Blood Thinners, a Fire Alarm in the Test Tube, and the 61-Unit Autoimmune Gremlin
 
 *Why blaming the obvious baseball misses the sniper in the trees, how a misnamed antibody fools a clotting clock, and why pumping 98.5% of floodwater out still leaves a wet basement floor on Table 1.*
 
@@ -11905,7 +12236,7 @@ Because no diet or routine prevents spontaneous autoimmune inhibitors, St. James
 - **Podcast Transcript:** [Ep 2634 Verbatim Transcript in Google Drive (9,493 words)](https://drive.google.com/file/d/1uIHAjxpD2MZ5itbT_BB1oeNfcInbkfgC/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2634 Audio](https://drive.google.com/file/d/15qjgGhcMkq_tGTUjxJ7XQV6rVf-rhtJn/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2634_PREV_1018_The_Bruises_That_Needed_a_Different_Question.m4a)
-## Chapter 180 (File № 153) — 220 Over 135, Soaking the Gown—and a Smug Resting Pulse of 75
+## Chapter 185 (File № 153) — 220 Over 135, Soaking the Gown—and a Smug Resting Pulse of 75
 
 *Why a patient’s pounding chest can be dead right while a million-dollar rhythm screen insists nothing is racing, why beta-blocking first turns blood vessels into a vise, and why a 99%-sensitive test still generates an 8.3% positive predictive value in the wrong waiting room.*
 
@@ -11970,7 +12301,7 @@ During open right adrenalectomy, surgeons peeled the tumor off the inferior vena
 - **Podcast Transcript:** [Ep 2637 Verbatim Transcript in Google Drive (8,672 words)](https://drive.google.com/file/d/1KKgdFNIKxwVY3jVCnNgtcS4PSO7rC_tV/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2637 Audio](https://drive.google.com/file/d/101w7onWzshkyTJET1XuVjgdysb1Wqv6k/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2637_PREV_1021_The_Pulse_That_Did_Not_Race.m4a)
-## Chapter 181 (File № 158) — The Redacted Lower Denture and the 130-Hounsfield Ghost in the Throat
+## Chapter 186 (File № 158) — The Redacted Lower Denture and the 130-Hounsfield Ghost in the Throat
 
 *Why ‘radiolucent’ acrylic plastic isn’t invisible—just 20 Hounsfield units denser than throat muscle—why blind finger sweeps turn partial chokes fatal, and why 23 plus 44 equaled 60 patients in a classic 1990 airway series.*
 
@@ -12034,7 +12365,7 @@ Just as vital is respecting the throat’s neurological software—dysphagia. Wh
 - **Podcast Transcript:** [Ep 2642 Verbatim Transcript in Google Drive (7,624 words)](https://drive.google.com/file/d/1V3jI0f_12NyO2weKr85B2n4N0TLvo6Vz/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2642 Audio](https://drive.google.com/file/d/1HAOxl2K0A18IvlGKsyVeFCEp-FEYuy2q/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2642_PREV_1026_The_Missing_Denture_and_the_Faint_Line.m4a)
-## Chapter 182 (File № 159) — 9,000 Platelets, Massive Clots—and the Invisible Syringe Flush That Lit the Fuse
+## Chapter 187 (File № 159) — 9,000 Platelets, Massive Clots—and the Invisible Syringe Flush That Lit the Fuse
 
 *Why infusing fresh platelets into heparin-induced thrombocytopenia pours lumber onto a clotting furnace, why a normal chest X-ray never rules out a lung clot, and why an odds ratio of 36.9 in a 1995 hip trial is not a 37-fold probability.*
 
@@ -12097,7 +12428,7 @@ For patients crossing between infusion centers, clinics, and emergency rooms, th
 - **Podcast Transcript:** [Ep 2643 Verbatim Transcript in Google Drive (8,488 words)](https://drive.google.com/file/d/1ljmAyfgJM_Z8I0ZZWuIRA_grVvHsoTG0/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2643 Audio](https://drive.google.com/file/d/1n3O_OFypy_chbcIFx0OwabBcWEVLU18k/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2643_PREV_1027_The_Flush_Behind_the_Falling_Count.m4a)
-## Chapter 183 (File № 162) — Dry Kitchen Floor, Burst Pipe Behind the Wall
+## Chapter 188 (File № 162) — Dry Kitchen Floor, Burst Pipe Behind the Wall
 
 *Why a pristine bedside abdominal ultrasound only answered the question about the wrong room, why a 25.7% drop in hemoglobin was half IV saline dilution, and why patching a burst adrenal artery could not drain a ship that had already taken on water.*
 
@@ -12164,7 +12495,7 @@ Current European Association of Urology guidance rejects 4 cm alone as an automa
 - **Companion Audio:** [Ep 2646 Audio Stream — The Bleeding Behind the Kidney (43:06)](https://drive.google.com/file/d/1CVh_q_CyLYkNnzttJKDC_nWzRzCnksAx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2646 Audio](https://drive.google.com/file/d/1CVh_q_CyLYkNnzttJKDC_nWzRzCnksAx/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2646_PREV_1030_The_Bleeding_Behind_the_Kidney.m4a)
-## Chapter 184 (File № 165) — Ninety-Seven Percent Oxygen and the Scanner They Had to Skip
+## Chapter 189 (File № 165) — Ninety-Seven Percent Oxygen and the Scanner They Had to Skip
 
 *Why a glowing pulse oximeter only counts cargo on stalled delivery trucks, why non-green vomit never rules out a dying gut obstruction, and why the world’s best scanner becomes a death trap when blood pressure sits at 78 over 52.*
 
@@ -12231,7 +12562,7 @@ For parents, Cambridge University Hospitals and NIDDK guidance clears dangerous 
 - **Podcast Transcript:** [Ep 2649 Verbatim Transcript in Google Drive (10,022 words)](https://drive.google.com/file/d/1Vn8zeiwrKR41QNEzAkDLUSTRvb3Cv4Ys/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2649 Audio](https://drive.google.com/file/d/1AaCSijrMjRhoU4QKIUjhtO0XItKHj8M9/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2649_PREV_1033_The_Twist_That_Could_Not_Wait_for_a_Scan.m4a)
-## Chapter 185 (File № 170) — Zero Pain, Zero Broken Bones—and Air Inside the Skull
+## Chapter 190 (File № 170) — Zero Pain, Zero Broken Bones—and Air Inside the Skull
 
 *How a 12-year-old boy arrived in an Egyptian emergency room feeling no pain at all while gas sat beside his temporal lobe—and why an unbroken bone only answers one narrow question.*
 
@@ -12298,7 +12629,7 @@ In the late period, metalworkers achieved an adjusted incidence rate ratio of 0.
 - **Companion Audio:** [Ep 2654 Audio Stream — The Air Beyond the Eye (47:11)](https://drive.google.com/file/d/1TNd9OghBhIb1VoK_BynBVN979ZUP3dmR/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2654 Audio](https://drive.google.com/file/d/1TNd9OghBhIb1VoK_BynBVN979ZUP3dmR/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2654_PREV_1038_The_Air_Beyond_the_Eye.m4a)
-## Chapter 186 (File № 171) — The Burglar Inside the Lungs—and the Silent Alarm Wire
+## Chapter 191 (File № 171) — The Burglar Inside the Lungs—and the Silent Alarm Wire
 
 *Why testing for antibodies is never the same as hunting the pathogen itself, how a vanishing 49% eosinophil count fooled everyone, and why a 2014 accuracy study excluded the exact crisis killing this patient.*
 
@@ -12365,7 +12696,7 @@ In fragmented multi-specialty care, patients and families protect themselves thr
 - **Companion Audio:** [Ep 2655 Audio Stream — The Antibody Test That Stayed Negative (49:12)](https://drive.google.com/file/d/15xquwdwqgNdfqfJez9uk8Bcy99LuGKX6/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2655 Audio](https://drive.google.com/file/d/15xquwdwqgNdfqfJez9uk8Bcy99LuGKX6/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2655_PREV_1039_The_Antibody_Test_That_Stayed_Negative.m4a)
-## Chapter 187 (File № 174) — ALT Under Five, a Math Typo in Print—and 11,406 Micrograms of Copper
+## Chapter 192 (File № 174) — ALT Under Five, a Math Typo in Print—and 11,406 Micrograms of Copper
 
 *How copper simultaneously shredded red cells and sabotaged liver-enzyme alarms, why negative family history never excludes recessive genetics, and why dividing 18 by 15.7 catches what peer review missed.*
 
@@ -12432,7 +12763,7 @@ Second comes secondary prevention across the family blueprint. Under NIDDK guida
 - **Companion Audio:** [Ep 2658 Audio Stream — The Liver Failure Behind the Falling Hemoglobin (51:12)](https://drive.google.com/file/d/1IUAvFi4XFGeSmw5rGgSQk12B2x3lchBr/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2658 Audio](https://drive.google.com/file/d/1IUAvFi4XFGeSmw5rGgSQk12B2x3lchBr/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2658_PREV_1042_The_Liver_Failure_Behind_the_Falling_Hemoglobin.m4a)
-## Chapter 188 (File № 177) — 58% Sludge in the Veins, Rising Tide in the Lungs—and a Day-10 Name
+## Chapter 193 (File № 177) — 58% Sludge in the Veins, Rising Tide in the Lungs—and a Day-10 Name
 
 *How unzipped capillary mortar turns one body into two warring fluid crises, why ICU doctors saved him ten days before the reference lab faxed back a virus name, and why dry-sweeping dusty barns aerosolizes disaster.*
 
@@ -12499,7 +12830,7 @@ Upstream prevention targets invisible aerosols rather than visible bites. Under 
 - **Companion Audio:** [Ep 2700 Audio Stream — The Blood That Concentrated While the Lungs Filled (1:03:07)](https://drive.google.com/file/d/1pCK76Ji36arPf9Rjadj_mQrQS5mZWT-z/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2700 Audio](https://drive.google.com/file/d/1pCK76Ji36arPf9Rjadj_mQrQS5mZWT-z/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2700_PREV_1045_The_Blood_That_Concentrated_While_the_Lungs_Filled.m4a)
-## Chapter 189 (File № 179) — Two Perfectly Matching Labels—Both Attached to the Wrong Human
+## Chapter 194 (File № 179) — Two Perfectly Matching Labels—Both Attached to the Wrong Human
 
 *Why a blood bag and a requisition slip agreed line for line in a modern operating room while feeding the wrong blood into a sleeping group O-positive woman—and why barcode scanners still fail if nobody points the laser at the patient.*
 
@@ -12566,7 +12897,7 @@ That retrospective, non-random association is impressive at sample draw, yet tec
 - **Companion Audio:** [Ep 2702 Audio Stream — Two Matching Labels, One Wrong Patient (50:59)](https://drive.google.com/file/d/1VCHX-n8Z-xHey0FJ0Mz2O_uDF0hGE8jC/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2702 Audio](https://drive.google.com/file/d/1VCHX-n8Z-xHey0FJ0Mz2O_uDF0hGE8jC/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2702_PREV_1047_Two_Matching_Labels_One_Wrong_Patient.m4a)
-## Chapter 190 (File № 192) — Zero X-Rays—and Twenty-Five Minutes Inside a Magnetic Water Hammer
+## Chapter 195 (File № 192) — Zero X-Rays—and Twenty-Five Minutes Inside a Magnetic Water Hammer
 
 *Why 'non-ionizing' never meant 'low-energy,' why you cannot subtract a 20 dB HL hearing loss from a 110 dB SPL scanner, and why polite silence inside the bore is the worst safety protocol in radiology.*
 
@@ -12628,7 +12959,7 @@ If muffled hearing or ringing starts after a scan, switch to NIDCD guidance (Mar
 - **Companion Audio:** [Ep 2715 Audio Stream — The Scan and the Sound (37:03)](https://drive.google.com/file/d/1QPPOw_da6dWh1NJf0-eVZpPR6FRewsXI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2715 Audio](https://drive.google.com/file/d/1QPPOw_da6dWh1NJf0-eVZpPR6FRewsXI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2715_PREV_1060_The_Scan_and_the_Sound.m4a)
-## Chapter 191 (File № 198) — Two Broken Blueprints, One Shattered Blood Count, and the Mother’s Normal 6.0
+## Chapter 196 (File № 198) — Two Broken Blueprints, One Shattered Blood Count, and the Mother’s Normal 6.0
 
 *Why G6PD deficiency is not exclusively a male disease or a food allergy, why a normal 6.0 enzyme assay masked a female carrier through X-chromosome mosaicism, and why blood-donor statistics hide the sickest people in the room.*
 
@@ -12694,7 +13025,7 @@ Long-term safety hinges on turning one diagnosis into durable family continuity.
 - **Podcast Transcript:** [Ep 2750 Verbatim Transcript in Google Drive (6,251 words)](https://drive.google.com/file/d/12AlxlMWSF1FczxTe6oSpsSQqtz0jyjs6/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2750 Audio](https://drive.google.com/file/d/1TTawthOR_mHPqbKc_1H_u5vahtk5DHEr/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2750_PREV_1066_The_Family_Behind_the_Enzyme.m4a)
-## Chapter 192 (File № 201) — The Valve Infection That Refused to Grow in a Dish
+## Chapter 197 (File № 201) — The Valve Infection That Refused to Grow in a Dish
 
 *Why Coxiella burnetii laughs at routine culture bottles, why titers over 1:8,192 behave like a maxed-out speedometer, and why every heart-valve patient must know the difference between a metal gate and a donor homograft.*
 
@@ -12760,7 +13091,7 @@ Before the next fever, current CDC Q fever guidance emphasizes targeted risk red
 - **Companion Audio:** [Ep 2753 Audio Stream — The Infection the Culture Could Not Grow (41:36)](https://drive.google.com/file/d/1nRW3qCYDGjv_4Lfj-xDZW7XyTeaXHQ89/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2753 Audio](https://drive.google.com/file/d/1nRW3qCYDGjv_4Lfj-xDZW7XyTeaXHQ89/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2753_PREV_1069_The_Infection_the_Culture_Could_Not_Grow.m4a)
-## Chapter 193 (File № 204) — Clear Lungs, 333 Antibodies—and 20 Ruined Filters Out of 21
+## Chapter 198 (File № 204) — Clear Lungs, 333 Antibodies—and 20 Ruined Filters Out of 21
 
 *Why Occam’s razor flunks dual pathology, why clear lungs never rule out Goodpasture’s autoimmune cousin, and why a 2001 cohort’s 87-point kidney gap wasn’t a drug trial.*
 
@@ -12827,7 +13158,7 @@ Once discharged on dialysis, flip the internet wellness script: generic drink-mo
 - **Companion Audio:** [Ep 2756 Audio Stream — The Antibody and the Scar (56:44)](https://drive.google.com/file/d/1jsgE8iuOCgGFTlkoSE9hwFcAwe4B0L3w/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2756 Audio](https://drive.google.com/file/d/1jsgE8iuOCgGFTlkoSE9hwFcAwe4B0L3w/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2756_PREV_1072_The_Antibody_and_the_Scar.m4a)
-## Chapter 194 (File № 207) — 68 Micromoles of Cholestanol—and the Childhood Diarrhea Nobody Mentioned
+## Chapter 199 (File № 207) — 68 Micromoles of Cholestanol—and the Childhood Diarrhea Nobody Mentioned
 
 *Why changing bald tires never fixes a bent chassis, why a toddler with 15.3 cholestanol was not a confirmed case, and how changing the denominator turns 1.76% into 18.75%.*
 
@@ -12893,7 +13224,7 @@ After confirmation—guided by NCBI GeneReviews (revised November 14, 2024) and 
 - **Companion Audio:** [Ep 2759 Audio Stream — The Cataract That Pointed Beyond the Eye (53:04)](https://drive.google.com/file/d/1WrpxVRkj6sC6QLJoT6dfIldMT1YKx_4A/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2759 Audio](https://drive.google.com/file/d/1WrpxVRkj6sC6QLJoT6dfIldMT1YKx_4A/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2759_PREV_1075_The_Cataract_That_Pointed_Beyond_the_Eye.m4a)
-## Chapter 195 (File № 210) — ALT of 51, ‘Juvenile’ on the Chart—and Two Sisters Carrying 4,340 Ferritin
+## Chapter 200 (File № 210) — ALT of 51, ‘Juvenile’ on the Chart—and Two Sisters Carrying 4,340 Ferritin
 
 *Why an enzyme measuring acute spillover misses decades of heavy-metal hoarding, what an empty mouse spleen proved about jammed iron doors, and why draining iron puts out the fire without rebuilding the house.*
 
@@ -12960,7 +13291,7 @@ After confirmation, rare-disease honesty matters just as much as consistency. Bo
 - **Companion Audio:** [Ep 2762 Audio Stream — The Iron Beyond the Age Label (38:50)](https://drive.google.com/file/d/1ng_BYPDHO989BJ6FDhddGMK4Uag4YZcI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2762 Audio](https://drive.google.com/file/d/1ng_BYPDHO989BJ6FDhddGMK4Uag4YZcI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2762_PREV_1078_The_Iron_Beyond_the_Age_Label.m4a)
-## Chapter 196 (File № 215) — ‘Allergic Sinusitis,’ Negative Cultures—and 7,810 White Cells Inside Her Skull
+## Chapter 201 (File № 215) — ‘Allergic Sinusitis,’ Negative Cultures—and 7,810 White Cells Inside Her Skull
 
 *Why blank spinal cultures never clear a raging brain infection, how a leaky skull-base vault turns allergies into a two-way street for microbes, and why tasting post-nasal drip belongs in the Hall of Terrible Home Science.*
 
@@ -13027,7 +13358,7 @@ When brain alarms fire, NHS meningitis guidance (reviewed June 12, 2026) brooks 
 - **Companion Audio:** [Ep 2768 Audio Stream — The Leak That Opened a Second Door (46:10)](https://drive.google.com/file/d/1BC_thgIgY-o1xGob1mcy2j83gPmf8t3f/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2768 Audio](https://drive.google.com/file/d/1BC_thgIgY-o1xGob1mcy2j83gPmf8t3f/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2768_PREV_1084_The_Leak_That_Opened_a_Second_Door.m4a)
-## Chapter 197 (File № 216) — Seven Different Diagnoses, Zero Itch—and Twenty Years of a Swollen Colon
+## Chapter 202 (File № 216) — Seven Different Diagnoses, Zero Itch—and Twenty Years of a Swollen Colon
 
 *Why human blood refuses to respect hospital department walls, how a 1968 failed antihistamine experiment exposed a second swelling highway, and why trying to swallow a cracker during throat tightness is a terrible life choice.*
 
@@ -13095,7 +13426,7 @@ Between crises, survival runs on logistics as much as molecules, anchored by the
 - **Companion Audio:** [Ep 2769 Audio Stream — The Swelling That Connected Twenty Years (42:24)](https://drive.google.com/file/d/1z5eQIsN7rNyhCJ-WfF12LAgeoYGOlOTg/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2769 Audio](https://drive.google.com/file/d/1z5eQIsN7rNyhCJ-WfF12LAgeoYGOlOTg/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2769_PREV_1085_The_Swelling_That_Connected_Twenty_Years.m4a)
-## Chapter 198 (File № 218) — Zero Fever, Sterile Cultures—and Three Brain Abscesses That Skipped the Lungs
+## Chapter 203 (File № 218) — Zero Fever, Sterile Cultures—and Three Brain Abscesses That Skipped the Lungs
 
 *Why a clean thermometer and sterile petri dishes never rule out brain pus, how pulmonary shortcuts let blood dodge living lung security, and why skipping the dentist makes bloodstream bacteria worse instead of safer.*
 
@@ -13162,7 +13493,7 @@ Long-term prevention runs on counterintuitive discipline, even as official docum
 - **Companion Audio:** [Ep 2771 Audio Stream — The Vessel That Skipped the Filter (55:42)](https://drive.google.com/file/d/17V_FNeW70wwtl8TtVq0bLNuquGsI26JI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2771 Audio](https://drive.google.com/file/d/17V_FNeW70wwtl8TtVq0bLNuquGsI26JI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2771_PREV_1087_The_Vessel_That_Skipped_the_Filter.m4a)
-## Chapter 199 (File № 219) — Zero Hives, 123 Tryptase—and the Skin Prep Sitting Beside the Anesthesia
+## Chapter 204 (File № 219) — Zero Hives, 123 Tryptase—and the Skin Prep Sitting Beside the Anesthesia
 
 *Why anesthetized shock hides its own rash, how a 35-minute Polaroid skin test exposed a humble surgical wash beside six heavy IV drugs, and why vague ‘allergic to anesthesia’ notes endanger future surgeries.*
 
@@ -13227,7 +13558,7 @@ Before any future surgery or dental appointment, bring specialist documentation 
 - **Companion Audio:** [Ep 2773 Audio Stream — The Antiseptic Beside the Anesthetic (51:23)](https://drive.google.com/file/d/19WCLWHUF9aGyM9bPU88KS4s5oJqbVgcN/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2773 Audio](https://drive.google.com/file/d/19WCLWHUF9aGyM9bPU88KS4s5oJqbVgcN/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2773_PREV_1089_The_Antiseptic_Beside_the_Anesthetic.m4a)
-## Chapter 200 (File № 223) — Negative Antibody Test, 8.7 Million Copies—and the Fever Ahead of the Camera
+## Chapter 205 (File № 223) — Negative Antibody Test, 8.7 Million Copies—and the Fever Ahead of the Camera
 
 *Why an antibody test can stay blank during an eight-million-copy viral surge, why 55 of 99 discordant screens never make HIV testing a ‘coin toss,’ and why waiting for a home rapid line closes the PEP window.*
 
@@ -13292,7 +13623,7 @@ If you feel healthy after a possible recent exposure, CDC guidance urges immedia
 - **Companion Audio:** [Ep 2777 Audio Stream — The Fever Before the Antibody (47:57)](https://drive.google.com/file/d/134sr9BZvvLfwlgStT1SK1ybuPZsKxs7x/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2777 Audio](https://drive.google.com/file/d/134sr9BZvvLfwlgStT1SK1ybuPZsKxs7x/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2777_PREV_1093_The_Fever_Before_the_Antibody.m4a)
-## Chapter 201 (File № 226) — Potassium 1.8, QTc 516—and the Hour-36 Rebound After He Walked Again
+## Chapter 206 (File № 226) — Potassium 1.8, QTc 516—and the Hour-36 Rebound After He Walked Again
 
 *Why blood draws measure only the lobby while 98% of potassium hides inside the vault, why hour-12 recovery springs an hour-36 trap, and why two-thirds of historical cases lacked any textbook trigger.*
 
@@ -13359,7 +13690,7 @@ After discharge, remember that restored muscle strength never proves hormone exc
 - **Companion Audio:** [Ep 2780 Audio Stream — The Potassium That Had Changed Compartments (35:39)](https://drive.google.com/file/d/1iCmWCUS8eNBDeFC4Zc4O0LTAegbwZBHJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2780 Audio](https://drive.google.com/file/d/1iCmWCUS8eNBDeFC4Zc4O0LTAegbwZBHJ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2780_PREV_1096_The_Potassium_That_Had_Changed_Compartments.m4a)
-## Chapter 202 (File № 228) — Clean Blood Work, No Bird-Beak on X-Ray—and Ten Failed Swallows Inside a Sealed Balloon
+## Chapter 207 (File № 228) — Clean Blood Work, No Bird-Beak on X-Ray—and Ten Failed Swallows Inside a Sealed Balloon
 
 *Why an unobstructed tube can still starve you, how high-resolution pressure ‘weather radar’ retired a sloppy textbook label, and why cutting the sphincter hinges trades blockage for acid reflux.*
 
@@ -13426,7 +13757,7 @@ After specialist procedures like POEM, NHS achalasia guidance frames care as ong
 - **Companion Audio:** [Ep 2902 Audio Stream — The Pressure Without a Wave (38:56)](https://drive.google.com/file/d/15mZqEj7-WGJzPiSm0e-5mrMjQQGPt1zi/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2902 Audio](https://drive.google.com/file/d/15mZqEj7-WGJzPiSm0e-5mrMjQQGPt1zi/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2902_PREV_1099_The_Pressure_Without_a_Wave.m4a)
-## Chapter 203 (File № 230) — Two Inconclusive Swabs, One Blank Culture Cell—and Ninety-Four Days From a Single Mouse-Tail Prick
+## Chapter 208 (File № 230) — Two Inconclusive Swabs, One Blank Culture Cell—and Ninety-Four Days From a Single Mouse-Tail Prick
 
 *Why an inconclusive swab means the lens cap was still on, how infused antibodies disguise themselves as your own immune victory, and why a whiteboard boasting ‘zero accidents’ measures the wrong thing.*
 
@@ -13493,7 +13824,7 @@ Upstream safety requires an individualized pre-work occupational assessment matc
 - **Companion Audio:** [Ep 2767 Audio Stream — The Needle and the Missing Safety Plan (40:12)](https://drive.google.com/file/d/1tULb17mg0iCF3Ik-65JZsS7wkiHV5MmB/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2767 Audio](https://drive.google.com/file/d/1tULb17mg0iCF3Ik-65JZsS7wkiHV5MmB/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2767_PREV_1083_The_Needle_and_the_Missing_Safety_Plan.m4a)
-## Chapter 204 (File № 233) — A 10.1% A1c, an 89 After Breakfast—and the Silent Molecule That Fooled the Coin Sorter
+## Chapter 209 (File № 233) — A 10.1% A1c, an 89 After Breakfast—and the Silent Molecule That Fooled the Coin Sorter
 
 *Why a chromatography column sorts molecules like a blind vending machine, how the 2008 ADAG formula launders bad inputs into a 132-point phantom sugar gap, and why NGSP certification never clears every rare DNA quirk.*
 
@@ -13560,7 +13891,7 @@ Once a variant is confirmed, the real challenge turns logistical. Simply repeati
 - **Companion Audio:** [Ep 2904 Audio Stream — The Hemoglobin Behind the Diabetes Label (35:32)](https://drive.google.com/file/d/1a3tGrkUYz99ATVhJ119Qv1iM9tA1CNCX/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2904 Audio](https://drive.google.com/file/d/1a3tGrkUYz99ATVhJ119Qv1iM9tA1CNCX/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2904_PREV_1101_The_Hemoglobin_Behind_the_Diabetes_Label.m4a)
-## Chapter 205 (File № 234) — 97% Oxygen on the Finger, ‘Crazy Paving’ on CT—and the Marathoner Whose Air Sacs Overflowed
+## Chapter 210 (File № 234) — 97% Oxygen on the Finger, ‘Crazy Paving’ on CT—and the Marathoner Whose Air Sacs Overflowed
 
 *Why 54% diffusing capacity does not mean half your lung is dead, how Kitamura’s 1999 petri dish separated fingerprints from sabotage, and why autoantibodies still haunt clear chest X-rays.*
 
@@ -13627,7 +13958,7 @@ If autoimmune PAP is suspected or confirmed (remembering tailored workups do not
 - **Companion Audio:** [Ep 2905 Audio Stream — The Air Sacs That Could Not Clear (49:48)](https://drive.google.com/file/d/18Znblq9wX18tzWwStW9PwuD60hh_Q5a5/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2905 Audio](https://drive.google.com/file/d/18Znblq9wX18tzWwStW9PwuD60hh_Q5a5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2905_PREV_1102_The_Air_Sacs_That_Could_Not_Clear.m4a)
-## Chapter 206 (File № 237) — Fifty Years, Three Holes in the Bladder—and the Strings Still Sitting Right on Schedule
+## Chapter 211 (File № 237) — Fifty Years, Three Holes in the Bladder—and the Strings Still Sitting Right on Schedule
 
 *How a barium-laced 1974 plastic snake tunneled into three bladder spots behind perfectly visible strings, why urine cultures name the burglars without mapping the door, and how surgical denominators fool the internet.*
 
@@ -13694,7 +14025,7 @@ Own your hardware paper trail across clinics: keep device make, insertion date, 
 - **Companion Audio:** [Ep 2908 Audio Stream — The Threads That Stayed in Place (51:16)](https://drive.google.com/file/d/1wllsJ3uQ5NbYdQcWqbXcLntdcVI2KcZD/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2908 Audio](https://drive.google.com/file/d/1wllsJ3uQ5NbYdQcWqbXcLntdcVI2KcZD/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2908_PREV_1105_The_Threads_That_Stayed_in_Place.m4a)
-## Chapter 207 (File № 239) — ALA at 76.4, ‘Normal’ DNA—and the 22% Genetic Whisper Hiding Inside a 2017 Graph
+## Chapter 212 (File № 239) — ALA at 76.4, ‘Normal’ DNA—and the 22% Genetic Whisper Hiding Inside a 2017 Graph
 
 *Why a blood enzyme test can whistle past a burning liver, why 22% sequence reads never mean a 22% risk to your children, and how sixteen computer models branded a 102%-working enzyme broken.*
 
@@ -13761,7 +14092,7 @@ Ending two belongs to family counseling, where mosaicism shatters the clean 50% 
 - **Companion Audio:** [Ep 2910 Audio Stream — The Variant Below the First Test (46:44)](https://drive.google.com/file/d/16HcM5ByV2Yp44ABI9pD5LlE0bQemT2x5/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2910 Audio](https://drive.google.com/file/d/16HcM5ByV2Yp44ABI9pD5LlE0bQemT2x5/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2910_PREV_1107_The_Variant_Below_the_First_Test.m4a)
-## Chapter 208 (File № 240) — Rebound to 98%, Pink Froth in Recovery—and the Thoracic Vacuum That Flooded Healthy Lungs
+## Chapter 213 (File № 240) — Rebound to 98%, Pink Froth in Recovery—and the Thoracic Vacuum That Flooded Healthy Lungs
 
 *Why a clean 98% rebound hides water already squeezed into air sacs, why an 87% finger clip and 91% wrist gas aren’t warring rivals, and why ‘allergic to anesthesia’ sabotages your next surgery.*
 
@@ -13828,7 +14159,7 @@ Second, hand over the entire event, never just the last flattering number. Sayin
 - **Companion Audio:** [Ep 2911 Audio Stream — The Breath Against the Closed Airway (57:54)](https://drive.google.com/file/d/1v0Gbn-kiEM2Wm8hpvs30OFEvAgA9g-uF/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2911 Audio](https://drive.google.com/file/d/1v0Gbn-kiEM2Wm8hpvs30OFEvAgA9g-uF/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2911_PREV_1108_The_Breath_Against_the_Closed_Airway.m4a)
-## Chapter 209 (File № 242) — Creatinine at 7.54, Cystatin C Barely Moving—and the Urine That Walked Back Into the Blood
+## Chapter 214 (File № 242) — Creatinine at 7.54, Cystatin C Barely Moving—and the Urine That Walked Back Into the Blood
 
 *Why a burst pipe hides hydronephrosis on CT, why “pseudo-AKI” is still a supreme emergency, and why blood creatinine, ascites creatinine, and transplant urine cystatin C never share a ruler.*
 
@@ -13893,7 +14224,7 @@ When escalating after earlier care, share exact onset times and what persisted w
 - **Companion Audio:** [Ep 2913 Audio Stream — The Urine That Came Back (44:44)](https://drive.google.com/file/d/1tmBVN-cLlKywfNC6uSYZ98joaLYsm1Ya/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2913 Audio](https://drive.google.com/file/d/1tmBVN-cLlKywfNC6uSYZ98joaLYsm1Ya/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2913_PREV_1110_The_Urine_That_Came_Back.m4a)
-## Chapter 210 (File № 247) — A 10-Centimeter ‘Ovarian Cyst,’ Spotless Blood Work—and the Surgical Towel Walled Off for Two Years
+## Chapter 215 (File № 247) — A 10-Centimeter ‘Ovarian Cyst,’ Spotless Blood Work—and the Surgical Towel Walled Off for Two Years
 
 *Why sterile cotton is never biologically invisible, how ultrasound mistakes a glued neighbor for an ovary, and why 199 ‘correct’ surgical counts out of 247 never mean 80% of operations lose sponges.*
 
@@ -13956,7 +14287,7 @@ The institutional ending belongs inside the operating room, guided by 2025 Agenc
 - **Companion Audio:** [Ep 2919 Audio Stream — The Mass That Was Made of Gauze (36:48)](https://drive.google.com/file/d/1bTOocDz5-VmxKrmm4BSg1se3-L1Fv2sj/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2919 Audio](https://drive.google.com/file/d/1bTOocDz5-VmxKrmm4BSg1se3-L1Fv2sj/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2919_PREV_1116_The_Mass_That_Was_Made_of_Gauze.m4a)
-## Chapter 211 (File № 251) — Pristine Bladder Wallpaper, 95% of a Failing Total—and the Fibrotic Python Outside the Pipe
+## Chapter 216 (File № 251) — Pristine Bladder Wallpaper, 95% of a Failing Total—and the Fibrotic Python Outside the Pipe
 
 *Why hydronephrosis is a traffic jam rather than a root cause, why a 95% split-function scan can still hide failing filtration, and why nearly half of surgically treated ureteral endometriosis patients felt nothing until their kidneys backed up.*
 
@@ -14019,7 +14350,7 @@ Translate that ledger into NIDDK, NHS, and NICE survival strategy. In an acute c
 - **Companion Audio:** [Ep 2922 Audio Stream — The Obstruction Outside the Lining (46:49)](https://drive.google.com/file/d/1nZ-o_EsDAUD9DOv5BocJjed8Txa0q3JD/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2922 Audio](https://drive.google.com/file/d/1nZ-o_EsDAUD9DOv5BocJjed8Txa0q3JD/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2922_PREV_1119_The_Obstruction_Outside_the_Lining.m4a)
-## Chapter 212 (File № 254) — Normal Calcium, a ‘Normal’ Urine Test—and the Benign Foot Nodule That Snapped Both Thighs
+## Chapter 217 (File № 254) — Normal Calcium, a ‘Normal’ Urine Test—and the Benign Foot Nodule That Snapped Both Thighs
 
 *Why four pristine bone labs and a ‘normal’ 24-hour urine number hid severe osteomalacia, how an asymptomatic sole nodule dissolved both femurs from three feet away, and why ‘100% detection’ at the NIH still missed nearly half the patients.*
 
@@ -14086,7 +14417,7 @@ The denominators teach a ruthless lesson in asking “100% of what?” Across al
 - **Companion Audio:** [Ep 3000 Audio Stream — The Signal From the Foot (49:27)](https://drive.google.com/file/d/1ocBpCR7u_cxhISnnHYjHeXCJevIBZ9Rv/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3000 Audio](https://drive.google.com/file/d/1ocBpCR7u_cxhISnnHYjHeXCJevIBZ9Rv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3000_PREV_1122_The_Signal_From_the_Foot.m4a)
-## Chapter 213 (File № 255) — Normal Spinal-Tap Pressure, Five Days of Steroids—and the Pelvic Pipe Suffocating His Back
+## Chapter 218 (File № 255) — Normal Spinal-Tap Pressure, Five Days of Steroids—and the Pelvic Pipe Suffocating His Back
 
 *Why normal cerebrospinal fluid pressure can sit millimeters from bursting veins, why closing a vascular shunt does not regrow dead spinal neurons, and how 51 of 53 delayed-diagnosis patients slid downhill while clues sat on earlier scans.*
 
@@ -14153,7 +14484,7 @@ Even invasive spinal angiography missed lesions when earlier catheters omitted p
 - **Companion Audio:** [Ep 3001 Audio Stream — The Pressure in the Spinal Veins (44:08)](https://drive.google.com/file/d/1Rr_wNbqBu0_Ksl-sPba0qR1XUQ0IciJ8/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3001 Audio](https://drive.google.com/file/d/1Rr_wNbqBu0_Ksl-sPba0qR1XUQ0IciJ8/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3001_PREV_1123_The_Pressure_in_the_Spinal_Veins.m4a)
-## Chapter 214 (File № 256) — Inner-Ear Vertigo on the Chart, Half-Empty Blood—and the Stomach Lining Flooding Her Ankles
+## Chapter 219 (File № 256) — Inner-Ear Vertigo on the Chart, Half-Empty Blood—and the Stomach Lining Flooding Her Ankles
 
 *Why loose inner-ear crystals never leave thumb pits in your shins, how a leaky stomach roof empties blood oncotic sponges, and why a decade-long clinical trial turned ‘miracle antibody’ headlines into honest survival math.*
 
@@ -14222,7 +14553,7 @@ Nor is cetuximab a gentle wand, because healthy skin and hair follicles rely on 
 - **Companion Audio:** [Ep 3003 Audio Stream — The Protein Leaving Through the Stomach (56:24)](https://drive.google.com/file/d/1Uyd4UgrmhtlZUIP8hCOKJ01HyPZc-Ll7/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3003 Audio](https://drive.google.com/file/d/1Uyd4UgrmhtlZUIP8hCOKJ01HyPZc-Ll7/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3003_PREV_1125_The_Protein_Leaving_Through_the_Stomach.m4a)
-## Chapter 215 (File № 257) — Negative DNA, a 25% Heart—and the Black Metallic Fluid Hiding Inside a Revised Hip
+## Chapter 220 (File № 257) — Negative DNA, a 25% Heart—and the Black Metallic Fluid Hiding Inside a Revised Hip
 
 *How microscopic metal debris from a revised metal-on-polyethylene hip mimicked an inherited mitochondrial collapse across five organ systems, why plasma and whole blood never translate one-to-one, and why removing the poison puts out the fire without un-scarring the heart.*
 
@@ -14291,7 +14622,7 @@ Current FDA guidance for MoM hips (distinct in scope from Stepien’s revised me
 - **Companion Audio:** [Ep 3004 Audio Stream — The Hip in the Metabolic Investigation (56:58)](https://drive.google.com/file/d/1NOCRW6ncZ7XLIhd3rnc0F5s6svQ5y60h/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3004 Audio](https://drive.google.com/file/d/1NOCRW6ncZ7XLIhd3rnc0F5s6svQ5y60h/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3004_PREV_1126_The_Hip_in_the_Metabolic_Investigation.m4a)
-## Chapter 216 (File № 260) — Zero Visual Complaints, Normal Cortisol—and the 23-Millimeter Tumor Behind His Tight Shoes
+## Chapter 221 (File № 260) — Zero Visual Complaints, Normal Cortisol—and the 23-Millimeter Tumor Behind His Tight Shoes
 
 *Six months of dizzy spells pushed a 35-year-old baker into the emergency room; a five-year photo comparison, an oral sugar test that refused to brake, and a 17 × 23 × 17 mm sella turcica MRI revealed a pituitary tumor remodeling his skeleton and airway in slow motion.*
 
@@ -14360,10 +14691,75 @@ That is why NIH-NIDDK and NHS guidance reject both diagnostic delay and post-tre
 - **Companion Audio:** [Ep 3006 Audio Stream — The Growth Behind the Snoring (48:46)](https://drive.google.com/file/d/1tDrjrbLY7lFkrs9gf_AsDwbH8sJptjVx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3006 Audio](https://drive.google.com/file/d/1tDrjrbLY7lFkrs9gf_AsDwbH8sJptjVx/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3006_PREV_1128_The_Growth_Behind_the_Snoring.m4a)
+## Chapter 222 (File № 276) — Afebrile, Intact Spleen, Negative Blood Cultures on Day Three—and the 19-Hour Dog-Bite Sequencer
+
+*Why penta-acylated lipid A skips the fever alarm, how human DNA inside a Toxoplasma reference genome nearly photobombed metagenomics, and what 18 years of Finnish bloodstream isolates proved about Serovars A, B, and C.*
+
+- **Part:** Part V · “The First Test Looked Normal”
+- **Companion Episode:** Ep 3022 (1:01:18, 9,991 spoken words)
+- **Looks Like:** A minor household dog nip on an immunocompetent 62-year-old woman’s hand, followed two days later by ‘stomach flu’ without a fever—and negative ICU blood cultures for four straight days
+- **Actually Is:** Fulminant Capnocytophaga canimorsus Serotype D septic shock, TTP, and bilateral renal cortical necrosis (PLT 13 x 10^9/L, CRP 359 mg/L)—caught in 19 hours by whole-blood Nanopore sequencing 5.46 days ahead of MALDI-TOF
+- **Cause / Mechanism / Manner:** Fulminant afebrile Capnocytophaga canimorsus (capsular Serotype D) septic shock, disseminated intravascular coagulation / thrombotic thrombocytopenic purpura (platelets 13 x 10^9/L), acute hepatitis, and bilateral renal cortical necrosis in an immunocompetent 62-year-old woman | Penta-acylated hybrid lipid A lacking 4'-phosphate (~100-fold weaker human TLR4/MD-2 activation than E. coli LPS), surface N-glycan deglycosylation of phagocytes/IgG, and capsular complement resistance enable stealthy bacteremia while capnophilic slow growth stalls automated culture flasks for 4–6+ days | 19-Hour Metagenomic ICU Rescue & 18-Year Bloodstream Cohort
+- **Avoidability:** High (soap-and-water wash, early bite review & urgent triage pet-contact disclosure) | **False Reassurance:** “I still have my spleen, I don’t even have a fever, it was just my own healthy family dog six days ago, and the hospital’s blood cultures have been negative for 72 hours.”
+
+### No Fever, an Intact Spleen, Platelets at 13—and Silent Culture Bottles on Day Three
+
+Six days before reaching Royal Brisbane and Women’s Hospital ICU (day 0 in Seweryn Bialasiewicz, Krispin Hajkowicz, and colleagues’ July 2019 BMC Infectious Diseases timeline), a 62-year-old woman took a hand bite from her own dog. She had zero alcohol abuse, zero HIV or marrow disease, and a completely intact spleen without Howell-Jolly bodies. Two days post-bite (day −4) she developed vomiting, diarrhea, abdominal pain, and confusion; when she reached her regional ER on day −1, her thermometer read afebrile—even as her blood pressure sagged to 90/60 mmHg (pulse 110/min), petechiae stippled her face and trunk, CRP hit 359 mg/L, platelets crashed to 13 × 10^9/L (PT 39 s, APTT 122 s, AST 1,199, ALT 869, creatinine 234 µmol/L, lactate 4.2 mmol/L), and abdominal CT revealed bilateral renal cortical necrosis and adrenal edema.
+
+Two bedside clues pointed past ordinary gastroenteritis: peripheral blood smear caught vacuolated neutrophils stuffed with long intracellular Gram-negative rods, yet ventilated on inotropes at day 3, her automated blood-culture bottles remained stubbornly negative. Running a 10-minute library prep and 18-hour Oxford Nanopore MinION sequence directly on leftover day-0 EDTA whole blood identified Capnocytophaga canimorsus in 19 hours total—beating day-4 flask positivity and day-6.25 (150-hour) MALDI-TOF identification by 131 hours (5.46 days, or 7.9× faster), guiding HUS de-escalation, gallbladder drainage, day-3 extubation, day-31 discharge, and full dialysis liberation at ~7 weeks.
+
+### Stealth Lipid A, the 150-Fold Whole-Blood Secret, and a Toxoplasma Ghost in the Database
+
+Why did an afebrile patient harbor millions of bloodstream bacteria while flasks slept? Capnocytophaga canimorsus is a fastidious capnophile demanding 5% CO2 and enriched agar, while biologically wearing an invisibility cloak: as Simon Ittig’s work showed, its penta-acylated hybrid lipid A lacks a 4'-phosphate group, firing human TLR4/MD-2 receptors roughly 100-fold more weakly than E. coli endotoxin, while surface deglycosylation enzymes shave sugar chains off human IgG and phagocytes. Droplet digital PCR exposed a second trap for molecular labs that routinely spin blood down to cell-free plasma: day-0 whole blood held 5.33 × 10^6 genome copies/mL versus just 3.54 × 10^4 in plasma—a 150.6-fold intracellular enrichment inside neutrophils (meaning plasma throws away >99% of bacterial template, and post-antibiotic day-5 blood plunged >25,000-fold to ~2.1 × 10^2 copies/mL!).
+
+Even 19-hour metagenomics demanded human forensic skepticism. Out of 17,552 Nanopore reads (98.6% human DNA), the raw pipeline’s #1 microbial hit was actually Toxoplasma gondii (43 reads vs. 17 C. canimorsus reads)—unmasked by alignment inspection, negative PCR, and negative serology as stray human DNA contaminating public T. gondii reference assemblies! Conversely, day-6 subculture still proved essential to detect beta-lactamase production and confirm phenotypic MICs (0.032 mg/L amoxicillin-clavulanate; 0.064 mg/L ceftriaxone), while hybrid sequencing matched her dog’s oral swab to rare capsular Serotype D.
+
+### 73 Finnish Bloodstream Isolates, 90.4% Immunocompetent Hosts, and Two Rules Without Dog Panic
+
+Estelle Hess, Francesco Renzi, Panu Karhunen, and colleagues’ 18-year Helsinki cohort (Emerging Infectious Diseases, 2018; 73 typed bloodstream isolates from 2000–2017) shatters the ‘asplenia-only’ stereotype while explaining why up to 74% of healthy dogs carry C. canimorsus harmlessly. Only 7 of 73 patients (9.6%) were immunocompromised—and just 2 of 73 (2.7%) had prior splenectomy (both survived!)—meaning 66 of 73 (90.4%) were non-immunocompromised adults (smoking 62.5%, alcohol 36.7%; 50.7% bitten, 20.5% non-bite saliva contact, 35.7% needing HDU/ICU, 4.1% 30-day mortality, 8.2% amputations). Why don’t millions of dog licks cause daily sepsis? Capsular serotyping solved the paradox: Serovars A (23.3%), B (38.4%), and C (30.1%) accounted for 67 of 73 (91.8%) human bloodstream infections versus just 4 of 52 (7.69%) healthy dog oral strains—an 11.9-fold virulence bottleneck, with 80% (4/5) of rare non-ABC human cases (like Brisbane’s Serotype D) requiring a direct bite inoculation.
+
+Healthy family dogs need zero stigma—just two disciplined habits anchored in U.S. CDC guidance: whenever stomach upset, chills, confusion, blisters, or purple/pinpoint skin spots appear within 1 to 14 days (typically 3–5 days) of any dog or cat bite, scratch, or open-skin lick, announce the animal contact at ER triage even if afebrile so teams inspect peripheral blood smears, draw pre-antibiotic whole blood, alert microbiology for extended CO2/molecular testing, and start beta-lactamase-stable therapy (never leftover home amoxicillin or cephalexin); upstream, wash bites and scratches immediately with soap and running water, cover cuts against pet saliva, and maintain a standing physician action plan if you have asplenia (30–60× mortality risk), liver disease, or immunosuppression.
+
+### RED FLAGS · ZERO FEVER AND A HEALTHY SPLEEN NEVER RULE OUT CAPNOCYTOPHAGA — Disclosing Pet Contact at Triage Today and Washing Every Bite First Minute
+
+- Never wait for a fever after a bite or broken-skin lick: Stealth lipid A lets fulminant DIC, TTP, and organ necrosis erupt in afebrile, immunocompetent adults (90.4% of Helsinki cases were non-immunocompromised).
+- Announce dog or cat exposure in sentence one at triage: Early disclosure prompts peripheral blood-film inspection for intracellular rods, pre-antibiotic EDTA whole-blood saving (150× richer than plasma), 5% CO2 incubation, and beta-lactamase-stable antibiotics.
+- Never self-treat bites with leftover plain amoxicillin or cephalexin: Beta-lactamase-producing strains require clinician-directed beta-lactamase-inhibitor or third-generation cephalosporin/carbapenem regimens.
+- Wash immediately with soap and water—and pre-plan for asplenia: Irrigate every bite or scratch right away, keep open hand cuts bandaged around pets without fearing healthy dogs, and seek same-day care for any bite if asplenic, cirrhotic, or immunocompromised.
+
+### FIRST 60 SECONDS — FIRST 60 SECONDS · DOG OR CAT BITE, SCRATCH, OR POST-BITE ILLNESS
+*Flush with soap and water today—and lead with the animal clue if ‘stomach flu’ hits within two weeks.*
+
+1. **IRRIGATE BITES AND SCRATCHES IMMEDIATELY WITH SOAP AND WATER:** Wash any dog or cat bite, scratch, or licked hand cut thoroughly under running water with soap right away, and get prompt clinician assessment for deep hand punctures or high-risk health conditions.
+2. **DO NOT WAIT FOR A FEVER IF GI UPSET OR RASH APPEARS DAYS 1–14:** Vomiting, diarrhea, stomach pain, chills, confusion, dark blisters, or pinpoint purple petechiae within two weeks of pet contact is an emergency—even with a normal temperature and an intact spleen.
+3. **TELL ER TRIAGE ABOUT THE PET EXPOSURE IN SENTENCE ONE:** Early disclosure prompts stat peripheral blood-smear review for intracellular rods, pre-antibiotic whole-blood collection, extended CO2/molecular lab alerts, and beta-lactamase-stable empiric therapy.
+4. **COVER CUTS AND KEEP A STANDING PLAN FOR ASPLENIA OR LIVER DISEASE:** Bandage cracked skin against pet saliva without fearing healthy pets, never self-dose leftover home antibiotics, and seek same-day medical care after any animal bite if asplenic or immunocompromised.
+
+### Autopsy & Clinical Proof Ledger
+
+| Field | Verified Record |
+| --- | --- |
+| **Brisbane Nanopore ICU Case (Bialasiewicz 2019)** | Bialasiewicz S et al. (2019), BMC Infect Dis 19:660 (PMID 31340776 · PMC6657077 · doi: 10.1186/s12879-019-4173-2) · Immunocompetent 62F (intact spleen, HIV−, no alcohol) bitten on hand by own dog (d-6); GI illness/confusion d-4; afebrile at regional ED d-1 with BP 90/60, petechiae, CRP 359 mg/L, PLT 13x10^9/L, Cr 234 umol/L, AST 1,199, bilateral renal cortical necrosis & intracellular rods on smear |
+| **19 Hours vs. 6.25 Days & 150× Whole-Blood Math** | Automated blood cultures stayed negative through d3 (positive d4; MALDI-TOF subculture ID at d6.25 = 150 h). Rapid 1D MinION sequencing on d0 EDTA whole blood identified C. canimorsus in 19 h (131 h / 5.46 d faster; 7.89× speedup). ddPCR proved d0 whole blood held 5.33x10^6 vs. plasma 3.54x10^4 copies/mL (150.6× neutrophil enrichment) |
+| **Toxoplasma Reference Ghost & Phenotypic MICs** | Raw metagenomic top hit T. gondii (43 reads vs. 17 C. canimorsus) proved a false positive from human DNA contaminating T. gondii reference genomes; d6 subculture confirmed beta-lactamase production (amoxicillin-clavulanate MIC 0.032 mg/L, ceftriaxone 0.064 mg/L) and matched dog oral Serotype D |
+| **18-Year Helsinki Cohort (Hess 2018)** | Hess E, Renzi F, Karhunen P et al. (2018), Emerg Infect Dis 24(12):2195–2201 (PMID 30457520 · PMC6256374 · doi: 10.3201/eid2412.172060) · 73/78 blood isolates typed: Serovars A (23.3%), B (38.4%), C (30.1%) = 67/73 (91.8%) human bloodstream vs. 4/52 (7.69%) healthy dog oral strains (11.9× virulence enrichment) |
+| **Host Myth-Busting & Outcome Rates** | Only 7/73 (9.6%) were immunocompromised (splenectomy 2/73 = 2.7%, both survived) -> 66/73 (90.4%) non-immunocompromised! Exposure: bitten 50.7%, non-bite contact 20.5%, unknown 28.8% (4/5 = 80% rare non-ABC serovars had bites). 25/70 (35.7%) needed HDU/ICU, 30-d mortality 4.1%, amputations 8.2% |
+| **U.S. CDC Capnocytophaga Guidance (2025)** | CDC About Capnocytophaga & HCP Clinical Overview (Aug 26, 2025): immediate soap-and-water irrigation, broken-skin barriers, urgent triage disclosure for any systemic/GI/purpuric symptoms 1–14 d post-contact, pre-antibiotic smear/cultures, and standing rapid-care plans for asplenic (30–60× mortality risk) or hepatic patients |
+
+### Primary Sources & Companion Links
+
+- **Primary Metagenomic ICU Report:** [Bialasiewicz S et al. (2019) — Rapid diagnosis of Capnocytophaga canimorsus septic shock in an immunocompetent individual using real-time Nanopore sequencing: a case report (BMC Infect Dis 19:660 · PMID 31340776 · PMC6657077 · doi: 10.1186/s12879-019-4173-2)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657077/)
+- **18-Year Serovar & Host Cohort:** [Hess E, Renzi F, Karhunen P et al. (2018) — Capnocytophaga canimorsus Capsular Serovar and Disease Severity, Helsinki Hospital District, Finland, 2000–2017 (Emerg Infect Dis 24(12):2195–2201 · PMID 30457520 · PMC6256374 · doi: 10.3201/eid2412.172060)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6256374/)
+- **Lipid A Stealth Mechanism:** [Ittig S et al. (2012) — A bacterial type III-like system or endotoxic stealth: Capnocytophaga canimorsus lipid A structure and human TLR4 evasion (PLOS Pathog 8(5):e1002667 · PMID 22570611 · PMC3342949)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342949/)
+- **Public Health & Clinical Guidance:** [U.S. CDC — Clinical Overview of Capnocytophaga (updated Aug 26, 2025)](https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html)
+- **Podcast Transcript:** [Ep 3022 Verbatim Transcript in Google Drive (9,991 words)](https://drive.google.com/file/d/1A3K4SXZZovP1LHlf02x_JEwwZQ0AcKP3/view)
+- **Companion Audio:** [Ep 3022 Audio Stream — Four Days Faster Than the Flask (1:01:18)](https://drive.google.com/file/d/1HAfwdhq7eRZNB9CqWl-8pLpdbVSUlwDR/view)
+- **Companion Audio (Google Drive):** [Stream Ep 3022 Audio](https://drive.google.com/file/d/1HAfwdhq7eRZNB9CqWl-8pLpdbVSUlwDR/view)
+- **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3022_PREV_1144_Four_Days_Faster_Than_the_Flask.m4a)
 # Part VI: Bonus: How Not to Accidentally Off Your Dog or Cat
 *One Medicine survival rules for the innocent four-legged roommates sharing your floor.*
 
-## Chapter 217 (File № 036) — The Bouquet and the Silent Bladder
+## Chapter 223 (File № 036) — The Bouquet and the Silent Bladder
 
 *How a grocery-store Easter lily centerpiece shut down a 3.6-pound kitten’s kidneys, turned a calm pulse of 140 into an electrical crisis, and exposed why a plummeting lab number can still be an IV-fluid mirage.*
 
@@ -14430,7 +14826,7 @@ Two statistical traps also ambush worried owners. Bennett and Reineke’s (2013)
 - **Podcast Transcript:** [Ep 2247 Verbatim Transcript in Google Drive (7,390 words)](https://drive.google.com/file/d/1Gsn8ADWJg3rz6Tr41w2JW5G4sq_3jEee/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2247 Audio](https://drive.google.com/file/d/1phobKTmDOiUqe5uSnMFJ99K2WuaXwYwf/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2247_PREV_938_The_Bouquet_and_the_Silent_Bladder.m4a)
-## Chapter 218 (File № 037) — The Hair Treatment That Reached the Cat
+## Chapter 224 (File № 037) — The Hair Treatment That Reached the Cat
 
 *Why a bathroom hair-regrowth serum never stopped being a heavyweight blood-pressure sledgehammer—and why wrestling an exposed cat into a soapy bathtub can trigger the very crash you are trying to prevent.*
 
@@ -14495,7 +14891,7 @@ Spain’s medicines agency (AEMPS, October 26, 2026) puts the triage rule bluntl
 - **Podcast Transcript:** [Ep 2314 Verbatim Transcript in Google Drive (8,164 words)](https://drive.google.com/file/d/1QWiF6dCPyhF00xMwaPqUXUTLmtj61bna/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2314 Audio](https://drive.google.com/file/d/1ijyz19Kb3-7DVsb53IlrmAuwkUqBGAPv/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2314_PREV_977_The_Hair_Treatment_That_Reached_the_Cat.m4a)
-## Chapter 219 (File № 038) — The Flea Treatment That Was for the Dog
+## Chapter 225 (File № 038) — The Flea Treatment That Was for the Dog
 
 *Why squeezing “just a little bit” of canine permethrin flea drops onto a kitten jams nerve sodium channels open like a wedged doorbell—and why pantry olive oil can turn a seizure into fatal lung failure.*
 
@@ -14561,7 +14957,7 @@ Two subtler household traps finish the dossier. Australian guidance (APVMA) flag
 - **Podcast Transcript:** [Ep 2305 Verbatim Transcript in Google Drive (8,685 words)](https://drive.google.com/file/d/1LPB14sWMmIeq-tdMYYHueExeqTwG-rmJ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2305 Audio](https://drive.google.com/file/d/1-zL7HkAqEQ-X3BRFISvWaAYd43MX_YL6/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2305_PREV_968_The_Flea_Treatment_That_Was_for_the_Dog.m4a)
-## Chapter 220 (File № 039) — The Gum and the Second Emergency
+## Chapter 226 (File № 039) — The Gum and the Second Emergency
 
 *Why sugar-free xylitol mints can drop a Golden Retriever into a stupor even while his blood sugar prints a smug 163 mg/dL—and why waking up bright and alert at hour 14 was only the intermission before his blood stopped clotting.*
 
@@ -14627,7 +15023,7 @@ Prevention starts by treating ingredient lists like a detective novel. Xylitol h
 - **Podcast Transcript:** [Ep 2290 Verbatim Transcript in Google Drive (8,185 words)](https://drive.google.com/file/d/1uWB234SnX8E1aWv1a4eSGwPFZwo1TyeP/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2290 Audio](https://drive.google.com/file/d/10nulT-OIsksaPr_6r5POop_LUvjTQKfI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2290_PREV_953_The_Gum_and_the_Second_Emergency.m4a)
-## Chapter 221 (File № 040) — The Grapes, the Unfinished Recovery & the Puppy With the Twisted Stomach
+## Chapter 227 (File № 040) — The Grapes, the Unfinished Recovery & the Puppy With the Twisted Stomach
 
 *Two canine emergencies that smash every cozy assumption about hospitals and stereotypes: a Boxer whose grape-dialysis rescue triggered a trachea-crushing chest bleed four hours after the tube came out—and a 14-pound, two-month-old puppy who developed “giant-breed” bloat without retching once.*
 
@@ -14694,7 +15090,7 @@ Ignore survivalist forums promising DIY fixes. For grapes or raisins (Cornell, A
 - **Podcast Transcript:** [Ep 2602 Verbatim Transcript in Google Drive (8,605 words)](https://drive.google.com/file/d/1qpnhaL93SscBb0why9nfr7FEk5ReMw7h/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2602 Audio](https://drive.google.com/file/d/1JUvun9bF7os4qVvtFsBccBY7nxdE3hY4/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2602_PREV_986_The_Grapes_and_the_Unfinished_Recovery.m4a)
-## Chapter 222 (File № 059) — The Blurry JPEG That Nearly Convicted a Dog’s Kidneys
+## Chapter 228 (File № 059) — The Blurry JPEG That Nearly Convicted a Dog’s Kidneys
 
 *How failing kidneys raided a Shih Tzu’s ribs and jaw into rubber—creating healing fractures that mimicked chronic abuse until uncompressed DICOM files exposed “floating teeth.”*
 
@@ -14759,7 +15155,7 @@ For pet owners, the survival math starts long before rubber jaw. Take a purely h
 - **Podcast Transcript:** [Ep 2235 Verbatim Transcript in Google Drive (5,566 words)](https://drive.google.com/file/d/1REiGtfwgRtTsWgj5fEpk9_nW3ps9_FBg/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2235 Audio](https://drive.google.com/file/d/1N9_YEWF4WEY-KOQbUnUwqSvfp7fGsF6v/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2235_PREV_926_The_Fractures_That_Began_in_the_Kidney.m4a)
-## Chapter 223 (File № 067) — The Five-Inch Lamb Rib Hiding Behind Perfect Blood Work
+## Chapter 229 (File № 067) — The Five-Inch Lamb Rib Hiding Behind Perfect Blood Work
 
 *Why a nine-pound dachshund with a 120-millimeter bone wedged down his chest returned spotless blood panels—why kitchen hydrogen peroxide can punch a hole in the esophagus, and why '24 hours' is never a grace period.*
 
@@ -14821,7 +15217,7 @@ Real prevention starts at the trash lid. Treat discarded bones as an accessible 
 - **Podcast Transcript:** [Ep 2244 Verbatim Transcript in Google Drive (7,835 words)](https://drive.google.com/file/d/1HFNY1AC_v59-IcbSxTVOONL_YPHIlLm-/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2244 Audio](https://drive.google.com/file/d/1xWmtgEefQgCEBfphAd113OykXPsLHq5Y/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2244_PREV_935_The_Bone_That_Would_Not_Pass.m4a)
-## Chapter 224 (File № 074) — The Floating Uterus That Photobombed an Intestinal X-Ray
+## Chapter 230 (File № 074) — The Floating Uterus That Photobombed an Intestinal X-Ray
 
 *How gas-fermenting bacteria inflated one uterine horn until it floated like a hot-air balloon into bowel territory—wearing worms in the stool, zero fever, and a deceptively tidy X-ray disguise.*
 
@@ -14884,7 +15280,7 @@ Never treat visible drainage as safety. In Jitpean and colleagues’ separate 20
 - **Podcast Transcript:** [Ep 2296 Verbatim Transcript in Google Drive (8,136 words)](https://drive.google.com/file/d/19DKPut7gBbNOfrngqWORE5HDLcXmh0Qx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2296 Audio](https://drive.google.com/file/d/1NrGJzj5hMZVAqJA8Eus3c2kvAXpNcYZl/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2296_PREV_959_The_Infection_That_Looked_Like_Bowel.m4a)
-## Chapter 225 (File № 081) — The Female Cat Who Broke the Blocked-Bladder Stereotype
+## Chapter 231 (File № 081) — The Female Cat Who Broke the Blocked-Bladder Stereotype
 
 *Why assuming “only male cats block” lets a simple mineral cork back up both kidneys, drive potassium to 8.9 mmol/L, and quietly brake a feline heart toward arrest—and why squeezing the belly at home pops the balloon.*
 
@@ -14946,7 +15342,7 @@ The 2025 iCatCare consensus guidelines (Taylor et al., PMC11816079), PDSA, and C
 - **Podcast Transcript:** [Ep 2308 Verbatim Transcript in Google Drive (7,726 words)](https://drive.google.com/file/d/1B4--ybodYqe2Tut3D_bTHYQOdVCou8wr/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2308 Audio](https://drive.google.com/file/d/1mZQR9F09ENdH61uHuHF1gA8_YNZfPOUD/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2308_PREV_971_The_Blockage_in_the_Less_Likely_Cat.m4a)
-## Chapter 226 (File № 089) — Drowning on Dry Land After the Lamp Cord
+## Chapter 232 (File № 089) — Drowning on Dry Land After the Lamp Cord
 
 *Why a puppy who yelps at a 110-volt cord, shakes it off, and stands up can still flood both lungs within an hour—and why prying open their mouth to check for burns wastes lethal minutes.*
 
@@ -15011,7 +15407,7 @@ Put that rescue beside Nemi and colleagues' 2023 retrospective review (PMID 3708
 - **Companion Audio:** [Ep 2317 Audio Stream — The Danger After the Puppy Woke (40:47)](https://drive.google.com/file/d/1J0jTp1n5vWG9gZAgxjwsshVukLojS-nw/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2317 Audio](https://drive.google.com/file/d/1J0jTp1n5vWG9gZAgxjwsshVukLojS-nw/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2317_PREV_980_The_Danger_After_the_Puppy_Woke.m4a)
-## Chapter 227 (File № 092) — The Mushroom That Fired the Wrong Smoke Alarm
+## Chapter 233 (File № 092) — The Mushroom That Fired the Wrong Smoke Alarm
 
 *A ten-year-old Labrador beat an ALT of 13,288 IU/L after a backyard mushroom raid—only to collapse three weeks later while her liver numbers looked triumphantly normal and a completely different organ system quietly flatlined.*
 
@@ -15077,7 +15473,7 @@ Surviving Hospital Act One never clears Act Two. Clinical signs always outrank p
 - **Companion Audio:** [Ep 2320 Audio Stream — The Illness After the Mushroom (52:29)](https://drive.google.com/file/d/1zPcZfT4RwhAlOPKMj82et_mZTEUI5w2Y/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2320 Audio](https://drive.google.com/file/d/1zPcZfT4RwhAlOPKMj82et_mZTEUI5w2Y/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2320_PREV_983_The_Illness_After_the_Mushroom.m4a)
-## Chapter 228 (File № 099) — The Bowel Prep That Handcuffed the Calcium
+## Chapter 234 (File № 099) — The Bowel Prep That Handcuffed the Calcium
 
 *Why the hours before a routine procedure are never a harmless waiting room—and how an oral phosphate cleanser can crash a senior dog's nervous system while his morning blood panel sits in the chart smiling at you.*
 
@@ -15141,7 +15537,7 @@ Even sharper is the literature footnote hiding underneath. The 2024 report summa
 - **Companion Audio:** [Ep 2608 Audio Stream — The Preparation That Changed the Blood (55:16)](https://drive.google.com/file/d/1492r2LDHNQhCJXtMowuwdF2fS9-Ber-G/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2608 Audio](https://drive.google.com/file/d/1492r2LDHNQhCJXtMowuwdF2fS9-Ber-G/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2608_PREV_992_The_Preparation_That_Changed_the_Blood.m4a)
-## Chapter 229 (File № 102) — The Autumn Helicopter Seeds That Shut Off a Horse's Engine
+## Chapter 235 (File № 102) — The Autumn Helicopter Seeds That Shut Off a Horse's Engine
 
 *Why clear urine and a hungry stallion can still conceal a muscle-enzyme reading above 737,000 IU/L—and why spraying sycamore seedlings or baling them into hay preserves the poison instead of killing it.*
 
@@ -15204,7 +15600,7 @@ Worst of all are the well-meaning chores and barn panics that boomerang. Per Nat
 - **Companion Audio:** [Ep 2611 Audio Stream — The Pasture That Stopped the Fuel (43:16)](https://drive.google.com/file/d/1sNmCRgWehbly6WmwCPl9dmLKFJupb5Go/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2611 Audio](https://drive.google.com/file/d/1sNmCRgWehbly6WmwCPl9dmLKFJupb5Go/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2611_PREV_995_The_Pasture_That_Stopped_the_Fuel.m4a)
-## Chapter 230 (File № 105) — Three Drops of 'All-Natural' Oil and an 80-Gram Coma
+## Chapter 236 (File № 105) — Three Drops of 'All-Natural' Oil and an 80-Gram Coma
 
 *Why plants invented essential oils as chemical warfare rather than spa therapy—and how 0.15 milliliters of pure tea tree oil put a pet cockatiel into convulsions, coma, neon-green urates, and a 20-fold enzyme spike in thirty minutes.*
 
@@ -15267,7 +15663,7 @@ Nor should dog-and-cat statistics lull bird owners into false safety. Khan, McLe
 - **Companion Audio:** [Ep 2614 Audio Stream — The Oil on the Wing (41:55)](https://drive.google.com/file/d/14qCg5y_p4Ehupd6WKMeQNq863K4YwwM3/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2614 Audio](https://drive.google.com/file/d/14qCg5y_p4Ehupd6WKMeQNq863K4YwwM3/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2614_PREV_998_The_Oil_on_the_Wing.m4a)
-## Chapter 231 (File № 108) — The Sago Palm, the Mild Liver Enzyme, and the Herniating Brain
+## Chapter 237 (File № 108) — The Sago Palm, the Mild Liver Enzyme, and the Herniating Brain
 
 *Why an unremarkable belly X-ray and barely elevated liver enzymes can sit right below a swelling cerebellum—and how a Jack Russell terrier survived MRI brain herniation, a 230 mmHg blood-pressure spike, and a platelet cliff after eating garden cycad seeds.*
 
@@ -15332,7 +15728,7 @@ Because neither report defines a safe nibble, a harmless seed count, or a forgiv
 - **Companion Audio:** [Ep 2617 Audio Stream — The Plant and the Swollen Brain (62:30)](https://drive.google.com/file/d/174eMSfMnJWdZT40cVAhT1kevCk2Z50Fr/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2617 Audio](https://drive.google.com/file/d/174eMSfMnJWdZT40cVAhT1kevCk2Z50Fr/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2617_PREV_1001_The_Plant_and_the_Swollen_Brain.m4a)
-## Chapter 232 (File № 111) — The Rabbit With 'Mild Gas,' Normal Kidney Blood Tests, and a Twisted Liver Lobe
+## Chapter 238 (File № 111) — The Rabbit With 'Mild Gas,' Normal Kidney Blood Tests, and a Twisted Liver Lobe
 
 *Why 'GI stasis' is a symptom rather than a hall pass—and how a 1.33-kilogram Mini Rex with normal 38.3°C temperature and in-range renal labs turned out to be hiding a twisted, bloodless liver lobe plus a severely cystic left kidney.*
 
@@ -15397,7 +15793,7 @@ Because nobody knows a household trick that stops a rabbit's caudate liver lobe 
 - **Companion Audio:** [Ep 2620 Audio Stream — The Quiet Gut and the Silent Blood Flow (52:18)](https://drive.google.com/file/d/1s9q3Cob3fA1CJH8PBJ7zP2JPqMszk6Ws/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2620 Audio](https://drive.google.com/file/d/1s9q3Cob3fA1CJH8PBJ7zP2JPqMszk6Ws/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2620_PREV_1004_The_Quiet_Gut_and_the_Silent_Blood_Flow.m4a)
-## Chapter 233 (File № 113) — The Fourteen-Pound Puppy Who Broke the Bloat Stereotype
+## Chapter 239 (File № 113) — The Fourteen-Pound Puppy Who Broke the Bloat Stereotype
 
 *How a 6.4-kilogram puppy shattered veterinary medicine's 'old Great Dane' shortcut, why a plasma lactate above 9.0 is not an automatic death sentence, and why home belly-poking turns survivable bloat lethal.*
 
@@ -15460,7 +15856,7 @@ In Zacher and colleagues' 2010 JAVMA cohort of 64 GDV dogs (abstract scope), ini
 - **Companion Audio:** [Ep 2299 Audio Stream — The Puppy With the Twisted Stomach (45:23)](https://drive.google.com/file/d/1tSf-pz58MC1TVGmjkwrV3pEZi--xp-Hn/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2299 Audio](https://drive.google.com/file/d/1tSf-pz58MC1TVGmjkwrV3pEZi--xp-Hn/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2299_PREV_962_The_Puppy_With_the_Twisted_Stomach.m4a)
-## Chapter 234 (File № 136) — The Normal Hour-4 Clotting Test—and the Vitamin K That Kills
+## Chapter 240 (File № 136) — The Normal Hour-4 Clotting Test—and the Vitamin K That Kills
 
 *Why a Labrador cleared by a flawless blood test four hours after chewing rat bait bled 780 milliliters into his chest on Day 4, how 1958 Scottish ‘super rats’ led to a 14-Ångström liver clamp, and why feed-store Vitamin K₃ is a fatal substitute for Vitamin K₁.*
 
@@ -15523,7 +15919,7 @@ Never cut brodifacoum therapy to a 7–10-day warfarin course—dogs require 28 
 - **Podcast Transcript:** [Ep 2092 Verbatim Transcript in Google Drive (11,958 words)](https://drive.google.com/file/d/1seC3BXS8jwuah5_Tl4iYjBpNYtShhf1a/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2092 Audio](https://drive.google.com/file/d/1zM9tHn_rL1IBmu8jvV9bG8okoTkCu6l0/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2092_HP_193_The_Super_Rat_Bait_in_the_Dogs_Chest_the_Deadly_Vitamin_K_Isomer_Trap_an.m4a)
-## Chapter 235 (File № 139) — The Cloudy Eye That Exposed the Healthier-Looking Sister
+## Chapter 241 (File № 139) — The Cloudy Eye That Exposed the Healthier-Looking Sister
 
 *Why the guinea pig sitting quietly in the carrier with spotless eyes carried nearly two and a half times the normal ceiling of blood sugar, how sorbitol blows lens fibers apart from the inside, and why a 0.33 mmol/L glucometer average hides a four-millimole blind spot.*
 
@@ -15588,7 +15984,7 @@ That leaves real-world prevention anchored to PDSA (diet guidance updated Oct 20
 - **Podcast Transcript:** [Ep 2623 Verbatim Transcript in Google Drive (8,139 words)](https://drive.google.com/file/d/1cqdO9s-a2-DREnYa_pZXa4hDQsXe7gdL/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2623 Audio](https://drive.google.com/file/d/1bEd1gI9UinOthutfhpVjmhqZK0R6rN2v/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2623_PREV_1007_The_Eye_That_Found_Two_Diabetics.m4a)
-## Chapter 236 (File № 142) — The Seizure That Vanished by Tuesday Morning
+## Chapter 242 (File № 142) — The Seizure That Vanished by Tuesday Morning
 
 *Why anticonvulsants fail when the pancreas is the arsonist, why a ‘normal’ blood insulin reading during a 40 mg/dL sugar crash is deeply abnormal, and how historical ferret survival charts trap loving owners in false math.*
 
@@ -15654,7 +16050,7 @@ Just as critical: never delay transport to shoot phone video, and never fast or 
 - **Podcast Transcript:** [Ep 2626 Verbatim Transcript in Google Drive (6,185 words)](https://drive.google.com/file/d/1OqHy-zp6n0NE6bJ8ECaNTwNHBgTnvAPQ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2626 Audio](https://drive.google.com/file/d/17GMEF7h-JPi9iLlNhsKwWvrU5IGQnjZU/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2626_PREV_1010_The_Seizure_Between_Normal_Days.m4a)
-## Chapter 237 (File № 145) — The Solitary Gecko, the Normal Total Calcium, and the Zero-Difference Hormone Implant
+## Chapter 243 (File № 145) — The Solitary Gecko, the Normal Total Calcium, and the Zero-Difference Hormone Implant
 
 *Why a female leopard gecko can manufacture an emergency without ever meeting a male, why a total calcium number hides an empty checking account, and why a 0.00-clutch implant study should make every clinician check the math.*
 
@@ -15721,7 +16117,7 @@ Nor does one rescue guarantee forever. Case 1 gained 5 grams within a month and 
 - **Podcast Transcript:** [Ep 2629 Verbatim Transcript in Google Drive (7,096 words)](https://drive.google.com/file/d/1c-0LSsT_t9jjDfTYM4KaBW9OL_tuNPY6/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2629 Audio](https://drive.google.com/file/d/1uo3Q9M_OT8vDHyFSxsjYvViwNcn86QDd/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2629_PREV_1013_The_Egg_That_Would_Not_Leave.m4a)
-## Chapter 238 (File № 148) — The 336-Gram Patient, the Neck “Lymph Node,” and Two Independent Cancers Sharing One Throat
+## Chapter 244 (File № 148) — The 336-Gram Patient, the Neck “Lymph Node,” and Two Independent Cancers Sharing One Throat
 
 *Why your fingertips cannot palpate a cancer cell, how a sleepy mitotic count still dissolves a jawbone, and why the “cell phone repair shop” denominator exposes terrifying internet hedgehog-cancer statistics.*
 
@@ -15788,7 +16184,7 @@ Remember the limits of speculation, too. Good dental hygiene prevents painful pe
 - **Podcast Transcript:** [Ep 2632 Verbatim Transcript in Google Drive (8,205 words)](https://drive.google.com/file/d/1hrC9uu20Y8uXRi4nZI-zWIjb8crSn1qx/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2632 Audio](https://drive.google.com/file/d/13uKKgCDyPooFJAb-cCx8rBcUNzhzgEV9/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2632_PREV_1016_The_Lump_That_Was_Not_a_Lymph_Node.m4a)
-## Chapter 239 (File № 151) — Normal Heart Walls on the Screen—And a 5-to-1 Glucose Cliff in a Seven-Month-Old Kitten
+## Chapter 245 (File № 151) — Normal Heart Walls on the Screen—And a 5-to-1 Glucose Cliff in a Seven-Month-Old Kitten
 
 *Why an echocardiogram is a single high-speed photograph of a speeding train, why diuretics can silence the lung alarm while the arterial plug stays wedged, and how shifting denominators flip feline clot statistics upside down.*
 
@@ -15855,7 +16251,7 @@ Just as crucial is resisting comforting human instincts that violate vascular ph
 - **Podcast Transcript:** [Ep 2635 Verbatim Transcript in Google Drive (5,805 words)](https://drive.google.com/file/d/1GNelc-uTP0NzEajLAWIyavfwxrz5XJX_/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2635 Audio](https://drive.google.com/file/d/16Gg0aHTuYprDnWhK3H17nQqVty9R_lBr/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2635_PREV_1019_The_Clot_Before_the_Thick_Wall.m4a)
-## Chapter 240 (File № 154) — The Head Tilt That Refused a Single Test—and the Footprint Without a Boot
+## Chapter 246 (File № 154) — The Head Tilt That Refused a Single Test—and the Footprint Without a Boot
 
 *Why a 1:320 antibody titer does not count four times as many fungal harpoons, why an Italian survey of 125 rabbits mathematically broke the myth that seropositive equals sick, and why you never try to straighten a tilted neck.*
 
@@ -15918,7 +16314,7 @@ One tragic timeline is never a blanket prognosis for every tilted rabbit; plenty
 - **Podcast Transcript:** [Ep 2638 Verbatim Transcript in Google Drive (9,336 words)](https://drive.google.com/file/d/1hyVlCIgfP_sHu6vlKlM6J0-O6njyVy0x/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2638 Audio](https://drive.google.com/file/d/1ekChzj4IfU3idpmYOaLK2qAZjTZhqz8h/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2638_PREV_1022_The_Tilt_That_Needed_More_Than_One_Test.m4a)
-## Chapter 241 (File № 157) — The Diaper Cream That Rusted a Dog’s Hemoglobin From the Inside Out
+## Chapter 247 (File № 157) — The Diaper Cream That Rusted a Dog’s Hemoglobin From the Inside Out
 
 *Why spherocytes nearly pinned the crime on an autoimmune glitch, why three hematocrit numbers of 18%, 10%, and 17% were never a spontaneous rebound, and why an honest ‘I don’t know’ beats guessing a teaspoon on the poison hotline.*
 
@@ -15981,7 +16377,7 @@ Essential dietary zinc in balanced kibble is NOT the villain here; repeated inge
 - **Podcast Transcript:** [Ep 2641 Verbatim Transcript in Google Drive (7,704 words)](https://drive.google.com/file/d/1dodFYsfNZi9l9nx-w2cDf0SHSIWf8UDz/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2641 Audio](https://drive.google.com/file/d/11qm_bkBkHd53_tr340kyMcOymnAwIGqG/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2641_PREV_1025_The_Cream_That_Reached_the_Blood.m4a)
-## Chapter 242 (File № 160) — The ‘Pet-Friendly’ Snail Bait, the 91.8% Illusion, and Day Twelve After Discharge
+## Chapter 248 (File № 160) — The ‘Pet-Friendly’ Snail Bait, the 91.8% Illusion, and Day Twelve After Discharge
 
 *Why ‘pet-friendly’ on a garden box is marketing copy rather than pharmacology, how normal vital signs masked fatal iron toxicity in a Border Collie, and why a published 84.3% statistic accidentally mixed two denominators.*
 
@@ -16044,7 +16440,7 @@ Prevention begins behind a latched door, keeping every bait in its original labe
 - **Podcast Transcript:** [Ep 2644 Verbatim Transcript in Google Drive (6,679 words)](https://drive.google.com/file/d/18FJNrUV9IcV7Z5QW4LgsnZQRFm0R6PBT/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2644 Audio](https://drive.google.com/file/d/12sHGhoNyupNdE0XitSRdmFO42OLUyCF1/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2644_PREV_1028_The_Discharge_That_Was_Not_the_Ending.m4a)
-## Chapter 243 (File № 163) — The Missing Hip Joint Hiding Behind an Old Bone Label
+## Chapter 249 (File № 163) — The Missing Hip Joint Hiding Behind an Old Bone Label
 
 *Why a slow, jelly-packed tumor with benign-looking cells dissolved an entire reptile hip without snapping the sciatic nerve, why feline amputations exposed pinch-biopsy blind spots, and how diagnostic momentum hijacks chronic pet care.*
 
@@ -16111,7 +16507,7 @@ For reptile keepers, current Washington State University and RSPCA guidance pair
 - **Podcast Transcript:** [Ep 2647 Verbatim Transcript in Google Drive (7,583 words)](https://drive.google.com/file/d/1fZKJLy3EEZNMczk3j4BmjDSKUoRSX7NM/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2647 Audio](https://drive.google.com/file/d/17pi3CWXAo6zHMz5o-PFjCAP3egNlJpg9/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2647_PREV_1031_The_Swelling_That_Was_Not_Just_Bone_Disease.m4a)
-## Chapter 244 (File № 166) — The Antibiotic That Zipped a Cat’s Esophagus Shut
+## Chapter 250 (File № 166) — The Antibiotic That Zipped a Cat’s Esophagus Shut
 
 *Why a human-normal temperature of 36.5°C is genuine hypothermia in a cat, how a healing mucosal burn cinches an esophagus like a plastic zip tie, and why you never test a stuck throat with a treat or syringe.*
 
@@ -16178,7 +16574,7 @@ Prevention starts before you walk out of the pharmacy, following Merck/MSD Veter
 - **Podcast Transcript:** [Ep 2650 Verbatim Transcript in Google Drive (8,115 words)](https://drive.google.com/file/d/1JDFbbg-koxN_v8koMFvpOoSniqC114V1/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2650 Audio](https://drive.google.com/file/d/1_xL6CVB6hCfKK0Bv07xlnHTGl_nmF-_A/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2650_PREV_1034_The_Pill_and_the_Narrowed_Passage.m4a)
-## Chapter 245 (File № 169) — Slightly Brighter—at a Fourteen-Percent Blood Count
+## Chapter 251 (File № 169) — Slightly Brighter—at a Fourteen-Percent Blood Count
 
 *Why Sao Paulo clinicians deliberately refused a Day-1 blood draw, why zero positive tests out of 85 birds never proves 0% flock infection, and how a retracted 2007 mite-transmission paper sneaked into a 2015 citation list.*
 
@@ -16244,7 +16640,7 @@ Source skepticism saves birds from bad chemicals too: Philadelpho’s 2015 paper
 - **Companion Audio:** [Ep 2653 Audio Stream — The Bird and the Falling Blood Count (49:44)](https://drive.google.com/file/d/1k79pppDDeYb-Aml9h4fI7w8scTA75xN6/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2653 Audio](https://drive.google.com/file/d/1k79pppDDeYb-Aml9h4fI7w8scTA75xN6/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2653_PREV_1037_The_Bird_and_the_Falling_Blood_Count.m4a)
-## Chapter 246 (File № 172) — Purring Engine, Bent Axle—and a 0.7-Millimeter Bone Canal
+## Chapter 252 (File № 172) — Purring Engine, Bent Axle—and a 0.7-Millimeter Bone Canal
 
 *Why a healthy appetite never clears a crooked limb in a prey animal, why a bony callus is scaffolding rather than a cured bridge, and how a 2016 hindfoot abstract tricked casual readers with a one-foot percentage.*
 
@@ -16311,7 +16707,7 @@ Hands stay strictly off suspect fractures: never squeeze bones, test range of mo
 - **Companion Audio:** [Ep 2656 Audio Stream — The Paw That Bore Weight but Could Not Grasp (42:42)](https://drive.google.com/file/d/1pjiEFcfEjJGTsZlxClhVCQ3xWj1B0R8N/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2656 Audio](https://drive.google.com/file/d/1pjiEFcfEjJGTsZlxClhVCQ3xWj1B0R8N/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2656_PREV_1040_The_Paw_That_Bore_Weight_but_Could_Not_Grasp.m4a)
-## Chapter 247 (File № 175) — Eight Inches Beneath the Scales—and Three Percentages From One Lab
+## Chapter 253 (File № 175) — Eight Inches Beneath the Scales—and Three Percentages From One Lab
 
 *Why coelomic swelling is only a check-engine light, how loose smears and fixed tissue slices answer different microscopic questions, and why zero metastases never makes a massive tumor harmless.*
 
@@ -16376,7 +16772,7 @@ Just as critical is what keepers must never do. Never net, squeeze, or stick a n
 - **Companion Audio:** [Ep 2659 Audio Stream — The Swelling Beneath the Scales (47:11)](https://drive.google.com/file/d/1bOWnuRkJG0cCLY4rQaLBX9m3vPIoNEi_/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2659 Audio](https://drive.google.com/file/d/1bOWnuRkJG0cCLY4rQaLBX9m3vPIoNEi_/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2659_PREV_1043_The_Swelling_Beneath_the_Scales.m4a)
-## Chapter 248 (File № 178) — Deadbolts Don’t Stop a Variant: 39°C on the Thermometer, 1,741 in the Liver
+## Chapter 254 (File № 178) — Deadbolts Don’t Stop a Variant: 39°C on the Thermometer, 1,741 in the Liver
 
 *Why four Lisbon households lost four pet rabbits in a single December week, why a dead-center 39°C thermometer and normal X-rays hid exploding hepatocytes, and why classical rabbit vaccines left the back door open for GI.2.*
 
@@ -16443,7 +16839,7 @@ Because RHDV2 shrugs off freezing and heat and survives for months in organic ma
 - **Companion Audio:** [Ep 2701 Audio Stream — The Door Was Closed to the Rabbit, Not the Virus (44:34)](https://drive.google.com/file/d/1ZwmPvKp59GirS5iljMD8A8SEBdGMgHt8/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2701 Audio](https://drive.google.com/file/d/1ZwmPvKp59GirS5iljMD8A8SEBdGMgHt8/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2701_PREV_1046_The_Door_Was_Closed_to_the_Rabbit_Not_the_Virus.m4a)
-## Chapter 249 (File № 190) — The Cattle Pellet That Punched a Hole in a Horse’s Water Tower
+## Chapter 255 (File № 190) — The Cattle Pellet That Punched a Hole in a Horse’s Water Tower
 
 *Why an expired-feed date was a total red herring, why a resting horse heart beating at 86 pumps less blood than at 36, and why a 99.6% plunge in cardiac troponin-I means the fire went out—never that the house rebuilt itself.*
 
@@ -16506,7 +16902,7 @@ University of Arizona, Merck Veterinary Manual, and US FDA guidance turn this bi
 - **Companion Audio:** [Ep 2713 Audio Stream — The Ration and the Racing Heart (50:57)](https://drive.google.com/file/d/1OJbS9a1msK7bWyDBIUMlFu8iIFoRFDl0/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2713 Audio](https://drive.google.com/file/d/1OJbS9a1msK7bWyDBIUMlFu8iIFoRFDl0/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2713_PREV_1058_The_Ration_and_the_Racing_Heart.m4a)
-## Chapter 250 (File № 193) — The Extrusion Press Behind the Eyeball: When Rabbit Teeth Tunnel Through the Skull
+## Chapter 256 (File № 193) — The Extrusion Press Behind the Eyeball: When Rabbit Teeth Tunnel Through the Skull
 
 *Why rabbit teeth behave like a 3D printer that never shuts off, why a 2024 journal printed 63% where 54 divided by 90 equals 60%, and why a pair of nail clippers turns one overgrown tooth into a bacterial superhighway.*
 
@@ -16569,7 +16965,7 @@ One household temptation deserves an absolute ban. As the UK’s PDSA (February 
 - **Companion Audio:** [Ep 2716 Audio Stream — The Teeth Beneath the Face (53:28)](https://drive.google.com/file/d/1SiPXO5kxVn6aRrTgEj1S6AaXfujDMo5Y/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2716 Audio](https://drive.google.com/file/d/1SiPXO5kxVn6aRrTgEj1S6AaXfujDMo5Y/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2716_PREV_1061_The_Teeth_Beneath_the_Face.m4a)
-## Chapter 251 (File № 196) — Drowning From the Inside in Crystal-Clear Water
+## Chapter 257 (File № 196) — Drowning From the Inside in Crystal-Clear Water
 
 *How an aquatic salamander’s own permeable skin collides with a 24°C, pH 6 aquarium, why ultrasound beat X-ray gray fog, and why a limb-regeneration superpower never saves a flooding body cavity.*
 
@@ -16635,7 +17031,7 @@ Finally, stop trusting crystal-clear water or a single panic-day test strip. A o
 - **Companion Audio:** [Ep 2719 Audio Stream — The Water Around and Within (38:26)](https://drive.google.com/file/d/1AbZldU9T8nC6sWL0e-OARIW1xivEbt0l/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2719 Audio](https://drive.google.com/file/d/1AbZldU9T8nC6sWL0e-OARIW1xivEbt0l/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2719_PREV_1064_The_Water_Around_and_Within.m4a)
-## Chapter 252 (File № 202) — One Kilogram Removed, One Metabolic Factory Still Running
+## Chapter 258 (File № 202) — One Kilogram Removed, One Metabolic Factory Still Running
 
 *Why a tortoise can eat happily for a month with a blocked colon inside a rigid bone box, why a four-month weight gain was a false finish line, and why 26.7% return-visit coverage is never a surgical cure rate.*
 
@@ -16701,7 +17097,7 @@ After stone removal, redefine success from “cured” to actively managing an u
 - **Companion Audio:** [Ep 2754 Audio Stream — The Stone Was Not the Whole Illness (48:54)](https://drive.google.com/file/d/1Xu8eSE6WhWfLN0UaXpwK7JemS--ZZs3g/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2754 Audio](https://drive.google.com/file/d/1Xu8eSE6WhWfLN0UaXpwK7JemS--ZZs3g/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2754_PREV_1070_The_Stone_Was_Not_the_Whole_Illness.m4a)
-## Chapter 253 (File № 205) — Crystal-Clear Water, Sub-Zero Freeze—and 974 Nanograms of Benthic Venom
+## Chapter 259 (File № 205) — Crystal-Clear Water, Sub-Zero Freeze—and 974 Nanograms of Benthic Venom
 
 *How bottom-hugging cyanobacteria inflate themselves like sunken carpets, why caffeine calibrated a Texas neurotoxin test, and why 101 days on Lady Bird Lake is never a safe-return clock.*
 
@@ -16768,7 +17164,7 @@ Panic breeds fatal home remedies: never give human medications, never attempt un
 - **Companion Audio:** [Ep 2757 Audio Stream — The Hazard Along the Winter Shore (55:17)](https://drive.google.com/file/d/1-Ir9hefjVMZFFFvH2zIbX1cUeSKr_OZs/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2757 Audio](https://drive.google.com/file/d/1-Ir9hefjVMZFFFvH2zIbX1cUeSKr_OZs/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2757_PREV_1073_The_Hazard_Along_the_Winter_Shore.m4a)
-## Chapter 254 (File № 208) — 94.5 mmHg Inside the Right Heart—and Nine Swimmers in a Warm Funnel
+## Chapter 260 (File № 208) — 94.5 mmHg Inside the Right Heart—and Nine Swimmers in a Warm Funnel
 
 *How the simplified Bernoulli equation reads heart pressure by radar, why a four-week phone check never proves a cure, and why poisoning backyard snails trades one crisis for another.*
 
@@ -16836,7 +17232,7 @@ Upstream, ask your veterinarian directly whether your licensed preventative actu
 - **Companion Audio:** [Ep 2760 Audio Stream — The Worm in the Lung’s Blood Supply (43:26)](https://drive.google.com/file/d/1FzoFAX0FR_bFqfb9aW-Y8Ya4Erdhxy6P/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2760 Audio](https://drive.google.com/file/d/1FzoFAX0FR_bFqfb9aW-Y8Ya4Erdhxy6P/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2760_PREV_1076_The_Worm_in_the_Lung_s_Blood_Supply.m4a)
-## Chapter 255 (File № 211) — 523 DNA Footprints, 2,836 Without a Slide—and the Living-Room Supercontinent
+## Chapter 261 (File № 211) — 523 DNA Footprints, 2,836 Without a Slide—and the Living-Room Supercontinent
 
 *Why a delivery date never proves when the vase broke, why 4 positive pools of 5 animals never equal 20 sick newts, and why releasing a ‘native’ pet newt turns a living room into a wildlife fuse.*
 
@@ -16903,7 +17299,7 @@ Upstream, never trust a plump newt or a seller’s three-week-old negative PCR s
 - **Companion Audio:** [Ep 2763 Audio Stream — The Newt and the Trading Network (56:43)](https://drive.google.com/file/d/1OJZso8Brp7cl9WBd_mE4MjwD57-2T1Bm/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2763 Audio](https://drive.google.com/file/d/1OJZso8Brp7cl9WBd_mE4MjwD57-2T1Bm/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2763_PREV_1079_The_Newt_and_the_Trading_Network.m4a)
-## Chapter 256 (File № 213) — 58,318 Reads, Seven Reads, Zero—and One Untested Parrot in Shanghai
+## Chapter 262 (File № 213) — 58,318 Reads, Seven Reads, Zero—and One Untested Parrot in Shanghai
 
 *Why an untested dead bird is a clue instead of a verdict, why 58,318 sequencing reads never mean 86% of a lung is bacteria, and why 108 clean factory swabs never erase 13 infected workers.*
 
@@ -16970,7 +17366,7 @@ Solving a zoonotic puzzle also demands linking human medicine to veterinary and 
 - **Companion Audio:** [Ep 2765 Audio Stream — The Parrot and the Four Different Records (40:10)](https://drive.google.com/file/d/10OXg8yyZToZgSTctWQLkXis3R7SyBZK0/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2765 Audio](https://drive.google.com/file/d/10OXg8yyZToZgSTctWQLkXis3R7SyBZK0/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2765_PREV_1081_The_Parrot_and_the_Four_Different_Records.m4a)
-## Chapter 257 (File № 214) — Seven Symptom-Free Days, a Coded Macaw—and the Feeding Tube Inside Her Stomach
+## Chapter 263 (File № 214) — Seven Symptom-Free Days, a Coded Macaw—and the Feeding Tube Inside Her Stomach
 
 *Why avian air sacs turn routine anesthesia into a tightrope, why 30 minutes versus 5 minutes never proves a ‘6× safer’ posture, and why an X-ray shadow puppet hides toxic metal.*
 
@@ -17037,7 +17433,7 @@ Zooming upstream, both the Association of Avian Veterinarians (2021 handout) and
 - **Companion Audio:** [Ep 2766 Audio Stream — The Feeding Tool That Became the Foreign Body (43:05)](https://drive.google.com/file/d/1MuFthHueFLnE6dEoP7r1fFyZMy-Pbh4c/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2766 Audio](https://drive.google.com/file/d/1MuFthHueFLnE6dEoP7r1fFyZMy-Pbh4c/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2766_PREV_1082_The_Feeding_Tool_That_Became_the_Foreign_Body.m4a)
-## Chapter 258 (File № 221) — Flawless Pacemaker, Pulse of 44—and a Six-Centimeter Clot in the Right Heart
+## Chapter 264 (File № 221) — Flawless Pacemaker, Pulse of 44—and a Six-Centimeter Clot in the Right Heart
 
 *Why an intact microchip cannot detect a biological roadblock wrapped around its own wire, how kidney sieves can prime blood to clot, and why 15 complications in 31 dogs never equals a 50% patient risk.*
 
@@ -17102,7 +17498,7 @@ Between emergencies, follow-up must look past the microchip. Institutional proto
 - **Companion Audio:** [Ep 2775 Audio Stream — The Lead and the Cough That Changed (1:00:56)](https://drive.google.com/file/d/1CCeGkVK6qPmOWko7uRRJuUceuOeq9U9Y/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2775 Audio](https://drive.google.com/file/d/1CCeGkVK6qPmOWko7uRRJuUceuOeq9U9Y/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2775_PREV_1091_The_Lead_and_the_Cough_That_Changed.m4a)
-## Chapter 259 (File № 224) — Normal White Count, Two Stomach Magnets—and the Copper Wire That Refused to Stick
+## Chapter 265 (File № 224) — Normal White Count, Two Stomach Magnets—and the Copper Wire That Refused to Stick
 
 *Why a perforated cow stomach leaves circulating white blood cells looking serenely normal, why a magnet sitting beside a wire never proves non-magnetic metal without surgery, and why feed-mill magnets still miss copper.*
 
@@ -17167,7 +17563,7 @@ Upstream, MSD Veterinary Manual guidance (reviewed June 2022, updated July 2026,
 - **Companion Audio:** [Ep 2778 Audio Stream — The Wire Beyond the Stomach Wall (41:41)](https://drive.google.com/file/d/1SdXBswLnKfoPvsAXXqCtBemyFQyJV5Te/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2778 Audio](https://drive.google.com/file/d/1SdXBswLnKfoPvsAXXqCtBemyFQyJV5Te/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2778_PREV_1094_The_Wire_Beyond_the_Stomach_Wall.m4a)
-## Chapter 260 (File № 229) — Cleared on X-Ray, Still in Surgery—and the 20 Healthy Horses Carrying Sand
+## Chapter 266 (File № 229) — Cleared on X-Ray, Still in Surgery—and the 20 Healthy Horses Carrying Sand
 
 *Why X-rays cast two-dimensional density shadows instead of weighing pounds, how breaking up one pile can make a scorecard look worse, and why a prettier film never excuses persistent abdominal pain.*
 
@@ -17234,7 +17630,7 @@ Once a horse recovers, drop blame and examine the whole habitat with qualified v
 - **Companion Audio:** [Ep 2903 Audio Stream — The Sand That Stayed Behind (49:23)](https://drive.google.com/file/d/1IE6fB3HdK0N1Jgi2bGeoctN94pkxgSub/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2903 Audio](https://drive.google.com/file/d/1IE6fB3HdK0N1Jgi2bGeoctN94pkxgSub/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2903_PREV_1100_The_Sand_That_Stayed_Behind.m4a)
-## Chapter 261 (File № 231) — A 21% Blood Count, a Healed Throat Lining—and the Hidden Attic Behind a Horse’s Nosebleed
+## Chapter 267 (File № 231) — A 21% Blood Count, a Healed Throat Lining—and the Hidden Attic Behind a Horse’s Nosebleed
 
 *Why spilling half a pitcher of iced tea leaves its hematocrit unchanged, why 8 horses with 16 pouches never make 16 independent subjects, and how a pristine endoscopic lining can hide a dead nerve.*
 
@@ -17301,7 +17697,7 @@ When wiring fails, spotless nostrils never promise a safe swallow. AAEP guidance
 - **Companion Audio:** [Ep 2772 Audio Stream — The Nosebleed Beside the Artery (49:03)](https://drive.google.com/file/d/1YzZTehlpWanT7Z0OUgAaGCGS08l7tqC-/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2772 Audio](https://drive.google.com/file/d/1YzZTehlpWanT7Z0OUgAaGCGS08l7tqC-/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2772_PREV_1088_The_Nosebleed_Beside_the_Artery.m4a)
-## Chapter 262 (File № 232) — Zero External Bleeding, Clotting Maxed at 999 Seconds—and Rippling Legs After Two Tiny Eye Punctures
+## Chapter 268 (File № 232) — Zero External Bleeding, Clotting Maxed at 999 Seconds—and Rippling Legs After Two Tiny Eye Punctures
 
 *Why 514,000 platelets cannot stop a flood without mortar, how burst red cells blind optical lab sensors, and why zero deaths in 14 vaccinated dogs never certify a bite harmless.*
 
@@ -17366,7 +17762,7 @@ Preparation starts before the trailhead: study local regional wildlife, map exac
 - **Companion Audio:** [Ep 2900 Audio Stream — The Bite and the Rippling Muscles (52:52)](https://drive.google.com/file/d/1-b4L8ozwQdlbndEzf7vqXzkIKKKEraHc/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2900 Audio](https://drive.google.com/file/d/1-b4L8ozwQdlbndEzf7vqXzkIKKKEraHc/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2900_PREV_1097_The_Bite_and_the_Rippling_Muscles.m4a)
-## Chapter 263 (File № 235) — 82 Grams, Zero Blood Panels—and Three Blue Stains Inside a 14-Year-Old Sugar Glider’s Liver
+## Chapter 269 (File № 235) — 82 Grams, Zero Blood Panels—and Three Blue Stains Inside a 14-Year-Old Sugar Glider’s Liver
 
 *Why ultrasound cannot do chemistry, how regenerative nodules pretend to heal inside concrete scar walls, and why a 164.5-unit Taiwanese enzyme spread never translates into a backyard feeding formula.*
 
@@ -17431,7 +17827,7 @@ Current Merck Veterinary Manual guidance puts owners back in the role they actua
 - **Companion Audio:** [Ep 2906 Audio Stream — The Iron Inside the Liver (50:37)](https://drive.google.com/file/d/1q0fde0ck-rhjFXqHyOqti1DtzXWzJu2z/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2906 Audio](https://drive.google.com/file/d/1q0fde0ck-rhjFXqHyOqti1DtzXWzJu2z/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2906_PREV_1103_The_Iron_Inside_the_Liver.m4a)
-## Chapter 264 (File № 238) — A Fat-Plugged Pipe, 227-Sodium Blood—and Why Flooding the Water Trough Makes the Brain Explode
+## Chapter 270 (File № 238) — A Fat-Plugged Pipe, 227-Sodium Blood—and Why Flooding the Water Trough Makes the Brain Explode
 
 *Why cheese whey clogs pipes like bacon grease, why eye fluid reads 181 while blood reads 160 at the exact same second, and why ‘ND’ on a pathology table never means zero sodium.*
 
@@ -17498,7 +17894,7 @@ Once deprivation is discovered or head-pressing and seizures appear, pivot insta
 - **Companion Audio:** [Ep 2909 Audio Stream — The Water System Behind the Seizures (52:32)](https://drive.google.com/file/d/1gGWlXX1AtCwUeY75pVa-XvwbIC8hs18V/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2909 Audio](https://drive.google.com/file/d/1gGWlXX1AtCwUeY75pVa-XvwbIC8hs18V/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2909_PREV_1106_The_Water_System_Behind_the_Seizures.m4a)
-## Chapter 265 (File № 244) — A Normal Blood Test, a 21,587 Muscle Wreck—and the Skeletons Quietly Dissolving to Keep the Lights On
+## Chapter 271 (File № 244) — A Normal Blood Test, a 21,587 Muscle Wreck—and the Skeletons Quietly Dissolving to Keep the Lights On
 
 *Why total calcium is house equity while ionized calcium buys the coffee, why a supplement sitting at the bottom of a meat bowl builds zero bone, and why blood recovers in days while skeletons need months.*
 
@@ -17561,7 +17957,7 @@ Upstream prevention lives in Merck zoo carnivore nutrition standards (reviewed S
 - **Companion Audio:** [Ep 2915 Audio Stream — The Calcium Behind the Seizures (39:52)](https://drive.google.com/file/d/1WiV8LvL9Q5x_zYMK5hUAnbHPaGmEv-Dt/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2915 Audio](https://drive.google.com/file/d/1WiV8LvL9Q5x_zYMK5hUAnbHPaGmEv-Dt/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2915_PREV_1112_The_Calcium_Behind_the_Seizures.m4a)
-## Chapter 266 (File № 249) — Quarantined, Vaccinated, Silently Dead—and Two Different Pathogens Sharing the Same Ruined Gut
+## Chapter 272 (File № 249) — Quarantined, Vaccinated, Silently Dead—and Two Different Pathogens Sharing the Same Ruined Gut
 
 *Why prey-species silence hides melted intestinal villi, how an S-phase virus hands molecular-syringe Salmonella an open castle gate, and why one-for-eight sequencing in hunted raccoons never proves a forest epidemic.*
 
@@ -17624,7 +18020,7 @@ Practical protection lives at the boundary, anchored in CDC wildlife guidance (d
 - **Companion Audio:** [Ep 2921 Audio Stream — The Two Infections in the Same Intestine (44:04)](https://drive.google.com/file/d/1o5aA9vjQxs8b4hamJZ8VRXNxNVDuz7cq/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2921 Audio](https://drive.google.com/file/d/1o5aA9vjQxs8b4hamJZ8VRXNxNVDuz7cq/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2921_PREV_1118_The_Two_Infections_in_the_Same_Intestine.m4a)
-## Chapter 267 (File № 253) — Spotless Blood Work, Clean Urine—and the 6-Millimeter Cell Cluster Hijacking an 11-Year-Old Cat
+## Chapter 273 (File № 253) — Spotless Blood Work, Clean Urine—and the 6-Millimeter Cell Cluster Hijacking an 11-Year-Old Cat
 
 *How three failed antibiotics cleared the bladder off the suspect board, why an ‘adrenal panel’ never stamps a return address, and what a 2022 anti-Müllerian hormone study can—and cannot—prove.*
 
@@ -17689,7 +18085,7 @@ Ground living-room action in Cornell Feline Health Center house-soiling guidance
 - **Companion Audio:** [Ep 2924 Audio Stream — The Hormone Behind the Changed Behavior (55:42)](https://drive.google.com/file/d/16Mh7SPLwmKHZqfoyU6KzYpLXAbM83OqQ/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2924 Audio](https://drive.google.com/file/d/16Mh7SPLwmKHZqfoyU6KzYpLXAbM83OqQ/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2924_PREV_1121_The_Hormone_Behind_the_Changed_Behavior.m4a)
-## Chapter 268 (File № 258) — Spotless Exam, Wagging Tail—and the Two DNA Copies Behind a Labrador’s Sudden Collapse
+## Chapter 274 (File № 258) — Spotless Exam, Wagging Tail—and the Two DNA Copies Behind a Labrador’s Sudden Collapse
 
 *How a single G-to-T swap in DNM1 compromises synaptic vesicle recycling during high-drive exertion, why an 18.05% allele frequency never means one in five Labradors collapses at the park, and why an eager wagging tail never clears a collapsing dog.*
 
@@ -17758,7 +18154,7 @@ When a dog’s back legs fold on Tuesday afternoon, leave math in the drawer and
 - **Companion Audio:** [Ep 3005 Audio Stream — The Collapse and the Two Copies (42:54)](https://drive.google.com/file/d/1kYVb9nWJyGzIE3UyuF8n6vskJ9YzHECI/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3005 Audio](https://drive.google.com/file/d/1kYVb9nWJyGzIE3UyuF8n6vskJ9YzHECI/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3005_PREV_1127_The_Collapse_and_the_Two_Copies.m4a)
-## Chapter 269 (File № 259) — Pale Gums, Hijacked Macrophages—and the Forest Fungus That Learned to Live at 37°C
+## Chapter 275 (File № 259) — Pale Gums, Hijacked Macrophages—and the Forest Fungus That Learned to Live at 37°C
 
 *A one-year-old indoor-outdoor cat in Valparaíso, Chile, arrived with weeks of necrotic ulcers, a deformed nose, and gums blanched by failing circulation—a clinical crash course in Sporothrix brasiliensis, discordant paper tables, and why antibiotics belong to the wrong biological kingdom.*
 
@@ -17827,7 +18223,7 @@ Survival splits into two calm, simultaneous lanes: veterinary vigilance and huma
 - **Companion Audio:** [Ep 3002 Audio Stream — The Wounds and the Failing Circulation (43:27)](https://drive.google.com/file/d/1NkONInrTwVrNgPGtS2ZCZt1X0lYRh8gj/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3002 Audio](https://drive.google.com/file/d/1NkONInrTwVrNgPGtS2ZCZt1X0lYRh8gj/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3002_PREV_1124_The_Wounds_and_the_Failing_Circulation.m4a)
-## Chapter 270 (File № 262) — Ammonia at 598, Zero Seizures—and a Stomach Vein Detouring Straight Into a Cat’s Lung
+## Chapter 276 (File № 262) — Ammonia at 598, Zero Seizures—and a Stomach Vein Detouring Straight Into a Cat’s Lung
 
 *Why a 0.234 ultrasound ratio never equals a 23.4% shunt fraction, why a 54.8-second clotting alarm bled zero drops in surgery, and why an 89.3% biochemical triumph in 34 cats still couldn’t silence post-operative seizures.*
 
@@ -17890,7 +18286,7 @@ Aligned with the American College of Veterinary Surgeons and the Merck Veterinar
 - **Companion Audio:** [Ep 3008 Audio Stream — The Liver’s Unexpected Outlet (42:16)](https://drive.google.com/file/d/19tLS34IIf6WqFzID1hfuz_NOI0OmeT41/view)
 - **Companion Audio (Google Drive):** [Stream Ep 3008 Audio](https://drive.google.com/file/d/19tLS34IIf6WqFzID1hfuz_NOI0OmeT41/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep3008_PREV_1130_The_Liver_s_Unexpected_Outlet.m4a)
-## Chapter 271 (File № 265) — 70/50 Shock, Silent Blood Cultures—and the Missing Clue Filing Away in a Vet Clinic
+## Chapter 277 (File № 265) — 70/50 Shock, Silent Blood Cultures—and the Missing Clue Filing Away in a Vet Clinic
 
 *Why human electronic health records go blind at the edge of our own species, what censored MAT dilutions and post-antibiotic canine PCRs can—and cannot—prove, and why a sun-baked Phoenix suburb shattered the ‘dry urban’ alibi.*
 
