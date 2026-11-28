@@ -16,6 +16,7 @@
     <div class="ot-ledger-inner">
       <div><span class="ot-live-dot"></span>THE MORGUE GAZETTE · BLACK-BOX FLIGHT RECORDER FOR HUMAN BIOLOGY</div>
       <div>
+        <a href="#daily-triage">Daily Triage</a> ·
         <a href="#featured">Featured</a> ·
         <a href="#house-map">House Map</a> ·
         <a href="#catalog" id="nav-catalog-link">All Stories</a> ·
@@ -46,11 +47,21 @@
       </div>
     </header>
 
+    <!-- 60-Second Daily Triage Challenge -->
+    <section id="daily-triage" class="ot-no-print"></section>
+
     <!-- Front-Page Featured Dispatches -->
     <section id="featured">
       <div class="ot-section-head">
-        <h2>Featured Dispatches</h2>
-        <span class="ot-section-kicker">Full Text · Audio Companion · Verified DOIs</span>
+        <div>
+          <h2>Featured Dispatches</h2>
+          <span class="ot-section-kicker">Full Text · Audio Companion · Verified DOIs</span>
+        </div>
+        <div class="ot-deck-tabs ot-no-print" id="featured-tabs">
+          <button type="button" class="ot-deck-tab active" data-feat-mode="classic">★ Signature Classics</button>
+          <button type="button" class="ot-deck-tab" data-feat-mode="latest">🆕 Latest 3 Drops</button>
+          <button type="button" class="ot-deck-tab" data-feat-mode="random">🎲 Deal 3 Random</button>
+        </div>
       </div>
       <div class="ot-spread" id="featured-spread"></div>
     </section>
@@ -71,7 +82,15 @@
 
       <div class="ot-toolbar">
         <div class="ot-pills" id="filter-pills"></div>
-        <input type="search" id="search-input" class="ot-search" placeholder="Search case, trap, drug, or Ep #..." aria-label="Search cases" />
+        <div class="ot-toolbar-right">
+          <div class="ot-sort-group" id="sort-pills" aria-label="Sort stories">
+            <button type="button" class="ot-sort-pill active" data-sort="book">📖 Book Order</button>
+            <button type="button" class="ot-sort-pill" data-sort="newest">🆕 Newest First</button>
+            <button type="button" class="ot-sort-pill" data-sort="unread">○ Unread First</button>
+          </div>
+          <button type="button" class="ot-btn small" id="surprise-room-btn" title="Open a random unread story from the active view">🎲 Surprise Me</button>
+          <input type="search" id="search-input" class="ot-search" placeholder="Search case, trap, drug, or Ep #..." aria-label="Search cases" />
+        </div>
       </div>
 
       <div id="catalog-container"></div>
@@ -80,11 +99,11 @@
     <!-- Complete Illustrated Book & Commercial Image Stock Availability -->
     <section id="book-editions" class="ot-no-print"></section>
 
-    <!-- Fresh From the Studio Watchlist -->
+    <!-- Fresh From the Studio — Latest Dispatches -->
     <section id="watchlist">
       <div class="ot-section-head">
-        <h2>Fresh From the Studio — Rolling Pipeline</h2>
-        <span class="ot-section-kicker">Auto-Extensible as Episodes 1005+ Drop</span>
+        <h2>Fresh Off the Slab — Latest Forensic Dispatches</h2>
+        <span class="ot-section-kicker" id="watchlist-kicker">Newest Peer-Reviewed Cases Added to the Gazette</span>
       </div>
       <div class="ot-watchlist" id="watchlist-container"></div>
     </section>

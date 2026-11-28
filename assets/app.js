@@ -36,6 +36,36 @@
   }
 
   /* ========================================================================
+     DAILY 60-SECOND TRIAGE STATE & DATE SEEDING
+     ======================================================================== */
+  function getLocalDateKey(offsetDays) {
+    const d = new Date();
+    if (offsetDays) d.setDate(d.getDate() + offsetDays);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + day;
+  }
+  function hashDateSeed(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+  function getDailyTriageState() {
+    const def = { lastDate: '', lastPick: -1, lastOk: false, streak: 0, solved: 0, wins: 0 };
+    try {
+      const raw = JSON.parse(localStorage.getItem('ot_daily_triage_v1') || '{}');
+      return Object.assign(def, raw || {});
+    } catch (e) { return def; }
+  }
+  function saveDailyTriageState(st) {
+    try { localStorage.setItem('ot_daily_triage_v1', JSON.stringify(st)); } catch (e) {}
+  }
+
+  /* ========================================================================
      DATA LOADER (CATALOG + STORIES + EXHIBITS)
      ======================================================================== */
   async function loadData() {
@@ -561,6 +591,154 @@
       if (examBtn) examBtn.addEventListener('click', function () { exam.open(); });
     }
 
+    // 60-Second Daily Triage Challenge (Deterministic Daily Case + Unlimited Bonus Practice + 1-Click Share)
+    const dailyRoot = document.getElementById('daily-triage');
+    if (dailyRoot && exhibits.exam && exhibits.exam.length) {
+      const examPool = exhibits.exam;
+      const todayKey = getLocalDateKey(0);
+      const yesterdayKey = getLocalDateKey(-1);
+      const dailyIdx = hashDateSeed('ordinary-tuesday-' + todayKey) % examPool.length;
+      let activeExamIdx = dailyIdx;
+      let bonusMode = false;
+      let bonusPick = -1;
+
+      function renderDailyTriage() {
+        const st = getDailyTriageState();
+        const isOfficial = !bonusMode && activeExamIdx === dailyIdx;
+        const item = examPool[activeExamIdx] || examPool[0];
+        const linkedCase = catalog.cases.find(function (c) { return c.slug === item.caseSlug; });
+        const alreadyToday = (st.lastDate === todayKey) && isOfficial;
+        const pickedIdx = isOfficial ? (alreadyToday ? st.lastPick : -1) : bonusPick;
+        const isAnswered = pickedIdx >= 0 && pickedIdx < item.options.length;
+        const chosenOpt = isAnswered ? item.options[pickedIdx] : null;
+        const rightOpt = item.options.find(function (o) { return o.ok; }) || item.options[0];
+        const displayStreak = (st.lastDate === todayKey || st.lastDate === yesterdayKey) ? (st.streak || 0) : 0;
+        const letters = ['A', 'B', 'C', 'D'];
+
+        dailyRoot.innerHTML =
+          '<div class="ot-daily-card">' +
+            '<div class="ot-daily-top">' +
+              '<span class="ot-daily-kicker"><span class="ot-live-dot"></span>' +
+                (isOfficial ? ('⚡ TODAY’S 60-SECOND TRIAGE · ' + esc(todayKey)) : '🎲 BONUS PRACTICE TRIAGE · UNLIMITED DRILL') +
+              '</span>' +
+              '<div class="ot-daily-badges">' +
+                '<span class="ot-daily-pill streak">🔥 Streak: ' + displayStreak + 'd</span>' +
+                '<span class="ot-daily-pill">✓ First-Try Saves: ' + (st.wins || 0) + ' / ' + (st.solved || 0) + '</span>' +
+                (bonusMode ? '<button type="button" class="ot-pbtn" id="dt-back-daily">↺ Today’s Official Case</button>' : '') +
+                '<button type="button" class="ot-pbtn" id="dt-draw-bonus">🎲 Try Another Scenario</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ot-daily-body">' +
+              '<div class="ot-daily-head-row">' +
+                '<h2 class="ot-daily-title">Will You Make the Right Call in the First 60 Seconds?</h2>' +
+                '<span class="ot-daily-sub">' + esc(item.caseRef || 'Peer-Reviewed Case') + (linkedCase ? ' · ' + esc(linkedCase.ep) : '') + '</span>' +
+              '</div>' +
+              '<p class="ot-daily-prompt">' + esc(item.q) + '</p>' +
+              '<div class="ot-daily-opts">' +
+                item.options.map(function (op, oi) {
+                  let cls = 'ot-daily-opt';
+                  if (isAnswered) {
+                    if (op.ok) cls += ' correct';
+                    else if (oi === pickedIdx) cls += ' wrong';
+                  }
+                  return (
+                    '<button type="button" class="' + cls + '" data-dt-opt="' + oi + '"' + (isAnswered ? ' disabled' : '') + '>' +
+                      '<span class="ot-daily-opt-key">' + letters[oi] + '</span>' +
+                      '<span>' + esc(op.label) + '</span>' +
+                    '</button>'
+                  );
+                }).join('') +
+              '</div>' +
+              (isAnswered ? (
+                '<div class="ot-quiz-feedback show ' + (chosenOpt.ok ? 'ok' : 'bad') + '" style="margin-top:14px;">' +
+                  '<strong>' + (chosenOpt.ok ? '✓ SURVIVED ON FIRST INSTINCT: ' : '✕ MORGUE LESSON — SEE THE 60-SECOND SAVE: ') + '</strong>' +
+                  esc(chosenOpt.why) +
+                  (!chosenOpt.ok && rightOpt && rightOpt !== chosenOpt ? (' <strong style="display:block;margin-top:6px;">Winning Move: ' + esc(rightOpt.label) + ' — ' + esc(rightOpt.why) + '</strong>') : '') +
+                '</div>' +
+                '<div class="ot-daily-actions">' +
+                  '<div class="ot-btn-row" style="margin-top:0;">' +
+                    '<button type="button" class="ot-btn primary small" id="dt-share-btn">📋 Share My Verdict</button>' +
+                    '<a class="ot-btn small" href="story.html?case=' + encodeURIComponent(item.caseSlug) + '">📖 Read ' + esc(item.caseRef || 'Full Story') + ' →</a>' +
+                    (linkedCase ? '<button type="button" class="ot-btn steel small" data-play-slug="' + esc(linkedCase.slug) + '">▶ Play Audio (' + esc(linkedCase.duration || 'Deep Dive') + ')</button>' : '') +
+                  '</div>' +
+                  '<button type="button" class="ot-btn small" id="dt-next-bonus">🎲 Next Bonus Triage →</button>' +
+                '</div>'
+              ) : '') +
+            '</div>' +
+          '</div>';
+
+        dailyRoot.querySelectorAll('[data-dt-opt]').forEach(function (btn) {
+          btn.onclick = function () {
+            const pick = parseInt(btn.getAttribute('data-dt-opt'), 10);
+            const ok = !!(item.options[pick] && item.options[pick].ok);
+            if (isOfficial) {
+              const cur = getDailyTriageState();
+              if (cur.lastDate !== todayKey) {
+                const cont = (cur.lastDate === yesterdayKey);
+                cur.streak = ok ? ((cont ? (cur.streak || 0) : 0) + 1) : 0;
+                cur.solved = (cur.solved || 0) + 1;
+                if (ok) cur.wins = (cur.wins || 0) + 1;
+                cur.lastDate = todayKey;
+                cur.lastPick = pick;
+                cur.lastOk = ok;
+                saveDailyTriageState(cur);
+              }
+            } else {
+              bonusPick = pick;
+            }
+            renderDailyTriage();
+          };
+        });
+
+        const drawBtn = document.getElementById('dt-draw-bonus');
+        const nextBonusBtn = document.getElementById('dt-next-bonus');
+        function pickBonus() {
+          if (examPool.length <= 1) return;
+          let nxt = activeExamIdx;
+          while (nxt === activeExamIdx) {
+            nxt = Math.floor(Math.random() * examPool.length);
+          }
+          bonusMode = true;
+          activeExamIdx = nxt;
+          bonusPick = -1;
+          renderDailyTriage();
+        }
+        if (drawBtn) drawBtn.onclick = pickBonus;
+        if (nextBonusBtn) nextBonusBtn.onclick = pickBonus;
+
+        const backBtn = document.getElementById('dt-back-daily');
+        if (backBtn) {
+          backBtn.onclick = function () {
+            bonusMode = false;
+            activeExamIdx = dailyIdx;
+            bonusPick = -1;
+            renderDailyTriage();
+          };
+        }
+
+        const shareBtn = document.getElementById('dt-share-btn');
+        if (shareBtn && chosenOpt) {
+          shareBtn.onclick = function () {
+            const cur = getDailyTriageState();
+            const strk = (cur.lastDate === todayKey || cur.lastDate === yesterdayKey) ? (cur.streak || 0) : 0;
+            const tag = isOfficial ? ('Daily 60s Triage (' + todayKey + ')') : 'Bonus 60s Triage';
+            const badge = chosenOpt.ok ? '🟩 Survived on 1st Instinct' : '🟥 → 🟩 Learned at the Autopsy Table';
+            const shareTxt =
+              '🩺 Ordinary Tuesday — ' + tag + '\n' +
+              (item.caseRef || 'Forensic Dispatch') + ': ' + badge + (strk > 0 ? ' (🔥 Streak: ' + strk + ')' : '') + '\n' +
+              'Could you make the right call in the first 60 seconds?\n' +
+              'https://my-ordinary-tuesday.carrd.co';
+            navigator.clipboard.writeText(shareTxt).then(function () {
+              shareBtn.textContent = '✓ Verdict Copied!';
+              setTimeout(function () { shareBtn.textContent = '📋 Share My Verdict'; }, 2200);
+            });
+          };
+        }
+      }
+
+      renderDailyTriage();
+    }
+
     // Complete Illustrated Book & Commercial Image Stock Availability Shelf
     const bookShelfEl = document.getElementById('book-editions');
     if (bookShelfEl) {
@@ -641,32 +819,75 @@
         );
       }
       const featuredSlugs = ['chocolate-brown-blood', 'pressure-washer-pinhole', 'fractal-wood-burning'];
-      const picked = featuredSlugs
-        .map(function (sl) { return liveCases.find(function (c) { return c.slug === sl; }); })
-        .filter(Boolean);
-      const show = picked.length >= 3 ? picked : liveCases.slice(0, 3);
-      spreadEl.innerHTML =
-        featureCard(show[0], true) +
-        '<div class="ot-spread-side">' + show.slice(1, 3).map(function (c) { return featureCard(c, false); }).join('') + '</div>';
+      const newestSorted = liveCases.slice().sort(function (a, b) {
+        return parseInt(b.fileNo || '0', 10) - parseInt(a.fileNo || '0', 10);
+      });
+      function renderFeaturedDeck(mode) {
+        let show = [];
+        if (mode === 'latest') {
+          show = newestSorted.slice(0, 3);
+        } else if (mode === 'random') {
+          const pool = liveCases.slice();
+          for (let i = pool.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            const tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+          }
+          show = pool.slice(0, 3);
+        } else {
+          const picked = featuredSlugs
+            .map(function (sl) { return liveCases.find(function (c) { return c.slug === sl; }); })
+            .filter(Boolean);
+          show = picked.length >= 3 ? picked : liveCases.slice(0, 3);
+        }
+        if (!show.length) return;
+        spreadEl.innerHTML =
+          featureCard(show[0], true) +
+          '<div class="ot-spread-side">' + show.slice(1, 3).map(function (c) { return featureCard(c, false); }).join('') + '</div>';
+      }
+      renderFeaturedDeck('classic');
+      const featTabs = document.getElementById('featured-tabs');
+      if (featTabs) {
+        featTabs.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-feat-mode]');
+          if (!btn) return;
+          const mode = btn.getAttribute('data-feat-mode');
+          featTabs.querySelectorAll('.ot-deck-tab').forEach(function (t) {
+            t.classList.toggle('active', t === btn);
+          });
+          renderFeaturedDeck(mode);
+        });
+      }
     }
 
-    // Room Counts & Interactive House Map
+    // Room Counts, Survived Progress per Room & Interactive House Map
     const roomCounts = {};
-    catalog.cases.forEach(function (c) { roomCounts[c.part] = (roomCounts[c.part] || 0) + 1; });
+    const roomSurvivedCounts = {};
+    catalog.cases.forEach(function (c) {
+      roomCounts[c.part] = (roomCounts[c.part] || 0) + 1;
+      if (survivedSet.has(c.slug)) {
+        roomSurvivedCounts[c.part] = (roomSurvivedCounts[c.part] || 0) + 1;
+      }
+    });
 
     const mapRoot = document.getElementById('house-map-root');
-    if (mapRoot && typeof window.OT_RENDER_HOUSE_MAP === 'function') {
-      mapRoot.innerHTML = window.OT_RENDER_HOUSE_MAP(roomCounts);
+    function refreshHouseMap(actRoom) {
+      if (mapRoot && typeof window.OT_RENDER_HOUSE_MAP === 'function') {
+        mapRoot.innerHTML = window.OT_RENDER_HOUSE_MAP(roomCounts, roomSurvivedCounts, actRoom || 'all');
+      }
     }
+    refreshHouseMap('all');
 
-    // Filter Pills, Starter Packs, and Search
+    // Filter Pills, Starter Packs, Sort Modes, and Search
     const pillsEl = document.getElementById('filter-pills');
+    const sortPillsEl = document.getElementById('sort-pills');
+    const surpriseBtn = document.getElementById('surprise-room-btn');
     const searchEl = document.getElementById('search-input');
     const containerEl = document.getElementById('catalog-container');
     const countEl = document.getElementById('catalog-count-label');
     const packsRoot = document.getElementById('starter-packs-root');
     let activeFilter = 'all';
     let activePackId = '';
+    let sortMode = 'book';
 
     const shortPart = {
       garage: 'Garage & Yard',
@@ -760,66 +981,89 @@
         return true;
       });
 
-      countEl.textContent = 'Showing ' + filtered.length + ' of ' + catalog.cases.length + ' Case Files';
+      countEl.textContent = 'Showing ' + filtered.length + ' of ' + catalog.cases.length + ' Case Files' + (sortMode === 'newest' ? ' · Sorted Newest First' : (sortMode === 'unread' ? ' · Unread First' : ''));
 
       if (!filtered.length) {
         containerEl.innerHTML = '<div style="padding:30px;text-align:center;font-family:var(--font-mono);border:1px dashed var(--rule);">No case files match that query. (Honestly, good for your odds of surviving Tuesday.)</div>';
         return;
       }
 
+      function renderCaseCard(c) {
+        const isLive = c.status === 'live';
+        const isSurv = survivedSet.has(c.slug);
+        const ex = (exhibits.stories || {})[c.slug];
+        const hasFig = ex && ex.clinicalFigures && ex.clinicalFigures.length;
+        const figTier = hasFig ? (ex.clinicalFigures[0].tier || 'primary') : '';
+        const hasDiag = ex && ex.diagramId;
+        const figLabel = figTier === 'reference'
+          ? '🔬 Reference Exhibit'
+          : (figTier === 'hazard' ? '📸 Hazard Photo' : '🩻 Clinical Exhibit');
+        const pillCls = figTier === 'reference' ? ' ref' : (figTier === 'hazard' ? ' haz' : '');
+        const visTag = (hasFig || hasDiag)
+          ? '<span class="ot-exhibit-pill' + pillCls + '">' + (hasFig && hasDiag ? (figTier === 'primary' ? '🔬 Photo + Diagram' : figLabel + ' + Diagram') : (hasFig ? figLabel : '📐 Forensic Diagram')) + '</span>'
+          : '';
+        return (
+          '<article class="ot-card' + (isLive ? ' is-live' : '') + '">' +
+            '<div class="ot-tag-row">' +
+              '<span class="ot-file-no"><span class="ot-rivet"></span>CASE ' + esc(c.fileNo) + '</span>' +
+              '<span class="ot-stamp ' + (isLive ? 'live' : 'dark') + '">' + esc(c.verdictBadge || 'Live Story') + '</span>' +
+            '</div>' +
+            ((visTag || isSurv) ? '<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:-2px;">' + visTag + (isSurv ? '<span class="ot-survived-badge">✓ SURVIVED</span>' : '') + '</div>' : '') +
+            '<h4><a href="story.html?case=' + encodeURIComponent(c.slug) + '">' + esc(c.title) + '</a></h4>' +
+            '<div class="ot-card-mini-verdict">' +
+              '<div><strong>Looks like:</strong> ' + esc(c.looksLike) + '</div>' +
+              '<div><span class="red">Actually is:</span> ' + esc(c.actuallyIs) + '</div>' +
+            '</div>' +
+            '<p class="ot-card-abs">' + esc(c.abstract) + '</p>' +
+            '<div class="ot-golden-strip" style="margin-bottom:4px;"><strong>60-Second Rule</strong>' + esc(c.goldenRule) + '</div>' +
+            '<div class="ot-card-meta">' +
+              '<span>' + esc(c.ep) + '</span> · ' +
+              '<span>' + esc(c.duration || 'Audio') + '</span> · ' +
+              '<span>Avoidability: ' + esc(c.avoidability) + '</span>' +
+            '</div>' +
+            '<div class="ot-btn-row">' +
+              '<a class="ot-btn primary small" href="story.html?case=' + encodeURIComponent(c.slug) + '">Read Story →</a>' +
+              '<button type="button" class="ot-btn steel small" data-play-slug="' + esc(c.slug) + '">▶ Audio</button>' +
+              (c.transcriptUrl ? '<a class="ot-btn small" href="' + esc(c.transcriptUrl) + '" target="_blank" rel="noopener">Transcript ↗</a>' : '') +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      if (sortMode === 'newest') {
+        const chron = filtered.slice().sort(function (a, b) {
+          return parseInt(b.fileNo || '0', 10) - parseInt(a.fileNo || '0', 10);
+        });
+        containerEl.innerHTML =
+          '<div class="ot-part-block">' +
+            '<div class="ot-part-banner">' +
+              '<h3><span class="roman">NEW</span>Latest Forensic Dispatches First</h3>' +
+              '<p>Sorted newest-to-oldest by Case File № so returning readers can jump straight into fresh drops.</p>' +
+            '</div>' +
+            '<div class="ot-grid">' + chron.map(renderCaseCard).join('') + '</div>' +
+          '</div>';
+        return;
+      }
+
       const htmlParts = [];
       catalog.parts.forEach(function (part) {
-        const partCases = filtered.filter(function (c) { return c.part === part.id; });
+        let partCases = filtered.filter(function (c) { return c.part === part.id; });
         if (!partCases.length) return;
+        if (sortMode === 'unread') {
+          partCases = partCases.slice().sort(function (a, b) {
+            const sa = survivedSet.has(a.slug) ? 1 : 0;
+            const sb = survivedSet.has(b.slug) ? 1 : 0;
+            if (sa !== sb) return sa - sb;
+            return parseInt(a.fileNo || '0', 10) - parseInt(b.fileNo || '0', 10);
+          });
+        }
         htmlParts.push(
           '<div class="ot-part-block">' +
             '<div class="ot-part-banner">' +
               '<h3><span class="roman">' + esc(part.roman) + '</span>' + esc(part.title) + '</h3>' +
               '<p>' + esc(part.tagline) + '</p>' +
             '</div>' +
-            '<div class="ot-grid">' +
-              partCases.map(function (c) {
-                const isLive = c.status === 'live';
-                const isSurv = survivedSet.has(c.slug);
-                const ex = (exhibits.stories || {})[c.slug];
-                const hasFig = ex && ex.clinicalFigures && ex.clinicalFigures.length;
-                const figTier = hasFig ? (ex.clinicalFigures[0].tier || 'primary') : '';
-                const hasDiag = ex && ex.diagramId;
-                const figLabel = figTier === 'reference'
-                  ? '🔬 Reference Exhibit'
-                  : (figTier === 'hazard' ? '📸 Hazard Photo' : '🩻 Clinical Exhibit');
-                const pillCls = figTier === 'reference' ? ' ref' : (figTier === 'hazard' ? ' haz' : '');
-                const visTag = (hasFig || hasDiag)
-                  ? '<span class="ot-exhibit-pill' + pillCls + '">' + (hasFig && hasDiag ? (figTier === 'primary' ? '🔬 Photo + Diagram' : figLabel + ' + Diagram') : (hasFig ? figLabel : '📐 Forensic Diagram')) + '</span>'
-                  : '';
-                return (
-                  '<article class="ot-card' + (isLive ? ' is-live' : '') + '">' +
-                    '<div class="ot-tag-row">' +
-                      '<span class="ot-file-no"><span class="ot-rivet"></span>CASE ' + esc(c.fileNo) + '</span>' +
-                      '<span class="ot-stamp ' + (isLive ? 'live' : 'dark') + '">' + esc(c.verdictBadge || 'Live Story') + '</span>' +
-                    '</div>' +
-                    ((visTag || isSurv) ? '<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:-2px;">' + visTag + (isSurv ? '<span class="ot-survived-badge">✓ SURVIVED</span>' : '') + '</div>' : '') +
-                    '<h4><a href="story.html?case=' + encodeURIComponent(c.slug) + '">' + esc(c.title) + '</a></h4>' +
-                    '<div class="ot-card-mini-verdict">' +
-                      '<div><strong>Looks like:</strong> ' + esc(c.looksLike) + '</div>' +
-                      '<div><span class="red">Actually is:</span> ' + esc(c.actuallyIs) + '</div>' +
-                    '</div>' +
-                    '<p class="ot-card-abs">' + esc(c.abstract) + '</p>' +
-                    '<div class="ot-golden-strip" style="margin-bottom:4px;"><strong>60-Second Rule</strong>' + esc(c.goldenRule) + '</div>' +
-                    '<div class="ot-card-meta">' +
-                      '<span>' + esc(c.ep) + '</span> · ' +
-                      '<span>' + esc(c.duration || 'Audio') + '</span> · ' +
-                      '<span>Avoidability: ' + esc(c.avoidability) + '</span>' +
-                    '</div>' +
-                    '<div class="ot-btn-row">' +
-                      '<a class="ot-btn primary small" href="story.html?case=' + encodeURIComponent(c.slug) + '">Read Story →</a>' +
-                      '<button type="button" class="ot-btn steel small" data-play-slug="' + esc(c.slug) + '">▶ Audio</button>' +
-                      (c.transcriptUrl ? '<a class="ot-btn small" href="' + esc(c.transcriptUrl) + '" target="_blank" rel="noopener">Transcript ↗</a>' : '') +
-                    '</div>' +
-                  '</article>'
-                );
-              }).join('') +
-            '</div>' +
+            '<div class="ot-grid">' + partCases.map(renderCaseCard).join('') + '</div>' +
           '</div>'
         );
       });
@@ -829,6 +1073,7 @@
     function activateRoom(roomId, shouldScroll) {
       activePackId = '';
       activeFilter = roomId || 'all';
+      refreshHouseMap(activeFilter);
       renderStarterPacks();
       syncPillHighlight();
       renderGrid();
@@ -873,20 +1118,60 @@
       if (!btn) return;
       activateRoom(btn.dataset.filter, false);
     });
+    if (sortPillsEl) {
+      sortPillsEl.addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-sort]');
+        if (!btn) return;
+        sortMode = btn.getAttribute('data-sort') || 'book';
+        sortPillsEl.querySelectorAll('.ot-sort-pill').forEach(function (b) {
+          b.classList.toggle('active', b === btn);
+        });
+        renderGrid();
+      });
+    }
+    if (surpriseBtn) {
+      surpriseBtn.addEventListener('click', function () {
+        const activePack = activePackId ? (exhibits.starterPacks || []).find(function (p) { return p.id === activePackId; }) : null;
+        const packSet = (activePack && activePack.slugs && activePack.slugs.length) ? new Set(activePack.slugs) : null;
+        let pool = liveCases.filter(function (c) {
+          if (activePack) {
+            if (packSet && !packSet.has(c.slug)) return false;
+            if (activePack.partFilter && c.part !== activePack.partFilter) return false;
+          } else if (activeFilter !== 'all' && c.part !== activeFilter) {
+            return false;
+          }
+          return true;
+        });
+        if (!pool.length) pool = liveCases;
+        const unread = pool.filter(function (c) { return !survivedSet.has(c.slug); });
+        const targetPool = unread.length ? unread : pool;
+        const pick = targetPool[Math.floor(Math.random() * targetPool.length)];
+        if (pick) location.href = 'story.html?case=' + encodeURIComponent(pick.slug);
+      });
+    }
     searchEl.addEventListener('input', renderGrid);
 
-    // Apply URL query deep-links (?pack=..., ?room=..., ?exam=1)
+    // Apply URL query deep-links (?pack=..., ?room=..., ?sort=..., ?exam=1)
     const qParams = new URLSearchParams(location.search);
     if (qParams.get('pack')) {
       activePackId = qParams.get('pack');
     } else if (qParams.get('room')) {
       activeFilter = qParams.get('room');
+      refreshHouseMap(activeFilter);
+    }
+    if (qParams.get('sort') && ['book', 'newest', 'unread'].indexOf(qParams.get('sort')) !== -1) {
+      sortMode = qParams.get('sort');
+      if (sortPillsEl) {
+        sortPillsEl.querySelectorAll('.ot-sort-pill').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-sort') === sortMode);
+        });
+      }
     }
     renderStarterPacks();
     syncPillHighlight();
     renderGrid();
 
-    if (qParams.get('pack') || qParams.get('room')) {
+    if (qParams.get('pack') || qParams.get('room') || qParams.get('sort')) {
       setTimeout(function () {
         const catEl = document.getElementById('catalog');
         if (catEl) catEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -896,15 +1181,24 @@
       setTimeout(function () { exam.open(); }, 180);
     }
 
-    // Watchlist
+    // Fresh Off the Slab — Showcase the 6 Newest Live Forensic Dispatches!
     const watchEl = document.getElementById('watchlist-container');
-    if (watchEl && catalog.watchlist) {
-      watchEl.innerHTML = catalog.watchlist.map(function (w) {
+    if (watchEl && liveCases.length) {
+      const latestSix = liveCases.slice().sort(function (a, b) {
+        return parseInt(b.fileNo || '0', 10) - parseInt(a.fileNo || '0', 10);
+      }).slice(0, 6);
+      const watchKicker = document.getElementById('watchlist-kicker');
+      if (watchKicker && latestSix.length) {
+        watchKicker.textContent = 'Cases #' + latestSix[latestSix.length - 1].fileNo + '–#' + latestSix[0].fileNo + ' · Direct Story & 256 kbps Audio';
+      }
+      watchEl.innerHTML = latestSix.map(function (c) {
         return (
           '<div class="ot-watch-row">' +
-            '<div class="ot-watch-batch">' + esc(w.batch) + '<br /><span style="color:var(--ink-muted);font-weight:500;">' + esc(w.suggestedPart) + '</span></div>' +
-            '<div><strong>' + esc(w.title) + '</strong> — ' + esc(w.hook) + '<div style="font-family:var(--font-mono);font-size:10.5px;color:var(--ink-muted);margin-top:2px;">' + esc(w.primarySource) + '</div></div>' +
-            '<div><a class="ot-btn small" href="' + esc(w.driveUrl) + '" target="_blank" rel="noopener">Open in Drive ↗</a></div>' +
+            '<div class="ot-watch-batch">CASE № ' + esc(c.fileNo) + ' · ' + esc(c.ep) + '<br /><span style="color:var(--ink-muted);font-weight:500;">' + esc(shortPart[c.part] || c.part) + '</span></div>' +
+            '<div><strong><a href="story.html?case=' + encodeURIComponent(c.slug) + '" style="color:inherit;text-decoration:none;">' + esc(c.title) + '</a></strong> — ' + esc(c.subtitle) +
+              '<div style="font-family:var(--font-mono);font-size:10.5px;color:var(--crimson);margin-top:3px;">60s Rule: ' + esc(c.goldenRule) + '</div>' +
+            '</div>' +
+            '<div style="display:flex;gap:6px;flex-wrap:wrap;"><a class="ot-btn primary small" href="story.html?case=' + encodeURIComponent(c.slug) + '">Read →</a><button type="button" class="ot-btn steel small" data-play-slug="' + esc(c.slug) + '">▶ Audio</button></div>' +
           '</div>'
         );
       }).join('');
@@ -1267,7 +1561,7 @@
       }
     });
 
-    // Wire Per-Story Gut-Check Quiz
+    // Wire Per-Story Gut-Check Quiz + Post-Quiz Next-Read Hook
     if (ex.quiz) {
       let sqDone = false;
       root.querySelectorAll('[data-sq-opt]').forEach(function (btn) {
@@ -1284,7 +1578,53 @@
           const fb = document.getElementById('story-quiz-fb');
           if (fb) {
             fb.className = 'ot-quiz-feedback show ' + (chosen.correct ? 'ok' : 'bad');
-            fb.textContent = (chosen.correct ? '✓ ' : '✕ ') + chosen.feedback;
+            fb.innerHTML =
+              '<div>' + (chosen.correct ? '✓ ' : '✕ ') + esc(chosen.feedback) + '</div>' +
+              '<div class="ot-btn-row" style="margin-top:10px;">' +
+                '<button type="button" class="ot-btn primary small" id="sq-mark-surv">' + (getSurvivedSet().has(story.slug) ? '✓ Marked Survived' : '✓ Stamp Case Survived') + '</button>' +
+                '<button type="button" class="ot-btn small" id="sq-share-btn">📋 Share Case Challenge</button>' +
+                '<button type="button" class="ot-btn small" id="sq-rand-next">🎲 Random Unread Case →</button>' +
+              '</div>';
+            const msBtn = document.getElementById('sq-mark-surv');
+            if (msBtn) {
+              msBtn.onclick = function () {
+                const set = getSurvivedSet();
+                set.add(story.slug);
+                saveSurvivedSet(set);
+                msBtn.textContent = '✓ Marked Survived (' + set.size + ' total)';
+                const topSurv = document.getElementById('survive-toggle-btn');
+                if (topSurv) {
+                  topSurv.classList.add('done');
+                  topSurv.textContent = '✓ SURVIVED TUESDAY';
+                }
+              };
+            }
+            const shBtn = document.getElementById('sq-share-btn');
+            if (shBtn) {
+              shBtn.onclick = function () {
+                const url = (data.catalog.meta.readerBaseUrl || 'https://yorekms.github.io/my-ordinary-tuesday/') + 'story.html?case=' + encodeURIComponent(story.slug);
+                const txt = '🩺 Ordinary Tuesday — Case № ' + story.fileNo + ': "' + story.title + '"\n' +
+                  (chosen.correct ? '🟩 Nailed the 60-Second Gut Check!' : '🟥 → 🟩 Learned the 60-Second Rule!') + '\n' +
+                  'Read & test your instincts: ' + url;
+                navigator.clipboard.writeText(txt).then(function () {
+                  shBtn.textContent = '✓ Challenge Copied!';
+                  setTimeout(function () { shBtn.textContent = '📋 Share Case Challenge'; }, 2200);
+                });
+              };
+            }
+            const rnBtn = document.getElementById('sq-rand-next');
+            if (rnBtn) {
+              rnBtn.onclick = function () {
+                const liveAll = data.catalog.cases.filter(function (c) { return c.status === 'live' && c.slug !== story.slug; });
+                const sSet = getSurvivedSet();
+                const unread = liveAll.filter(function (c) { return !sSet.has(c.slug); });
+                const pool = unread.length ? unread : liveAll;
+                if (pool.length) {
+                  const nxt = pool[Math.floor(Math.random() * pool.length)];
+                  location.href = 'story.html?case=' + encodeURIComponent(nxt.slug);
+                }
+              };
+            }
           }
         });
       });

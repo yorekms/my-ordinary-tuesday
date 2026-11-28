@@ -1,16 +1,16 @@
 {
   "meta": {
     "updated": "2026-11-28",
-    "totalStoriesEnriched": 277,
-    "ccByClinicalExhibitStories": 235,
-    "ccByClinicalExhibitImages": 244,
-    "primaryClinicalExhibitStories": 139,
-    "referenceClinicalExhibitStories": 61,
+    "totalStoriesEnriched": 295,
+    "ccByClinicalExhibitStories": 253,
+    "ccByClinicalExhibitImages": 262,
+    "primaryClinicalExhibitStories": 154,
+    "referenceClinicalExhibitStories": 64,
     "hazardFieldPhotoStories": 35,
     "bespokeInfographics": 30,
-    "dynamicBlueprintStories": 247,
-    "perStoryQuizzes": 277,
-    "examPoolSize": 103,
+    "dynamicBlueprintStories": 265,
+    "perStoryQuizzes": 295,
+    "examPoolSize": 121,
     "externalFigureLinkoutStories": 61
   },
   "stories": {
@@ -10033,6 +10033,654 @@
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658479/"
         }
       ]
+    },
+    "prodrug-in-the-bottle-lisdexamfetamine": {
+      "quiz": {
+        "prompt": "Forty-one hours after an adult prescribed lisdexamfetamine (Vyvanse) and venlafaxine dies without immediately available hospital records, rapid urine immunoassay reads amphetamine-negative while unpreserved blood LC-MS/MS detects amphetamine with zero intact lisdexamfetamine. What explains the toxicology—and how must acute prodrug crises or postmortem samples be handled?",
+        "options": [
+          {
+            "label": "Red-blood-cell peptidases keep cleaving blood lisdexamfetamine after death while an 85,000 ng/mL strip cutoff misses thousands of ng/mL in urine—so freeze sodium-fluoride femoral blood at -20 °C, quantify intact prodrug in cell-free urine/gastric contents via Standard Addition plus chiral d/l separation, and in living overdoses hand every bottle to EMS immediately for hours-long sympathomimetic/serotonergic monitoring.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Cell-free urine keeps intact lisdexamfetamine stable within +/-15% for 168 hours while chiral LC-MS/MS proves 100% medicinal d-amphetamine (0% in 425/425 street racemate sera), and early bottle handoff prepares clinicians for delayed RBC prodrug release."
+          },
+          {
+            "label": "Conclude the decedent must have taken illicit street amphetamine shortly before death, since prescribed Vyvanse stays unchanged in room-temperature whole blood for a week and rapid urine strips catch all amphetamines down to 500 ng/mL.",
+            "correct": false,
+            "feedback": "Dangerous trap: erythrocyte aminopeptidases erase whole-blood lisdexamfetamine within 48 hours at 25 °C, and the DRIVEN-FLOW M8-Z amphetamine cutoff is 85,000 ng/mL—170-fold less sensitive than its methamphetamine pad."
+          },
+          {
+            "label": "If a living relative swallows extra lisdexamfetamine with venlafaxine and looks calm 45 minutes later, let them sleep it off at home and offer a leftover beta-blocker if their pulse speeds up.",
+            "correct": false,
+            "feedback": "Red-cell hydrolysis gradually liberates active d-amphetamine over hours—risking delayed hypertensive crisis and SNRI serotonin syndrome—while unopposed beta-blockade can worsen alpha-adrenergic vasoconstriction."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · TOXICOLOGY KINETICS",
+          "src": "assets/exhibits/PMC10310599_11419_2022_654_fig4_html.jpg",
+          "caption": "In vitro whole-blood stability kinetics of lisdexamfetamine (LDX) and liberated d-amphetamine across 168 hours at ambient temperature (a, b), 4 °C refrigeration (c, d), and −20 °C freezing (e, f): red-blood-cell peptidases rapidly cleave intact LDX into d-amphetamine in unchilled blood while −20 °C storage arrests hydrolysis.",
+          "spoilerNote": "Analytical toxicology stability curves from the primary peer-reviewed study.",
+          "blurredByDefault": false,
+          "citation": "Fig. 4 from Torimitsu et al. (2023), Forensic Toxicology · PMC10310599",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10310599/"
+        }
+      ]
+    },
+    "needle-before-the-blade-drowning-dna": {
+      "quiz": {
+        "prompt": "A hiker slips into a cold swollen river: in Scenario A, bystanders pull an unresponsive victim onto the bank; in Scenario B, a body snagged downstream 8 days later shows sinus and stomach fluid plus intracardiac gas on postmortem CT. Which pairing handles both moments correctly?",
+        "options": [
+          {
+            "label": "Give abdominal thrusts head-down on the riverbank to drain lung water before starting Hands-Only compressions, and sign out Scenario B as proven drowning from the CT sinus fluid alone.",
+            "correct": false,
+            "feedback": "Abdominal thrusts push swallowed stomach water into the airway while stealing oxygen seconds, and passive postmortem submersion floods sinuses and stomachs identically to drowning."
+          },
+          {
+            "label": "Deliver immediate rescue breaths paired with chest compressions (never abdominal thrusts) plus 4–8 hours of hospital oximetry if revived—and in decomposed recoveries where routine autopsies go 72% ‘unclear,’ use sterile single-organ-per-needle coaxial biopsies for bacterioplankton PCR before open dissection.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Oxygenation-first CPR reverses asphyxial arrest on the bank, while pre-saw sterile-chamber coaxial cores detect living arterial bacterioplankton seeding without skin-silt carryover."
+          },
+          {
+            "label": "Skip toxicology in river recoveries unless empty bottles lie nearby, and rely on external foam cones and postmortem blood ethanol alone to reconstruct decomposed water deaths.",
+            "correct": false,
+            "feedback": "In Hagen et al. (2026), external foam cones vanished in 100% of decomposed bodies, 31.6% of tested victims carried medications, and 38.9% of drug-negative bodies generated endogenous putrefactive ethanol."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · CT / IMAGING SCAN",
+          "src": "assets/exhibits/PMC5203821_414_2016_1473_fig2_html.jpg",
+          "caption": "Postmortem computed tomography (PMCT) verification of sterile 16-gauge coaxial cutting-needle trajectories into the spleen (a), left kidney (b), and cranial vault via trans-nasal cribriform approach (c) prior to opening body cavities for Aeromonas TaqMan PCR drowning confirmation.",
+          "spoilerNote": "Postmortem CT biopsy-guidance imaging from the primary peer-reviewed study.",
+          "blurredByDefault": false,
+          "citation": "Fig. 2 from Rutty et al. (2017), International Journal of Legal Medicine · PMC5203821",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5203821/"
+        }
+      ]
+    },
+    "fever-after-the-flight-embalmed-malaria": {
+      "quiz": {
+        "prompt": "Ten days after returning from West or East Africa—having run out of atovaquone-proguanil partway through the stay—a 26-year-old develops fever, cough, abdominal ache, and drowsiness, with a normal non-contrast head CT and an initial rapid antigen strip pending. What is the lifesaving call?",
+        "options": [
+          {
+            "label": "Discharge home with oseltamivir and oral rehydration since the normal head CT excludes cerebral malaria and pre-departure clinic counseling makes severe falciparum unlikely.",
+            "correct": false,
+            "feedback": "Adult cerebral malaria kills via microscopic capillary sequestration invisible on non-contrast head CT—and two of seven U.S. malaria fatalities died after being sent home with ‘influenza’ diagnoses."
+          },
+          {
+            "label": "Give a rapid 3-liter saline bolus, wait 48 hours for send-out reference PCR before starting antimalarials, and rule out malaria if the first single blood smear is negative or under 2%.",
+            "correct": false,
+            "feedback": "Kusior’s patient died in GCS 7 coma at 1.8% peripheral parasitemia because mature schizonts glue to deep capillaries; aggressive fluid boluses trigger pulmonary edema, and smears require 3 serial sets."
+          },
+          {
+            "label": "Declare travel and missed-pill history immediately, run stat thick and thin smears (repeating q12–24h x 3 if negative), check blood glucose, start immediate IV artesunate for any neurological or organ danger sign with cautious fluids—and note that TaqMan solid-organ qPCR + hair testing can still prove P. falciparum months after embalming.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Immediate smear triage, first-line IV artesunate, and conservative fluid control beat microvascular sequestration in life, while kidney/brain qPCR outlasts bloodless decomposition."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · MOLECULAR DIAGNOSTICS",
+          "src": "assets/exhibits/PMC12325518_12024_2024_925_fig1_html.jpg",
+          "caption": "Real-time PCR amplification curves recovering Plasmodium falciparum DNA from decomposed, formalin-embalmed postmortem organ samples (positive control [1], kidney, heart, lung, and brain) after overseas repatriation masked microscopic red-cell morphology.",
+          "spoilerNote": "Real-time PCR amplification plot from the primary peer-reviewed case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Kusior et al. (2025), Forensic Science, Medicine and Pathology · PMC12325518",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12325518/"
+        }
+      ]
+    },
+    "artery-behind-the-collarbone-subclavian": {
+      "quiz": {
+        "prompt": "A 53-year-old with ‘controlled’ hypertension (always checked on his left arm) and zero history of dizziness develops sudden tearing pain behind his left collarbone with shortness of breath; left-arm BP reads 88/54 mmHg while right-arm BP reads 186/108 mmHg, and bedside ultrasound shows a large left pleural fluid collection. What is the decisive move?",
+        "options": [
+          {
+            "label": "Withhold empirical aspirin, treat hemodynamic targets off the higher right-arm pressure rather than giving vasopressors for ‘left-arm shock,’ order immediate arterial-phase CTA extended above the aortic arch through both subclavian trunks, and mobilize balanced transfusion plus endovascular covered-stent/surgical control alongside pleural care.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Proximal left subclavian plaque or dissection dampens left brachial cuff readings while central hypertension drives pleural bleeding—and extending CTA past the arch catches the 10 mm tear behind the collarbone."
+          },
+          {
+            "label": "Give 325 mg chewable aspirin, start norepinephrine to raise the 88/54 mmHg left-arm pressure, and rule out subclavian pathology if transthoracic ultrasound sees no tear and the patient has never had subclavian-steal vertigo.",
+            "correct": false,
+            "feedback": "Lethal triple trap: 88.5% of subclavian stenosis patients never feel dizzy, clavicle bone shadows blind ultrasound to the proximal intrathoracic segment, and vasopressors plus aspirin accelerate arterial exsanguination."
+          },
+          {
+            "label": "Stop the CT scan at the roof of the aortic arch, insert a left chest tube, and clamp the tube tightly if bright arterial blood drains past 1,500 milliliters.",
+            "correct": false,
+            "feedback": "Stopping CTA at the arch misses supra-aortic branch tears 10 mm past the ostium, and clamping a chest tube against active arterial bleeding trades external drainage for fatal tension physiology without sealing the vessel."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · MICROSCOPY",
+          "src": "assets/exhibits/PMC10014707_12024_2022_529_fig2_html.jpg",
+          "caption": "Histopathological section of the left subclavian artery demonstrating severe focal atherosclerosis, medial dissection, and transmural rupture into the pleural cavity without underlying hereditary connective-tissue disorder.",
+          "spoilerNote": "Contains vascular histopathology microscopy from the primary journal report.",
+          "blurredByDefault": true,
+          "citation": "Fig. 2 from Tse et al. (2023), Forensic Science, Medicine and Pathology · PMC10014707",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10014707/"
+        }
+      ]
+    },
+    "proteins-in-the-cold-lake-muscle-clock": {
+      "quiz": {
+        "prompt": "Investigators recover two bodies equilibrated to an ~4 °C alpine lake with matching stomach digestion, yet one shows intact native cTnT, desmin, and calpain-1 alongside tropomyosin (3.3 degree-days) while the other shows advanced split bands across all three markers (25.4 degree-days). How should the timeline and tissue handling work?",
+        "options": [
+          {
+            "label": "Drop thigh muscle blocks into 10% formalin at room temperature, plug the bands into porcine decomposition tables, and divide 25.4 degree-days by 4 °C to testify that death occurred exactly 6.35 days earlier.",
+            "correct": false,
+            "feedback": "Formalin cross-links proteins and ruins Western blots, room temperature alters 22.5% of bands in 24 hours, pig thresholds lag humans up to 4.5-fold, and pre-lake indoor/car heat invalidates dividing by 4 °C."
+          },
+          {
+            "label": "Log shore/bottom water temperatures and in-situ lividity before moving remains, mince unfixed mid-depth vastus lateralis <1 mm in protease-inhibitor buffer frozen immediately at -20 °C, and report transparent Bayesian degree-day intervals proving the two deaths occurred at significantly separated times without inventing an exact clock hour.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Immediate -20 °C protease inhibition locks sarcomeric split bands in place, while conservative Bayesian ADD bounds (>=4.2 degree-days apart at 90% confidence) separate the deaths honestly."
+          },
+          {
+            "label": "Override the muscle-protein results because identically digested stomach contents and absent venous marbling in 4 °C water prove both individuals died within the same hour.",
+            "correct": false,
+            "feedback": "Gastric emptying halts at death regardless of which day matching meals were eaten, and ~3.5–4 °C winter water stalls external marbling and peeling for up to 30 days."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · PROTEOMIC PROFILE",
+          "src": "assets/exhibits/PMC5591615_414_2016_1459_fig1_html.jpg",
+          "caption": "Skeletal muscle protein degradation profiles (tropomyosin, cardiac troponin T [cTnT], desmin, and calpain-1) across increasing accumulated degree-days (ADD, left) compared against the male (m) and female (f) cold-lake murder-suicide cases (right).",
+          "spoilerNote": "Biochemical muscle-protein blot profile from the primary peer-reviewed case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Pittner et al. (2017), International Journal of Legal Medicine · PMC5591615",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591615/"
+        }
+      ]
+    },
+    "tumor-in-the-quiet-crib-rhabdomyoma": {
+      "quiz": {
+        "prompt": "A 5-month-old with a normal state newborn heel-stick screen is found unresponsive after napping swaddled on an adult bed; later, pre-valve-donation cardiac examination shows a grossly spotless 32-gram heart. Which protocol gets resuscitation, sleep safety, autopsy, and family genetics right?",
+        "options": [
+          {
+            "label": "Perform two-finger sternal compressions right on the adult mattress, sign out SIDS once gross ventricular slices look clean, and reassure the parents that her normal newborn heel-stick screen already ruled out tuberous sclerosis.",
+            "correct": false,
+            "feedback": "2025 AHA guidelines eliminated shallow two-finger compressions, soft mattresses absorb chest force, microscopic subendocardial rhabdomyomas hide inside gross-normal 32 g hearts, and state heel-stick screens never sequence TSC1/TSC2."
+          },
+          {
+            "label": "Deny pediatric heart-valve donation automatically in every sudden infant death, and on prenatal scans reassure families that any solitary fetal cardiac rhabdomyoma or negative ultrasound brain scan excludes tuberous sclerosis.",
+            "correct": false,
+            "feedback": "Safeguarded valve donation works cleanly with pre-procurement weighing and tissue return—and in Cai et al. (2026), 27.3% of solitary rhabdomyomas still proved TSC+ while 81.0% of brain lesions were invisible on ultrasound."
+          },
+          {
+            "label": "Move onto a firm flat surface for 2025 AHA two-thumb encircling CPR (and upstream use firm cribs with arms-free sleep sacks by 3–4 months), submit multi-site ventricular/septal histology even on a spotless 32 g heart, and offer bereaved or prenatal families multimodal brain MRI plus TSC1/TSC2 cascade genetic counseling.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Firm-surface two-thumb CPR and arms-free crib sleep protect living infants, while multi-section cardiac histology and cascade TSC1/TSC2 testing (40% familial in Cai et al.) protect surviving siblings."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · MICROSCOPY",
+          "src": "assets/exhibits/PMC11525385_12024_2023_737_fig3_html.jpg",
+          "caption": "Left ventricular H&E histomicrographs (A: 10×, B: 40×, C: 100×, D: adjacent myocardium with clear vacuolated tumor cells) revealing microscopic subendocardial cardiac rhabdomyomas that were invisible on gross ventricular cross-section in a 5-month-old infant.",
+          "spoilerNote": "Contains myocardial H&E histopathology microscopy from the primary journal report.",
+          "blurredByDefault": true,
+          "citation": "Fig. 3 from Mecklenburg, Mitchell & Prahlow (2024), Forensic Science, Medicine and Pathology · PMC11525385",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11525385/"
+        }
+      ]
+    },
+    "bleed-along-the-rib-spine-aorta": {
+      "quiz": {
+        "prompt": "A whole-body unenhanced postmortem CT scan performed 30 hours after a free-suspension hanging reports zero rib or neck fractures and zero internal chest abnormalities. Why is relying on that clean scan alone—or skipping hospital neck imaging in a near-hanging survivor—a dangerous mistake?",
+        "options": [
+          {
+            "label": "Unenhanced 5-mm PMCT misses soft-tissue vascular lesions like aortic tunica adventitia intercostal bleeds, carotid Amussat intimal tears, and 55.6% of paravertebral rib-spine fractures—so full autopsy/histology (and neck CT angiography in survivors) remains essential.",
+            "correct": true,
+            "feedback": "Survived Tuesday! In Lange-Herr et al. (2024) and Hamanaka et al. (2020), unenhanced CT missed fresh aortic adventitial bleeds, thyroid-horn/carotid injuries, and over half of paravertebral rib breaks while manual autopsy caught them."
+          },
+          {
+            "label": "Cardiopulmonary resuscitation produces over 90% of its rib fractures along the posterior paravertebral spine, so any posterior aortic or rib-spine bleed automatically proves aggressive chest compressions.",
+            "correct": false,
+            "feedback": "Exact opposite: Hamanaka et al. (2020) proved 95.0% (322/339) of CPR rib fractures hit the anterior chest wall versus just 2.7% (9/339) paravertebrally along the posterior rib spine."
+          },
+          {
+            "label": "If a near-hanging survivor wakes up speaking clearly after a quick cut-down drop, internal carotid tears and airway swelling are ruled out without emergency-department imaging.",
+            "correct": false,
+            "feedback": "Dropping an unsupported body risks cervical injury, and alert near-hanging survivors can still harbor transverse carotid intimal tears (Amussat’s sign) or delayed laryngeal edema requiring neck CTA and observation."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · MICROSCOPY",
+          "src": "assets/exhibits/PMC11490417_414_2024_3261_fig5_html.jpg",
+          "caption": "Hematoxylin–eosin histology of the descending thoracic aorta (asterisk) at the posterior intercostal artery junction (arrow), demonstrating fresh vital hemorrhage (star) into the tunica adventitia from agonal caudal traction during free suspension.",
+          "spoilerNote": "Contains vascular H&E histopathology microscopy from the primary journal report.",
+          "blurredByDefault": true,
+          "citation": "Fig. 5 from Lange-Herr et al. (2024), International Journal of Legal Medicine · PMC11490417",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490417/"
+        }
+      ]
+    },
+    "duplex-kidney-and-infant-valve": {
+      "quiz": {
+        "prompt": "A full-term newborn with newly discovered bilateral congenital duplex kidneys recovers clinically from Day-5 Enterococcus faecalis bacteremia after 14 days of intravenous beta-lactam therapy, and a repeat blood culture is negative. What should happen before discharge—and if afebrile vomiting and grey skin appear two weeks later?",
+        "options": [
+          {
+            "label": "Discharge home on oral urinary prophylaxis without cardiac imaging, since native infant valves without congenital heart defects cannot develop Enterococcus endocarditis once a repeat blood culture turns negative.",
+            "correct": false,
+            "feedback": "In Rao & Annavarapu (2026), fibrin-shielded ~2–3 mm native aortic-valve vegetations survived 14-day monotherapy and a negative blood culture before causing fatal Week-5 cusp destruction."
+          },
+          {
+            "label": "Perform an inpatient transthoracic echocardiogram (94.1% sensitive in pediatric Gram-positive IE) to rule out valve seeding requiring 4–6 weeks of bactericidal therapy—and treat any post-discharge vomiting, feeding stop, or mottled skin as an ultrasound-first cardiac/sepsis emergency without waiting for fever.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Screening the valves before discharge catches hidden biofilm vegetations, while immediate POCUS-guided emergency triage prevents mistaking acute infant aortic regurgitation for a benign stomach bug."
+          },
+          {
+            "label": "Hold off on hospital evaluation unless a rectal fever exceeds 38.5 °C or classic Janeway palm lesions appear, then give rapid high-volume IV saline boluses before checking the heart.",
+            "correct": false,
+            "feedback": "In Marín-Cruz et al. (2024), youngest infants lacked fever half the time and presented 2.33x more often in shock (with Janeway lesions in just 3.1%)—and blind fluid boluses can overwhelm acute aortic incompetence."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/PMC13132955_12024_2026_1209_fig1_html.jpg",
+          "caption": "Postmortem organ pathology in a 5-week-old infant after Enterococcus faecalis sepsis without follow-up echocardiography: destructive aortic valve vegetations (a, b) seeded from bilateral complete renal duplex kidneys with hydro-ureters (c).",
+          "spoilerNote": "Contains excised organ pathology photography from a peer-reviewed journal report. Click to unseal.",
+          "blurredByDefault": true,
+          "citation": "Fig. 1 from Rao & Annavarapu (2026), Forensic Science, Medicine and Pathology · PMC13132955",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132955/"
+        }
+      ]
+    },
+    "roots-that-dated-the-scene-botany": {
+      "quiz": {
+        "prompt": "Roadside maintenance workers trimming an overgrown hedge uncover skeletonized remains with woody roots threaded through a shoe eyelet, moss coating the ribs, and flattened pale shoots beneath a plastic sack. How should the scene and botanical evidence be handled?",
+        "options": [
+          {
+            "label": "Clip and pull the roots out of the shoe so the bones lift cleanly, seal any loose leaves in airtight plastic bags, and scrub the rib surfaces aggressively before microscopy.",
+            "correct": false,
+            "feedback": "Pulling roots strips bark needed to count outermost annual rings, sealed plastic rots leaf cuticles and moss, and harsh scrubbing erases diagnostic SEM root-etching grooves."
+          },
+          {
+            "label": "Ignore any cortical root marks or charred wood fragments unless the person has been missing for at least ten years, since roots take a decade to etch bone and cremation destroys plant anatomy.",
+            "correct": false,
+            "feedback": "Macho-Callejo et al. (2026) proved 80% (4/5) of ribs developed cortical root marks within just 12 months, and Caccianiga et al. (2021) identified charred courtyard pine/spruce at 400x when bone was too burned for DNA."
+          },
+          {
+            "label": "Freeze the perimeter in place without disturbing roots, moss, or shaded seedlings—then saw woody roots intact with bark, sample four scene zones into breathable paper bags, and clean bone gently (<=3 min ultrasonic) for ring, cuticle, and SEM analysis.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Preserving intact bark rings, etiolated under-body shoots, breathable plant specimens, and subtle 1-year root etchings keeps both minimum timelines and primary crime-scene provenance intact."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · BOTANICAL MICROSCOPY",
+          "src": "assets/exhibits/PMC8036206_414_2020_2456_fig8_html.jpg",
+          "caption": "Comparative epidermal cuticle light microscopy (50 µm scale) matching a fragmentary plant cuticle recovered from clothing at an outdoor crime scene (a) against candidate botanical species (b, c) to test primary-versus-secondary deposition.",
+          "spoilerNote": "Botanical light microscopy exhibit from the primary peer-reviewed forensic series.",
+          "blurredByDefault": false,
+          "citation": "Fig. 8 from Caccianiga et al. (2021), International Journal of Legal Medicine · PMC8036206",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8036206/"
+        }
+      ]
+    },
+    "first-two-hours-on-the-chest-supc": {
+      "quiz": {
+        "prompt": "Two hours after an uncomplicated delivery, a vigorous 3,860-gram newborn (Apgar 10 at 5 and 10 minutes) is resting prone skin-to-skin on an exhausted first-time mother’s chest in a dimmed ward room while she scrolls her phone and begins nodding off. What does evidence across 483,284 births say should happen right now?",
+        "options": [
+          {
+            "label": "Turn up the light so the baby’s uncovered nose, mouth, and color stay visible on a 30–45 degree incline without phone distraction—and transfer the newborn supine into a bare bassinet immediately when drowsiness starts, since perinatal PGE2 blunts arousal and 100% of Stockholm SUPC deaths occurred during co-bedding.",
+            "correct": true,
+            "feedback": "Survived Tuesday! SUPC strikes 31 per 100,000 live births—82% more often than near-term GBS sepsis—peaking in the first hours when PGE2 mutes gasping against an obstructed nose."
+          },
+          {
+            "label": "Let mother and baby sleep together undisturbed, since twin Apgar 10 scores guarantee mature hypoxic gasping reflexes and postnatal collapse is far rarer than Group B Streptococcus sepsis.",
+            "correct": false,
+            "feedback": "In Forsberg et al. (2026), SUPC infants had mean 5- and 10-minute Apgars of 9.5 and 9.8, SUPC was 1.82x more common than near-term GBS sepsis, and sleeping co-bedding accounted for every fatal case."
+          },
+          {
+            "label": "If a collapse occurs and trio exome sequencing later finds one pathogenic BUB1B allele plus a Class 3 variant of uncertain significance, close the investigation as a proven genetic syndrome rather than reviewing airway positioning.",
+            "correct": false,
+            "feedback": "Esposito et al. (2024) demonstrated that pairing a Class 5 allele with an unvalidated Class 3 VUS without Mosaic Variegated Aneuploidy karyotype/clinical features cannot establish genetic causality."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · MICROSCOPY",
+          "src": "assets/exhibits/PMC11306263_414_2024_3231_fig2_html.jpg",
+          "caption": "Pulmonary H&E histomicrograph (50×) showing intravascular fungal hyphae septic emboli in an infant who suffered sudden unexpected postnatal collapse at 2 hours 10 minutes of life and carried compound BUB1B variants on trio exome sequencing.",
+          "spoilerNote": "Contains pulmonary H&E histopathology microscopy from the primary journal report.",
+          "blurredByDefault": true,
+          "citation": "Fig. 2 from Esposito et al. (2024), International Journal of Legal Medicine · PMC11306263",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306263/"
+        }
+      ]
+    },
+    "all-that-glitters-in-the-jaw-xrf": {
+      "quiz": {
+        "prompt": "An unidentified skeleton displays a gleaming 12-unit upper and 4-unit lower yellow metal bridge stained with green jaw deposits, while a living patient from Eastern Europe arrives for a 3-Tesla brain MRI with a look-alike yellow bridge and no dental records. What is the safest clinical and forensic call?",
+        "options": [
+          {
+            "label": "Log the skeleton’s bridge as noble gold-palladium by color so any missing person with base-metal dental charts is excluded, and clear the MRI patient as pure diamagnetic gold without artifact precautions.",
+            "correct": false,
+            "feedback": "In Oliveira-Santos et al. (2024), visual inspection misclassified a 0-gold, 903.48 g/kg Cu-Al bronze bridge containing 47.36 g/kg (4.74%) ferromagnetic Ni+Fe as noble Au-Pd."
+          },
+          {
+            "label": "Run non-destructive ED-XRF before excluding missing migrants (distinguishing Cu-Al-Ni-Fe bronzes and <=1975 copper amalgams from noble gold), and treat undocumented yellow fixed bridges in MRI with susceptibility-artifact reduction (MARS) and squeeze-ball heating monitoring.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Non-destructive elemental spectroscopy prevents catastrophic migrant misidentification while pre-MRI base-metal precautions protect diagnostic brain imaging and patient safety."
+          },
+          {
+            "label": "Use a single unpolished SEM-EDS spot reading on an amalgam filling to name the exact commercial manufacturer and prove cadmium poisoning whenever 0.3 wt% Cd appears.",
+            "correct": false,
+            "feedback": "Floberg et al. (2025) showed cured gamma/eta phase segregation shifts surface silver by +43.7% and 0.1–0.5 wt% EDS limits create phantom Cd overlaps in 5 of 6 brands—supporting alloy-class and birth-cohort dating, not brand-name overclaims."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · XRF METALLURGY",
+          "src": "assets/exhibits/PMC10861605_414_2023_3048_fig2_html.jpg",
+          "caption": "Benchtop energy-dispersive X-ray fluorescence (ED-XRF) collimated beam views of the gold-colored dental bridge (A) and adjacent lower right lateral incisor root (B), proving 0 g/kg gold and 903.48 g/kg copper–aluminum bronze typical of historical Eastern European prosthodontics.",
+          "spoilerNote": "Non-destructive ED-XRF metallurgical targeting exhibit from the primary study.",
+          "blurredByDefault": false,
+          "citation": "Fig. 2 from Oliveira-Santos et al. (2024), International Journal of Legal Medicine · PMC10861605",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861605/"
+        }
+      ]
+    },
+    "beetles-behind-the-closed-window": {
+      "quiz": {
+        "prompt": "Unfamiliar dark larder beetles start crawling under a solitary fourth-floor neighbor’s door into adjacent kitchens six months after certified mail went uncollected, and upon entry a mummified body is found behind closed windows. What do Wrocław’s scene audit and 949 Frankfurt cases prove?",
+        "options": [
+          {
+            "label": "Spray household insecticide, throw the apartment windows wide open before investigators arrive, and sweep every beetle in the flat into one jar of formalin.",
+            "correct": false,
+            "feedback": "Opening windows destroys indoor microclimate logs, spraying kills live rearing stages, formalin ruins DNA/morphology, and pooling the flat mixes background carpet beetles (Anthrenus, Attagenus) with corpse colonizers."
+          },
+          {
+            "label": "Assume insect-colonized corpses almost never occur indoors and rely on internal lung and brain histology years later to establish an exact cause and manner of death.",
+            "correct": false,
+            "feedback": "In Lutz et al. (2021), 78.5% of 949 insect-colonized human bodies were found indoors and autolysis left manner of death unclear in 38.71%—just as dermestid tunneling erased organ pathology in Wrocław."
+          },
+          {
+            "label": "Treat hallway carrion-insect spillover plus uncollected mail as an immediate welfare-check trigger rather than a pest-control nuisance—and at indoor scenes, keep windows/heaters untouched while sampling corpse and room-dust zones separately into 96% ethanol alongside weighed frass and intact puparia.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Replacing casual neighbor polls with hard welfare checks catches isolated emergencies early, while untouched microclimates and zoned entomology preserve timelines that autolysis erases."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · FORENSIC ENTOMOLOGY",
+          "src": "assets/exhibits/PMC7417388_414_2020_2373_fig3_html.jpg",
+          "caption": "Pupal chambers and larval tunnels bored into a bedside prayer book by Dermestes haemorrhoidalis larvae inside a sealed fourth-floor Wrocław apartment, documenting multi-year indoor mummification succession after missed welfare signals.",
+          "spoilerNote": "Contains close-up forensic entomology photography of dermestid beetle larvae inside a book. Click to unseal.",
+          "blurredByDefault": true,
+          "citation": "Fig. 3 from Kadej et al. (2020), International Journal of Legal Medicine · PMC7417388",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7417388/"
+        }
+      ]
+    },
+    "bite-marks-that-cleared-the-suspect-dogs": {
+      "quiz": {
+        "prompt": "You arrive at a boarding kennel after your small terrier was mauled near a torn mesh divider; a surviving kennel-mate has just two 8-millimeter skin punctures over the ribs, while staff blame a wild fox and offer to hose off and freeze the deceased dog until Monday. What is the safest clinical and forensic move?",
+        "options": [
+          {
+            "label": "Rush the surviving dog straight to an emergency vet for thoracic imaging despite tiny outer punctures, and for the deceased dog keep the body unwashed at 4 °C while preserving oral/broken-claw foreign hairs and pre-scrub paper-envelope swabs for full-skinning necropsy and CytB/STR testing.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Hsiou et al. (2022) found the ‘iceberg’ sign in 74.2% of fatal dog bites and an 80.0% canine CytB yield from claw hairs versus 27.3% on freeze-thawed swabs, while Roccaro et al. (2021) proved dog-on-dog mauling via oral/paw hair mtDNA and post-skinning intercostal perforation."
+          },
+          {
+            "label": "Monitor the surviving dog at home since the coat shows only two tiny punctures without heavy bleeding, and freeze the washed carcass in a sealed plastic bag until next month.",
+            "correct": false,
+            "feedback": "Nearly three-quarters (74.2%) of fatal dog-bite victims hide ruptured chest/abdominal walls or rib fractures under trivial or absent skin punctures—and washing plus freeze-thaw plastic storage destroys bite-rim DNA."
+          },
+          {
+            "label": "Accept the wild-fox explanation because shed hairs wedged in a dog’s teeth have no roots and therefore contain zero usable DNA to distinguish dogs from foxes or nutrias.",
+            "correct": false,
+            "feedback": "While rootless hair shafts lack nuclear DNA for individual STRs, they retain circular mitochondrial cytochrome b DNA—which amplified in 4/4 samples in Roccaro et al. (2021) at 99–100% Canis match, ruling out foxes and nutrias."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · TECHNICAL SCHEMATIC",
+          "src": "assets/exhibits/REF_PMC9495123_animals_12_02404_g001.jpg",
+          "caption": "Illustrative anatomical distribution map of fatal canine-attack soft-tissue injuries across 31 veterinary necropsy cases in Hsiou et al. (2022), highlighting thoracic/lumbar concentration (67.7%–74.2%) where superficial fur hides deep intercostal 'iceberg' perforations.",
+          "spoilerNote": "Illustrative anatomical distribution diagram from a companion CC BY 4.0 veterinary forensic cohort.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Hsiou et al. (2022), Animals · PMC9495123 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9495123/"
+        }
+      ]
+    },
+    "vape-liquid-off-the-standard-screen-5f-adb": {
+      "quiz": {
+        "prompt": "Thirty minutes after puffing an online ‘herbal THC’ vape, a friend clutches his chest in the bathroom, slumps briefly, then bolts up swinging wildly in terrified confusion before vomiting. What should bystanders and the receiving hospital team do?",
+        "options": [
+          {
+            "label": "Hold him face-down on the tile floor until he calms down, throw the vape cartridge in the trash, and rely on a standard hospital urine THC immunoassay to confirm what was in the liquid.",
+            "correct": false,
+            "feedback": "Prone restraint risks fatal asphyxia/acidosis arrest, discarding the cartridge throws away the richest chemical sample (0/24 5F-ADB crash bloods tested positive in Kaneko 2017), and standard THC immunoassays have zero cross-reactivity with indazole SCRAs."
+          },
+          {
+            "label": "Call EMS, protect his airway in the lateral recovery position when drowsy and give 2–3 meters of calm space without prone restraint when panicked, bag the physical vape/pouch with gloves, and request <2-hour fluoride-stabilized blood plus urine for isomer-resolved LC-MS/MS.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Lateral airway protection guards against 5F-ADB’s 60.9% vomiting rate, non-prone de-escalation protects a catecholamine-strained heart, and pairing the seized product with fluoride-stabilized plasma LC-MS/MS catches subnanomolar SCRAs and their defluorinated metabolites."
+          },
+          {
+            "label": "Cancel the ambulance once his eyes open and let him drive himself home if a point-of-care hospital drug strip shows only inactive cannabis metabolite THC-COOH.",
+            "correct": false,
+            "feedback": "Synthetic cannabinoids drove 96.9% of 96 serious Japanese drug crashes in Kaneko (2017) with sudden catalepsy and amnesia—and an inactive THC-COOH strip reflects prior botanical cannabis, never ruling out 290x-potency 5F-ADB."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · LC-MS/MS CHROMATOGRAM",
+          "src": "assets/exhibits/PMC8847293_414_2021_2717_fig5_html.jpg",
+          "caption": "Optimized LC-ESI-MS/MS MRM separation resolving indazole synthetic cannabinoid 5F-ADB (4.652 min, ion ratio 88.7%) from its nominal-mass isomer 5F-NPB-22 (4.510 min, ion ratio 73.8%) after routine cannabinoid immunoassay missed the active intoxicant.",
+          "spoilerNote": "Targeted LC-ESI-MS/MS chromatography exhibit from the primary peer-reviewed case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 5 from Gaunitz & Andresen-Streichert (2022), International Journal of Legal Medicine · PMC8847293",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847293/"
+        }
+      ]
+    },
+    "cathinone-without-a-co-ingestant-mdphp": {
+      "quiz": {
+        "prompt": "A 48-year-old man missing for four days is brought to triage complaining of severe back and leg pain with amnesia; his sidewalk vitals were 73 bpm and 98% SpO2, he denies synthetic drugs, and he suddenly turns violently agitated as his pulse climbs past 110 bpm. What is the safest clinical and forensic protocol?",
+        "options": [
+          {
+            "label": "Place him in a low-acuity waiting chair until a standard urine amphetamine immunoassay comes back, and discard his first urine sample if the dipstick is negative.",
+            "correct": false,
+            "feedback": "Routine amphetamine immunoassays miss pyrrolidinophenone cathinones like MDPHP, 0/110 Bologna ED patients self-reported NPS, and Milan’s patient progressed from 73 bpm to fatal asystole inside 50 minutes."
+          },
+          {
+            "label": "Have four staff hold him prone face-down on the floor and administer an IV beta-blocker to slow his climbing heart rate.",
+            "correct": false,
+            "feedback": "Prone physical restraint blocks compensatory ventilation and worsens acidosis/hyperkalemia into sudden asystole, while beta-blockers risk unopposed alpha-adrenergic vasoconstriction during sympathomimetic storms."
+          },
+          {
+            "label": "Initiate immediate continuous telemetry, core temperature, IV fluids, and stat potassium/CK labs; manage agitation without prone restraint using hospital-titrated benzodiazepines and active cooling; and freeze admission blood plus first-void urine at -20 °C for Orbitrap/LC-MS/MS while logging any EMS sedatives.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Immediate telemetry and metabolic care address delayed oral MDPHP uptake and post-binge rhabdomyolysis, non-prone care prevents restraint asphyxia, and -20 °C biobanking preserves proof across 182+ NPS."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · ED TOXICOLOGY COHORT",
+          "src": "assets/exhibits/REF_PMC13275559_414_2026_3795_fig2_html.jpg",
+          "caption": "Emergency-department UHPLC-MS/MS toxicological profile across 110 acute recreational-drug presentations in Bologna (Giorgetti et al. 2026): 0% of patients self-reported novel psychoactive substances, yet validated mass spectrometry detected synthetic cathinones including MDPHP.",
+          "spoilerNote": "Illustrative UHPLC-MS/MS cohort breakdown from a companion CC BY 4.0 emergency-toxicology study.",
+          "blurredByDefault": false,
+          "citation": "Fig. 2 from Giorgetti et al. (2026), International Journal of Legal Medicine · PMC13275559 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13275559/"
+        }
+      ]
+    },
+    "gravity-map-inside-the-skull-pmct": {
+      "quiz": {
+        "prompt": "A decomposed solitary adult is discovered lying on his left side; after five days stored flat on his back in a morgue cooler, coronal postmortem head CT shows unilateral left scalp fluid swelling and a bright midline falx stripe over a liquefied brain. How should the scene and scan be handled?",
+        "options": [
+          {
+            "label": "Document untouched left-lateral head posture at the scene before moving remains, run coronal PMCT with manual bone-adjacent Hounsfield windowing before skull sawing, and weigh left-dependent putrefactive hypostasis plus the 20% falx sedimentation mimic against localized ~74.67 HU clot contrast.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Byard (2024) proved lateralized head hypostasis survives 3–7 days of supine cooling, Wagensveld et al. (2017) documented falx sedimentation mimics in 20% of natural deaths, and Tappero et al. (2020) caught 100% of real decomposed bleeds via 74.67 vs 42.01 HU pre-saw contrast."
+          },
+          {
+            "label": "Roll the body flat onto its back before scene photos are taken, skip PMCT since liquefied brains cannot show hemorrhages, and open the skull immediately with a Flechsig saw.",
+            "correct": false,
+            "feedback": "Rolling the body erases terminal posture context, and sawing a liquefied skull first pours the brain into the tray—destroying 8/11 intraparenchymal hemorrhage sites that pre-saw PMCT localizes at 100% sensitivity."
+          },
+          {
+            "label": "Certify blunt-force homicide automatically because five days of flat morgue refrigeration always levels out dependent scalp fluid and natural deaths never produce a hyperdense falx.",
+            "correct": false,
+            "feedback": "Both natural deaths in Byard (2024) kept stark unilateral scalp swelling after 3–7 days of supine cooling, and 1 in 5 (20%) natural hospital deaths in Wagensveld et al. (2017) displayed subdural-mimicking falx thickening."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC5617178_pone_0185115_g001.jpg",
+          "caption": "Illustrative cranial postmortem CT and MR scans (Wagensveld et al. 2017, N = 100) showing symmetrical hyperdense cerebral arteries (A), gravimetric blood sedimentation in the superior sagittal sinus (B), and progressive grey–white matter effacement (E, F) that mimic acute hemorrhage unless interpreted against head position.",
+          "spoilerNote": "Illustrative postmortem cranial CT/MR neuroimaging from a companion CC BY 4.0 cohort.",
+          "blurredByDefault": false,
+          "citation": "Fig. 1 from Wagensveld et al. (2017), PLOS ONE · PMC5617178 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617178/"
+        }
+      ]
+    },
+    "fingerprint-inside-the-forehead-sinus": {
+      "quiz": {
+        "prompt": "A regional morgue without a postmortem CT scanner receives a skeletonized skull after fingerprints and DNA fail; the presumed family recalls a hospital head CT taken four years ago. How should the family and forensic team secure a scientifically valid identification?",
+        "options": [
+          {
+            "label": "Have a relative snap a smartphone photo of one CT slice on the hospital monitor, saw across the brow ridge first to inspect the cranial cavity, and eyeball the 2D X-ray by hand.",
+            "correct": false,
+            "feedback": "Monitor snapshots flatten 3D voxel geometry, sawing through the glabella destroys the superior frontal-sinus arcades, and 2D tilt distortion degrades uncalibrated visual comparisons."
+          },
+          {
+            "label": "Retrieve the hospital’s uncompressed raw DICOM folder plus dental records, shoot 2D sinus X-rays before any high-vault craniotomy, reconcile all 32 FDI tooth positions, and run open-source 3D-to-2D frontal-sinus superimposition scaled on sinus width across 0%–100% opacity.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Gabolli et al. (2026) achieved primary identification in a PMCT-free morgue using raw DICOM 3D–2D width-scaled opacity overlays plus 23/32 FDI dental matching, backed by Palamenghi et al.’s (2021) 100% accuracy across 400 3D runs at a 0.96 mm RMS cutoff."
+          },
+          {
+            "label": "Declare radiographic identification impossible without buying a postmortem CT scanner because 3D antemortem models vary wildly depending on which registration software protocol is chosen.",
+            "correct": false,
+            "feedback": "In Palamenghi et al. (2021), true intra-individual matches averaged 0.18 mm RMS across all four registration protocols (inter-protocol p = 0.117–0.764) with zero match-mismatch overlaps, and Gabolli et al. (2026) bridged 3D CT to standard 2D X-rays at zero software cost."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · 3D CT SUPERIMPOSITION",
+          "src": "assets/exhibits/PMC13499824_414_2026_3815_fig5_html.jpg",
+          "caption": "Digital 3D reconstruction of the antemortem frontal sinus from computed tomography overlaid onto a postmortem Caldwell radiograph across 0%, 25%, 50%, 75%, 85%, and 100% opacity steps, confirming identity across scalloping and septum geometry.",
+          "spoilerNote": "3D frontal-sinus CT-to-radiograph superimposition exhibit from the primary case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 5 from Gabolli et al. (2026), International Journal of Legal Medicine · PMC13499824",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13499824/"
+        }
+      ]
+    },
+    "tumor-behind-the-teenage-collapse-ales": {
+      "quiz": {
+        "prompt": "A teenager visits urgent care for new mild breathlessness; resting pulse oximetry is 99%, SARS-CoV-2 is negative, and a chest X-ray and ECG look normal, though a firm lower-neck/thyroid mass is later biopsied and stains positive for cytokeratin and p40 on fine-needle aspiration. What is the safest clinical and diagnostic path?",
+        "options": [
+          {
+            "label": "Clear him for competitive swimming immediately because 99% resting SpO2 and a normal chest X-ray rule out significant airway narrowing.",
+            "correct": false,
+            "feedback": "Standard PA chest X-rays crop near C5–T1 below the subglottis, and fourth-power airway resistance hides 75–80% subglottic stenosis behind 99% resting SpO2 until pool-water irritation seals the lumen."
+          },
+          {
+            "label": "Treat the neck mass as ordinary thyroid carcinoma based on cytokeratin/p40-positive fine-needle aspiration alone without ordering molecular sarcoma testing.",
+            "correct": false,
+            "feedback": "In Seipel et al. (2022), upfront FNA missed 11/12 (91.7%) thyroid Ewing/ALES tumors—misclassifying half as follicular/carcinoma lesions because ALES expresses pancytokeratin and p40/p63 (88.9%) around trapped thyroid follicles."
+          },
+          {
+            "label": "Hold aquatic/strenuous activity and evaluate above the clavicles (flow-volume spirometry, neck CT/ultrasound, laryngoscopy), then secure core-needle tissue for CD99/NKX2.2 immunostaining and universal 22q12 EWSR1 break-apart FISH.",
+            "correct": true,
+            "feedback": "Survived Tuesday! Upper-airway imaging catches fixed subglottic stenosis before asphyxial PEA arrest, and core-biopsy 22q12 EWSR1 break-apart FISH unmasks ALES—unlocking multimodal Ewing therapy with 83.3% disease-free survival."
+          }
+        ]
+      },
+      "clinicalFigures": [
+        {
+          "tier": "primary",
+          "exhibitCode": "EXHIBIT A · FLUORESCENCE FISH",
+          "src": "assets/exhibits/PMC9490726_12024_2022_525_fig6_html.jpg",
+          "caption": "Break-apart fluorescence in situ hybridization (FISH) demonstrating split green and red signals at the 22q12 EWSR1 locus, unmasking subglottic adamantinoma-like Ewing sarcoma in a 17-year-old boy discharged 48 hours earlier with mild dyspnea, 99% resting SpO2, and normal chest imaging.",
+          "spoilerNote": "Molecular EWSR1 break-apart FISH fluorescence microscopy from the primary case report.",
+          "blurredByDefault": false,
+          "citation": "Fig. 6 from Pigaiani et al. (2022), Forensic Science, Medicine and Pathology · PMC9490726",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490726/"
+        }
+      ]
     }
   },
   "exam": [
@@ -12301,26 +12949,434 @@
           "why": "Barium coats mucosa and ruins endoscopic visibility, while Shi et al. (2026) showed an extraluminally migrated 2.5 cm bone can paralyze the vocal cord behind healed, painless mucosa."
         }
       ]
+    },
+    {
+      "q": "Forty-one hours after an adult prescribed lisdexamfetamine (Vyvanse) and venlafaxine dies without immediately available hospital records, rapid urine immunoassay reads amphetamine-negative while unpreserved blood LC-MS/MS detects amphetamine with zero intact lisdexamfetamine. What explains the toxicology—and how must acute prodrug crises or postmortem samples be handled?",
+      "caseSlug": "prodrug-in-the-bottle-lisdexamfetamine",
+      "caseRef": "Case 278",
+      "options": [
+        {
+          "label": "Red-blood-cell peptidases keep cleaving blood lisdexamfetamine after death while an 85,000 ng/mL strip cutoff misses thousands of ng/mL in urine—so freeze sodium-fluoride femoral blood at -20 °C, quantify intact prodrug in cell-free urine/gastric contents via Standard Addition plus chiral d/l separation, and in living overdoses hand every bottle to EMS immediately for hours-long sympathomimetic/serotonergic monitoring.",
+          "ok": true,
+          "why": "Survived Tuesday! Cell-free urine keeps intact lisdexamfetamine stable within +/-15% for 168 hours while chiral LC-MS/MS proves 100% medicinal d-amphetamine (0% in 425/425 street racemate sera), and early bottle handoff prepares clinicians for delayed RBC prodrug release."
+        },
+        {
+          "label": "Conclude the decedent must have taken illicit street amphetamine shortly before death, since prescribed Vyvanse stays unchanged in room-temperature whole blood for a week and rapid urine strips catch all amphetamines down to 500 ng/mL.",
+          "ok": false,
+          "why": "Dangerous trap: erythrocyte aminopeptidases erase whole-blood lisdexamfetamine within 48 hours at 25 °C, and the DRIVEN-FLOW M8-Z amphetamine cutoff is 85,000 ng/mL—170-fold less sensitive than its methamphetamine pad."
+        },
+        {
+          "label": "If a living relative swallows extra lisdexamfetamine with venlafaxine and looks calm 45 minutes later, let them sleep it off at home and offer a leftover beta-blocker if their pulse speeds up.",
+          "ok": false,
+          "why": "Red-cell hydrolysis gradually liberates active d-amphetamine over hours—risking delayed hypertensive crisis and SNRI serotonin syndrome—while unopposed beta-blockade can worsen alpha-adrenergic vasoconstriction."
+        }
+      ]
+    },
+    {
+      "q": "A hiker slips into a cold swollen river: in Scenario A, bystanders pull an unresponsive victim onto the bank; in Scenario B, a body snagged downstream 8 days later shows sinus and stomach fluid plus intracardiac gas on postmortem CT. Which pairing handles both moments correctly?",
+      "caseSlug": "needle-before-the-blade-drowning-dna",
+      "caseRef": "Case 279",
+      "options": [
+        {
+          "label": "Give abdominal thrusts head-down on the riverbank to drain lung water before starting Hands-Only compressions, and sign out Scenario B as proven drowning from the CT sinus fluid alone.",
+          "ok": false,
+          "why": "Abdominal thrusts push swallowed stomach water into the airway while stealing oxygen seconds, and passive postmortem submersion floods sinuses and stomachs identically to drowning."
+        },
+        {
+          "label": "Deliver immediate rescue breaths paired with chest compressions (never abdominal thrusts) plus 4–8 hours of hospital oximetry if revived—and in decomposed recoveries where routine autopsies go 72% ‘unclear,’ use sterile single-organ-per-needle coaxial biopsies for bacterioplankton PCR before open dissection.",
+          "ok": true,
+          "why": "Survived Tuesday! Oxygenation-first CPR reverses asphyxial arrest on the bank, while pre-saw sterile-chamber coaxial cores detect living arterial bacterioplankton seeding without skin-silt carryover."
+        },
+        {
+          "label": "Skip toxicology in river recoveries unless empty bottles lie nearby, and rely on external foam cones and postmortem blood ethanol alone to reconstruct decomposed water deaths.",
+          "ok": false,
+          "why": "In Hagen et al. (2026), external foam cones vanished in 100% of decomposed bodies, 31.6% of tested victims carried medications, and 38.9% of drug-negative bodies generated endogenous putrefactive ethanol."
+        }
+      ]
+    },
+    {
+      "q": "A 53-year-old with ‘controlled’ hypertension (always checked on his left arm) and zero history of dizziness develops sudden tearing pain behind his left collarbone with shortness of breath; left-arm BP reads 88/54 mmHg while right-arm BP reads 186/108 mmHg, and bedside ultrasound shows a large left pleural fluid collection. What is the decisive move?",
+      "caseSlug": "artery-behind-the-collarbone-subclavian",
+      "caseRef": "Case 281",
+      "options": [
+        {
+          "label": "Withhold empirical aspirin, treat hemodynamic targets off the higher right-arm pressure rather than giving vasopressors for ‘left-arm shock,’ order immediate arterial-phase CTA extended above the aortic arch through both subclavian trunks, and mobilize balanced transfusion plus endovascular covered-stent/surgical control alongside pleural care.",
+          "ok": true,
+          "why": "Survived Tuesday! Proximal left subclavian plaque or dissection dampens left brachial cuff readings while central hypertension drives pleural bleeding—and extending CTA past the arch catches the 10 mm tear behind the collarbone."
+        },
+        {
+          "label": "Give 325 mg chewable aspirin, start norepinephrine to raise the 88/54 mmHg left-arm pressure, and rule out subclavian pathology if transthoracic ultrasound sees no tear and the patient has never had subclavian-steal vertigo.",
+          "ok": false,
+          "why": "Lethal triple trap: 88.5% of subclavian stenosis patients never feel dizzy, clavicle bone shadows blind ultrasound to the proximal intrathoracic segment, and vasopressors plus aspirin accelerate arterial exsanguination."
+        },
+        {
+          "label": "Stop the CT scan at the roof of the aortic arch, insert a left chest tube, and clamp the tube tightly if bright arterial blood drains past 1,500 milliliters.",
+          "ok": false,
+          "why": "Stopping CTA at the arch misses supra-aortic branch tears 10 mm past the ostium, and clamping a chest tube against active arterial bleeding trades external drainage for fatal tension physiology without sealing the vessel."
+        }
+      ]
+    },
+    {
+      "q": "Unfamiliar dark larder beetles start crawling under a solitary fourth-floor neighbor’s door into adjacent kitchens six months after certified mail went uncollected, and upon entry a mummified body is found behind closed windows. What do Wrocław’s scene audit and 949 Frankfurt cases prove?",
+      "caseSlug": "beetles-behind-the-closed-window",
+      "caseRef": "Case 289",
+      "options": [
+        {
+          "label": "Spray household insecticide, throw the apartment windows wide open before investigators arrive, and sweep every beetle in the flat into one jar of formalin.",
+          "ok": false,
+          "why": "Opening windows destroys indoor microclimate logs, spraying kills live rearing stages, formalin ruins DNA/morphology, and pooling the flat mixes background carpet beetles (Anthrenus, Attagenus) with corpse colonizers."
+        },
+        {
+          "label": "Assume insect-colonized corpses almost never occur indoors and rely on internal lung and brain histology years later to establish an exact cause and manner of death.",
+          "ok": false,
+          "why": "In Lutz et al. (2021), 78.5% of 949 insect-colonized human bodies were found indoors and autolysis left manner of death unclear in 38.71%—just as dermestid tunneling erased organ pathology in Wrocław."
+        },
+        {
+          "label": "Treat hallway carrion-insect spillover plus uncollected mail as an immediate welfare-check trigger rather than a pest-control nuisance—and at indoor scenes, keep windows/heaters untouched while sampling corpse and room-dust zones separately into 96% ethanol alongside weighed frass and intact puparia.",
+          "ok": true,
+          "why": "Survived Tuesday! Replacing casual neighbor polls with hard welfare checks catches isolated emergencies early, while untouched microclimates and zoned entomology preserve timelines that autolysis erases."
+        }
+      ]
+    },
+    {
+      "q": "You arrive at a boarding kennel after your small terrier was mauled near a torn mesh divider; a surviving kennel-mate has just two 8-millimeter skin punctures over the ribs, while staff blame a wild fox and offer to hose off and freeze the deceased dog until Monday. What is the safest clinical and forensic move?",
+      "caseSlug": "bite-marks-that-cleared-the-suspect-dogs",
+      "caseRef": "Case 290",
+      "options": [
+        {
+          "label": "Rush the surviving dog straight to an emergency vet for thoracic imaging despite tiny outer punctures, and for the deceased dog keep the body unwashed at 4 °C while preserving oral/broken-claw foreign hairs and pre-scrub paper-envelope swabs for full-skinning necropsy and CytB/STR testing.",
+          "ok": true,
+          "why": "Survived Tuesday! Hsiou et al. (2022) found the ‘iceberg’ sign in 74.2% of fatal dog bites and an 80.0% canine CytB yield from claw hairs versus 27.3% on freeze-thawed swabs, while Roccaro et al. (2021) proved dog-on-dog mauling via oral/paw hair mtDNA and post-skinning intercostal perforation."
+        },
+        {
+          "label": "Monitor the surviving dog at home since the coat shows only two tiny punctures without heavy bleeding, and freeze the washed carcass in a sealed plastic bag until next month.",
+          "ok": false,
+          "why": "Nearly three-quarters (74.2%) of fatal dog-bite victims hide ruptured chest/abdominal walls or rib fractures under trivial or absent skin punctures—and washing plus freeze-thaw plastic storage destroys bite-rim DNA."
+        },
+        {
+          "label": "Accept the wild-fox explanation because shed hairs wedged in a dog’s teeth have no roots and therefore contain zero usable DNA to distinguish dogs from foxes or nutrias.",
+          "ok": false,
+          "why": "While rootless hair shafts lack nuclear DNA for individual STRs, they retain circular mitochondrial cytochrome b DNA—which amplified in 4/4 samples in Roccaro et al. (2021) at 99–100% Canis match, ruling out foxes and nutrias."
+        }
+      ]
+    },
+    {
+      "q": "Thirty minutes after puffing an online ‘herbal THC’ vape, a friend clutches his chest in the bathroom, slumps briefly, then bolts up swinging wildly in terrified confusion before vomiting. What should bystanders and the receiving hospital team do?",
+      "caseSlug": "vape-liquid-off-the-standard-screen-5f-adb",
+      "caseRef": "Case 291",
+      "options": [
+        {
+          "label": "Hold him face-down on the tile floor until he calms down, throw the vape cartridge in the trash, and rely on a standard hospital urine THC immunoassay to confirm what was in the liquid.",
+          "ok": false,
+          "why": "Prone restraint risks fatal asphyxia/acidosis arrest, discarding the cartridge throws away the richest chemical sample (0/24 5F-ADB crash bloods tested positive in Kaneko 2017), and standard THC immunoassays have zero cross-reactivity with indazole SCRAs."
+        },
+        {
+          "label": "Call EMS, protect his airway in the lateral recovery position when drowsy and give 2–3 meters of calm space without prone restraint when panicked, bag the physical vape/pouch with gloves, and request <2-hour fluoride-stabilized blood plus urine for isomer-resolved LC-MS/MS.",
+          "ok": true,
+          "why": "Survived Tuesday! Lateral airway protection guards against 5F-ADB’s 60.9% vomiting rate, non-prone de-escalation protects a catecholamine-strained heart, and pairing the seized product with fluoride-stabilized plasma LC-MS/MS catches subnanomolar SCRAs and their defluorinated metabolites."
+        },
+        {
+          "label": "Cancel the ambulance once his eyes open and let him drive himself home if a point-of-care hospital drug strip shows only inactive cannabis metabolite THC-COOH.",
+          "ok": false,
+          "why": "Synthetic cannabinoids drove 96.9% of 96 serious Japanese drug crashes in Kaneko (2017) with sudden catalepsy and amnesia—and an inactive THC-COOH strip reflects prior botanical cannabis, never ruling out 290x-potency 5F-ADB."
+        }
+      ]
+    },
+    {
+      "q": "Ten days after returning from West or East Africa—having run out of atovaquone-proguanil partway through the stay—a 26-year-old develops fever, cough, abdominal ache, and drowsiness, with a normal non-contrast head CT and an initial rapid antigen strip pending. What is the lifesaving call?",
+      "caseSlug": "fever-after-the-flight-embalmed-malaria",
+      "caseRef": "Case 280",
+      "options": [
+        {
+          "label": "Discharge home with oseltamivir and oral rehydration since the normal head CT excludes cerebral malaria and pre-departure clinic counseling makes severe falciparum unlikely.",
+          "ok": false,
+          "why": "Adult cerebral malaria kills via microscopic capillary sequestration invisible on non-contrast head CT—and two of seven U.S. malaria fatalities died after being sent home with ‘influenza’ diagnoses."
+        },
+        {
+          "label": "Give a rapid 3-liter saline bolus, wait 48 hours for send-out reference PCR before starting antimalarials, and rule out malaria if the first single blood smear is negative or under 2%.",
+          "ok": false,
+          "why": "Kusior’s patient died in GCS 7 coma at 1.8% peripheral parasitemia because mature schizonts glue to deep capillaries; aggressive fluid boluses trigger pulmonary edema, and smears require 3 serial sets."
+        },
+        {
+          "label": "Declare travel and missed-pill history immediately, run stat thick and thin smears (repeating q12–24h x 3 if negative), check blood glucose, start immediate IV artesunate for any neurological or organ danger sign with cautious fluids—and note that TaqMan solid-organ qPCR + hair testing can still prove P. falciparum months after embalming.",
+          "ok": true,
+          "why": "Survived Tuesday! Immediate smear triage, first-line IV artesunate, and conservative fluid control beat microvascular sequestration in life, while kidney/brain qPCR outlasts bloodless decomposition."
+        }
+      ]
+    },
+    {
+      "q": "A 5-month-old with a normal state newborn heel-stick screen is found unresponsive after napping swaddled on an adult bed; later, pre-valve-donation cardiac examination shows a grossly spotless 32-gram heart. Which protocol gets resuscitation, sleep safety, autopsy, and family genetics right?",
+      "caseSlug": "tumor-in-the-quiet-crib-rhabdomyoma",
+      "caseRef": "Case 283",
+      "options": [
+        {
+          "label": "Perform two-finger sternal compressions right on the adult mattress, sign out SIDS once gross ventricular slices look clean, and reassure the parents that her normal newborn heel-stick screen already ruled out tuberous sclerosis.",
+          "ok": false,
+          "why": "2025 AHA guidelines eliminated shallow two-finger compressions, soft mattresses absorb chest force, microscopic subendocardial rhabdomyomas hide inside gross-normal 32 g hearts, and state heel-stick screens never sequence TSC1/TSC2."
+        },
+        {
+          "label": "Deny pediatric heart-valve donation automatically in every sudden infant death, and on prenatal scans reassure families that any solitary fetal cardiac rhabdomyoma or negative ultrasound brain scan excludes tuberous sclerosis.",
+          "ok": false,
+          "why": "Safeguarded valve donation works cleanly with pre-procurement weighing and tissue return—and in Cai et al. (2026), 27.3% of solitary rhabdomyomas still proved TSC+ while 81.0% of brain lesions were invisible on ultrasound."
+        },
+        {
+          "label": "Move onto a firm flat surface for 2025 AHA two-thumb encircling CPR (and upstream use firm cribs with arms-free sleep sacks by 3–4 months), submit multi-site ventricular/septal histology even on a spotless 32 g heart, and offer bereaved or prenatal families multimodal brain MRI plus TSC1/TSC2 cascade genetic counseling.",
+          "ok": true,
+          "why": "Survived Tuesday! Firm-surface two-thumb CPR and arms-free crib sleep protect living infants, while multi-section cardiac histology and cascade TSC1/TSC2 testing (40% familial in Cai et al.) protect surviving siblings."
+        }
+      ]
+    },
+    {
+      "q": "A 48-year-old man missing for four days is brought to triage complaining of severe back and leg pain with amnesia; his sidewalk vitals were 73 bpm and 98% SpO2, he denies synthetic drugs, and he suddenly turns violently agitated as his pulse climbs past 110 bpm. What is the safest clinical and forensic protocol?",
+      "caseSlug": "cathinone-without-a-co-ingestant-mdphp",
+      "caseRef": "Case 292",
+      "options": [
+        {
+          "label": "Place him in a low-acuity waiting chair until a standard urine amphetamine immunoassay comes back, and discard his first urine sample if the dipstick is negative.",
+          "ok": false,
+          "why": "Routine amphetamine immunoassays miss pyrrolidinophenone cathinones like MDPHP, 0/110 Bologna ED patients self-reported NPS, and Milan’s patient progressed from 73 bpm to fatal asystole inside 50 minutes."
+        },
+        {
+          "label": "Have four staff hold him prone face-down on the floor and administer an IV beta-blocker to slow his climbing heart rate.",
+          "ok": false,
+          "why": "Prone physical restraint blocks compensatory ventilation and worsens acidosis/hyperkalemia into sudden asystole, while beta-blockers risk unopposed alpha-adrenergic vasoconstriction during sympathomimetic storms."
+        },
+        {
+          "label": "Initiate immediate continuous telemetry, core temperature, IV fluids, and stat potassium/CK labs; manage agitation without prone restraint using hospital-titrated benzodiazepines and active cooling; and freeze admission blood plus first-void urine at -20 °C for Orbitrap/LC-MS/MS while logging any EMS sedatives.",
+          "ok": true,
+          "why": "Survived Tuesday! Immediate telemetry and metabolic care address delayed oral MDPHP uptake and post-binge rhabdomyolysis, non-prone care prevents restraint asphyxia, and -20 °C biobanking preserves proof across 182+ NPS."
+        }
+      ]
+    },
+    {
+      "q": "Investigators recover two bodies equilibrated to an ~4 °C alpine lake with matching stomach digestion, yet one shows intact native cTnT, desmin, and calpain-1 alongside tropomyosin (3.3 degree-days) while the other shows advanced split bands across all three markers (25.4 degree-days). How should the timeline and tissue handling work?",
+      "caseSlug": "proteins-in-the-cold-lake-muscle-clock",
+      "caseRef": "Case 282",
+      "options": [
+        {
+          "label": "Drop thigh muscle blocks into 10% formalin at room temperature, plug the bands into porcine decomposition tables, and divide 25.4 degree-days by 4 °C to testify that death occurred exactly 6.35 days earlier.",
+          "ok": false,
+          "why": "Formalin cross-links proteins and ruins Western blots, room temperature alters 22.5% of bands in 24 hours, pig thresholds lag humans up to 4.5-fold, and pre-lake indoor/car heat invalidates dividing by 4 °C."
+        },
+        {
+          "label": "Log shore/bottom water temperatures and in-situ lividity before moving remains, mince unfixed mid-depth vastus lateralis <1 mm in protease-inhibitor buffer frozen immediately at -20 °C, and report transparent Bayesian degree-day intervals proving the two deaths occurred at significantly separated times without inventing an exact clock hour.",
+          "ok": true,
+          "why": "Survived Tuesday! Immediate -20 °C protease inhibition locks sarcomeric split bands in place, while conservative Bayesian ADD bounds (>=4.2 degree-days apart at 90% confidence) separate the deaths honestly."
+        },
+        {
+          "label": "Override the muscle-protein results because identically digested stomach contents and absent venous marbling in 4 °C water prove both individuals died within the same hour.",
+          "ok": false,
+          "why": "Gastric emptying halts at death regardless of which day matching meals were eaten, and ~3.5–4 °C winter water stalls external marbling and peeling for up to 30 days."
+        }
+      ]
+    },
+    {
+      "q": "A whole-body unenhanced postmortem CT scan performed 30 hours after a free-suspension hanging reports zero rib or neck fractures and zero internal chest abnormalities. Why is relying on that clean scan alone—or skipping hospital neck imaging in a near-hanging survivor—a dangerous mistake?",
+      "caseSlug": "bleed-along-the-rib-spine-aorta",
+      "caseRef": "Case 284",
+      "options": [
+        {
+          "label": "Unenhanced 5-mm PMCT misses soft-tissue vascular lesions like aortic tunica adventitia intercostal bleeds, carotid Amussat intimal tears, and 55.6% of paravertebral rib-spine fractures—so full autopsy/histology (and neck CT angiography in survivors) remains essential.",
+          "ok": true,
+          "why": "Survived Tuesday! In Lange-Herr et al. (2024) and Hamanaka et al. (2020), unenhanced CT missed fresh aortic adventitial bleeds, thyroid-horn/carotid injuries, and over half of paravertebral rib breaks while manual autopsy caught them."
+        },
+        {
+          "label": "Cardiopulmonary resuscitation produces over 90% of its rib fractures along the posterior paravertebral spine, so any posterior aortic or rib-spine bleed automatically proves aggressive chest compressions.",
+          "ok": false,
+          "why": "Exact opposite: Hamanaka et al. (2020) proved 95.0% (322/339) of CPR rib fractures hit the anterior chest wall versus just 2.7% (9/339) paravertebrally along the posterior rib spine."
+        },
+        {
+          "label": "If a near-hanging survivor wakes up speaking clearly after a quick cut-down drop, internal carotid tears and airway swelling are ruled out without emergency-department imaging.",
+          "ok": false,
+          "why": "Dropping an unsupported body risks cervical injury, and alert near-hanging survivors can still harbor transverse carotid intimal tears (Amussat’s sign) or delayed laryngeal edema requiring neck CTA and observation."
+        }
+      ]
+    },
+    {
+      "q": "Roadside maintenance workers trimming an overgrown hedge uncover skeletonized remains with woody roots threaded through a shoe eyelet, moss coating the ribs, and flattened pale shoots beneath a plastic sack. How should the scene and botanical evidence be handled?",
+      "caseSlug": "roots-that-dated-the-scene-botany",
+      "caseRef": "Case 286",
+      "options": [
+        {
+          "label": "Clip and pull the roots out of the shoe so the bones lift cleanly, seal any loose leaves in airtight plastic bags, and scrub the rib surfaces aggressively before microscopy.",
+          "ok": false,
+          "why": "Pulling roots strips bark needed to count outermost annual rings, sealed plastic rots leaf cuticles and moss, and harsh scrubbing erases diagnostic SEM root-etching grooves."
+        },
+        {
+          "label": "Ignore any cortical root marks or charred wood fragments unless the person has been missing for at least ten years, since roots take a decade to etch bone and cremation destroys plant anatomy.",
+          "ok": false,
+          "why": "Macho-Callejo et al. (2026) proved 80% (4/5) of ribs developed cortical root marks within just 12 months, and Caccianiga et al. (2021) identified charred courtyard pine/spruce at 400x when bone was too burned for DNA."
+        },
+        {
+          "label": "Freeze the perimeter in place without disturbing roots, moss, or shaded seedlings—then saw woody roots intact with bark, sample four scene zones into breathable paper bags, and clean bone gently (<=3 min ultrasonic) for ring, cuticle, and SEM analysis.",
+          "ok": true,
+          "why": "Survived Tuesday! Preserving intact bark rings, etiolated under-body shoots, breathable plant specimens, and subtle 1-year root etchings keeps both minimum timelines and primary crime-scene provenance intact."
+        }
+      ]
+    },
+    {
+      "q": "A full-term newborn with newly discovered bilateral congenital duplex kidneys recovers clinically from Day-5 Enterococcus faecalis bacteremia after 14 days of intravenous beta-lactam therapy, and a repeat blood culture is negative. What should happen before discharge—and if afebrile vomiting and grey skin appear two weeks later?",
+      "caseSlug": "duplex-kidney-and-infant-valve",
+      "caseRef": "Case 285",
+      "options": [
+        {
+          "label": "Discharge home on oral urinary prophylaxis without cardiac imaging, since native infant valves without congenital heart defects cannot develop Enterococcus endocarditis once a repeat blood culture turns negative.",
+          "ok": false,
+          "why": "In Rao & Annavarapu (2026), fibrin-shielded ~2–3 mm native aortic-valve vegetations survived 14-day monotherapy and a negative blood culture before causing fatal Week-5 cusp destruction."
+        },
+        {
+          "label": "Perform an inpatient transthoracic echocardiogram (94.1% sensitive in pediatric Gram-positive IE) to rule out valve seeding requiring 4–6 weeks of bactericidal therapy—and treat any post-discharge vomiting, feeding stop, or mottled skin as an ultrasound-first cardiac/sepsis emergency without waiting for fever.",
+          "ok": true,
+          "why": "Survived Tuesday! Screening the valves before discharge catches hidden biofilm vegetations, while immediate POCUS-guided emergency triage prevents mistaking acute infant aortic regurgitation for a benign stomach bug."
+        },
+        {
+          "label": "Hold off on hospital evaluation unless a rectal fever exceeds 38.5 °C or classic Janeway palm lesions appear, then give rapid high-volume IV saline boluses before checking the heart.",
+          "ok": false,
+          "why": "In Marín-Cruz et al. (2024), youngest infants lacked fever half the time and presented 2.33x more often in shock (with Janeway lesions in just 3.1%)—and blind fluid boluses can overwhelm acute aortic incompetence."
+        }
+      ]
+    },
+    {
+      "q": "Two hours after an uncomplicated delivery, a vigorous 3,860-gram newborn (Apgar 10 at 5 and 10 minutes) is resting prone skin-to-skin on an exhausted first-time mother’s chest in a dimmed ward room while she scrolls her phone and begins nodding off. What does evidence across 483,284 births say should happen right now?",
+      "caseSlug": "first-two-hours-on-the-chest-supc",
+      "caseRef": "Case 287",
+      "options": [
+        {
+          "label": "Turn up the light so the baby’s uncovered nose, mouth, and color stay visible on a 30–45 degree incline without phone distraction—and transfer the newborn supine into a bare bassinet immediately when drowsiness starts, since perinatal PGE2 blunts arousal and 100% of Stockholm SUPC deaths occurred during co-bedding.",
+          "ok": true,
+          "why": "Survived Tuesday! SUPC strikes 31 per 100,000 live births—82% more often than near-term GBS sepsis—peaking in the first hours when PGE2 mutes gasping against an obstructed nose."
+        },
+        {
+          "label": "Let mother and baby sleep together undisturbed, since twin Apgar 10 scores guarantee mature hypoxic gasping reflexes and postnatal collapse is far rarer than Group B Streptococcus sepsis.",
+          "ok": false,
+          "why": "In Forsberg et al. (2026), SUPC infants had mean 5- and 10-minute Apgars of 9.5 and 9.8, SUPC was 1.82x more common than near-term GBS sepsis, and sleeping co-bedding accounted for every fatal case."
+        },
+        {
+          "label": "If a collapse occurs and trio exome sequencing later finds one pathogenic BUB1B allele plus a Class 3 variant of uncertain significance, close the investigation as a proven genetic syndrome rather than reviewing airway positioning.",
+          "ok": false,
+          "why": "Esposito et al. (2024) demonstrated that pairing a Class 5 allele with an unvalidated Class 3 VUS without Mosaic Variegated Aneuploidy karyotype/clinical features cannot establish genetic causality."
+        }
+      ]
+    },
+    {
+      "q": "An unidentified skeleton displays a gleaming 12-unit upper and 4-unit lower yellow metal bridge stained with green jaw deposits, while a living patient from Eastern Europe arrives for a 3-Tesla brain MRI with a look-alike yellow bridge and no dental records. What is the safest clinical and forensic call?",
+      "caseSlug": "all-that-glitters-in-the-jaw-xrf",
+      "caseRef": "Case 288",
+      "options": [
+        {
+          "label": "Log the skeleton’s bridge as noble gold-palladium by color so any missing person with base-metal dental charts is excluded, and clear the MRI patient as pure diamagnetic gold without artifact precautions.",
+          "ok": false,
+          "why": "In Oliveira-Santos et al. (2024), visual inspection misclassified a 0-gold, 903.48 g/kg Cu-Al bronze bridge containing 47.36 g/kg (4.74%) ferromagnetic Ni+Fe as noble Au-Pd."
+        },
+        {
+          "label": "Run non-destructive ED-XRF before excluding missing migrants (distinguishing Cu-Al-Ni-Fe bronzes and <=1975 copper amalgams from noble gold), and treat undocumented yellow fixed bridges in MRI with susceptibility-artifact reduction (MARS) and squeeze-ball heating monitoring.",
+          "ok": true,
+          "why": "Survived Tuesday! Non-destructive elemental spectroscopy prevents catastrophic migrant misidentification while pre-MRI base-metal precautions protect diagnostic brain imaging and patient safety."
+        },
+        {
+          "label": "Use a single unpolished SEM-EDS spot reading on an amalgam filling to name the exact commercial manufacturer and prove cadmium poisoning whenever 0.3 wt% Cd appears.",
+          "ok": false,
+          "why": "Floberg et al. (2025) showed cured gamma/eta phase segregation shifts surface silver by +43.7% and 0.1–0.5 wt% EDS limits create phantom Cd overlaps in 5 of 6 brands—supporting alloy-class and birth-cohort dating, not brand-name overclaims."
+        }
+      ]
+    },
+    {
+      "q": "A decomposed solitary adult is discovered lying on his left side; after five days stored flat on his back in a morgue cooler, coronal postmortem head CT shows unilateral left scalp fluid swelling and a bright midline falx stripe over a liquefied brain. How should the scene and scan be handled?",
+      "caseSlug": "gravity-map-inside-the-skull-pmct",
+      "caseRef": "Case 293",
+      "options": [
+        {
+          "label": "Document untouched left-lateral head posture at the scene before moving remains, run coronal PMCT with manual bone-adjacent Hounsfield windowing before skull sawing, and weigh left-dependent putrefactive hypostasis plus the 20% falx sedimentation mimic against localized ~74.67 HU clot contrast.",
+          "ok": true,
+          "why": "Survived Tuesday! Byard (2024) proved lateralized head hypostasis survives 3–7 days of supine cooling, Wagensveld et al. (2017) documented falx sedimentation mimics in 20% of natural deaths, and Tappero et al. (2020) caught 100% of real decomposed bleeds via 74.67 vs 42.01 HU pre-saw contrast."
+        },
+        {
+          "label": "Roll the body flat onto its back before scene photos are taken, skip PMCT since liquefied brains cannot show hemorrhages, and open the skull immediately with a Flechsig saw.",
+          "ok": false,
+          "why": "Rolling the body erases terminal posture context, and sawing a liquefied skull first pours the brain into the tray—destroying 8/11 intraparenchymal hemorrhage sites that pre-saw PMCT localizes at 100% sensitivity."
+        },
+        {
+          "label": "Certify blunt-force homicide automatically because five days of flat morgue refrigeration always levels out dependent scalp fluid and natural deaths never produce a hyperdense falx.",
+          "ok": false,
+          "why": "Both natural deaths in Byard (2024) kept stark unilateral scalp swelling after 3–7 days of supine cooling, and 1 in 5 (20%) natural hospital deaths in Wagensveld et al. (2017) displayed subdural-mimicking falx thickening."
+        }
+      ]
+    },
+    {
+      "q": "A regional morgue without a postmortem CT scanner receives a skeletonized skull after fingerprints and DNA fail; the presumed family recalls a hospital head CT taken four years ago. How should the family and forensic team secure a scientifically valid identification?",
+      "caseSlug": "fingerprint-inside-the-forehead-sinus",
+      "caseRef": "Case 294",
+      "options": [
+        {
+          "label": "Have a relative snap a smartphone photo of one CT slice on the hospital monitor, saw across the brow ridge first to inspect the cranial cavity, and eyeball the 2D X-ray by hand.",
+          "ok": false,
+          "why": "Monitor snapshots flatten 3D voxel geometry, sawing through the glabella destroys the superior frontal-sinus arcades, and 2D tilt distortion degrades uncalibrated visual comparisons."
+        },
+        {
+          "label": "Retrieve the hospital’s uncompressed raw DICOM folder plus dental records, shoot 2D sinus X-rays before any high-vault craniotomy, reconcile all 32 FDI tooth positions, and run open-source 3D-to-2D frontal-sinus superimposition scaled on sinus width across 0%–100% opacity.",
+          "ok": true,
+          "why": "Survived Tuesday! Gabolli et al. (2026) achieved primary identification in a PMCT-free morgue using raw DICOM 3D–2D width-scaled opacity overlays plus 23/32 FDI dental matching, backed by Palamenghi et al.’s (2021) 100% accuracy across 400 3D runs at a 0.96 mm RMS cutoff."
+        },
+        {
+          "label": "Declare radiographic identification impossible without buying a postmortem CT scanner because 3D antemortem models vary wildly depending on which registration software protocol is chosen.",
+          "ok": false,
+          "why": "In Palamenghi et al. (2021), true intra-individual matches averaged 0.18 mm RMS across all four registration protocols (inter-protocol p = 0.117–0.764) with zero match-mismatch overlaps, and Gabolli et al. (2026) bridged 3D CT to standard 2D X-rays at zero software cost."
+        }
+      ]
+    },
+    {
+      "q": "A teenager visits urgent care for new mild breathlessness; resting pulse oximetry is 99%, SARS-CoV-2 is negative, and a chest X-ray and ECG look normal, though a firm lower-neck/thyroid mass is later biopsied and stains positive for cytokeratin and p40 on fine-needle aspiration. What is the safest clinical and diagnostic path?",
+      "caseSlug": "tumor-behind-the-teenage-collapse-ales",
+      "caseRef": "Case 295",
+      "options": [
+        {
+          "label": "Clear him for competitive swimming immediately because 99% resting SpO2 and a normal chest X-ray rule out significant airway narrowing.",
+          "ok": false,
+          "why": "Standard PA chest X-rays crop near C5–T1 below the subglottis, and fourth-power airway resistance hides 75–80% subglottic stenosis behind 99% resting SpO2 until pool-water irritation seals the lumen."
+        },
+        {
+          "label": "Treat the neck mass as ordinary thyroid carcinoma based on cytokeratin/p40-positive fine-needle aspiration alone without ordering molecular sarcoma testing.",
+          "ok": false,
+          "why": "In Seipel et al. (2022), upfront FNA missed 11/12 (91.7%) thyroid Ewing/ALES tumors—misclassifying half as follicular/carcinoma lesions because ALES expresses pancytokeratin and p40/p63 (88.9%) around trapped thyroid follicles."
+        },
+        {
+          "label": "Hold aquatic/strenuous activity and evaluate above the clavicles (flow-volume spirometry, neck CT/ultrasound, laryngoscopy), then secure core-needle tissue for CD99/NKX2.2 immunostaining and universal 22q12 EWSR1 break-apart FISH.",
+          "ok": true,
+          "why": "Survived Tuesday! Upper-airway imaging catches fixed subglottic stenosis before asphyxial PEA arrest, and core-biopsy 22q12 EWSR1 break-apart FISH unmasks ALES—unlocking multimodal Ewing therapy with 83.3% disease-free survival."
+        }
+      ]
     }
   ],
   "starterPacks": [
     {
       "id": "latest",
-      "label": "🆕 Wave 17 (Ep 3018–3023) (6)",
-      "tagline": "Freshly added on 2026-11-28 — 6 brand-new peer-reviewed forensic survival stories with clinical exhibits, diagrams, and custom quizzes.",
+      "label": "🆕 Final Index Wave (Ep 3024–3041) (18)",
+      "tagline": "Freshly added on 2026-11-28 — 18 brand-new peer-reviewed forensic survival stories with clinical exhibits, diagrams, and custom quizzes.",
       "slugs": [
-        "wheel-without-the-guard-angle-grinder",
-        "barb-beneath-the-current-stingray",
-        "clear-bottle-on-counter-perchloroethylene",
-        "bone-beyond-the-scope-fish-bone",
-        "four-days-faster-than-flask-capnocytophaga",
-        "when-water-moves-the-clock-adipocere"
+        "prodrug-in-the-bottle-lisdexamfetamine",
+        "needle-before-the-blade-drowning-dna",
+        "fever-after-the-flight-embalmed-malaria",
+        "artery-behind-the-collarbone-subclavian",
+        "proteins-in-the-cold-lake-muscle-clock",
+        "tumor-in-the-quiet-crib-rhabdomyoma",
+        "bleed-along-the-rib-spine-aorta",
+        "duplex-kidney-and-infant-valve",
+        "roots-that-dated-the-scene-botany",
+        "first-two-hours-on-the-chest-supc",
+        "all-that-glitters-in-the-jaw-xrf",
+        "beetles-behind-the-closed-window",
+        "bite-marks-that-cleared-the-suspect-dogs",
+        "vape-liquid-off-the-standard-screen-5f-adb",
+        "cathinone-without-a-co-ingestant-mdphp",
+        "gravity-map-inside-the-skull-pmct",
+        "fingerprint-inside-the-forehead-sinus",
+        "tumor-behind-the-teenage-collapse-ales"
       ]
     },
     {
       "id": "visual-pilot",
-      "label": "🩻 All Verified Exhibits (235)",
-      "tagline": "All 235 chapters featuring commercial-cleared primary case imaging (139), peer-reviewed reference exhibits (61), and verified hazard field photos (35).",
+      "label": "🩻 All Verified Exhibits (253)",
+      "tagline": "All 253 chapters featuring commercial-cleared primary case imaging (154), peer-reviewed reference exhibits (64), and verified hazard field photos (35).",
       "slugs": [
         "fractal-wood-burning",
         "ottoman-bed-and-gravity",
@@ -12556,13 +13612,31 @@
         "clear-bottle-on-counter-perchloroethylene",
         "bone-beyond-the-scope-fish-bone",
         "four-days-faster-than-flask-capnocytophaga",
-        "when-water-moves-the-clock-adipocere"
+        "when-water-moves-the-clock-adipocere",
+        "prodrug-in-the-bottle-lisdexamfetamine",
+        "needle-before-the-blade-drowning-dna",
+        "fever-after-the-flight-embalmed-malaria",
+        "artery-behind-the-collarbone-subclavian",
+        "proteins-in-the-cold-lake-muscle-clock",
+        "tumor-in-the-quiet-crib-rhabdomyoma",
+        "bleed-along-the-rib-spine-aorta",
+        "duplex-kidney-and-infant-valve",
+        "roots-that-dated-the-scene-botany",
+        "first-two-hours-on-the-chest-supc",
+        "all-that-glitters-in-the-jaw-xrf",
+        "beetles-behind-the-closed-window",
+        "bite-marks-that-cleared-the-suspect-dogs",
+        "vape-liquid-off-the-standard-screen-5f-adb",
+        "cathinone-without-a-co-ingestant-mdphp",
+        "gravity-map-inside-the-skull-pmct",
+        "fingerprint-inside-the-forehead-sinus",
+        "tumor-behind-the-teenage-collapse-ales"
       ]
     },
     {
       "id": "primary-exhibits",
-      "label": "🏥 Primary Case Exhibits (139)",
-      "tagline": "The 139 chapters featuring verified CC BY / Public Domain clinical scans and photos directly from each story’s own primary peer-reviewed case report.",
+      "label": "🏥 Primary Case Exhibits (154)",
+      "tagline": "The 154 chapters featuring verified CC BY / Public Domain clinical scans and photos directly from each story’s own primary peer-reviewed case report.",
       "slugs": [
         "fractal-wood-burning",
         "dry-ice-riding-shotgun",
@@ -12702,7 +13776,22 @@
         "barb-beneath-the-current-stingray",
         "clear-bottle-on-counter-perchloroethylene",
         "four-days-faster-than-flask-capnocytophaga",
-        "when-water-moves-the-clock-adipocere"
+        "when-water-moves-the-clock-adipocere",
+        "prodrug-in-the-bottle-lisdexamfetamine",
+        "needle-before-the-blade-drowning-dna",
+        "fever-after-the-flight-embalmed-malaria",
+        "artery-behind-the-collarbone-subclavian",
+        "proteins-in-the-cold-lake-muscle-clock",
+        "tumor-in-the-quiet-crib-rhabdomyoma",
+        "bleed-along-the-rib-spine-aorta",
+        "duplex-kidney-and-infant-valve",
+        "roots-that-dated-the-scene-botany",
+        "first-two-hours-on-the-chest-supc",
+        "all-that-glitters-in-the-jaw-xrf",
+        "beetles-behind-the-closed-window",
+        "vape-liquid-off-the-standard-screen-5f-adb",
+        "fingerprint-inside-the-forehead-sinus",
+        "tumor-behind-the-teenage-collapse-ales"
       ]
     },
     {
@@ -12710,36 +13799,36 @@
       "label": "📐 Signature Forensic Diagrams (30)",
       "tagline": "All 30 chapters featuring hand-crafted “Airline Safety Card meets NTSB” original vector infographics across all 6 rooms.",
       "slugs": [
-        "anesthetic-that-triggered-the-furnace",
         "puppy-with-the-twisted-stomach-gdv",
-        "fractal-wood-burning",
-        "aquarium-more-than-one-patient-palytoxin",
-        "boots-in-the-snow-and-heatstroke",
-        "thread-beneath-the-swelling-hair-tourniquet",
-        "wire-behind-the-pain",
-        "dry-ice-riding-shotgun",
-        "ring-and-unbroken-bone-avulsion",
-        "tank-after-the-collapse-h2s",
-        "handlebar-and-hidden-pancreatic-duct",
-        "hair-treatment-reached-the-cat",
-        "van-that-was-not-empty",
-        "super-rat-bait-and-vitamin-k-trap",
-        "chocolate-brown-blood",
-        "reheated-rice-and-botulism",
-        "room-not-safe-to-finish",
-        "hot-baths-fentanyl-patches-deadly",
-        "spin-class-rhabdo",
-        "charger-between-phone-and-wall",
-        "family-behind-the-enzyme-g6pd",
-        "one-finger-varicose-vein",
-        "burn-looked-like-infection-wet-cement",
-        "driveway-ied-truck-tire",
         "potassium-that-rose-in-the-tube",
-        "pool-had-another-hazard-drain-suction",
-        "battery-already-in-the-stomach",
+        "tank-after-the-collapse-h2s",
+        "hair-treatment-reached-the-cat",
+        "anesthetic-that-triggered-the-furnace",
+        "hot-baths-fentanyl-patches-deadly",
+        "thread-across-the-road-kite-string",
         "small-hands-moving-treadmill-belt",
+        "room-not-safe-to-finish",
+        "battery-already-in-the-stomach",
+        "chocolate-brown-blood",
+        "fractal-wood-burning",
+        "one-finger-varicose-vein",
+        "thread-beneath-the-swelling-hair-tourniquet",
+        "reheated-rice-and-botulism",
+        "wire-behind-the-pain",
+        "aquarium-more-than-one-patient-palytoxin",
+        "dry-ice-riding-shotgun",
+        "pool-had-another-hazard-drain-suction",
+        "driveway-ied-truck-tire",
+        "family-behind-the-enzyme-g6pd",
+        "charger-between-phone-and-wall",
         "thyroid-that-changed-in-the-test-biotin",
-        "thread-across-the-road-kite-string"
+        "boots-in-the-snow-and-heatstroke",
+        "spin-class-rhabdo",
+        "super-rat-bait-and-vitamin-k-trap",
+        "handlebar-and-hidden-pancreatic-duct",
+        "van-that-was-not-empty",
+        "ring-and-unbroken-bone-avulsion",
+        "burn-looked-like-infection-wet-cement"
       ]
     },
     {
@@ -12795,7 +13884,7 @@
     },
     {
       "id": "pets",
-      "label": "🐾 Pet Owner’s Mandatory 55",
+      "label": "🐾 Pet Owner’s Mandatory 56",
       "tagline": "Every single One Medicine chapter protecting the innocent four-legged roommates sharing your floor.",
       "partFilter": "pets"
     }

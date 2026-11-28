@@ -1031,70 +1031,93 @@
   }
 
   /* Interactive Clickable "House of Traps" SVG Floorplan for index.html */
-  function renderHouseMap(counts) {
+  function renderHouseMap(counts, survivedByRoom, activeRoom) {
     var c = counts || {};
+    var s = survivedByRoom || {};
+    var act = activeRoom || 'all';
     var totalWays = Object.keys(c).reduce(function (acc, k) { return acc + (c[k] || 0); }, 0) || 136;
+    var totalSurv = Object.keys(s).reduce(function (acc, k) { return acc + (s[k] || 0); }, 0);
     function cnt(k) { return c[k] ? ' (' + c[k] + ')' : ''; }
+    function roomFoot(k, xEnd, y) {
+      var sc = s[k] || 0;
+      var tot = c[k] || 0;
+      if (sc > 0 && tot > 0) {
+        return '<text x="' + xEnd + '" y="' + y + '" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#4ADE80">✓ ' + sc + '/' + tot + ' SURVIVED →</text>';
+      }
+      return '<text x="' + xEnd + '" y="' + y + '" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">INSPECT' + cnt(k) + ' →</text>';
+    }
+    function strokeFor(k, defStroke) {
+      return act === k ? '#FCA5A5' : defStroke;
+    }
+    function widthFor(k, defW) {
+      return act === k ? '2.6' : defW;
+    }
     return (
-      '<svg viewBox="0 0 960 310" xmlns="http://www.w3.org/2000/svg" class="ot-floorplan-svg" role="img" aria-label="Interactive floorplan of six everyday danger zones">' +
-      '<rect width="960" height="310" rx="14" fill="#181B20"/>' +
+      '<svg viewBox="0 0 960 314" xmlns="http://www.w3.org/2000/svg" class="ot-floorplan-svg" role="img" aria-label="Interactive floorplan of six everyday danger zones">' +
+      '<rect width="960" height="314" rx="14" fill="#181B20"/>' +
       '<defs><pattern id="ot-bp" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#252B34" stroke-width="1"/></pattern></defs>' +
-      '<rect width="960" height="310" rx="14" fill="url(#ot-bp)"/>' +
-      '<text x="24" y="30" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FCA5A5">ARCHITECTURAL HAZARD MAP · CLICK ANY ROOM TO INSPECT ITS TRAPS</text>' +
-      '<text x="936" y="30" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="#94A3B8">SCALE: 1 TUESDAY = ' + totalWays + ' WAYS OUT</text>' +
+      '<rect width="960" height="314" rx="14" fill="url(#ot-bp)"/>' +
+      '<text x="24" y="30" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FCA5A5">ARCHITECTURAL HAZARD MAP · CLICK ANY DANGER ZONE TO FILTER</text>' +
+      '<text x="936" y="30" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="#94A3B8">' + (totalSurv > 0 ? ('SURVIVED: ' + totalSurv + ' / ' + totalWays + ' CASES · ') : '') + '1 TUESDAY = ' + totalWays + ' TRAPS</text>' +
 
       '<g class="ot-room-hotspot" data-room="garage" tabindex="0" role="button" aria-label="Filter Garage and Yard">' +
-        '<rect x="24" y="48" width="292" height="114" rx="9" fill="#22272F" stroke="#475569" stroke-width="1.5"/>' +
-        '<text x="40" y="72" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART I · GARAGE &amp; YARD' + cnt('garage') + '</text>' +
+        '<rect x="24" y="48" width="292" height="116" rx="9" fill="#22272F" stroke="' + strokeFor('garage', '#475569') + '" stroke-width="' + widthFor('garage', '1.5') + '"/>' +
+        '<text x="40" y="71" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART I · GARAGE &amp; YARD' + cnt('garage') + '</text>' +
+        '<text x="298" y="71" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#94A3B8">⚡ SEC–MIN</text>' +
         '<text x="40" y="96" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Workshop Physics</text>' +
         '<text x="40" y="116" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">15,000V craft tables, truck tires, HF acid,</text>' +
         '<text x="40" y="132" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">dry ice, bungee hooks &amp; wet 120V circuits.</text>' +
-        '<text x="298" y="148" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        roomFoot('garage', 298, 151) +
       '</g>' +
 
       '<g class="ot-room-hotspot" data-room="kitchen" tabindex="0" role="button" aria-label="Filter Kitchen">' +
-        '<rect x="334" y="48" width="292" height="114" rx="9" fill="#22272F" stroke="#475569" stroke-width="1.5"/>' +
-        '<text x="350" y="72" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART II · KITCHEN &amp; TABLE' + cnt('kitchen') + '</text>' +
+        '<rect x="334" y="48" width="292" height="116" rx="9" fill="#22272F" stroke="' + strokeFor('kitchen', '#475569') + '" stroke-width="' + widthFor('kitchen', '1.5') + '"/>' +
+        '<text x="350" y="71" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART II · KITCHEN &amp; TABLE' + cnt('kitchen') + '</text>' +
+        '<text x="608" y="71" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#94A3B8">🧪 MIN–HRS</text>' +
         '<text x="350" y="96" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Domestic Chemistry</text>' +
         '<text x="350" y="116" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Grill wires, bleach mixes, reef fish, mad</text>' +
         '<text x="350" y="132" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">honey, leaded pitchers &amp; reheated rice.</text>' +
-        '<text x="608" y="148" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        roomFoot('kitchen', 608, 151) +
       '</g>' +
 
       '<g class="ot-room-hotspot" data-room="medicine" tabindex="0" role="button" aria-label="Filter Medicine Cabinet">' +
-        '<rect x="644" y="48" width="292" height="114" rx="9" fill="#22272F" stroke="#475569" stroke-width="1.5"/>' +
-        '<text x="660" y="72" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART III · MED CABINET' + cnt('medicine') + '</text>' +
+        '<rect x="644" y="48" width="292" height="116" rx="9" fill="#22272F" stroke="' + strokeFor('medicine', '#475569') + '" stroke-width="' + widthFor('medicine', '1.5') + '"/>' +
+        '<text x="660" y="71" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART III · MED CABINET' + cnt('medicine') + '</text>' +
+        '<text x="918" y="71" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#94A3B8">💊 HRS–DAYS</text>' +
         '<text x="660" y="96" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">OTC &amp; Counter Roulette</text>' +
         '<text x="660" y="116" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Toothache gel, hot-bath patches, gas-station</text>' +
         '<text x="660" y="132" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">honey/kratom, XL pills &amp; silent kidney herbs.</text>' +
-        '<text x="918" y="148" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        roomFoot('medicine', 918, 151) +
       '</g>' +
 
       '<g class="ot-room-hotspot" data-room="outdoors" tabindex="0" role="button" aria-label="Filter Outdoors">' +
-        '<rect x="24" y="178" width="292" height="114" rx="9" fill="#22272F" stroke="#475569" stroke-width="1.5"/>' +
-        '<text x="40" y="202" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART IV · GYM &amp; TRAIL' + cnt('outdoors') + '</text>' +
-        '<text x="40" y="226" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Field Hazards</text>' +
-        '<text x="40" y="246" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Spin-class rhabdo, tap-water contacts,</text>' +
-        '<text x="40" y="262" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">jumping mackerel, hot vans &amp; cold water.</text>' +
-        '<text x="298" y="278" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        '<rect x="24" y="180" width="292" height="116" rx="9" fill="#22272F" stroke="' + strokeFor('outdoors', '#475569') + '" stroke-width="' + widthFor('outdoors', '1.5') + '"/>' +
+        '<text x="40" y="203" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART IV · GYM &amp; TRAIL' + cnt('outdoors') + '</text>' +
+        '<text x="298" y="203" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#94A3B8">🧭 FIELD</text>' +
+        '<text x="40" y="228" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Field Hazards</text>' +
+        '<text x="40" y="248" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Spin-class rhabdo, tap-water contacts,</text>' +
+        '<text x="40" y="264" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">jumping mackerel, hot vans &amp; cold water.</text>' +
+        roomFoot('outdoors', 298, 283) +
       '</g>' +
 
       '<g class="ot-room-hotspot" data-room="hospital" tabindex="0" role="button" aria-label="Filter ER Fakeouts">' +
-        '<rect x="334" y="178" width="292" height="114" rx="9" fill="#2A1C1E" stroke="#B41C1C" stroke-width="1.8"/>' +
-        '<text x="350" y="202" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART V · ER FAKEOUTS' + cnt('hospital') + '</text>' +
-        '<text x="350" y="226" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">“The First Test Looked Normal”</text>' +
-        '<text x="350" y="246" font-family="Inter,sans-serif" font-size="11.5" fill="#E7E5E4">Negative scans, lying oximeters, tube-sheared</text>' +
-        '<text x="350" y="262" font-family="Inter,sans-serif" font-size="11.5" fill="#E7E5E4">potassium, clear CTs &amp; one-finger saves.</text>' +
-        '<text x="608" y="278" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        '<rect x="334" y="180" width="292" height="116" rx="9" fill="#2A1C1E" stroke="' + strokeFor('hospital', '#B41C1C') + '" stroke-width="' + widthFor('hospital', '1.8') + '"/>' +
+        '<text x="350" y="203" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART V · ER FAKEOUTS' + cnt('hospital') + '</text>' +
+        '<text x="608" y="203" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#FCA5A5">🩺 LYING LABS</text>' +
+        '<text x="350" y="228" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">“The First Test Looked Normal”</text>' +
+        '<text x="350" y="248" font-family="Inter,sans-serif" font-size="11.5" fill="#E7E5E4">Negative scans, lying oximeters, tube-sheared</text>' +
+        '<text x="350" y="264" font-family="Inter,sans-serif" font-size="11.5" fill="#E7E5E4">potassium, clear CTs &amp; one-finger saves.</text>' +
+        roomFoot('hospital', 608, 283) +
       '</g>' +
 
       '<g class="ot-room-hotspot" data-room="pets" tabindex="0" role="button" aria-label="Filter Pets">' +
-        '<rect x="644" y="178" width="292" height="114" rx="9" fill="#22272F" stroke="#475569" stroke-width="1.5"/>' +
-        '<text x="660" y="202" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART VI · PETS (ONE MEDICINE)' + cnt('pets') + '</text>' +
-        '<text x="660" y="226" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Four-Legged Roommates</text>' +
-        '<text x="660" y="246" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Lilies, minoxidil pillows, xylitol gum, sago</text>' +
-        '<text x="660" y="262" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">palms, puppy bloat &amp; super-rat bait.</text>' +
-        '<text x="918" y="278" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENTER →</text>' +
+        '<rect x="644" y="180" width="292" height="116" rx="9" fill="#22272F" stroke="' + strokeFor('pets', '#475569') + '" stroke-width="' + widthFor('pets', '1.5') + '"/>' +
+        '<text x="660" y="203" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">PART VI · PETS (ONE MEDICINE)' + cnt('pets') + '</text>' +
+        '<text x="918" y="203" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" fill="#94A3B8">🐾 VET ER</text>' +
+        '<text x="660" y="228" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#FFF">Four-Legged Roommates</text>' +
+        '<text x="660" y="248" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">Lilies, minoxidil pillows, xylitol gum, sago</text>' +
+        '<text x="660" y="264" font-family="Inter,sans-serif" font-size="11.5" fill="#CBD5E1">palms, puppy bloat &amp; super-rat bait.</text>' +
+        roomFoot('pets', 918, 283) +
       '</g>' +
       '</svg>'
     );
