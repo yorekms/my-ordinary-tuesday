@@ -57,6 +57,13 @@ In snake country, bury two deadly folk habits forever. Never drink alcohol after
 | **Krait Autopsy & Delay** | Unsealed floor net, exorcist delay → all 3 DOA at ~6 h; 20–114 mg venom store; neurotoxic arrest + gross bilateral renal cortico-medullary hemorrhage & Case 3 tubular blebbing (CK/myoglobinuria/tox not reported) |
 | **Supporting Adder Case** | Mittendorf & Winskog (2024), FSMP · DOI 10.1007/s12024-023-00776-2 · PMC11790695 · 52M single-fang Vipera berus bite + 0.36% femoral / 0.43% vitreous BAC → gelatinous tryptase-positive epiglottic anaphylaxis |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Da Broi U et al. (2025) — Fatal anaphylactic shock due to Hymenoptera venom in indolent systemic mastocytosis (IJLM · PMC12170766)](https://doi.org/10.1007/s00414-025-03487-1)

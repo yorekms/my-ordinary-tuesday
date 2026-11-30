@@ -56,6 +56,13 @@ Just as vital is respecting the throat’s neurological software—dysphagia. Wh
 | **Historical Clinical Series** | Limper & Prakash (1990), Ann Intern Med (PMID 2327678 · 60 tertiary-referral adults, 59 foreign bodies found): 25/60 (41.7%) impaired protective airway mechanisms vs. 35/60 (58.3%) outside list; sequential overlap of 23 fiberoptic + 44 rigid = 67 procedures |
 | **Public Guidance Anchors** | NHS denture & dysphagia guidance (checked Nov 2026: fit reviews for jawbone resorption, no DIY superglue, avoid overnight wear unless dentist advises) & Resuscitation Council UK 2025 choking protocol (no blind finger sweeps) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [2025 Japanese Forensic Case Report — Pharyngeally Impacted Acrylic Denture on PMCT (PMC12631150)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12631150/)

@@ -58,6 +58,13 @@ The denominators teach a ruthless lesson in asking “100% of what?” Across al
 | **2016 NIH Prospective Localization Cohort** | El-Maouche D et al. (2016), J Clin Endocrinol Metab (PMID 27533306 · PMC5052344) · 11 previously unlocalized TIO referrals (2 spared repeat FDG due to recent prior scans). Overall localization: 6/11 (54.5%; 5/11 unresolved). Among 6 localized cases: 68Ga-DOTATATE 6/6 (100%) vs. FDG PET/CT 4/6 (66.7%) and Octreoscan SPECT/CT 4/6 (66.7%); 1 metastatic, 5 cured after varied surgery |
 | **Imaging & Assay Scale Limits** | No NIH tumor was localized solely by DOTATATE; blinded reads needed multidisciplinary confirmation; 1 DOTATATE false positive plus cross-modality false-positive agreement occurred. Small difficult referral cohort and confirmation bias bar sweeping specificity slogans; FGF-23 RU/mL (C-terminal) and pg/mL (intact) are non-interchangeable scales |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Beygi S, Denio A, Sharma TS (2017) — The Foot That Broke Both Hips: A Case Report and Literature Review of Tumor-Induced Osteomalacia (Case Reports in Rheumatology · PMID 29104808 · PMC5618748 · doi: 10.1155/2017/3191673)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5618748/)

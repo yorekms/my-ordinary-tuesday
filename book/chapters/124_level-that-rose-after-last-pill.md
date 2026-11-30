@@ -57,6 +57,13 @@ Genetics widened the gulf: she was a CYP3A5 expresser running a second cousin en
 | **Human PK & Gut-Cell Proof** | Naylor & Robichaud (2013, PMC3867568): trough crashed within 4 days of starting rifampin, graft preserved; Hebert et al. (1999, PMID 9987705; n=6 healthy men, 18 d rifampin): oral bioavailability 14.4% → 7%, IV clearance ~36 → ~53 mL/h/kg; Glaeser et al. (2005, PMC1884745; n=6, 10 d rifampin): shed enterocyte CYP3A4 mRNA ~2×, protein >3×, P-gp upregulated (verapamil probe confirmed) |
 | **Audit Boundary** | Catalog subtitle mentions modified-release pills/pharmacobezoars, whereas Ep 1408's verbatim transcript exclusively examines rifampin–tacrolimus PXR/CYP3A4/P-gp induction offset and itraconazole unmasking; exact CDR curves, non-rifampin antibiotic names, and multi-variable attribution percentages are not isolated by two clinical charts |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Case Series:** [Houwen JPA et al. (2025) — Challenges in optimizing tacrolimus therapy in patients treated with rifampin: A case series (Br J Clin Pharmacol · PMC12648360)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648360/)

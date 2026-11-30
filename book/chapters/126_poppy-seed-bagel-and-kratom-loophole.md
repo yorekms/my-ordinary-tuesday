@@ -53,6 +53,13 @@ Yet naloxone rescues only the lungs, not the liver or heart. Parent mitragynine 
 | **Fatal Cases & Tube Artifact** | Eccarius et al. (2026, PMID 42879701 · PMC13700065): 139 fatal kratom-involved cases, mean MP 194 ± 239 ng/mL (median 120 ng/mL); >200 refrigerated death-investigation tubes showed 89% 7-OH-MG degradation over 112 days with spontaneous ex vivo conversion to MP |
 | **Audit Boundary** | The 28-yr-old ER patient (RR 6, 1-mm pupils) and 100,000-worker Bayes stadium are illustrative clinical/statistical models grounded in published assay parameters (Qu et al. 2023 PDB 7T2G, Kruegel 2019, Váradi 2016, Reisfield 2026, Heywood 2026, Eccarius 2026) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Human Excretion Study:** [Reisfield GM et al. (2026) — Extended urinary opiate detection following ad libitum ingestion of poppy seed pastry (J Anal Toxicol · PMID 40929133)](https://pubmed.ncbi.nlm.nih.gov/40929133/)

@@ -54,6 +54,13 @@ ICAR MedCom 2023 and OSHA 29 CFR 1926.502(d) establish two survival rulesets. Fi
 | **Three Denominators (ICAR MedCom 2023)** | Rauch S, Lechner R, Strapazzon G et al. (2023), Scand J Trauma Resusc Emerg Med 31:95 (PMID 38071341 · PMC10710713 · doi: 10.1186/s13049-023-01164-z; 23 studies from 121 records) · Contrasts Flora 1972 alpine hangs (10/23 = 43.5% deaths in chest/belt harnesses; Stuehlinger 1972 n=10 benign horizontal arrhythmia misread as ‘rescue death’) vs Rauch 2019 motionless lab (12/40 = 30.0% pre-syncope) vs Seddon 2002 UK IRATA industrial rope access (0 events in 5,800,000 rope hours) |
 | **OSHA 1926.502(d) & Rescue Rules** | US OSHA 29 CFR 1926.502(d) banned waist body belts in fall arrest Jan 1, 1998 (dorsal attachment, pre-use check, post-impact retirement, prompt rescue). ICAR MedCom 2023: rapid extrication (1B), immediate horizontal supine + ALS (1A), >2 h hang transport to dialysis-capable center for rhabdomyolysis/hyperkalemia/no succinylcholine (2C), never on rope alone + hang-tested harness (1C), active leg pumping/foot loops (2B/2C) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Experimental Trial:** [Rauch S, Schenk K, Strapazzon G et al. (2019) — Suspension syndrome: a potentially fatal vagally mediated circulatory collapse—an experimental randomized crossover trial (Eur J Appl Physiol 119(6):1353–1365 · PMID 30895459 · PMC6517360 · doi: 10.1007/s00421-019-04126-5)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6517360/)

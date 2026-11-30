@@ -54,6 +54,13 @@ At home, caregivers of any infant recovering from sepsis or duplex-kidney urosep
 | **Echo Sensitivity & Duration Gap** | Echocardiography was positive in 27/32 (84.4%) overall and 16/17 (94.1%) of Gram-positive bacterial IE; median antibiotic duration was 47.0 days (IQR 34.8–55.5 d)—3.36x longer than 14-day sepsis monotherapy (with 18.8% still recurring) |
 | **ESC 2023, NICE NG195/NG51 & 2025 BLS Rules** | Mandatory inpatient TTE (+ 5–7 d repeat if suspicion persists) and 4–6 wk bactericidal therapy in neonatal Enterococcus bacteremia; NICE NG51 afebrile shock triage; bedside POCUS before blind fluid boluses; 2025 AHA/AAP 2-thumb infant CPR (~4 cm depth) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
+- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic Autopsy Report:** [Rao E, Annavarapu S (2026) — Enterococcus endocarditis in an infant with congenital renal duplex anomaly: A case report (Forensic Sci Med Pathol 22(1):337–340 · PMID 41941093 · PMC13132955 · doi: 10.1007/s12024-026-01209-6)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13132955/)

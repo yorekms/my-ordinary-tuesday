@@ -54,6 +54,13 @@ Practical protection lives at the boundary, anchored in CDC wildlife guidance (d
 | **2023 Wild Germany Survey** | Reinhardt NP, Köster J, Thomas A, Arnold J, Fux R & Straubinger RK (2023), Pathogens 12(3):389 (PMID 36986312 · PMC10054312) · 102 free-ranging raccoons in Baden-Württemberg (2019–2020: 100 hunted + 2 found dead—convenience regional frame, NOT continental census). Intestinal qPCR: 8/102 (7.8%, all urban) CPPV-1 positive; 1/8 typed FPV (12.5% typing coverage = lab sequencing yield, NOT prevalence/sensitivity/mortality) |
 | **Detection vs. Tissue Injury** | Reinhardt’s 8 PCR-positive wild raccoons had NO typical gross intestinal lesions at necropsy, and Salmonella was NOT tested—zero evidence of a wild dual-infection outbreak or human spillover. Primary-text warts noted: printed 30/102 overall positivity as 28.3% (actual math 30 ÷ 102 = 29.4%), and 1 weak Leptospira signal (Ct 40.1) failed secondary confirmation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Pütsch K, Spitzbarth I, Scheller R, Heenemann K & Hansmann F (2025) — Enteritis in raccoons (Procyon lotor) caused by an infection with zoonotic Salmonella and carnivore parvovirus (BMC Vet Res 21(1):91 · PMID 39994695 · PMC11852810 · doi: 10.1186/s12917-025-04560-y)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11852810/)

@@ -54,6 +54,13 @@ Second, stop trusting unregulated labels or routine hospital immunoassays. Count
 | **The 0-for-24 Blood Detection Gap** | In Kaneko (2017), 5F-ADB led all individual compounds (24/96 = 25.0% of crashes; vomiting in 14/23 = 60.9%), yet ultra-low transient levels yielded 0/24 (0.0%) blood detections and 2/24 (8.3%) urine detections—proving why physical vape/pouch seizure + early fluoride plasma is essential |
 | **EUDA & Poison Center Clinical Standards** | European Union Drugs Agency (EUDA) Synthetic Cannabinoids Guide & America’s Poison Centers Triage Standards: lateral airway protection against emesis, calm space without prone floor restraint, zero driving/unverified vape use, and gloved product handoff for targeted LC-MS/MS |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Primary Toxicology Case Report:** [Gaunitz F, Andresen-Streichert H (2022) — Analytical findings in a non-fatal intoxication with the synthetic cannabinoid 5F-ADB (5F-MDMB-PINACA): a case report (Int J Legal Med 136(2):577–589 · PMID 34921326 · PMC8847293 · doi: 10.1007/s00414-021-02717-6)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8847293/)

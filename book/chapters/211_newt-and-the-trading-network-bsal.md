@@ -58,6 +58,13 @@ Upstream, never trust a plump newt or a seller’s three-week-old negative PCR s
 | **Definition Shift & Gap** | Table 1: 6/20 (30%) strictly confirmed vs 9/20 (45%) including unconfirmed signals (15-point classification shift, NOT spread; abstract mentions 10—bounded by Table 1). Combining 11 + 20 = 31 collections is invalid due to overlapping 2015–2016 anonymous German sampling |
 | **2026 Biosecurity Rules** | DEFRA/APHA England (June 3, 2021; verified Nov 2026): legally notifiable disease (harmless to humans, moved by people/gear). USGS NWHC (Jan 23, 2026): report unusual deaths. Cornell Wildlife Health Lab (verified Nov 23, 2026): zero wild releases & authorized wastewater disposal |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Fitzpatrick LD, Pasmans F, Martel A & Cunningham AA (2018) — Epidemiological tracing of Batrachochytrium salamandrivorans identifies widespread infection and associated mortalities in private amphibian collections (Sci Rep · PMID 30218076 · PMC6138723)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6138723/)

@@ -55,6 +55,13 @@ Put that rescue beside Nemi and colleagues' 2023 retrospective review (PMID 3708
 | **Comparative Series** | Nemi et al. (2023), J Vet Emerg Crit Care (PMID 37087613) · 31 NCPE cases (30 dogs, 1 cat): 23/31 (74.2%) survived overall; 2/6 (33.3%) ventilated survived (severity confounding, non-predictive) |
 | **Audit Variances** | Preserved published ambiguities: '120/80 mmHg' labeled as MAP, 'mmHg' attached to unitless SpO₂/FiO₂ ratio, Abstract 2 d vs. body 72 h discharge; no admission CBC/chem/ABG/ECG/biomarkers or long-term neuro-testing |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Díaz et al. (2024) — Successful management of pulmonary edema secondary to accidental electrocution in a young dog (BMC Vet Res · PMID 38641793)](https://pubmed.ncbi.nlm.nih.gov/38641793/)

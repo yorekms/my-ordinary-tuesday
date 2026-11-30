@@ -58,6 +58,13 @@ Remember the limits of speculation, too. Good dental hygiene prevents painful pe
 | **Biopsy Selection Audit** | Okada et al. (2018), J Vet Med Sci (PMID 30089737 · PMC6207529): 105 lab specimens from 100 selected pet hedgehogs (5 gave 2 samples); 63/105 (60%) neoplastic, 47/63 (74.6%) malignant—lab biopsy denominator ≠ population risk |
 | **Oral Biopsy Split** | Okada 19 oral submissions: 8 neoplastic (5 SCC, 3 fibrosarcomas) vs 11/19 (57.9%) non-neoplastic (7 suppurative inflammation, 4 hyperplasia) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Silva et al. (2022) — Pathological Findings in African Pygmy Hedgehogs Admitted into a Portuguese Rehabilitation Center (Animals · PMID 35681825)](https://pubmed.ncbi.nlm.nih.gov/35681825/)

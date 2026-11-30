@@ -58,6 +58,13 @@ In the late period, metalworkers achieved an adjusted incidence rate ratio of 0.
 | **4-Week Course** | Topical antibiotic/steroid drops, head-elevated bed rest, no Valsalva/straining; VA improved left 6/18 → 6/9 (2x decimal) & right 6/9 → 6/6; Week 1 minimal 1 mm hyphema resolved on steroids (initial presence not excluded); treatment ended at 4 wks with clinical improvement & no neuro symptoms |
 | **Prevention Benchmark** | Mancini et al. (2005, Occup Environ Med, DOI 10.1136/oem.2004.019570, PMC1740928, abstract only): 237 Imola metalworking factories, education + TV/radio + unannounced inspections → late-period adjusted IRR 0.58 (95% CI 0.43–0.77; 42.4% modeled decline) vs construction/wood/ceramics, adjusted for non-eye injury rates |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Egypt — World Bank Open Data):** Pop. 118.4M (2025) · Life expectancy 71.81 yrs · Age >=65: 5.27% · Rural: 57.1% · Unintentional poisoning: 0.21 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Bassiouny A et al. (2025) — Pediatric orbital emphysema and pneumocephalus following a compressed air gun injury: a case report (BMC Pediatr · PMC11874850)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11874850/)

@@ -58,6 +58,13 @@ If a snag happens at work or during weekend DIY, NHS finger-injury guidance sets
 | **Landmark Series (1981)** | Urbaniak JR, Evans JP & Bright DS (1981, J Hand Surg Am, PMID 7204914, abstract only): 9 successfully revascularized of 24 acute ring avulsions reviewed (9/24 = 3/8 = 37.5%)—attempted-surgery denominator missing (NOT modern salvage odds); established Urbaniak Classes I–III |
 | **Prevention & First Aid** | UK HSE (Nov 2024 / May 2026): jewelry removal + machine guarding, maintenance, training, reporting & emergency plans; NHS (Nov 2025): emergency care for blue/numb/angled digit or visible bone; zero self-driving, DIY ring pulling, ice/heat, or home pulse-ox clearance |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Horn et al. (2021) — A Case Report of Ring Avulsion Injury: Under-recognized for Its Unique Implications in Transfer (Clin Pract Cases Emerg Med · PMID 33560957 · PMC7872613)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7872613/)

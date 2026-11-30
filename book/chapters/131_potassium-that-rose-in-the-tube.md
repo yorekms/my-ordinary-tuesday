@@ -55,6 +55,13 @@ The monitor stayed disturbingly polite: 25.4%—more than one in four truly hype
 | **ECG Sensitivity & Delay** | 25.4% had completely normal ECGs; blinded detection sensitivity 35.8% (cardiologist) and 28.4% (emergency physician); mean triage-to-treatment delay 63.8 minutes |
 | **Audit Boundary** | Exact individual potassium-lowering drugs or mortality outcomes in the Raffee cohort and specific chemotherapy agents in the Mansoor CLL discharge course are not itemized in the transcript; preserved without extrapolation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Mansoor S, Holtzman NG, Emadi A (2015) — Reverse Pseudohyperkalemia: An Important Clinical Entity in Chronic Lymphocytic Leukemia (Case Rep Hematol · PMID 26491578)](https://doi.org/10.1155/2015/930379)

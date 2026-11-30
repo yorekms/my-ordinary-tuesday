@@ -57,6 +57,13 @@ Second, walking out of a hospital feeling normal does not equal occupational cle
 | **Heart & Treatment** | Echocardiogram found patent foramen ovale (modality, shunt grade & bubble transit unspecified); 2 emergent hyperbaric sessions -> symptom resolution & discharge; advised to avoid pressurized tank pending specialist review (no long-term clearance/recurrence data) |
 | **Autopsy PFO Baseline** | Hagen et al. (1984), Mayo Clin Proc (PMID 6694427, indexed abstract only) · 263/965 normal autopsy hearts patent (27.3%; 702 sealed; ~1 in 3.7 ratio) — anatomical prevalence only, NOT occupational illness odds |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Diederich et al. (2024) — Occupational decompression sickness: A case report (J Am Coll Emerg Physicians Open · PMID 38504776 · PMC10948946)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948946/)

@@ -58,6 +58,13 @@ Once discharged on dialysis, flip the internet wellness script: generic drink-mo
 | **Historical Cohort (2001)** | Levy JB, Turner AN, Rees AJ & Pusey CD (2001), Ann Intern Med (PMID 11388816, abstract only): 25-yr single UK referral center, n = 71, ALL treated (PLEX + prednisolone + cyclophosphamide; no untreated control/RCT) |
 | **Presentation Strata Gap** | 19 Cr <500 µmol/L (1-yr renal survival 95%, patient 100%) vs 13 Cr ≥500 non-dialysis vs 39 dialysis-dependent (39/71 = 54.9% referral share; 1-yr renal survival 8%, patient 65%) → 87 percentage-point renal gap reflects arrival scarring, NOT treatment efficacy |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Maia C, Rocha J, Cardoso H, Antunes T & Almeida JS (2024) — Rapidly Progressive Glomerulonephritis Associated With Anti-glomerular Basement Membrane Disease: A Rare Diagnosis (Cureus · PMID 39867011 · PMC11767534)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11767534/)

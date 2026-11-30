@@ -58,6 +58,13 @@ After specialist procedures like POEM, NHS achalasia guidance frames care as ong
 | **2008 Classification Study** | Pandolfino et al. (2008), Gastroenterology (PMID 18722376 · PMC2894987) · 1,000 consecutive motility referrals → 99 untreated achalasia cases (preserved raw quirk: prose 47M/42F vs Table 1 46/53); retired ‘vigorous achalasia’ into Types I, II & III |
 | **Strict Denominator Fences** | 49/99 (49.5%) Type II (tertiary-lab achalasia share—NOT general heartburn risk); Table 3: 427/490 (87.1%) repeat Type II swallows showed panesophageal pressurization (within-group consistency—NOT diagnostic sensitivity); 83/99 (83.8%) follow-up coverage (NOT cure rate; non-random treatments) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Mirabadi et al. (2026) — Exploring the Role of Post-Viral Phenomenon in the Pathogenesis of Achalasia: Insights From a Clinical Case (ACG Case Rep J · PMID 42292941 · PMC13263091)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13263091/)

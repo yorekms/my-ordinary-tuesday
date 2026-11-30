@@ -55,6 +55,13 @@ Two statistical and charting traps still trip patients and doctors alike. First,
 | **Rescue & Discharge** | IV CaCl₂, insulin/dextrose, albuterol, fluids & empiric IV hydrocortisone → HR 97, BP 140/52, alert; 24-h K⁺ 5.0 (no dialysis); Day 3 discharge K⁺ 4.1, BUN 31, Cr 1.4, eplerenone stopped |
 | **Audit Boundaries** | No cortisol/ACTH proof of adrenal crisis, no carvedilol assay or crystal nephropathy proof; 2010 Ontario abstract (age ≥66 on ACEi/ARB, OR 6.7, 95% CI 4.5–10.0) is not a 6.7% absolute risk or universal antibiotic ban |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [2019 Emergency Medicine Case Report — Trimethoprim-Sulfamethoxazole, Eplerenone, Carvedilol & BRASH Syndrome (CPCEM · DOI 10.5811/cpcem.2019.5.43118)](https://doi.org/10.5811/cpcem.2019.5.43118)

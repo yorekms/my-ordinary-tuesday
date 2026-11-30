@@ -54,6 +54,13 @@ NIH Vitamin C guidance (updated July 31, 2025) and NHS acute kidney injury (Marc
 | **2005 Human Crossover Trial** | Massey et al. (2005 abstract), J Nutr (PMID 15987848) · Randomized controlled-feeding crossover in 48 adults (29 stone formers, 19 non-stone formers): 19/48 (39.58%, ~40%) >10% urine oxalate responders; responder endogenous oxalate synthesis rose 391 → 544 µmol/day (+153 µmol/day = +39.13%) |
 | **Clinical Guidance Dates** | NIH Vitamin C fact sheet (updated July 31, 2025); NHS AKI guidance (reviewed March 11, 2026) & NHS poisoning guidance (reviewed June 12, 2025) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Gurm et al. (2012) — Vitamin C-induced oxalate nephropathy: a case report (J Community Hosp Intern Med Perspect · PMID 23882371 · PMC3714063)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3714063/)

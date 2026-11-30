@@ -54,6 +54,13 @@ If a newborn ever goes limp, pale, or apneic on a chest, lift them flat immediat
 | **Urinary PGE2 Arousal-Blunting Biomarker** | Underlying etiology found in only 20/149 (13.4%: 7 cardiac incl. SCN5A, 3 GBS, PHOX2B); serial urine assays (115 samples: 10 SUPC vs 14 controls) showed elevated PGE2 metabolites in the first 48 h (p < 0.05), blunting brainstem hypoxia/CO2 drive |
 | **AAP Safe Skin-to-Skin & 2025 AHA/AAP Rules** | 30–45 deg maternal incline, visible nose/mouth in sniffing head turn, ward lights on, no phones, RAPP checks, immediate supine bare-bassinet handoff on drowsiness, and <=60-s PPV (30–60/min; 3:1 compressions if HR <60) + <=6-h hypothermia evaluation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
+- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
+- **Country Demographic Context (Sweden — World Bank Open Data):** Pop. 10.6M (2025) · Life expectancy 84.06 yrs · Age >=65: 20.91% · Rural: 10.92% · Unintentional poisoning: 0.15 / 100k
+- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic & Trio-Exome Case Report:** [Esposito M, Sessa F, Nannola C, Pignotti MS, Greco P, Salerno M (2024) — Sudden unexpected postnatal collapse and BUB1B mutation: first forensic case report (Int J Legal Med 138(5):2049–2055 · PMID 38664248 · PMC11306263 · doi: 10.1007/s00414-024-03231-1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11306263/)

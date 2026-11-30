@@ -53,6 +53,13 @@ Real prevention starts at the trash lid. Treat discarded bones as an accessible 
 | **Retrospective Cohort Risk** | Bongard et al. (2019, J Vet Emerg Crit Care · PMC9169412, n=114 dogs in Minnesota): severe esophagitis 17/32 (53.1%) at >24 h vs. 13/70 (18.6%) at ≤24 h (34.6 percentage-point gap, ~2.86× ratio; NOT a safe 24-h grace period); endoscopy succeeded in 104/109 |
 | **Audit Boundary** | Bone width, mass, esophageal diameter, and mucosal contact pressure unpublished; Cornell lower-GI bowel-suture recovery timelines do not transfer directly to esophageal gastrotomy retrieval |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Osaki et al. (2023) — Gastrotomy approach for removal of an oesophageal foreign body in a dog (Vet Med Sci · PMC10188077)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10188077/)

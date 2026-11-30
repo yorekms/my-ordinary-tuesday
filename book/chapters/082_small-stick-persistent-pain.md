@@ -53,6 +53,13 @@ What DOES stack the odds against you is folk first aid. Current guidance from th
 | **Course & Literature** | Day 2 CT: enlarging abscess → sepsis + 4 d fever → 1 wk inpatient IV antibiotic optimization → laparoscopy couldn't spot buried stick → left lateral liver resection retrieved wooden toothpick → discharged POD 5; Steinbach et al. (2014): 136 selected cases across 116 papers (~1.17/paper, high publication bias) |
 | **Audit Boundary** | Exact lab reference ranges, absolute neutrophil count, sepsis shock BP numbers, repeat numeric CRP value/date, and long-term post-op CT not reported; no meal reconstructed |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Park et al. (2023) — Swallowed wooden toothpick migrating from stomach to liver segment 3 (World J Clin Cases · DOI 10.12998/wjcc.v11.i23.5622)](https://doi.org/10.12998/wjcc.v11.i23.5622)

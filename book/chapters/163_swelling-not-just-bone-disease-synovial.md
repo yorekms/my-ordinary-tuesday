@@ -58,6 +58,13 @@ For reptile keepers, current Washington State University and RSPCA guidance pair
 | **Comparative Feline Context** | Craig LE, Krimer PM & O’Toole AD (2020), Vet Pathol (PMID 32436816) · 16 selected feline joint cases: 11/16 (68.75%) mixed, 3 cystic, 2 solid; 4/5 (80%) whole-limb specimens mixed (nested subset; illustrates heterogeneous sampling) |
 | **Audit Boundaries** | Single weight (no weight-loss curve); zero serum Ca/P/PTH/vitamin D or renal blood panels (60% kidney scarring ≠ functional %); cyst-to-tumor continuum unproven; earlier detection not guaranteed to alter outcome |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Rasper-Hössinger et al. (2024) — Synovial myxoma with cyst formation in the hip joint of a central bearded dragon (J Vet Diagn Invest · PMID 39267439)](https://pubmed.ncbi.nlm.nih.gov/39267439/)

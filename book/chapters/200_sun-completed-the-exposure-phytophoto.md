@@ -55,6 +55,13 @@ Upstream prevention does not mean banning limes from summer camp—eating citrus
 | **1984 Maryland Day Camp** | CDC MMWR (1985, PMID 3925324) · Initial 12 kids -> active case finding found 97/622 kids + 7/104 counselors (0/57 adult staff) after lime-pomander crafts + sun; 23/82 mothers missed rash or scrubbed it as dirt; curve plotted discovery dates |
 | **Counselor Sub-Analysis** | Among 51 surveyed counselors (53 others unassumed): 7/17 exposed (41.2%) vs 0/34 unexposed (0%) = 41.2 percentage-point gap; risk ratio mathematically undefined (division by zero, NOT “infinite risk”) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kim & Lee (2026) — Severe Phytophotodermatitis Caused by Mulberry Tree: A Case Report and Literature Review (Arch Plast Surg · PMID 41625400 · PMC12858321)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12858321/)

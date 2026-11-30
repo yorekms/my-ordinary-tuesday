@@ -53,6 +53,13 @@ Second, whenever death is unmistakable, follow NIJ 2024 rules to the letter: sto
 | **Decomposed Brain Bleed HU Contrast (Tappero 2020)** | Tappero C, Thali MJ, Schweitzer W (2020), Forensic Sci Med Pathol 16:571–576 (PMID 32840712 · PMC7669795 · doi: 10.1007/s12024-020-00283-8) · Among 11 putrefied intracranial bleeds (RAI >= 49; 0/11 grey-white visibility), pre-saw PMCT localized 11/11 (100%) bleeds >= 5 mm via 74.67 ± 5.43 HU hemorrhage vs. 42.01 ± 3.75 HU liquefied brain (+32.66 HU, +77.7%) before Flechsig sawing poured brain out |
 | **NIJ 2024 & CDC Solitary-Safety Standards** | U.S. DOJ NIJ Death Investigation Guide (NCJ 308955, 2024) & CDC/ASA Stroke Guidance: same-day response to missed solitary check-ins, lateral recovery position without oral fluids/aspirin in live suspected stroke, untouched 360-degree scene head-posture photography, and scan-before-saw coronal PMCT |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic PMCT Report:** [Byard RW (2024) — Lateralized hypostasis of the head on post mortem CT (PMCT) scanning of decomposed bodies—a marker for terminal position (Forensic Sci Med Pathol 20(2):738–741 · PMID 37624531 · PMC11297078 · doi: 10.1007/s12024-023-00698-z)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11297078/)

@@ -54,6 +54,13 @@ Both survivors also paid a permanent anatomical tax. Because the splenic artery 
 | **Pediatric Denominator** | Dai et al. (2015), Eur J Trauma Emerg Surg (PMID 26038003 · 2005–2013): 219 hospitalized children (187 boys, 32 girls) → 33 pancreatic injuries (15.1%), 13 hollow-organ injuries (true union 33–46 due to unknown overlap), 24 operations (11.0%) |
 | **Lifelong Spleen Risk** | Splenectomy creates lifelong risk of overwhelming post-splenectomy infection (OPSI) from S. pneumoniae, H. influenzae & N. meningitidis; NHS spleen guidance (last reviewed Feb 2023, overdue Feb 2026 review) stresses medical alert ID & prompt fever triage |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
+- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [Luu et al. (2018) — Diagnostic double strike in the emergency room: two complete pancreatic ruptures due to bicycle handlebar injuries (J Med Case Rep · PMC5868062)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5868062/)

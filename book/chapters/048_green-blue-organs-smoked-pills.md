@@ -55,6 +55,13 @@ Even modern mass spectrometry can convict the innocent when human context goes m
 | **Flecainide Pharmacogenetics** | Montana A et al. (2026), FSMP (10.1007/s12024-026-01188-8 · PMC13672392): 27M physician, CYP3A5 *3/*3 poor metabolizer, central 3.411 / peripheral 2.962 mg/L (ref 0.2–1.0); 2 × 20 × 100 mg packs found in workplace office (review quarantined) |
 | **Intimate GW1516 Transfer** | Breuer J et al. (2024), Forensic Toxicol (10.1007/s11419-024-00689-x · PMC11269478): 2 living female athletes, urinary GW1516 sulfoxide 4–14 pg/mL & sulfone 5 pg/mL; urinary semenogelin (RSID + LC-MS/MS, positive in 1/2) + ejaculate assay confirmed transfer, zero bans |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Baumgarten J et al. (2025 [© 2024]) — Fifty shades of green and blue: autopsy findings after administration of xenobiotics (FSMP · PMC12491358)](https://doi.org/10.1007/s12024-024-00903-7)

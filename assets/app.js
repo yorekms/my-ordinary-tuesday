@@ -66,42 +66,83 @@
   }
 
   /* ========================================================================
-     DATA LOADER (CATALOG + STORIES + EXHIBITS)
+     DATA LOADER (CATALOG + EXHIBITS + EPIDEMIOLOGY + LAZY STORIES / BUNDLE)
      ======================================================================== */
+  function injectBundleScript() {
+    if (window.OT_BUNDLE && window.OT_BUNDLE.catalog) return Promise.resolve(window.OT_BUNDLE);
+    return new Promise(function (resolve, reject) {
+      const sc = document.createElement('script');
+      sc.src = 'data/bundle.js';
+      sc.onload = function () {
+        if (window.OT_BUNDLE && window.OT_BUNDLE.catalog) resolve(window.OT_BUNDLE);
+        else reject(new Error('OT_BUNDLE missing after script load'));
+      };
+      sc.onerror = reject;
+      document.body.appendChild(sc);
+    });
+  }
+
   async function loadData() {
     const emptyEx = { meta: {}, stories: {}, exam: [], starterPacks: [] };
-    if (window.OT_BUNDLE && window.OT_BUNDLE.catalog && window.OT_BUNDLE.stories) {
-      if (location.protocol.startsWith('http')) {
-        try {
-          const [catRes, stoRes, exRes] = await Promise.all([
-            fetch('data/catalog.json', { cache: 'no-store' }),
-            fetch('data/stories.json', { cache: 'no-store' }),
-            fetch('data/exhibits.json', { cache: 'no-store' })
-          ]);
-          if (catRes.ok && stoRes.ok) {
-            return {
-              catalog: await catRes.json(),
-              stories: await stoRes.json(),
-              exhibits: exRes.ok ? await exRes.json() : (window.OT_BUNDLE.exhibits || emptyEx)
-            };
-          }
-        } catch (e) {}
-      }
+    const emptyEpi = { meta: {}, domains: [], countries: {}, storyMap: {} };
+    const emptyIdx = { previews: {}, search: {} };
+    const isStoryPage = document.body.dataset.page === 'story';
+    const bv = encodeURIComponent(document.body.getAttribute('data-build-v') || '1');
+
+    if (location.protocol === 'file:') {
+      const b = await injectBundleScript();
       return {
-        catalog: window.OT_BUNDLE.catalog,
-        stories: window.OT_BUNDLE.stories,
-        exhibits: window.OT_BUNDLE.exhibits || emptyEx
+        catalog: b.catalog,
+        stories: b.stories || {},
+        exhibits: b.exhibits || emptyEx,
+        epidemiology: b.epidemiology || emptyEpi,
+        searchIndex: b.searchIndex || emptyIdx
       };
     }
-    const [catRes, stoRes, exRes] = await Promise.all([
-      fetch('data/catalog.json'),
-      fetch('data/stories.json'),
-      fetch('data/exhibits.json').catch(function () { return { ok: false }; })
-    ]);
+
+    try {
+      if (isStoryPage) {
+        const [catRes, stoRes, exRes, epiRes] = await Promise.all([
+          fetch('data/catalog.json?v=' + bv),
+          fetch('data/stories.json?v=' + bv),
+          fetch('data/exhibits.json?v=' + bv).catch(function () { return { ok: false }; }),
+          fetch('data/epidemiology.json?v=' + bv).catch(function () { return { ok: false }; })
+        ]);
+        if (catRes.ok && stoRes.ok) {
+          return {
+            catalog: await catRes.json(),
+            stories: await stoRes.json(),
+            exhibits: exRes.ok ? await exRes.json() : emptyEx,
+            epidemiology: epiRes.ok ? await epiRes.json() : emptyEpi,
+            searchIndex: emptyIdx
+          };
+        }
+      } else {
+        const [catRes, exRes, idxRes, epiRes] = await Promise.all([
+          fetch('data/catalog.json?v=' + bv),
+          fetch('data/exhibits.json?v=' + bv).catch(function () { return { ok: false }; }),
+          fetch('data/search_index.json?v=' + bv).catch(function () { return { ok: false }; }),
+          fetch('data/epidemiology.json?v=' + bv).catch(function () { return { ok: false }; })
+        ]);
+        if (catRes.ok) {
+          return {
+            catalog: await catRes.json(),
+            stories: {},
+            exhibits: exRes.ok ? await exRes.json() : emptyEx,
+            epidemiology: epiRes.ok ? await epiRes.json() : emptyEpi,
+            searchIndex: idxRes.ok ? await idxRes.json() : emptyIdx
+          };
+        }
+      }
+    } catch (e) {}
+
+    const b = await injectBundleScript();
     return {
-      catalog: await catRes.json(),
-      stories: await stoRes.json(),
-      exhibits: exRes.ok ? await exRes.json() : emptyEx
+      catalog: b.catalog,
+      stories: b.stories || {},
+      exhibits: b.exhibits || emptyEx,
+      epidemiology: b.epidemiology || emptyEpi,
+      searchIndex: b.searchIndex || emptyIdx
     };
   }
 
@@ -781,17 +822,22 @@
     const spreadEl = document.getElementById('featured-spread');
     if (spreadEl && liveCases.length) {
       function featureCard(c, isLead) {
-        const st = data.stories[c.slug];
+        const st = data.stories && data.stories[c.slug];
+        const pv = (data.searchIndex && data.searchIndex.previews && data.searchIndex.previews[c.slug]) || null;
+        const p0 = (st && st.sections && st.sections[0] && st.sections[0].paragraphs && st.sections[0].paragraphs[0]) || (pv && pv.p0) || '';
+        const p1 = (st && st.sections && st.sections[0] && st.sections[0].paragraphs && st.sections[0].paragraphs[1]) || (pv && pv.p1) || '';
+        const causeTxt = (st && st.toeTag && st.toeTag.cause) || (pv && pv.cause) || '';
+        const falseTxt = (st && st.toeTag && st.toeTag.falseReassurance) || (pv && pv.falseReassurance) || '';
         const ex = (exhibits.stories || {})[c.slug];
         const hasVis = ex && ((ex.clinicalFigures && ex.clinicalFigures.length) || ex.diagramId);
-        const leadExcerpt = (isLead && st && st.sections && st.sections[0] && st.sections[0].paragraphs)
-          ? '<p class="ot-lead-excerpt" style="font-family:var(--font-serif);font-size:1.02rem;line-height:1.65;color:#2C2824;border-left:3px solid var(--crimson);padding-left:14px;margin:0 0 16px;">' + esc(st.sections[0].paragraphs[0]) + '</p>' +
-            '<p class="ot-lead-excerpt" style="font-family:var(--font-serif);font-size:0.98rem;line-height:1.62;color:var(--ink-soft);margin:0 0 16px;">' + esc(st.sections[0].paragraphs[1]) + '</p>'
+        const leadExcerpt = (isLead && p0)
+          ? '<p class="ot-lead-excerpt" style="font-family:var(--font-serif);font-size:1.02rem;line-height:1.65;color:#2C2824;border-left:3px solid var(--crimson);padding-left:14px;margin:0 0 16px;">' + esc(p0) + '</p>' +
+            (p1 ? '<p class="ot-lead-excerpt" style="font-family:var(--font-serif);font-size:0.98rem;line-height:1.62;color:var(--ink-soft);margin:0 0 16px;">' + esc(p1) + '</p>' : '')
           : '';
-        const leadLedger = (isLead && st && st.toeTag)
+        const leadLedger = (isLead && causeTxt)
           ? '<div class="ot-toetag-grid" style="margin-bottom:16px;">' +
-              '<div class="ot-toetag-cell"><strong>Cause</strong><span>' + esc(st.toeTag.cause) + '</span></div>' +
-              '<div class="ot-toetag-cell"><strong>Fatal False Reassurance</strong><span>' + esc(st.toeTag.falseReassurance) + '</span></div>' +
+              '<div class="ot-toetag-cell"><strong>Cause</strong><span>' + esc(causeTxt) + '</span></div>' +
+              '<div class="ot-toetag-cell"><strong>Fatal False Reassurance</strong><span>' + esc(falseTxt) + '</span></div>' +
             '</div>'
           : '';
         return (
@@ -877,17 +923,196 @@
     }
     refreshHouseMap('all');
 
-    // Filter Pills, Starter Packs, Sort Modes, and Search
+    // Filter Pills, Starter Packs, Sort Modes, Epidemiology Atlas, and Deep Search
     const pillsEl = document.getElementById('filter-pills');
     const sortPillsEl = document.getElementById('sort-pills');
     const surpriseBtn = document.getElementById('surprise-room-btn');
     const searchEl = document.getElementById('search-input');
+    const copySearchBtn = document.getElementById('copy-search-btn');
     const containerEl = document.getElementById('catalog-container');
     const countEl = document.getElementById('catalog-count-label');
     const packsRoot = document.getElementById('starter-packs-root');
+    const epiRoot = document.getElementById('by-the-numbers');
+    const epiData = data.epidemiology || { meta: {}, domains: [], countries: {}, storyMap: {} };
+    const deepIdx = (data.searchIndex && data.searchIndex.search) || {};
+
     let activeFilter = 'all';
     let activePackId = '';
+    let activeEpiDomain = '';
+    let activeCountryIso = '';
     let sortMode = 'book';
+    let atlasTab = 'domains';
+    let selectedCountryIso = 'USA';
+
+    function fmtPop(n) {
+      if (!n && n !== 0) return '—';
+      if (n >= 1e9) return (n / 1e9).toFixed(2) + 'B';
+      if (n >= 1e6) return (n / 1e6).toFixed(1) + 'M';
+      if (n >= 1e3) return Math.round(n / 1e3) + 'K';
+      return String(n);
+    }
+
+    function renderEpiAtlas() {
+      if (!epiRoot || !epiData.domains || !epiData.domains.length) return;
+      const countriesObj = epiData.countries || {};
+      const wld = countriesObj.WLD || { metrics: {} };
+      const cIsoList = Object.keys(countriesObj).filter(function (k) { return k !== 'WLD'; }).sort(function (a, b) {
+        return (countriesObj[b].archiveCases || 0) - (countriesObj[a].archiveCases || 0);
+      });
+      if (!countriesObj[selectedCountryIso]) selectedCountryIso = cIsoList[0] || 'WLD';
+      const curC = countriesObj[selectedCountryIso] || wld;
+      const cm = curC.metrics || {};
+      const wm = wld.metrics || {};
+      function mVal(obj, k, suf) {
+        return (obj[k] && obj[k].value != null) ? (obj[k].value + (suf || '')) : '—';
+      }
+      function mYr(obj, k) {
+        return (obj[k] && obj[k].year) ? (' (' + obj[k].year + ')') : '';
+      }
+
+      let bodyHtml = '';
+      if (atlasTab === 'domains') {
+        bodyHtml =
+          '<div class="ot-epi-domain-grid">' +
+            epiData.domains.map(function (d) {
+              const isAct = activeEpiDomain === d.id;
+              return (
+                '<article class="ot-epi-card' + (isAct ? ' active' : '') + '">' +
+                  '<div>' +
+                    '<div class="ot-epi-card-top">' +
+                      '<span>' + esc(d.icon) + ' ' + esc(d.shortTitle || d.title) + '</span>' +
+                      '<span class="ot-stamp">' + (d.archiveCases || 0) + ' Cases</span>' +
+                    '</div>' +
+                    '<div class="ot-epi-big">' + esc(d.headlineNumber) + '</div>' +
+                    '<div class="ot-epi-unit">' + esc(d.headlineUnit) + '</div>' +
+                    '<p class="ot-epi-skew"><strong>Who gets caught:</strong> ' + esc(d.demographicSkew) + '</p>' +
+                  '</div>' +
+                  '<div class="ot-epi-card-foot">' +
+                    '<a href="' + esc(d.sourceUrl) + '" target="_blank" rel="noopener" title="' + esc(d.sourceCitation) + '">📚 Open-Source Study / Agency ↗</a>' +
+                    '<button type="button" class="ot-btn small' + (isAct ? ' primary' : '') + '" data-epi-filter="' + esc(d.id) + '">' + (isAct ? '✓ Filtering (' + d.archiveCases + ') ×' : 'Filter ' + d.archiveCases + ' Cases →') + '</button>' +
+                  '</div>' +
+                '</article>'
+              );
+            }).join('') +
+          '</div>';
+      } else {
+        const topPills = ['WLD'].concat(cIsoList.slice(0, 13));
+        bodyHtml =
+          '<div class="ot-country-bar">' +
+            topPills.map(function (iso) {
+              const co = countriesObj[iso];
+              if (!co) return '';
+              const cnt = co.archiveCases || 0;
+              return '<button type="button" class="ot-pill' + (selectedCountryIso === iso ? ' active' : '') + '" data-pick-country="' + esc(iso) + '">' +
+                esc(co.flag + ' ' + co.short) + (iso !== 'WLD' && cnt ? ' (' + cnt + ')' : '') + '</button>';
+            }).join('') +
+            '<select id="epi-country-select" style="padding:6px 10px;border-radius:999px;border:1px solid var(--rule-strong);background:#FFF;font-family:var(--font-mono);font-size:11px;">' +
+              '<option value="WLD">🌍 All ' + cIsoList.length + ' Countries + Global Baseline...</option>' +
+              cIsoList.map(function (iso) {
+                const co = countriesObj[iso];
+                return '<option value="' + esc(iso) + '"' + (selectedCountryIso === iso ? ' selected' : '') + '>' + esc(co.flag + ' ' + co.name + ' (' + (co.archiveCases || 0) + ' cases)') + '</option>';
+              }).join('') +
+            '</select>' +
+          '</div>' +
+          '<div class="ot-country-panel">' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">' +
+              '<div>' +
+                '<div style="font-family:var(--font-mono);font-size:10px;color:#FCA5A5;letter-spacing:0.08em;text-transform:uppercase;">WORLD BANK OPEN DATA DEMOGRAPHIC &amp; INJURY PROFILE · ' + esc(curC.region || '') + '</div>' +
+                '<h3 style="font-family:var(--font-serif);font-size:1.5rem;margin:3px 0 0;color:#FFF;">' + esc(curC.flag + ' ' + curC.name) + ' <span style="font-family:var(--font-mono);font-size:12px;color:#94A3B8;font-weight:500;">· ' + (curC.archiveCases || 0) + ' Archive Cases</span></h3>' +
+              '</div>' +
+              '<div class="ot-btn-row">' +
+                ((curC.archiveCases || 0) > 0 ? '<button type="button" class="ot-btn primary small" data-country-filter="' + esc(curC.iso3) + '">' + (activeCountryIso === curC.iso3 ? '✓ Showing ' + curC.archiveCases + ' Cases ×' : 'Filter ' + curC.archiveCases + ' Cases From ' + esc(curC.short) + ' →') + '</button>' : '') +
+                '<a class="ot-btn small" href="' + esc(curC.wbSourceUrl || 'https://data.worldbank.org/') + '" target="_blank" rel="noopener">World Bank Data ↗</a>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ot-country-metrics">' +
+              '<div class="ot-country-metric"><strong>' + (cm.population ? fmtPop(cm.population.value) : '—') + '</strong><span>POPULATION' + mYr(cm, 'population') + '</span><em>World: ' + (wm.population ? fmtPop(wm.population.value) : '8.22B') + '</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'lifeExpectancy', ' yrs') + '</strong><span>LIFE EXPECTANCY' + mYr(cm, 'lifeExpectancy') + '</span><em>World avg: ' + mVal(wm, 'lifeExpectancy', ' yrs') + '</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'pctAge65Plus', '%') + '</strong><span>ADULTS AGED ≥65' + mYr(cm, 'pctAge65Plus') + '</span><em>World avg: ' + mVal(wm, 'pctAge65Plus', '%') + ' (Polypharmacy / Falls)</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'pctRural', '%') + '</strong><span>RURAL POPULATION' + mYr(cm, 'pctRural') + '</span><em>World avg: ' + mVal(wm, 'pctRural', '%') + ' (EMS Distance / Zoonoses)</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'poisoningDeathsPer100k', '') + '</strong><span>UNINTENTIONAL POISONING / 100K' + mYr(cm, 'poisoningDeathsPer100k') + '</span><em>World avg: ' + mVal(wm, 'poisoningDeathsPer100k', ' / 100k') + '</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'trafficDeathsPer100k', '') + '</strong><span>ROAD TRAFFIC DEATHS / 100K' + mYr(cm, 'trafficDeathsPer100k') + '</span><em>World avg: ' + mVal(wm, 'trafficDeathsPer100k', ' / 100k') + '</em></div>' +
+              '<div class="ot-country-metric"><strong>' + mVal(cm, 'physiciansPer1k', '') + '</strong><span>PHYSICIANS / 1,000 PEOPLE' + mYr(cm, 'physiciansPer1k') + '</span><em>World avg: ' + mVal(wm, 'physiciansPer1k', ' / 1k') + '</em></div>' +
+            '</div>' +
+            '<div style="font-size:12px;color:#CBD5E1;line-height:1.5;"><strong>Why demographics shape Tuesday emergencies:</strong> Older age structures (≥20% aged 65+, e.g. Japan, Italy, Germany) amplify narrow-index drug interactions, anticoagulated falls, and silent food-bolus choking; higher rurality and lower physician density amplify agricultural toxin, envenomation, and delayed-transfer sepsis lethality.</div>' +
+          '</div>';
+      }
+
+      epiRoot.innerHTML =
+        '<div class="ot-epi-atlas">' +
+          '<div class="ot-epi-atlas-head">' +
+            '<div>' +
+              '<div class="ot-epi-kicker">BY THE NUMBERS · OPEN-SOURCE EPIDEMIOLOGY &amp; COUNTRY DEMOGRAPHICS</div>' +
+              '<h2>Real-World Scale Behind the ' + catalog.cases.length + ' Case Files</h2>' +
+              '<p class="ot-epi-atlas-sub">Individual case reports show <em>how</em> a trap works; open-source surveillance and country demographics show <em>how often</em> and <em>who</em> gets hit. Sourced from WHO, America’s Poison Centers NPDS, GBD <em>Lancet</em>, <em>NEJM</em>, <em>BMJ Quality &amp; Safety</em>, CARES, ASPCA APCC, and the World Bank Open Data API.</p>' +
+            '</div>' +
+            '<div class="ot-deck-tabs">' +
+              '<button type="button" class="ot-deck-tab' + (atlasTab === 'domains' ? ' active' : '') + '" data-atlas-tab="domains">📊 16 Hazard Domains</button>' +
+              '<button type="button" class="ot-deck-tab' + (atlasTab === 'countries' ? ' active' : '') + '" data-atlas-tab="countries">🌍 ' + ((epiData.meta && epiData.meta.namedCountriesRepresented) || 28) + ' Countries &amp; Demographics</button>' +
+            '</div>' +
+          '</div>' +
+          bodyHtml +
+        '</div>';
+
+      const selEl = document.getElementById('epi-country-select');
+      if (selEl) {
+        selEl.onchange = function () {
+          selectedCountryIso = selEl.value || 'WLD';
+          renderEpiAtlas();
+        };
+      }
+    }
+
+    if (epiRoot) {
+      epiRoot.addEventListener('click', function (e) {
+        const tabBtn = e.target.closest('[data-atlas-tab]');
+        if (tabBtn) {
+          atlasTab = tabBtn.getAttribute('data-atlas-tab') || 'domains';
+          renderEpiAtlas();
+          return;
+        }
+        const pickC = e.target.closest('[data-pick-country]');
+        if (pickC) {
+          selectedCountryIso = pickC.getAttribute('data-pick-country') || 'WLD';
+          renderEpiAtlas();
+          return;
+        }
+        const domBtn = e.target.closest('[data-epi-filter]');
+        if (domBtn) {
+          const did = domBtn.getAttribute('data-epi-filter');
+          activeEpiDomain = (activeEpiDomain === did) ? '' : did;
+          activeCountryIso = '';
+          activePackId = '';
+          activeFilter = 'all';
+          renderEpiAtlas();
+          renderStarterPacks();
+          syncPillHighlight();
+          renderGrid();
+          if (activeEpiDomain) {
+            const catEl = document.getElementById('catalog');
+            if (catEl) catEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          return;
+        }
+        const coBtn = e.target.closest('[data-country-filter]');
+        if (coBtn) {
+          const ciso = coBtn.getAttribute('data-country-filter');
+          activeCountryIso = (activeCountryIso === ciso) ? '' : ciso;
+          activeEpiDomain = '';
+          activePackId = '';
+          activeFilter = 'all';
+          renderEpiAtlas();
+          renderStarterPacks();
+          syncPillHighlight();
+          renderGrid();
+          if (activeCountryIso) {
+            const catEl = document.getElementById('catalog');
+            if (catEl) catEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    }
+    renderEpiAtlas();
 
     const shortPart = {
       garage: 'Garage & Yard',
@@ -909,7 +1134,7 @@
 
     function syncPillHighlight() {
       pillsEl.querySelectorAll('.ot-pill').forEach(function (b) {
-        b.classList.toggle('active', !activePackId && b.dataset.filter === activeFilter);
+        b.classList.toggle('active', !activePackId && !activeEpiDomain && !activeCountryIso && b.dataset.filter === activeFilter);
       });
       if (packsRoot) {
         packsRoot.querySelectorAll('.ot-pack-pill').forEach(function (b) {
@@ -921,11 +1146,14 @@
     function renderStarterPacks() {
       if (!packsRoot || !exhibits.starterPacks || !exhibits.starterPacks.length) return;
       const activePack = exhibits.starterPacks.find(function (p) { return p.id === activePackId; });
+      const activeDomObj = activeEpiDomain ? (epiData.domains || []).find(function (d) { return d.id === activeEpiDomain; }) : null;
+      const activeCoObj = activeCountryIso ? (epiData.countries || {})[activeCountryIso] : null;
+      const anySpecial = !!(activePack || activeDomObj || activeCoObj);
       packsRoot.innerHTML =
         '<div class="ot-packs-wrap">' +
           '<div class="ot-packs-label">' +
             '<span>CURATED STARTER PACKS &amp; DEEP-LINKABLE BUNDLES</span>' +
-            (activePack ? '<button type="button" class="ot-btn small" id="clear-pack-btn">Show All ' + catalog.cases.length + ' ×</button>' : '<span>Click any pack to filter &amp; copy a direct link</span>') +
+            (anySpecial ? '<button type="button" class="ot-btn small" id="clear-pack-btn">Show All ' + catalog.cases.length + ' ×</button>' : '<span>Click any pack to filter &amp; copy a direct link</span>') +
           '</div>' +
           '<div class="ot-packs-row">' +
             exhibits.starterPacks.map(function (pk) {
@@ -938,13 +1166,28 @@
               '<button type="button" class="ot-btn small" id="copy-pack-link-btn">Copy Direct Pack Link</button>' +
             '</div>'
           ) : '') +
+          (activeDomObj ? (
+            '<div class="ot-pack-banner">' +
+              '<span><strong>' + esc(activeDomObj.icon + ' ' + activeDomObj.title) + ':</strong> ' + esc(activeDomObj.headlineNumber + ' ' + activeDomObj.headlineUnit + ' — ' + activeDomObj.secondaryStat) + '</span>' +
+              '<button type="button" class="ot-btn small" id="copy-epi-link-btn">Copy Domain Link</button>' +
+            '</div>'
+          ) : '') +
+          (activeCoObj ? (
+            '<div class="ot-pack-banner">' +
+              '<span><strong>' + esc(activeCoObj.flag + ' ' + activeCoObj.name) + ':</strong> Showing ' + (activeCoObj.archiveCases || 0) + ' chapters with documented clinical/geographic provenance in ' + esc(activeCoObj.short) + '.</span>' +
+              '<button type="button" class="ot-btn small" id="copy-country-link-btn">Copy Country Link</button>' +
+            '</div>'
+          ) : '') +
         '</div>';
 
       const clearBtn = document.getElementById('clear-pack-btn');
       if (clearBtn) {
         clearBtn.onclick = function () {
           activePackId = '';
+          activeEpiDomain = '';
+          activeCountryIso = '';
           activeFilter = 'all';
+          renderEpiAtlas();
           renderStarterPacks();
           syncPillHighlight();
           renderGrid();
@@ -960,23 +1203,59 @@
           });
         };
       }
+      const copyEpiBtn = document.getElementById('copy-epi-link-btn');
+      if (copyEpiBtn && activeDomObj) {
+        copyEpiBtn.onclick = function () {
+          const shareUrl = (catalog.meta.readerBaseUrl || (location.origin + location.pathname)) + '?epi=' + encodeURIComponent(activeDomObj.id);
+          navigator.clipboard.writeText(shareUrl).then(function () {
+            copyEpiBtn.textContent = '✓ Link Copied!';
+            setTimeout(function () { copyEpiBtn.textContent = 'Copy Domain Link'; }, 2000);
+          });
+        };
+      }
+      const copyCoBtn = document.getElementById('copy-country-link-btn');
+      if (copyCoBtn && activeCoObj) {
+        copyCoBtn.onclick = function () {
+          const shareUrl = (catalog.meta.readerBaseUrl || (location.origin + location.pathname)) + '?country=' + encodeURIComponent(activeCoObj.iso3);
+          navigator.clipboard.writeText(shareUrl).then(function () {
+            copyCoBtn.textContent = '✓ Link Copied!';
+            setTimeout(function () { copyCoBtn.textContent = 'Copy Country Link'; }, 2000);
+          });
+        };
+      }
     }
 
     function renderGrid() {
-      const q = (searchEl.value || '').trim().toLowerCase();
+      const qRaw = (searchEl.value || '').trim();
+      const q = qRaw.toLowerCase();
+      const qTokens = q ? q.split(/\s+/).filter(Boolean) : [];
+      if (copySearchBtn) {
+        copySearchBtn.style.display = qRaw ? 'inline-flex' : 'none';
+      }
       const activePack = activePackId ? (exhibits.starterPacks || []).find(function (p) { return p.id === activePackId; }) : null;
       const packSlugSet = (activePack && activePack.slugs) ? new Set(activePack.slugs) : null;
+      const storyMap = epiData.storyMap || {};
 
       const filtered = catalog.cases.filter(function (c) {
         if (activePack) {
           if (packSlugSet && !packSlugSet.has(c.slug)) return false;
           if (activePack.partFilter && c.part !== activePack.partFilter) return false;
+        } else if (activeEpiDomain) {
+          if (!storyMap[c.slug] || storyMap[c.slug].domainId !== activeEpiDomain) return false;
+        } else if (activeCountryIso) {
+          if (!storyMap[c.slug] || storyMap[c.slug].countryIso3 !== activeCountryIso) return false;
         } else if (activeFilter !== 'all' && c.part !== activeFilter) {
           return false;
         }
-        if (q) {
-          const hay = (c.fileNo + ' ' + c.title + ' ' + c.subtitle + ' ' + c.abstract + ' ' + c.ep + ' ' + c.looksLike + ' ' + c.actuallyIs + ' ' + c.goldenRule).toLowerCase();
-          if (hay.indexOf(q) === -1) return false;
+        if (qTokens.length) {
+          const hay = (
+            c.fileNo + ' ' + c.title + ' ' + c.subtitle + ' ' + c.abstract + ' ' +
+            c.ep + ' ' + c.looksLike + ' ' + c.actuallyIs + ' ' + c.goldenRule + ' ' +
+            (deepIdx[c.slug] || '')
+          ).toLowerCase();
+          for (let ti = 0; ti < qTokens.length; ti++) {
+            if (hay.indexOf(qTokens[ti]) === -1) return false;
+          }
         }
         return true;
       });
@@ -1072,8 +1351,11 @@
 
     function activateRoom(roomId, shouldScroll) {
       activePackId = '';
+      activeEpiDomain = '';
+      activeCountryIso = '';
       activeFilter = roomId || 'all';
       refreshHouseMap(activeFilter);
+      renderEpiAtlas();
       renderStarterPacks();
       syncPillHighlight();
       renderGrid();
@@ -1149,15 +1431,45 @@
         if (pick) location.href = 'story.html?case=' + encodeURIComponent(pick.slug);
       });
     }
-    searchEl.addEventListener('input', renderGrid);
+    searchEl.addEventListener('input', function () {
+      renderGrid();
+      if (history.replaceState) {
+        const u = new URL(location.href);
+        const val = (searchEl.value || '').trim();
+        if (val) u.searchParams.set('q', val);
+        else u.searchParams.delete('q');
+        history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
+      }
+    });
+    if (copySearchBtn) {
+      copySearchBtn.addEventListener('click', function () {
+        const val = (searchEl.value || '').trim();
+        const shareUrl = (catalog.meta.readerBaseUrl || (location.origin + location.pathname)) + (val ? ('?q=' + encodeURIComponent(val)) : '');
+        navigator.clipboard.writeText(shareUrl).then(function () {
+          copySearchBtn.textContent = '✓ Search Link Copied!';
+          setTimeout(function () { copySearchBtn.textContent = '🔗 Share Search'; }, 2000);
+        });
+      });
+    }
 
-    // Apply URL query deep-links (?pack=..., ?room=..., ?sort=..., ?exam=1)
+    // Apply URL query deep-links (?pack=..., ?room=..., ?epi=..., ?country=..., ?q=..., ?sort=..., ?exam=1)
     const qParams = new URLSearchParams(location.search);
     if (qParams.get('pack')) {
       activePackId = qParams.get('pack');
+    } else if (qParams.get('epi')) {
+      activeEpiDomain = qParams.get('epi');
+      renderEpiAtlas();
+    } else if (qParams.get('country')) {
+      activeCountryIso = qParams.get('country').toUpperCase();
+      selectedCountryIso = activeCountryIso;
+      atlasTab = 'countries';
+      renderEpiAtlas();
     } else if (qParams.get('room')) {
       activeFilter = qParams.get('room');
       refreshHouseMap(activeFilter);
+    }
+    if (qParams.get('q')) {
+      searchEl.value = qParams.get('q');
     }
     if (qParams.get('sort') && ['book', 'newest', 'unread'].indexOf(qParams.get('sort')) !== -1) {
       sortMode = qParams.get('sort');
@@ -1171,7 +1483,7 @@
     syncPillHighlight();
     renderGrid();
 
-    if (qParams.get('pack') || qParams.get('room') || qParams.get('sort')) {
+    if (qParams.get('pack') || qParams.get('room') || qParams.get('epi') || qParams.get('country') || qParams.get('q') || qParams.get('sort')) {
       setTimeout(function () {
         const catEl = document.getElementById('catalog');
         if (catEl) catEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1451,6 +1763,61 @@
           '<button type="button" class="ot-btn" id="print-card-btn">Print / Save PDF</button>' +
         '</div>' +
       '</section>' +
+
+      (function () {
+        const epi = data.epidemiology || {};
+        const sm = (epi.storyMap || {})[story.slug];
+        if (!sm) return '';
+        const dom = (epi.domains || []).find(function (d) { return d.id === sm.domainId; });
+        const co = (epi.countries || {})[sm.countryIso3] || (epi.countries || {}).WLD;
+        const wld = (epi.countries || {}).WLD || { metrics: {} };
+        if (!dom) return '';
+        const cm = (co && co.metrics) || {};
+        const wm = wld.metrics || {};
+        function fmtP(n) {
+          if (!n) return '';
+          if (n >= 1e9) return (n / 1e9).toFixed(2) + 'B';
+          if (n >= 1e6) return (n / 1e6).toFixed(1) + 'M';
+          return Math.round(n / 1e3) + 'K';
+        }
+        const demBits = [];
+        if (cm.population) demBits.push('Pop. ' + fmtP(cm.population.value) + ' (' + cm.population.year + ')');
+        if (cm.lifeExpectancy) demBits.push('Life expectancy ' + cm.lifeExpectancy.value + ' yrs');
+        if (cm.pctAge65Plus) demBits.push('Age ≥65: ' + cm.pctAge65Plus.value + '%' + (wm.pctAge65Plus && co.iso3 !== 'WLD' ? ' (World ' + wm.pctAge65Plus.value + '%)' : ''));
+        if (cm.pctRural) demBits.push('Rural: ' + cm.pctRural.value + '%');
+        if (cm.poisoningDeathsPer100k) demBits.push('Unintentional poisoning: ' + cm.poisoningDeathsPer100k.value + ' / 100k');
+        if (cm.physiciansPer1k) demBits.push('Physicians: ' + cm.physiciansPer1k.value + ' / 1k');
+        return (
+          '<section class="ot-story-epi-box">' +
+            '<div class="ot-epi-kicker">📊 POPULATION SCALE &amp; DEMOGRAPHIC REALITY CHECK · OPEN-SOURCE EPIDEMIOLOGY</div>' +
+            '<h3 style="font-family:var(--font-serif);font-size:1.25rem;margin:2px 0 6px;">' + esc(dom.icon + ' ' + dom.title) + '</h3>' +
+            '<div class="ot-story-epi-grid">' +
+              '<div class="ot-story-epi-cell">' +
+                '<strong>Open-Source Surveillance Benchmark</strong>' +
+                '<div class="big-stat">' + esc(dom.headlineNumber) + '</div>' +
+                '<p><strong>' + esc(dom.headlineUnit) + '</strong> — ' + esc(dom.secondaryStat) + '</p>' +
+              '</div>' +
+              '<div class="ot-story-epi-cell">' +
+                '<strong>Demographic Risk Skew</strong>' +
+                '<p style="margin-top:0;">' + esc(dom.demographicSkew) + '</p>' +
+              '</div>' +
+              (co ? (
+                '<div class="ot-story-epi-cell">' +
+                  '<strong>' + (co.iso3 === 'WLD' ? 'Global Demographic Baseline (World Bank)' : 'Case Country Demographics · ' + esc(co.flag + ' ' + co.name)) + '</strong>' +
+                  '<p style="margin-top:0;">' + esc(demBits.join(' · ')) + '</p>' +
+                '</div>'
+              ) : '') +
+            '</div>' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);padding-top:6px;border-top:1px dashed var(--rule);">' +
+              '<span>Source: ' + esc(dom.sourceCitation) + '</span>' +
+              '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
+                '<a href="' + esc(dom.sourceUrl) + '" target="_blank" rel="noopener" style="color:var(--crimson);font-weight:700;text-decoration:none;">Verify Primary Data ↗</a>' +
+                '<a href="index.html?epi=' + encodeURIComponent(dom.id) + '" style="color:var(--ink);font-weight:700;text-decoration:none;">Browse All ' + (dom.archiveCases || '') + ' Domain Cases →</a>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      })() +
 
       '<section class="ot-ledger-box">' +
         '<h3>The Autopsy &amp; Clinical Proof Ledger (Verbatim Facts Only)</h3>' +

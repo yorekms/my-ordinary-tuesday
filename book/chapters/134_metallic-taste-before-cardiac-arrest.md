@@ -53,6 +53,13 @@ Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain.
 | **Atomic Pore Block** | Wu, Huang, Yan et al. (2023, Nat Commun, PMID 37270609 · PMC10239435 · PDB 8I5B, 2.70 Å human NaV1.7): butyl C08 2.56 Å to Leu1760 (DIV-S6), N03 3.47 Å to Leu968 (DII-S6), O01 2.94 Å to Ile1457 & C17 3.20 Å to Gly1454 pinning DIII–DIV IFM latch |
 | **Audit Boundary** | Climber timeline and post-ICU numbers (direct Na⁺ 139 vs fake 124, lactate 6.8→1.3, lipase 38) are an explicitly disclosed teaching model; PDB 8I5B resolves peripheral NaV1.7 rather than cardiac NaV1.5, bridged via conserved S6/IFM fenestration residues |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Biophysics:** [Clarkson CW & Hondeghem LM (1985) — Fast block of cardiac sodium channels by bupivacaine with slow diastolic recovery (Anesthesiology · PMID 2580463)](https://pubmed.ncbi.nlm.nih.gov/2580463/)

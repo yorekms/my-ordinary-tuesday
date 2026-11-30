@@ -55,6 +55,13 @@ Updated 2026 NICE guidelines for pregnancies of unknown location (recommendation
 | **OR Proof & Audit Boundary** | US: large complex cul-de-sac fluid; emergency laparoscopy: hemoperitoneum + ruptured ectopic with gestational tissue; side, blood volume, exact procedure, transfusion, & LOS not reported |
 | **Large Cohort Context** | Kleinschmidt et al. (2021, PMC8087939): 171/10,924 (1.6%) negative ED urine hCG tests were pregnant (12 ectopics); in 2,732 pain/bleeding patients, 97 (3.6%) pregnant & 10/12 ectopics; Romero (1985, PMID 4037000): 184 ectopics |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Sheele JM, Bernstein R, Counselman FL (2016) — A Ruptured Ectopic Pregnancy Presenting with a Negative Urine Pregnancy Test (PMID 27668101)](https://pubmed.ncbi.nlm.nih.gov/27668101/)

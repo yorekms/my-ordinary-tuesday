@@ -58,6 +58,13 @@ Unlike generic leftover pasta reminders, the Austrian chalet proves the cold cha
 | **Outcome & Boundaries** | All 5 survived; 4 colleagues discharged in 2–3 d without ICU; cook 5 d ICU + 3 d ward (8 d total) with IV fluids, ammonia therapy & N-acetylcysteine (no causal single-drug proof) |
 | **1993 Virginia Outbreak** | CDC MMWR (1994, pp. 177–178 · PMID 8121375) · 91 exposed (82 children, 9 staff), 80 histories; lunch 14/67 (~21%) vs 0/13; chicken fried rice 14/48 (~29%) vs 0/16 definite non-eaters (3 uncertain preserved); 0 unexposed cases = undefined RR, not ‘infinite risk’ |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Schreiber et al. (2021) — Acute Liver Failure after Ingestion of Fried Rice Balls: A Case Series of Bacillus cereus Food Poisonings (Toxins · PMID 35050989 · PMC8779543)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8779543/)

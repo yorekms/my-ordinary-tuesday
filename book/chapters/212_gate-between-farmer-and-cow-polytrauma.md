@@ -58,6 +58,13 @@ Upstream prevention belongs on Britain’s Health and Safety Executive (HSE) liv
 | **Repairs & Gaps** | Left chest tube, mandibular ORIF, continuous IV lidocaine, surgical plating of left ribs 5, 6 & 7 (rib 7 plated twice = 3 rib numbers, 4 plate sites); liver & spleen managed non-operatively in ICU; discharged via rehab to home (LOS, rehab length & return-to-work unprinted) |
 | **CDC Surveillance (2009)** | CDC MMWR (2009; PMID 19644440) · 21 occupational cattle deaths in IA, KS, MO, NE (2003–2008; road crashes excluded). 2003–2007 KS/MO/NE: CFOI caught 15 (4+7+4) vs press 10 (2+6+2) = 66.7% captured, 33.3% (5/15) missed (Iowa multi-source caught 7/7); ascertainment gap ≠ fatality rate; no exposure denominators for age risk |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Laxton SJ & Cloyd J (2025) — A Case of Polytrauma in a Farmer Following a Cow Attack: "Code Farmer" (Cureus · PMID 40546636 · PMC12182214)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12182214/)

@@ -58,6 +58,13 @@ Panic breeds fatal home remedies: never give human medications, never attempt un
 | **Preserved Record Quirks** | Prose incident Feb 20 vs Fig 4 Feb 21; necropsy Feb 26 vs Table 1 duodenum Feb 24; community survey typo 'March 2012' (for March 2021); PCA linked clarity, DO, zebra-mussel benthification & low inflows (correlation, not single-cause proof) |
 | **Precursor Event (2019)** | Manning SR, Perri KA & Bellinger BJ (2020), Data Brief (PMID 33024803 · PMC7528197): Lady Bird Lake mats carried dhATX (microscopy + ribosomal genetics + chemistry, no dog tissue necropsy); persisted Aug 3–Nov 12 = 101 elapsed days (persistence window, NOT half-life or safe-return clock) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Fredrickson A, Richter A, Perri KA & Manning SR (2023) — First Confirmed Case of Canine Mortality Due to Dihydroanatoxin-a in Central Texas, USA (Toxins · PMID 37624242 · PMC10467149)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10467149/)

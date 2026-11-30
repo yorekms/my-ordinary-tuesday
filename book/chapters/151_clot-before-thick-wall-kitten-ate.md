@@ -58,6 +58,13 @@ Just as crucial is resisting comforting human instincts that violate vascular ph
 | **False Mirage & Necropsy** | Diuretics lowered RR 68->42 & LA 18.1->16.3 mm while legs stayed pulseless; died early Day 2; necropsy confirmed saddle clot, pulmonary edema, large unseen LA thrombus, diffuse interstitial edema & wavy fibers without necrosis/fibrosis -> TMT-like acute injury |
 | **UK 250-Cat Denominators** | Borgeat et al. (2014), J Vet Intern Med (PMID 24237457 · PMC4895537): 166/62,856 attending cats = 0.264% (2.64/1,000); median age 12 yr; 153/250 euthanized at triage; 97 treated -> 68 alive Day 1 (70.1% treated / 27.2% all), 30 Day 7 (44.1% / 12%), 6 at 1 yr (20% / 2.4%) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Murariu et al. (2026) — Arterial Thromboembolism in a Seven-Month-Old Cat with Acute Myocardial Injury (Animals · PMC13296079)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13296079/)

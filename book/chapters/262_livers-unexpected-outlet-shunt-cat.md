@@ -54,6 +54,13 @@ Aligned with the American College of Veterinary Surgeons and the Merck Veterinar
 | **Delayed-Onset Hypothesis & Day 107** | Authors’ unproven fluid-dynamic hypothesis for 9-yr compensation: higher pulmonary vs. systemic venous pressure narrowed flow gradient, plus expiratory intrathoracic pressure compressed the chest segment. Day 107 post-op: good clinical condition, ammonia 54 µg/dL, fasting BA 2.2, postprandial BA 3.2—yet microhepatia persisted and Day 13 platelets dipped to 283 (RI 300–800) |
 | **2020 Retrospective 34-Cat Cohort** | Valiente P et al. (2020, online 2019), J Vet Intern Med (PMID 31742779 · PMC6979105 · doi: 10.1111/jvim.15649) · 34 cats across 3 centers (2008–2017), median age 8 mo, congenital extrahepatic shunts treated with thin-film attenuation (not RCT). Post-op seizures: 8/34 (~23.5%; some new or post-discharge; all pre-treated with anti-seizure meds—correlation ≠ causation or guarantee). Post-op BA normalized in 25/28 (~89.3%), yet 3 seizing cats had normal BA and 1 had normal ammonia; 30 discharged (median follow-up 8 mo, range 0.5–84 mo) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Terai K, Ishigaki K, Sakamoto Y, Sakurai N, Heishima T (2022) — Congenital portopulmonary shunt in a cat (Journal of Small Animal Practice · PMID 36058894 · PMC9826224 · doi: 10.1111/jsap.13545)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9826224/)

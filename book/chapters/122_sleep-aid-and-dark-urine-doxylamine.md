@@ -57,6 +57,13 @@ Regulatory history also deserves clean boundaries. On August 9, 1999, the FDA fo
 | **Metabolism & Regulatory Scope** | CYP2D6/1A2/2C9 N-dealkylation; Thompson et al. (1996, n=48 men): phenobarbital raised antipyrine clearance 36→45 mL/h/kg (t½ 11→9 h) while doxylamine showed no induction; FDA 9 Aug 1999 FR notice: Bendectin's 9 Jun 1983 withdrawal was not for safety/effectiveness (pregnancy indication only) |
 | **Audit Boundary** | 46-yr bedside trajectory is explicitly framed as a fictional teaching composite grounded in Syed (2009) & cited literature; no invented doxylamine muscarinic Ki values, unproven mitochondrial mechanism, or unvalidated CYP2D6 dosing rules; Ep 2029 transcript omits inline PMIDs/DOIs |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Cryo-EM Comparator:** [Wang et al. (2024) — Cryo-EM structure of mepyramine-bound engineered human H1–BRIL receptor comparator (RCSB PDB 8X63)](https://www.rcsb.org/structure/8X63)

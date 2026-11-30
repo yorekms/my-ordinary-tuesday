@@ -57,6 +57,13 @@ Prevention starts before air hoses ever hiss. In a landmark 2006 cohort study of
 | **Extraction & Outcome** | Within 4 h: limited substernal incision under local anesthesia + sedation with intraoperative fluoroscopy extracted 2-cm, 23-gauge nail cleanly; post-op echo normal; discharged post-op Day 1 |
 | **Context & Audit Limits** | Exact shop task, trigger type, compressor PSI & long-term follow-up not reported; Lipscomb et al. (2006, 772 US apprentice carpenters, PMID 16758488): contact-trip vs. sequential trigger adjusted RR 2.0 (95% CI 1.2–3.3; separate population) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Tombul et al. (2026) — Pneumatic Nail Gun Injury to the Cardiac Box (Cureus · PMID 42131651)](https://pubmed.ncbi.nlm.nih.gov/42131651/)

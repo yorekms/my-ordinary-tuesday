@@ -54,6 +54,13 @@ That puts prevention squarely on engineering under UK HSE (January 2025) and NIO
 | **Denominator Correction** | 23/31 = 74.19% (~74.2%) of clean-lung welders had positive brain MRIs; discussion cited 23/86 = 26.74% (~26.7% share of MRI+ group)—never confuse those denominators; cross-sectional, no air ppm data, mixed fumes & source unit inconsistencies |
 | **Hierarchy of Controls** | UK HSE (Jan 2025) & NIOSH (July 2026): (1) avoid/reduce fume, (2) local exhaust ventilation (LEV) source capture overcoming thermal plume buoyancy, (3) fit-tested rated respiratory PPE last |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Asildağ et al. (2024) — Manganism due to occupational welding fume exposure: a case report (Ind Health · PMID 38631849 · PMC11462407)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11462407/)

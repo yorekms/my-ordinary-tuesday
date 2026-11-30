@@ -179,6 +179,19 @@ def publish_github_book_release(cat, ex, pdf_path, images_zip, chapters_zip, com
             "gh", "release", "upload", GH_BOOK_TAG, "-R", GH_REPO, "--clobber",
             str(latest_pdf), str(versioned_pdf), str(images_zip), str(chapters_zip),
         ])
+        # Prune any stale versioned assets from older chapter counts so latest-book stays clean!
+        try:
+            rel_json = json.loads(subprocess.check_output(
+                ["gh", "release", "view", GH_BOOK_TAG, "-R", GH_REPO, "--json", "assets"], text=True
+            ))
+            keep_names = {latest_pdf.name, versioned_pdf.name, images_zip.name, chapters_zip.name}
+            for asset in rel_json.get("assets") or []:
+                aname = asset.get("name", "")
+                if aname not in keep_names and re.match(r"Ordinary_Tuesday_(Book_Draft_\d+_Chapters_Illustrated\.pdf|All_\d+_Chapters_MD\.zip)$", aname):
+                    print(f"  Pruning stale release asset: {aname}")
+                    run(["gh", "release", "delete-asset", GH_BOOK_TAG, aname, "-R", GH_REPO, "-y"])
+        except Exception as _prune_err:
+            print(f"  [warn] Release asset prune skipped: {_prune_err}")
     latest_pdf.unlink(missing_ok=True)
     versioned_pdf.unlink(missing_ok=True)
     print(f"  GitHub Release live -> https://github.com/{GH_REPO}/releases/tag/{GH_BOOK_TAG}")
@@ -301,6 +314,8 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "data/catalog.json",
         REPO_ROOT / "data/stories.json",
         REPO_ROOT / "data/exhibits.json",
+        REPO_ROOT / "data/epidemiology.json",
+        REPO_ROOT / "data/search_index.json",
         REPO_ROOT / "data/bundle.js",
         REPO_ROOT / "carrd/embed.js",
         REPO_ROOT / "carrd/carrd_embed.html",
@@ -309,7 +324,9 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "story.html",
         REPO_ROOT / "poster.html",
         REPO_ROOT / "cards.html",
+        REPO_ROOT / "README.md",
         REPO_ROOT / "scripts/build_all.py",
+        REPO_ROOT / "scripts/build_epidemiology.py",
         REPO_ROOT / "scripts/fetch_new_episodes.py",
         REPO_ROOT / "scripts/harvest_exhibits.py",
         REPO_ROOT / "scripts/harvest_reference_exhibits.py",
@@ -348,6 +365,7 @@ def main():
 
     print("[0/5] Running scripts/build_all.py --pdf ...")
     run([sys.executable, str(REPO_ROOT / "scripts/build_all.py"), "--pdf"])
+    run([sys.executable, str(REPO_ROOT / "scripts/validate_archive.py")])
 
     cat, ex = validate_repo()
 

@@ -57,6 +57,13 @@ Ignore survivalist forums promising DIY fixes. For grapes or raisins (Cornell, A
 | **Pediatric GDV Case** | 2025 IJVS report (DOI 10.47278/journal.ijvs/2025.136): 2-month-old, 6.4 kg crossbreed puppy; clockwise GDV ('Popeye arm' X-ray), NO retching/collapse, pink gums, CRT 1–2 s, T 38.1°C, lactate unavailable; viable tissue, gastropexy, Day 2 owner-requested discharge |
 | **GDV Lactate Benchmark** | Zacher et al. (2010), JAVMA (PMID 20392189): 64 GDV dogs — initial lactate ≤9.0 mmol/L: 36/40 (90%) survived; >9.0 mmol/L: 13/24 (54.2%) still survived (not an automatic futility cutoff) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper (Grapes):** [Mitropoulou et al. (2021) — Life-Threatening Mediastinal Hematoma After Hemodialysis Catheter Removal in a Boxer (Front Vet Sci · PMC8287261)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8287261/)

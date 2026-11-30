@@ -53,6 +53,13 @@ Systemically, Case B received 30 mL (3.0 g / 13.95 mEq) of 10% IV calcium glucon
 | **Drug-Fluoride Bone Mimicry** | Voriconazole (Pfizer US Patents 5,278,175 & 5,567,817; 16.3% F; 400 mg/d = 65.3 mg/d F): cleaved 5-fluoropyrimidine elevates plasma F⁻ >15–35 µmol/L (ref 1–4); isosteric 1.33 Å F⁻ replaces 1.33 Å OH⁻ in hydroxyapatite → painful fluorapatite periostitis (ALP 300–800 U/L) despite normal drug troughs (1.5–4.0 µg/mL) |
 | **Audit Boundary** | Cases A & B are structured clinical teaching vignettes from Ep 2047 anchored to verified PDB 2AKZ crystallography and US patents (not named single journal case reports); Ep 2047 ASR slip '2.68' at 19:47 audited against confirmed 0.68 mmol/L iCa²⁺ at 53:40 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
+- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+
 ### Primary Sources & Companion Links
 
 - **Structural Paper:** [Qin J, Chai G, Brewer JM, Lovelace LL & Lebioda L (2006) — Fluoride Inhibition of Enolase: Crystal Structure and Thermodynamics (Biochemistry 45(3):793–800 · PMID 16411755)](https://doi.org/10.1021/bi051558s)

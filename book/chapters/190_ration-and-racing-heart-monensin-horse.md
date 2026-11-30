@@ -54,6 +54,13 @@ University of Arizona, Merck Veterinary Manual, and US FDA guidance turn this bi
 | **Separate Troponin Study** | Foreman et al. (2025), Animals (PMID 39795035 · PMC11718798) · 23 cardiac horses + 12 healthy ponies (ZERO monensin cases; NO troponin in Brazil); human-origin cTnI healthy pony range 0.01–0.03 ng/mL; unknown-cause arrhythmia mare: 80.42 → 0.35 (Day 40, −99.6%) → 0.10 ng/mL (Day 60, still >0.03); prose 10× median contrast omitted due to Table AF mismatch |
 | **Prevention & Reporting** | Univ. of Arizona, Merck Vet Manual & US FDA guidance: read species labels, retain lot/purchase records, strict physical separation & dedicated scoops, zero DIY fluids, US FDA reporting tracks patterns without proving mill fault |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Outbreak Study:** [Correa et al. (2025) — Equine monensin ionophore outbreak investigation in Goiás, Brazil (Ciência Rural · DOI 10.1590/0103-8478cr20240196)](https://doi.org/10.1590/0103-8478cr20240196)

@@ -57,6 +57,13 @@ Even worse is the DIY chemistry instinct—pouring vinegar, baking soda, or a th
 | **Clinical Support** | Rapid dyspnea within minutes; point-of-care lung ultrasound + noninvasive positive-pressure ventilation (NIPPV) rescue & observation |
 | **Population Signal** | Chang et al. (2020), CDC MMWR (PMC7188411): ~20.4% jump in US National Poison Data System cleaner/disinfectant calls over 37,822 baseline |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
+- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Fisher et al. (2025) — Chloramine/Chlorine Injury Treated with Noninvasive Positive Pressure Ventilation (PMC12594248)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12594248/)

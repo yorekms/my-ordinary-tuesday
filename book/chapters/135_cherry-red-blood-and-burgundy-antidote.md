@@ -53,6 +53,13 @@ Hydroxocobalamin (1,346 Da) absorbs fiercely at 500–550 nm—directly overlapp
 | **1.60-Å Lock & Optical Recovery** | Shimada et al. (2023, J Biol Chem, PMID 37742916 · PDB 7VUW): CN⁻ bridges 4.87-Å Complex IV pocket (C–Fe_a3 2.15 Å, N–Cu_B 2.21 Å). 500–550 nm cobalamin dye caused fake Cr 1.1→3.8 & dialysis alarms; Hour-2 amperometric lactate 4.1, pH 7.33, ScvO₂ 71% (28% gap); Hour-6 lactate 1.3, cystatin-C eGFR 88 mL/min; extubated intact Day 2 |
 | **Audit Boundary** | Transcript synthesizes the upholsterer & coworker ICU clinical dataset alongside Baud (1991) and PDB 7VUW (bovine heart, 100% conserved human subunit I catalytic site) without citing a standalone case-report PMID for the index upholsterer vignette |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
+- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+
 ### Primary Sources & Companion Links
 
 - **Landmark Study:** [Baud FJ et al. (1991) — Elevated blood cyanide concentrations in victims of smoke inhalation (N Engl J Med · PMID 1944484)](https://pubmed.ncbi.nlm.nih.gov/1944484/)

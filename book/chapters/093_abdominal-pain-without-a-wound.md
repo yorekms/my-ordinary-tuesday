@@ -57,6 +57,13 @@ Per NHS guidance, sudden severe abdominal pain on anticoagulants triggers an imm
 | **Course & NICE Rule** | Expectant care (IV fluids, analgesia, apixaban held; no surgery/transfusion/reversal); Day 2 Hb nadir 9.5, PT 12.3 s; ~1-mo stay (hospital pneumonia/vancomycin); 2-mo CT 4.5 × 4.5 × 5.3 cm; aspirin resumed for IHD (NICE NG196 June 2021 advises against aspirin alone solely for AFib stroke prevention) |
 | **Historical Denominator** | Cherry & Mueller (2006), Mayo Clinic abstract (1992–2002, 126 diagnosed RSH patients): 37/126 (29.4%) coughing documented, 2/126 (1.6%) died of RSH bleeding — selected warfarin/heparin-era cohort, not general cough risk |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Wong & So (2022) — Spontaneous rectus sheath hematoma associated with apixaban in an elderly gentleman with chronic obstructive airway disease (Thromb J · PMID 36192770)](https://pubmed.ncbi.nlm.nih.gov/36192770/)

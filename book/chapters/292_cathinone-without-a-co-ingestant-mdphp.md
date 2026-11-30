@@ -54,6 +54,13 @@ Second, fix the upstream toxicology pipeline before evidence hits the sink. Unwe
 | **100% Cathinone Agitation & Ketamine Filter** | Excluding 3/20 (15.0%) EMS-administered ketamine hits left 17/67 (25.4%) street ketamine alongside 50/67 (74.6%) cocaine and 3/67 (4.5%) NPS—100% synthetic cathinones (including MDPHP 16 ng/mL); psychomotor agitation struck 3/3 (100%) cathinone cases vs. 25/64 (39.1%) other positives (RR = 2.56, p = 0.037) |
 | **ACMT/ACEP & EUDA Sympathomimetic Rules** | ACMT/ACEP Severe Agitation Guidance, EUDA Synthetic Cathinones Profile & America’s Poison Centers: strict prohibition of prone physical restraint and beta-blockers, hospital-titrated benzodiazepines, rapid active cooling, early electrolyte/CK monitoring, and -20 °C admission blood/urine biobanking |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic Toxicology Case:** [Di Candia D, Boracchi M, Ciprandi B, Giordano G, Zoja R (2022) — A unique case of death by MDPHP with no other co-ingestion: a forensic toxicology case (Int J Legal Med 136(5):1291–1296 · PMID 35169902 · PMC9375735 · doi: 10.1007/s00414-022-02799-w)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9375735/)

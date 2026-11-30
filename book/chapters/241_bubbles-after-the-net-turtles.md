@@ -56,6 +56,13 @@ On the water, U.S. NOAA public guidance (explicitly U.S. regional policy, not gl
 | **Telemetry Denominator** | 15 satellite-tagged releases (30-day window; mortality criteria = prolonged surface float or 24-hr constant bottom depth): 11 survived ≥30 days + 3 classified deaths within 6 days + 1 unknown fate = 15 → 3 ÷ 15 = 20% classified mortality (exclude 16th untagged turtle; never convert unknown to survivor; no dive-profile proof of self-recompression) |
 | **2014 Spanish Foundation** | García-Párraga D et al. (2014), Dis Aquat Organ 111(3):191–205 (PMID 25320032) · 29/67 bycaught turtles had gas embolism proved on LIVING turtles via X-ray, ultrasound & CT (ruling out rot); 13 nitrogen-dominated gas samples ALL from ONE dead turtle; hyperbaric O₂ + supportive care improved 2 turtles (n = 2 proof of concept, NOT an RCT) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Parga ML, Crespo-Picazo JL, Monteiro D, García-Párraga D, Hernandez JA, Swimmer Y, Paz S & Stacy NI (2020) — On-board study of gas embolism in marine turtles caught in bottom trawl fisheries in the Atlantic Ocean (Sci Rep 10(1):5561 · PMID 32221339 · PMC7101392 · doi: 10.1038/s41598-020-62355-7)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7101392/)

@@ -55,6 +55,13 @@ On the human and yard side, treat lead-positive hens as a shared-environment ala
 | **Data & Unit Boundaries** | Wet-basis tissue/egg numbers cannot be swapped with dry-basis soil or converted to human blood levels; Roegner Fig 1 (.22 shell casings in gizzard) came from a separate outside case; no yard sample, child blood result, or later clearance was reported in 2013 cases |
 | **Current Public Health Rules** | TVMDL (Aug 2024): pause egg consumption during investigation; CDC (2026): child blood Pb reference value 3.5 µg/dL (top 2.5% follow-up trigger, NO safe level; supersedes 2013 legacy 5 µg/dL & 6 µg/day context) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Roegner et al. (2013) — Public health implications of lead poisoning in backyard chickens and cattle: four cases (Vet Med (Auckl) · PMID 32670839 · PMC7337163)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7337163/)

@@ -57,6 +57,13 @@ Because scombroid masquerades so convincingly as IgE-mediated seafood anaphylaxi
 | **Regulatory & Traceback** | FDA CPG 540.525 histamine surveillance rules; contrasted with 2006 CDC Louisiana/Tennessee tuna traceback investigations |
 | **Clinical Distinction** | Intoxication (not permanent fish allergy); self-limited or responds to antihistamines, but airway/BP emergencies require full ER evaluation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Podcast Transcript:** [Ep 1171 Verbatim Transcript in Google Drive (7,210 words)](https://drive.google.com/file/d/1agKk85OI02fTO-ukrxbBjSshf9_VH9UJ/view)

@@ -58,6 +58,13 @@ Just as critical: never delay transport to shoot phone video, and never fast or 
 | **Treatment Cohort Confounding** | Weiss, Williams & Scott (1998), J Am Anim Hosp Assoc (PMID 9826281) · 66 confirmed cases: 10 medical (mean survival 186 d, DFI 22 d), 27 nodulectomy (456 d, DFI 234 d), 29 nodulectomy + partial pancreatectomy (668 d, DFI 365 d); 482-d gap is retrospective confounding by indication |
 | **Emergency & Diet Boundaries** | Merck Veterinary Manual & RSPCA (verified Nov 2026): zero oral intake during seizures, immediate emergency stabilization, written ongoing care plan, complete vet-discussed commercial diet (zero peer-reviewed diet cure/cause) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Costa et al. (2024) — Presumptive Ferret Insulinoma Clinical Report, Brazil (DOI 10.1590/1678-4162-13061)](https://doi.org/10.1590/1678-4162-13061)

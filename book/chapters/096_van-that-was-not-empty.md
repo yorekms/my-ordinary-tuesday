@@ -55,6 +55,13 @@ Preventing the tragedy means admitting human memory fails when routines shift—
 | **Cabin Heating Physics** | McLaren et al. (2005), Pediatrics (PMID 15995010, abstract): 1 dark sedan, 16 clear sunny days (72–96°F / 22.2–35.6°C outdoor) → avg +40°F (+22.2°C) 1-h cabin rise; cracked windows (2 days) gave NO significant reduction |
 | **Prevention & First Aid** | NHTSA whole-vehicle check & locked cars; CDC/NIOSH external cooling, NO oral drinks in suspected heatstroke, hospital clearance mandatory; Manitoba 'Count Your Children' name-to-face positive handoffs & resolved callbacks |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Malaysia — World Bank Open Data):** Pop. 36.0M (2025) · Life expectancy 76.82 yrs · Age >=65: 8.03% · Rural: 22.61% · Unintentional poisoning: 0.65 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [2020 Forensic Report — Fatal Pediatric Vehicular Hyperthermia Case (Indian J Forensic Med Toxicol · DOI 10.37506/ijfmt.v14i3.10742)](https://doi.org/10.37506/ijfmt.v14i3.10742)

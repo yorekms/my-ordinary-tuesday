@@ -53,6 +53,13 @@ In Zacher and colleagues' 2010 JAVMA cohort of 64 GDV dogs (abstract scope), ini
 | **Historical Lactate Cohort** | Zacher et al. (2010), JAVMA (PMID 20392189; abstract scope): 64 GDV dogs — initial plasma lactate ≤9.0 mmol/L survived 36/40 (90%); >9.0 mmol/L survived 13/24 (~54.2%), refuting single-value euthanasia cutoffs |
 | **Audit Boundary** | Meal quantity, eating speed, post-meal exercise, symptom-to-surgery interval, exact volvulus angle, plasma lactate, and long-term adult-growth follow-up are unrecorded; rice/chicken diet & outdoor housing are background only, not proven causes |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [2025 Case Report — Gastric Dilatation-Volvulus in a Two-Month-Old Puppy (International Journal of Veterinary Science · DOI 10.47278/journal.ijvs/2025.136)](https://doi.org/10.47278/journal.ijvs/2025.136)

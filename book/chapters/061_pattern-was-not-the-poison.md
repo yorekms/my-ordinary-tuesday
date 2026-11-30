@@ -57,6 +57,13 @@ For suspected exposure when someone is still awake and breathing normally, call 
 | **¹H-NMR & Comparator** | Postmortem urine (−80°C) vs Locci et al. (2018, PMID 29668681 · PMC5906012): 10 perinatal-asphyxia/HIE newborns + 16 healthy controls → clustered with 3 non-surviving newborns via lactate surge |
 | **Statistical Boundaries** | Constant-sum 100 normalization distorts relative drops; 3-component PCA 63.3% variance ≠ diagnostic accuracy; 7-fold cross-validation ≠ 7 opioid cases (still N = 1); exploratory research only |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Chighine et al. (2022) — Infant urinary metabolomic profile in a fatal acute methadone intoxication (Int J Legal Med · PMC8847265)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8847265/)

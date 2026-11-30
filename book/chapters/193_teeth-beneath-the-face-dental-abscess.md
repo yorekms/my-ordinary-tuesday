@@ -54,6 +54,13 @@ One household temptation deserves an absolute ban. As the UK’s PDSA (February 
 | **Imaging & Causation Limits** | Not a head-to-head CT vs CBCT trial; CBCT excels at sub-mm bone/enamel but has lower soft-tissue contrast & partial-volume voxel artifacts needing multi-planar review; cross-sectional CT cannot settle diet-first vs bone-first/genetic causation |
 | **Welfare & Triage Guidance** | Scottish Govt (Apr 2018) & RSPCA: anorexia/no droppings = urgent emergency; PDSA UK (Feb 2023): strict ban on home tooth clipping; ask vets which clinical decision repeat anesthetized imaging improves |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary CT Cohort:** [Borawski et al. (2024) — Computed Tomographic Findings of Dental Disease and Secondary Diseases of the Head Area in Domestic Rabbits (Animals · PMID 38672307 · PMC11047664)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11047664/)

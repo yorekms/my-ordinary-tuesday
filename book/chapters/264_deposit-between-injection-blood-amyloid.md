@@ -54,6 +54,13 @@ Most counterintuitively, fixing the route can be deadlier than finding it. On Se
 | **Growth Despite Control & Pathology** | 4 yr later, HbA1c was stable at 7.4%—yet mass grew to 60×20×35 mm (2× max length, >2× 3D volume; prior 8-yr CT showed 17×12×14 mm across 3 discrete snapshots, NOT constant linear growth). Excision: Congo-red positive, negative for AA & light-chain amyloid (no anti-insulin stain reported); discharged safely day 25 (single surgical case ≠ universal mandate) |
 | **MHRA & NHS Safety Boundaries** | UK MHRA (Sept 23, 2020): contact doctor BEFORE moving injections off lumpy/altered sites due to severe hypoglycemia risk; plan proactive dose cut, close monitoring & hospital-to-home handoff. UK NHS severe hypoglycemia advice (reviewed Aug 3, 2023; Aug 3, 2026 review overdue as of Nov 24, 2026): zero oral juice/gels/pastes during unconsciousness or seizure; call EMS immediately. Population incidence unknown |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Nagase T, Iwaya K, Kogure K, Zako T, Misumi Y (2020) — Insulin-derived amyloidosis without a palpable mass at the insulin injection site: A report of two cases (Journal of Diabetes Investigation · PMID 31867887 · PMC7378411 · doi: 10.1111/jdi.13199)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7378411/)

@@ -58,6 +58,13 @@ Upstream, protection is a document and a plan. Ask a clinician to review verifie
 | **California PEP Audit** | Yen C et al. (2015), MMWR (PMID 25763876 · PMC5779607) · Jan 2008–Mar 2014: 21 adult tetanus cases (19 ICU, 5 deaths); 16 acute injuries → 9/16 (56.25%) sought prior care → only 2/9 (22.2%) got recommended PEP, leaving 7/9 (77.8%) missed opportunities (retrospective case subset—NOT general ER risk) |
 | **Record & Immunity Traps** | Among Yen’s 21 adults: 9/21 (42.9%) had unknown vaccine history, 3 recalled 0 doses, 9 recalled ≥1 dose (1 shot ≠ complete series); passive reporting & missing histories limit exact rates; clinically, natural tetanus infection confers ZERO protective immunity |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Scott J & Reihart M (2026) — Recognizing a Forgotten Disease: A Case Report of Tetanus in an Unvaccinated Adolescent (Cureus · PMID 42890942 · PMC13675057)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13675057/)

@@ -58,6 +58,13 @@ Symptomatic Paget-Schroetter syndrome strikes only an estimated 1 to 2 per 100,0
 | **Mechanical Rescue** | Catheter-directed thrombolysis (local tPA) → therapeutic subcutaneous enoxaparin → specialist thoracic outlet decompression with first rib resection → improved to prior functional status (uncontrolled single outcome, not universal mandate) |
 | **Registry Denominator** | Joffe et al. (2004), Circulation (PMID 15353493, abstract) · 592 UEDVT (324 catheter = 54.73%; 268 non-catheter = 45.27%) vs 4,796 leg DVT = 5,388 registry patients (10.99% arm); adjusted catheter OR 7.3 (95% CI 5.8–9.2)—inapplicable without catheter; Paget-Schroetter ~1–2/100,000/yr |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Suwal et al. (2022) — Paget-Schroetter Syndrome: A Rare Case of Upper Extremity Deep Vein Thrombosis in a Young Swimmer (Cureus · PMID 35865424 · PMC9293272)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9293272/)

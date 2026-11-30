@@ -53,6 +53,13 @@ Because flesh often refuses to testify, survival belongs to prevention. OSHA 29 
 | **Instant-Death Histology Limit** | Kulvajtová M, Matěj R et al. (2026), Sci Rep (DOI 10.1038/s41598-026-35658-4 · PMID 41526665) · 21 rabbits (control, low-voltage, high-voltage) euthanized immediately: aside from direct skin contact burn, peripheral nerves, deep vessels, aorta & heart showed zero specific acute histological changes |
 | **Audit Boundary** | Equipment fault voltages (21 V / 220 V) measure environmental hazard, not transient current through the body; ventricular fibrillation and internal current paths without exit marks remain forensic inferences; Ep 1141 ASR once printed '201 volts' before repeating '21 volts' five times |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic Report:** [Goodson ME (1993) — Electrically Induced Deaths Involving Water Immersion (Am J Forensic Med Pathol 14(4):330–333 · PMID 8116594)](https://doi.org/10.1097/00000433-199312000-00012)

@@ -53,6 +53,13 @@ An adult radial nerve suffers a reversible metabolic traffic jam; a toddler's de
 | **Landmark Pediatric TLC Trial** | Rogan WJ, Dietrich KN et al., TLC Trial Group (2001), NEJM (DOI 10.1056/NEJM200105103441902 · PMID 11346806) · n=780 toddlers (12–33 mo, BLL 20–44 µg/dL), up to 3×26-d succimer vs placebo: −4.5 µg/dL mean lead drop at 6 mo yet 36-mo IQ difference −0.7 points (95% CI −2.7 to +1.3) |
 | **Audit Boundary** | 44-yr restorer vignette is Ep 2041's structured teaching case anchored to PDB 1QNV, Rabinowitz 3-compartment kinetics, FDA Chemet history, and TLC 2001; note PDB 1QNV is yeast ALAD modeling conserved human active-site cysteines |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Landmark Clinical Trial:** [Rogan WJ, Dietrich KN et al., TLC Trial Group (2001) — Effect of Chelation Therapy With Succimer on Neuropsychological Development in Children Exposed to Lead (NEJM · n=780 · PMID 11346806)](https://doi.org/10.1056/NEJM200105103441902)

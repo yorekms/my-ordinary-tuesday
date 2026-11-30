@@ -58,6 +58,13 @@ Even invasive spinal angiography missed lesions when earlier catheters omitted p
 | **2016 Delayed-Diagnosis Referral Cohort** | Brinjikji W et al. (2016), AJNR Am J Neuroradiol (PMID 26338916 · PMC7959966) · 2000–2014 retrospective review of 53 selected patients with missed/misdiagnosed SDAVF despite earlier imaging features. Median 6-mo delay from first relevant scan (NOT symptom onset); 51/53 (96.2%) worsened; overlapping 32/53 (60.4%) newly required walker/wheelchair; published text retains internal percentage discrepancies (53 of 100 listed as 40.8%, 8 angiograms as 18.9%) |
 | **Proof Limits & Unproven Triggers** | Prior negative angiograms occurred when catheter scope omitted feeding pelvic vessels; hindsight bias and only 5 available outside radiology reports bar blaming frontline readers; cohort proves reassessment value, NOT guaranteed full recovery with earlier surgery. Prone sleeping in the 2025 report is strictly an unproven hypothesis, not a proven trigger |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Su X, Huang L, Wang G, Zhou M, Xie S (2025) — Acute onset of spinal dural arteriovenous fistula and rapid progression to complete paraplegia: a case report and review of the literature (Journal of Medical Case Reports · PMID 40770760 · PMC12330131 · doi: 10.1186/s13256-025-05454-1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12330131/)

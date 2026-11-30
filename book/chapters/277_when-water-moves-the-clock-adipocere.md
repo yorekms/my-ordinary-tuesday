@@ -54,6 +54,13 @@ Second, inside the mortuary and family conference room, single-environment ADD t
 | **C1–C2 Chop Vitality & 350 km Tattoo Lead** | Case 2 (40–50M buried 10–12 d under damp sand/tarpaulin): adipocere preserved clavicular scar & occipital C1–C2 chop wound with antemortem bony blood infiltration. Case 3 (50M Kerala fisherman washed ashore ~350 km away at 10–14 d): waxy adipocere preserved right forearm cross tattoo & wrist thread alongside molar-tooth DNA |
 | **U.S. NIJ 2024 Scene & Identification Standards** | National Institute of Justice — Death Investigation: A Guide for the Scene Investigator (NCJ 308955, July 2024): preserve shoreline/submerged context until scaled photography and water/air temperature logging, recover in water bags to cold storage, and verify visual/tattoo leads via dental, fingerprint, radiographic, or DNA identification |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Taphonomy Study:** [Lindsay AH, Hill L, Keyes CA (2026) — Decomposition dynamics across sequential environments: subaerial and freshwater aquatic transitions (Int J Legal Med 140:3677–3688 · PMID 42364017 · PMC13658479 · doi: 10.1007/s00414-026-03887-x)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13658479/)

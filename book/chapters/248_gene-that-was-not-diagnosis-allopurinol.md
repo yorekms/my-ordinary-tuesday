@@ -54,6 +54,13 @@ Taiwan’s victory was never a bare lab printout—it was clinical wiring that i
 | **2015 Taiwan Prospective Cohort** | Ko TM et al. (2015), BMJ 351:h4848 (PMID 26399967 · PMC4579807) · 15 Taiwanese centers, Han Chinese cohort: 2,910 genotyped; 571/2,910 (19.6%) HLA-B*58:01 carriers (cohort carrier share, NOT disease risk or global allele frequency) steered off allopurinol. Of 2,339 negatives: −155 never took drug −11 lost to follow-up = 2,173 exposed & monitored → 0/2,173 SCARs (DRESS/SJS/TEN) vs. 7 expected from 2001–2004 NHI historical rates (no concurrent randomized control) |
 | **Residual Risk & Paper Warts** | 94/2,173 (4.3%) HLA-B*58:01-negative allopurinol recipients still developed mild transient rash/itching (proving no magic shield). Published warts preserved transparently: follow-up stated as 2 mo (abstract), 3 mo (flowchart caption), and ≥9 mo (discussion), plus 1 stray discussion typo printing HLA-B*15:02 (carbamazepine marker) instead of HLA-B*58:01 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Lucas G & Droney L (2022) — Severe adverse drug reaction to allopurinol (Aust Prescr 45(4):130–131 · PMID 36110177 · PMC9427627 · doi: 10.18773/austprescr.2022.032)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9427627/)

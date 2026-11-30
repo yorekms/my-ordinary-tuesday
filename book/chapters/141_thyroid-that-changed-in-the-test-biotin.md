@@ -58,6 +58,13 @@ The remedy is neither lab paranoia nor amateur supplement experiments. Never del
 | **Regulatory Cardiac Warning** | U.S. FDA (current Jun 21, 2022) & Health Canada (Jan 10, 2025): biotin interference can cause falsely low cardiac troponin on unmitigated sandwich assays, risking missed myocardial infarction |
 | **Strict Analytical Boundaries** | Platform-dependent (not all hospital analyzers use streptavidin-biotin capture); 39% applies only to the 23 tested cartridges; no universal washout rule; zero endorsement of biotin for MS |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ardabilygazir et al. (2018) — Effect of High-dose Biotin on Thyroid Function Tests: Case Report and Literature Review (Cureus · PMID 30140596)](https://pubmed.ncbi.nlm.nih.gov/30140596/)

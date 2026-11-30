@@ -53,6 +53,13 @@ Nor does new federal legislation like Reese's Law retroactively screw shut the f
 | **Historical Survival Context** | Spiers et al. (2012), ANZ J Surg (PMID 22510136) · Prior documented survival of aortoesophageal fistula following button battery ingestion |
 | **Audit Boundary** | Exact ingestion time and source gadget unknown in 2018 case; never multiply all-age 8,648 total by under-6 61.8% share (subgroup denominator absent in abstract); N=1 rescue with simultaneous therapies is not a comparative survival guarantee |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Granata et al. (2018) — Button battery removed from the stomach resulting in a missed aortoesophageal fistula (J Med Case Rep · PMID 30333066 · PMC6193310)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6193310/)

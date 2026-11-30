@@ -55,6 +55,13 @@ On Day 8, potassium slipped back to 2.5 mEq/L, paroxysmal atrial fibrillation sp
 | **Cardiac & Stroke Arc** | Day 4 K⁺ 3.6 → Day 6 LVEF 24%, BNP 2,251.1 pg/mL → Day 8 K⁺ 2.5, AF, left MCA M1 stroke rescued with IV tPA → LVEF 50% (Day 14), 59% (Day 21, +35 percentage points), cardiac MRI LGE fibrosis, symptom-free Day 25 |
 | **Audit Boundaries** | No QTc, arrest duration, baseline numeric LVEF, licorice blood assay, heart biopsy, or post-Day-25 outcomes reported; 2001 Iceland/Sweden volunteer abstract (+3.1 to +14.4 mmHg SBP) lacks N & safe threshold |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ito et al. (2023) — Dramatic recovery of left ventricular dysfunction in a patient with pseudoaldosteronism, hypokalaemia, and rhabdomyolysis (Eur Heart J Case Rep · PMID 37662578)](https://pubmed.ncbi.nlm.nih.gov/37662578/)

@@ -53,6 +53,13 @@ Today, surviving TTP runs on two distinct tracks: recognizing acute emergencies 
 | **Historical RCT Benchmark** | Rock et al. (1991), NEJM 325:393–397 (PMID 2062330; abstract scope): 102 randomized TTP patients (51 exchange vs. 51 infusion); Day-9 first-cycle platelet response 24/51 (47.1%) vs. 13/51 (25.5%) — diff 11/51 (21.6 pct pts), relative ratio 24/13 ≈ 1.85× |
 | **Audit Boundary** | Discussion prints '34 days after rituximab' vs. Day 31→57 = 26 days (discrepancy preserved without reconciliation); doses/volumes/tapering excluded; multi-drug course isolates no single causal agent; PDF & XML agree on CC BY 4.0 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Fujiwara & Okamoto (2025) — Delayed Recovery of ADAMTS13 Activity in Immune TTP Treated With Caplacizumab and Rituximab (Cureus 17:e78884 · PMC11909616)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11909616/)

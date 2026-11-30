@@ -56,6 +56,13 @@ That leaves real-world prevention anchored to PDSA (diet guidance updated Oct 20
 | **Population Ocular Context** | Williams & Sullivan (2010), Vet Ophthalmol (PMID 20840091) · Abstract survey of 1,000 guinea pigs: 45% ocular abnormalities, 17% (~170) cataracts, 21% subclinical lens changes (not a diabetes prevalence rate) |
 | **Epistemological Boundaries** | Type 1 autoimmune cause suspected (no pancreatic biopsy or unethical withdrawal test); negative ketone strips have species-calibration blind spots; zero proof blaming a specific food/owner |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kreilmeier-Berger et al. (2021) — Successful Insulin Glargine Treatment in Two Pet Guinea Pigs with Suspected Type 1 Diabetes Mellitus (Animals · PMID 33916377)](https://pubmed.ncbi.nlm.nih.gov/33916377/)

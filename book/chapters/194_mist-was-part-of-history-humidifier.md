@@ -58,6 +58,13 @@ On sick days, housekeeping is over. If cough, fever, or breathlessness arrives�
 | **1980 Domestic Survey** | Burge et al. (1980), Appl Environ Microbiol (PMID 7377779 · PMC291430) · 145 samples from 110 devices (table counts 58+53 / 57+53); thermophilic bacteria 72% furnace vs 43% console (29 pp gap, ratio 1.674 water ecology only); air rarely matched evaporative tanks |
 | **Evidentiary Caveats** | Provocation proved device-associated causation, not purified single-antigen M. gordonae isolation; T. asahii antibody reflected sensitization only; long-term post-discharge follow-up duration unstated |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Utsugi et al. (2015) — Mycobacterium gordonae-induced humidifier lung (BMC Pulm Med · PMID 26420433 · PMC4589115)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4589115/)

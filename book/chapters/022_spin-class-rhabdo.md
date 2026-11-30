@@ -57,6 +57,13 @@ Do not try to out-hack rhabdomyolysis from home. Painkillers mute nerve alarms w
 | **Treatment & Outcome** | 6-day admission with 3 L/day IV Hartmann's solution; discharged at CK 1,933 U/L (~9.6× ULN); complete clinical and lab resolution at 2-week outpatient review |
 | **Comparator & Audit Gaps** | Clarkson et al. (2006) arm-exercise cohort: 111/203 CK >2,000, 51/203 >10,000 (nested), 0 renal failure (smaller muscle mass); Case 1 vitals, myoglobin, bike resistance, hydration & compartment pressures not reported |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Yow et al. (2021) — Exercise-Induced Rhabdomyolysis: A Case Series of Spin-Related Rhabdomyolysis (Cureus · PMID 34277311)](https://pubmed.ncbi.nlm.nih.gov/34277311/)

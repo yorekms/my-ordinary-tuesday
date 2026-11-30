@@ -56,6 +56,13 @@ Upstream, MSD Veterinary Manual guidance (reviewed June 2022, updated July 2026,
 | **1990s Copper Cases** | Braun U, Gansohr B & Flückiger M (2003), Schweiz Arch Tierheilkd (PMID 12741094) · Separate 4-cow series (never pooled with 503): Cow 2 (38.6°C, HR 84, reticular atony) failed new magnet; Cows 3 (39.6°C) & 4 failed pre-existing magnets; Cow 1 slaughter + Cows 2–4 surgery proved non-magnetic copper wires |
 | **Physics & Follow-Up** | Non-attachment on X-ray suggests non-magnetic wire but never proves it alone (sediment, deep embedding, or fibrin ‘concrete’ can block steel too). 2-yr phone follow-up: Cow 2 slaughtered at 1 yr for infertility; Cows 3 & 4 stayed fertile/productive (bounded history ≠ cure rate); MSD Vet Manual checked Nov 23, 2026 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Braun U, Warislohner S, Torgerson P, Nuss K & Gerspach C (2018) — Clinical and laboratory findings in 503 cattle with traumatic reticuloperitonitis (BMC Vet Res · PMID 29506499 · PMC5838859)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5838859/)

@@ -54,6 +54,13 @@ Essential dietary zinc in balanced kibble is NOT the villain here; repeated inge
 | **Rescue & Outcome** | Whole-blood transfusion raised hematocrit 10% → 26% (+16 percentage points, still below 41% floor); discharged Day 3; RBC abnormalities resolved at 1 week; normal activity by 1 month (no numeric repeat zinc published) |
 | **Historical Denominator** | Gurnee & Drobatz (2007), JAVMA (PMID 17501656 · 1991–2003, n=19 dogs): 14/19 (73.7%) vomiting, 12/19 (63.2%) pigmenturia (≥7 with both), 19/19 anemic, 17/19 (89.5%) survived; medians 1.3 yr, 5.6 kg, 2-day stay |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [Siow (2018) — Zinc toxicosis in a dog secondary to prolonged zinc oxide ingestion (Open Vet J · PMC6258521)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6258521/)

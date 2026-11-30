@@ -54,6 +54,13 @@ Second, before any multi-month contract or family trip abroad, bypass 30-day pha
 | **Fatal Influenza Misdiagnoses & Treatment Discordance** | All 7 U.S. deaths (100%) involved African P. falciparum (mean 7.2-day symptom-to-admission delay; 2/7 initially misdiagnosed as influenza and discharged, 1 diagnosed at autopsy); 52.1% (124/238) of severe cases received guideline-discordant therapy vs 8.3% uncomplicated (RR = 6.30) |
 | **CDC & WHO Clinical & Molecular Autopsy Rules** | CDC Malaria Clinical Guidance, WHO Guidelines for Malaria, & RCPath Autopsy Standards: urgent travel disclosure, 3 serial thick/thin blood smears q12–24h, immediate first-line IV artesunate with conservative fluid titration, full-trip + post-return prophylaxis overrides, and solid-organ qPCR when vessels are decomposed or embalmed |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Poland — World Bank Open Data):** Pop. 36.4M (2025) · Life expectancy 78.41 yrs · Age >=65: 20.75% · Rural: 39.91% · Unintentional poisoning: 1.22 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Molecular Autopsy:** [Kusior M, Piniewska-Róg D, Wojtas M, Sanak M, Maciów-Głąb M, Moskała A (2025; epub Dec 2024) — Post-mortem diagnosis of malaria in decomposed and embalmed body (Forensic Sci Med Pathol 21(2):832–837 · PMID 39652161 · PMC12325518 · doi: 10.1007/s12024-024-00925-1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12325518/)

@@ -57,6 +57,13 @@ Two statistical guardrails keep perspective sharp. First, an odds ratio of 3.84 
 | **Treatment & Timeline** | 0.08% PHMB ophthalmic monotherapy → stable 48 h, cysts still visible at 1 mo, 20/50 at 4 mo (text) vs. 3 mo (structured summary); 7 mo: 20/25 (decimal 0.8), mild residual haze, no transplant |
 | **Epidemiology & Discrepancy** | Carnt et al. (2023), Ophthalmology (DOI 10.1016/j.ophtha.2022.08.002): 83 cases vs. 122 controls; reusable vs. daily crude OR 3.71; adjusted OR 3.84 (95% CI 1.75–8.43) in Table 1/final abstract vs. 3.49 in earlier accepted abstract |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Pabon et al. (2026) — Successful Treatment of Acanthamoeba Keratitis Using 0.08% PHMB Monotherapy (Cureus · PMID 41873302)](https://doi.org/10.7759/cureus.103935)

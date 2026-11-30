@@ -58,6 +58,13 @@ Hands stay strictly off suspect fractures: never squeeze bones, test range of mo
 | **Source Text Discrepancies** | Preserved verbatim: abstract says grasping NOT regained at Day 24 vs body 'occasionally seen'; Fig 2 labeled '1 month' vs Day 24 in text; abstract says good ulnar/no radial callus vs Fig 2 caption noting callus in both with incomplete ulnar healing |
 | **Comparative Case (2016)** | Desprez et al. (2016, J Am Vet Med Assoc, PMID 27654167, abstract only): 3-mo female chinchilla, 4 fractured metatarsals (part of 2nd excised) → weight-bearing Day 9; union of 3rd–4th Day 35 (2/4 = 50%) & 3rd–5th Day 56 (3/4 = 75%)—one-foot site fractions, NOT population success rates |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Long S et al. (2023) — Case report: Diagnosis and treatment of a chinchilla's old radius and ulna fracture (Anim Dis · PMC10033294)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10033294/)

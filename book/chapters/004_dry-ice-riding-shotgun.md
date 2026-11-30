@@ -57,6 +57,13 @@ Second is the empathy trap. See a friend slumped over a steering wheel and every
 | **Cardiac Trajectory** | Bilateral chest-X-ray congestion; CK 97 → 286 IU/L (Day 2); echo EF 35% (basal hyperkinesis, apical akinesis/dyskinesis) → Day 3 EF 60% (+25 percentage points), V2–V6 T-wave inversions, non-obstructive angiography; discharged Day 4 |
 | **Audit Boundaries** | Ambient cabin CO₂ %, dry-ice mass, drive duration, catecholamines, cardiac MRI & long-term follow-up not reported; non-standard printed units for lactate/troponin T/CK-MB intentionally omitted; coworker anecdotes unconfirmed by testing |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Inoue H et al. (2021) — Takotsubo Cardiomyopathy Caused by Carbon Dioxide Intoxication (Cureus · PMID 33936890)](https://pubmed.ncbi.nlm.nih.gov/33936890/)

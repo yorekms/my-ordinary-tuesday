@@ -54,6 +54,13 @@ In unidentified-remains and disaster-victim reconciliation under INTERPOL DVI st
 | **Clinical MRI & Intraoral Corrosion Hazards** | 47.36 g/kg (4.74%) ferromagnetic Ni+Fe inside ‘gold-looking’ Cu-Al bronze bridges causes severe head/neck MRI susceptibility artifacts and potential RF heating; intraoral galvanic corrosion leaches allergenic Ni and Cu ions |
 | **FDA MR Safety & INTERPOL DVI Standards** | Screen fixed foreign dental bridges before MRI (remove partial dentures pre-Zone IV, provide squeeze-ball + MARS); maintain personal dental-alloy records; confirm unidentified dental alloys via non-destructive XRF before DVI exclusion |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic ED-XRF Study:** [Oliveira-Santos I, Gomes RAMP, Coelho C, Gil F, Cunha E, Baptista IP, Ferreira MT (2024) — All that glitters is not gold: X-ray fluorescence analysis of a fixed dental prosthesis from Colecção de Esqueletos Identificados Século XXI, Portugal (CEI/XXI) (Int J Legal Med 138(2):685–691 · PMID 37347275 · PMC10861605 · doi: 10.1007/s00414-023-03048-4)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10861605/)

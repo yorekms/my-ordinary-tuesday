@@ -55,6 +55,13 @@ Modern guidelines therefore pair scheduled imaging with maternal vigilance. UK N
 | **Placental Plumbing** | Single disc with roughly symmetrical territories, superficial bidirectional AAAs + uncompensated deep cotyledon AVAs (two donors A/C → one recipient B); donor immature edematous villi vs. recipient congested villi with degenerated syncytiotrophoblast nodules |
 | **Landmark Trial & Guidelines** | Senat et al. (2004, NEJM · PMID 15238624): 142 twins <26w — laser vs. amnioreduction 76% vs. 56% ≥1-twin 28-day survival (RR double demise 0.63, 95% CI 0.25–0.93; NOT directly generalizable to 32w triplets); NICE NG137 mandates scans q14d from 16w |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Long et al. (2017) — Intrauterine fetal death in triplet gestation caused by feto-fetal transfusion syndrome: a case report (Forensic Sci Res · PMC6197143)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6197143/)

@@ -60,6 +60,13 @@ Current FDA guidance for MoM hips (distinct in scope from Stepien’s revised me
 | **Post-Removal Course (Stabilization ≠ Cure)** | Prosthesis removed and necrotic debris cleared. At 6 months: cobalt 61.72 µg/L, chromium 23.97 µg/L (still elevated; specimen matrix/method unspecified). Neuropathy, hearing loss, and visual decline stabilized without documented hearing restoration or LVEF normalization. At 2 years: repeat plasma lactate (shifted label from serum), plasma acylcarnitines, and urine organic acids reported as unremarkable (numeric values unpublished) |
 | **2013 Asymptomatic MoM Cohort Audit** | Langton DJ et al. (2013), BMJ Open (PMID 23482990 · PMC3612810): Single-center retrospective audit (not RCT/prospective trial) of 299 initially asymptomatic, X-ray-normal MoM hip resurfacings across 278 people (246 ASR, 53 BHR across different surgeon eras). 41/299 (~13.7%) all-cause revisions; 40/299 (~13.4%) ARMD revisions; 1 unrelated. Cannot divide 41 joints by 278 patients; variable-follow-up proportions are NOT annualized odds or systemic toxicity prevalence |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Stepien KM, Abidin Z, Lee G, Cullen R, Logan P (2018) — Metallosis mimicking a metabolic disorder: a case report (Molecular Genetics and Metabolism Reports · PMID 30271721 · PMC6159344 · doi: 10.1016/j.ymgmr.2018.09.005)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6159344/)

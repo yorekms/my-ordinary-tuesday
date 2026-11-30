@@ -55,6 +55,13 @@ Put cooked rice and pasta in shallow containers inside the refrigerator promptly
 | **Synaptic Mechanism** | Botulinum protease cleaves SNARE vesicle-fusion proteins at neuromuscular junctions → descending cranial-nerve & respiratory flaccid paralysis |
 | **Prevention Anchor** | Refrigerate cooked starches within 2 h (rapid cooling); use calibrated USDA pressure canning (≥240°F / 116°C) for all low-acid home-canned foods |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Podcast Transcript:** [Ep C126 Verbatim Transcript in Google Drive (3,556 words)](https://drive.google.com/file/d/1IDvYqTazAW4cVp9Lq_LIgtWNTSkxYTfU/view)

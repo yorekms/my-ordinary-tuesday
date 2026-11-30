@@ -58,6 +58,13 @@ Biology explains the hazard cleanly. Chlorine fluctuates in warm building pipes,
 | **Histology & Assay** | Perivascular trophozoites negative for human CD45/CD68 IHC; Qvarnstrom et al. (2006), J Clin Microbiol (PMID 17021087 · PMC1594764) validated multiplex 18S rRNA PCR on 22 cultured strains + 9 clinical specimens (incl. 1 horse; 3/9 = 33.3% N. fowleri; 9/9 IFA, 8/8 culture) |
 | **Exposure Boundary** | Family confirmed ZERO freshwater swimming; daily nasal irrigation with holiday tap water + 1 tbsp table salt → proven organism in brain vs suspected tap-water source (no positive holiday water assay) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Stubhaug et al. (2016) — Fatal primary amoebic meningoencephalitis in a Norwegian tourist returning from Thailand (JMM Case Rep · PMC5330229)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5330229/)

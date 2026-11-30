@@ -964,12 +964,383 @@
         '<rect x="20" y="208" width="680" height="44" rx="7" fill="#181B20"/>' +
         '<text x="360" y="235" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">YELLOW EYES + DARK TEA URINE AFTER FAVA BEANS OR NEW DRUGS = EMERGENCY HEMOLYSIS WORKUP.</text>' +
         '</svg>'
+    },
+
+    /* 31. Leptospirosis One-Medicine Shared Household Clue (#265) */
+    'patient-in-other-clinic-leptospirosis': {
+      badge: 'FORENSIC INFOGRAPHIC · ONE-MEDICINE DIAGNOSTIC BRIDGE',
+      title: 'One Household, Two Species, Two Charts: Why Asking About the Dog Solves Culture-Negative Shock',
+      caption: 'Leptospira interrogans fails to grow in standard routine blood-culture flasks while driving 70/50 hypotensive shock and hepatic-renal failure—often days after the family dog visited a veterinary clinic for the exact same spirochete.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One-Medicine diagram linking veterinary canine leptospirosis chart and human ICU culture-negative shock">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="212" height="172" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<text x="34" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#57534E">01 · VET CLINIC CHART</text>' +
+        '<text x="34" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Sick Household Dog</text>' +
+        '<text x="34" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Standing water / rodent</text>' +
+        '<text x="34" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  urine exposure in yard</text>' +
+        '<text x="34" y="130" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#B41C1C">• Sheds live spirochetes</text>' +
+        '<text x="34" y="146" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  in urine; filed separately</text>' +
+        '<text x="34" y="162" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  from human hospital EHR</text>' +
+        '<text x="243" y="108" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#B41C1C">⇄</text>' +
+        '<rect x="254" y="20" width="212" height="172" rx="8" fill="#FDF2F2" stroke="#B41C1C" stroke-width="1.6"/>' +
+        '<text x="268" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">02 · HUMAN ER BLINDSPOT</text>' +
+        '<text x="268" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">70/50 Shock · Silent Flasks</text>' +
+        '<text x="268" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• Mucous membrane / skin</text>' +
+        '<text x="268" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  micro-abrasion entry</text>' +
+        '<text x="268" y="130" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">• Routine blood cultures</text>' +
+        '<text x="268" y="146" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  stay NEGATIVE; AKI +</text>' +
+        '<text x="268" y="162" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  jaundice + conjunctivae</text>' +
+        '<text x="477" y="108" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#181B20">→</text>' +
+        '<rect x="488" y="20" width="212" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="502" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">03 · 60-SECOND BRIDGE</text>' +
+        '<text x="502" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">1. Volunteer pet illness</text>' +
+        '<text x="502" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   immediately at triage.</text>' +
+        '<text x="502" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">2. Order urine/blood PCR</text>' +
+        '<text x="502" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   + empiric doxy/ceftriaxone.</text>' +
+        '<text x="502" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Gloves when cleaning</text>' +
+        '<text x="502" y="170" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   pet urine; vaccinate dogs.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">FEVER + JAUNDICE/KIDNEY INJURY + SICK PET AT HOME = NAME LEPTOSPIROSIS BEFORE CULTURES RETURN.</text>' +
+        '</svg>'
+    },
+
+    /* 32. Bongkrekic Acid Mitochondrial Lock (#266) */
+    'mushroom-that-outlasted-boiling-bongkrekic': {
+      badge: 'FORENSIC INFOGRAPHIC · HEAT-STABLE MITOCHONDRIAL LOCK',
+      title: 'Why a Rolling Boil Kills the Bacteria—Yet Leaves Bongkrekic Acid 100% Armed',
+      caption: 'Room-temperature soaking of wood-ear fungi or wet fermented corn/coconut lets Burkholderia gladioli pv. cocovenenans secrete odorless bongkrekic acid—which survives 100 °C boiling and locks mitochondrial ANT carriers shut.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing bongkrekic acid surviving 100 degree Celsius boiling and locking mitochondrial ANT carrier">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="212" height="172" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<text x="34" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#57534E">01 · COUNTERTOP SOAK</text>' +
+        '<text x="34" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Warm Multi-Day Soaking</text>' +
+        '<text x="34" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Dried Auricularia / Tremella</text>' +
+        '<text x="34" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  or wet corn/coconut batter</text>' +
+        '<text x="34" y="130" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#B41C1C">• No sour smell, slime,</text>' +
+        '<text x="34" y="146" font-family="Inter,sans-serif" font-size="10.5" fill="#B41C1C">  or off-taste warning</text>' +
+        '<rect x="254" y="20" width="212" height="172" rx="8" fill="#FDF2F2" stroke="#B41C1C" stroke-width="1.6"/>' +
+        '<text x="268" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">02 · 100 °C BOIL FAILS</text>' +
+        '<text x="268" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">ANT Carrier “m-State” Lock</text>' +
+        '<text x="268" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• Boiling kills Burkholderia</text>' +
+        '<text x="268" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  cells—NOT preformed toxin</text>' +
+        '<text x="268" y="130" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">• Blocks mitochondrial ATP</text>' +
+        '<text x="268" y="146" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  export → fulminant liver,</text>' +
+        '<text x="268" y="162" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  brain &amp; heart shutdown</text>' +
+        '<rect x="488" y="20" width="212" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="502" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">03 · KITCHEN HARD RULE</text>' +
+        '<text x="502" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">1. Rehydrate dried fungi</text>' +
+        '<text x="502" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   in clean bowl ≤2–4h in</text>' +
+        '<text x="502" y="102" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   refrigerator (≤4 °C).</text>' +
+        '<text x="502" y="128" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">2. Toss overnight room-temp</text>' +
+        '<text x="502" y="144" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   soaks &amp; wet-fermented dough.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">NO ANTIDOTE EXISTS FOR BONGKREKIC ACID—NEVER REHYDRATE FUNGI OVERNIGHT AT ROOM TEMPERATURE.</text>' +
+        '</svg>'
+    },
+
+    /* 33. Colocynth Gourd Mucosal Strip & Post-Vomiting Shock (#267) */
+    'bitter-remedy-in-gourd-colocynth': {
+      badge: 'FORENSIC INFOGRAPHIC · CUCURBITACIN CAPILLARY COLLAPSE',
+      title: 'Why “The Vomiting Finally Stopped” Can Signal 60/40 Hypovolemic Shock',
+      caption: 'Citrullus colocynthis (bitter apple) and toxic bitter gourds pack cytotoxic cucurbitacins that shear intestinal mucosa and open capillary beds—draining intravascular volume until the patient is too depleted to vomit.',
+      svg:
+        '<svg viewBox="0 0 720 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline showing colocynth cucurbitacin mucosal stripping leading from quiet post-emesis exhaustion to 60 over 40 shock">' +
+        '<rect width="720" height="275" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">THE BITTER GOURD DECEPTION</text>' +
+        '<text x="36" y="70" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#18181B">Cucurbitacin Mucosal Shear</text>' +
+        '<text x="36" y="96" font-family="Inter,sans-serif" font-size="11" fill="#44403C">• Folk tea / bitter squash / gourd</text>' +
+        '<text x="36" y="112" font-family="Inter,sans-serif" font-size="11" fill="#44403C">  remedy strips gut epithelium →</text>' +
+        '<text x="36" y="128" font-family="Inter,sans-serif" font-size="11" fill="#B41C1C" font-weight="700">  bloody colitis + capillary leak.</text>' +
+        '<text x="36" y="152" font-family="Inter,sans-serif" font-size="11" fill="#7F1D1D">• Quiet drowsiness = 60/40 mmHg</text>' +
+        '<text x="36" y="168" font-family="Inter,sans-serif" font-size="11" fill="#7F1D1D">  vascular collapse, NOT recovery.</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">BITTER RULE &amp; RESUSCITATION</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. SPIT OUT bitter squash, zucchini,</text>' +
+        '<text x="388" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   bottle gourd, or colocynth teas.</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Cooking does NOT neutralize</text>' +
+        '<text x="388" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   cucurbitacin triterpenoids.</text>' +
+        '<text x="388" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Early IV crystalloid + pressors</text>' +
+        '<text x="388" y="170" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   before blood pressure craters.</text>' +
+        '<rect x="20" y="208" width="680" height="44" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="235" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">IF ANY SQUASH, GOURD, OR HERBAL BREW TASTES HARSHLY BITTER, SPIT IT OUT—NEVER SWALLOW.</text>' +
+        '</svg>'
+    },
+
+    /* 34. Rope Shear & Harness Suspension Trauma (#268) */
+    'harness-and-sudden-drop-suspension': {
+      badge: 'FORENSIC INFOGRAPHIC · SUBSURFACE SHEAR & SUSPENSION SHOCK',
+      title: 'Two Rope Traps: Sliced Viscera Under Unbroken Skin & Motionless Harness Syncope',
+      caption: 'Compliant skin stretches over a narrow waist rope while muscle and bowel transect underneath; meanwhile, hanging motionless in even a full harness traps venous blood in the legs and triggers abrupt vagal collapse.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dual panel diagram comparing dynamic waist-rope internal organ shear beneath intact skin and motionless harness suspension shock">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="220" height="172" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<text x="34" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">TRAP A · WAIST-ROPE DROP</text>' +
+        '<text x="34" y="68" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Intact Skin ≠ Intact Gut</text>' +
+        '<text x="34" y="92" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Elastic dermis rebounds</text>' +
+        '<text x="34" y="108" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  with minimal bruising</text>' +
+        '<text x="34" y="128" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#B41C1C">• Underlying rectus muscle</text>' +
+        '<text x="34" y="144" font-family="Inter,sans-serif" font-size="10.5" fill="#B41C1C">  &amp; small bowel transected</text>' +
+        '<text x="34" y="160" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  against lumbar spine</text>' +
+        '<rect x="252" y="20" width="220" height="172" rx="8" fill="#FDF2F2" stroke="#B41C1C" stroke-width="1.6"/>' +
+        '<text x="266" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">TRAP B · HANGING STILL</text>' +
+        '<text x="266" y="68" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">Silent Vagal Cliff (Min)</text>' +
+        '<text x="266" y="92" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• No muscle pump → leg</text>' +
+        '<text x="266" y="108" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  venous pooling + groin</text>' +
+        '<text x="266" y="124" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  strap compression</text>' +
+        '<text x="266" y="144" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">• Abrupt Bezold–Jarisch</text>' +
+        '<text x="266" y="160" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  bradycardia &amp; blackout</text>' +
+        '<rect x="484" y="20" width="216" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="498" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">RESCUE &amp; HARNESS RULES</text>' +
+        '<text x="498" y="68" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">1. Never use single waist</text>' +
+        '<text x="498" y="84" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   ropes for fall arrest.</text>' +
+        '<text x="498" y="110" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">2. Deploy trauma straps</text>' +
+        '<text x="498" y="126" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   &amp; pump legs / lift knees.</text>' +
+        '<text x="498" y="152" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Lower within minutes;</text>' +
+        '<text x="498" y="168" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   CT any rope-arrested belly.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">A HARNESS ARREST IS THE START OF A TIMED MEDICAL EMERGENCY—NEVER HANG MOTIONLESS.</text>' +
+        '</svg>'
+    },
+
+    /* 35. Nitric Acid / NO2 Low-Solubility Delayed ARDS (#270) */
+    'eight-hours-after-cough-nitric-acid': {
+      badge: 'FORENSIC INFOGRAPHIC · GAS WATER-SOLUBILITY TRAP',
+      title: '97% Oxygen at Noon, ICU ARDS at Midnight: Why Nitric Fumes Skip the Throat',
+      caption: 'High-solubility gases (ammonia, HCl) burn the nose immediately and force escape. Low-solubility nitrogen dioxide (NO2) glides past an unhurt throat to dissolve slowly into deep alveolar fluid hours later.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram comparing upper airway warning of soluble gases with delayed alveolar pulmonary edema of low-solubility nitrogen dioxide">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">LOW SOLUBILITY = SILENT ALARM</text>' +
+        '<text x="36" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Hour 0–2: “Just a Brief Cough”</text>' +
+        '<text x="36" y="92" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Throat unswollen · SpO₂ 97% · clear CXR</text>' +
+        '<text x="36" y="120" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">Hour 8–48: Alveolar Acid Flood</text>' +
+        '<text x="36" y="142" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• NO₂ + alveolar water → HNO₃ + HNO₂</text>' +
+        '<text x="36" y="158" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">• Type I pneumocytes shred → P/F 105 ARDS</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">24–48 HOUR OBSERVATION RULE</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. Reddish-brown fumes (acid + metal,</text>' +
+        '<text x="388" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   silage, blasting) = evacuate immediately.</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. NEVER clear on a normal Hour-1</text>' +
+        '<text x="388" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   oximeter or initial chest X-ray.</text>' +
+        '<text x="388" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Strict rest + 24–48h monitoring.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">NITRIC OXIDE / PHOSGENE / SILO GAS CAN DROWN LUNGS 8–24 HOURS AFTER AN EASY WALK HOME.</text>' +
+        '</svg>'
+    },
+
+    /* 36. Commotio Cordis & 30-Second Cerebral Reserve (#271) */
+    'thirty-seconds-on-pitch-vf-arrest': {
+      badge: 'FORENSIC INFOGRAPHIC · COMMOTIO CORDIS & CEREBRAL RESERVE',
+      title: '10–30 Milliseconds on the T-Wave Upslope—and Why VF Victims Can Still Walk',
+      caption: 'A blunt chest blow during the 10–30 ms T-wave upslope triggers instant ventricular fibrillation without structural damage, while residual cerebral oxygen can sustain brief purposeful steps or speech before collapse.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ECG timing diagram of commotio cordis T-wave upslope window and immediate AED defibrillation survival chain">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="336" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">THE 20-MILLISECOND ELECTRICAL WINDOW</text>' +
+        '<path d="M 40 112 L 85 112 Q 96 98 107 112 L 122 112 L 130 124 L 142 58 L 154 132 L 166 112 L 194 112 Q 214 74 234 112 L 250 112" fill="none" stroke="#18181B" stroke-width="2.2"/>' +
+        '<rect x="196" y="68" width="22" height="50" rx="3" fill="#B41C1C" fill-opacity="0.22" stroke="#B41C1C" stroke-dasharray="3 2"/>' +
+        '<path d="M 250 112 L 260 88 L 270 132 L 280 84 L 290 134 L 300 90 L 310 130 L 322 92" fill="none" stroke="#B41C1C" stroke-width="2.2"/>' +
+        '<text x="36" y="154" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#B41C1C">• T-wave upslope hit → K_ATP stretch → VF</text>' +
+        '<text x="36" y="172" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• ~10–30s brain O₂ reserve allows brief steps!</text>' +
+        '<rect x="376" y="20" width="324" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="392" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">SIDELINE 3-MINUTE AED PROTOCOL</text>' +
+        '<text x="392" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. Collapse after chest impact = VF</text>' +
+        '<text x="392" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   until an AED proves otherwise.</text>' +
+        '<text x="392" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Do NOT lose 60s to “wind knocked</text>' +
+        '<text x="392" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   out” or agonal-gasp confusion.</text>' +
+        '<text x="392" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Immediate CPR + AED shock ≤3 min.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">WALKING OR SPEAKING FOR SECONDS AFTER CHEST IMPACT DOES NOT RULE OUT VENTRICULAR FIBRILLATION.</text>' +
+        '</svg>'
+    },
+
+    /* 37. Angle Grinder 288 km/h Unguarded Disc Physics (#272) */
+    'wheel-without-the-guard-angle-grinder': {
+      badge: 'FORENSIC INFOGRAPHIC · ROTATIONAL BALLISTICS (80.1 m/s)',
+      title: '288 km/h at Cheek Level: What Happens the Instant a Grinder Guard Comes Off',
+      caption: 'At 13,300 RPM, a 115 mm angle-grinder rim spins at 80.1 m/s (~288 km/h). Removing the steel guard to squeeze on a larger, lower-RPM-rated disc turns binding kickback into tangential shrapnel.',
+      svg:
+        '<svg viewBox="0 0 720 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Physics diagram of unguarded 13,300 RPM angle grinder overspeeding an oversized disc into 288 kilometer per hour fragments">' +
+        '<rect width="720" height="275" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">OVERSPEED CENTRIFUGAL FAILURE</text>' +
+        '<text x="36" y="72" font-family="Newsreader,Georgia,serif" font-size="20" font-weight="700" fill="#18181B">v = ωr = 80.1 m/s (288 km/h)</text>' +
+        '<text x="36" y="98" font-family="Inter,sans-serif" font-size="11" fill="#44403C">• Small grinder = 11,000–13,300 RPM.</text>' +
+        '<text x="36" y="116" font-family="Inter,sans-serif" font-size="11" fill="#B41C1C" font-weight="700">• Larger discs carry LOWER max-RPM</text>' +
+        '<text x="36" y="132" font-family="Inter,sans-serif" font-size="11" fill="#B41C1C" font-weight="700">  ratings (hoop stress scales with ω²r²).</text>' +
+        '<text x="36" y="154" font-family="Inter,sans-serif" font-size="11" fill="#7F1D1D">• Safety glasses alone fail high-energy</text>' +
+        '<text x="36" y="170" font-family="Inter,sans-serif" font-size="11" fill="#7F1D1D">  disc wedges aimed at face &amp; neck.</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">FOUR NON-NEGOTIABLE WORKSHOP LAWS</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. NEVER remove the steel wheel guard.</text>' +
+        '<text x="388" y="94" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Disc RPM ≥ Tool RPM on nameplate.</text>' +
+        '<text x="388" y="118" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">3. Zero toothed wood-saw blades on</text>' +
+        '<text x="388" y="134" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   handheld high-RPM grinders.</text>' +
+        '<text x="388" y="158" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">4. ANSI Z87.1+ goggles + full shield.</text>' +
+        '<rect x="20" y="208" width="680" height="44" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="235" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">IF A DISC ONLY FITS BY TAKING THE GUARD OFF, YOU JUST BUILT A CENTRIFUGAL FRAGMENTATION WEAPON.</text>' +
+        '</svg>'
+    },
+
+    /* 38. Extraluminal Migrating Fish Bone (#275) */
+    'bone-beyond-the-scope-fish-bone': {
+      badge: 'FORENSIC INFOGRAPHIC · EXTRALUMINAL SHARPS MIGRATION',
+      title: 'Why an Endoscope Sees Nothing When a Fish Bone Walks Outside the Esophagus',
+      caption: 'Swallowing peristalsis can drive a sharp 2.5 cm fish bone completely through the esophageal wall so mucosa closes behind it—leaving endoscopy blind while the bone migrates into the carotid sheath or recurrent laryngeal nerve.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section diagram showing fish bone migrating completely outside esophageal lumen toward thyroid and recurrent laryngeal nerve">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="212" height="172" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<text x="34" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#57534E">01 · SWALLOWING DRIVE</text>' +
+        '<text x="34" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Bread/Rice “Chaser” Myth</text>' +
+        '<text x="34" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Heavy food boluses &amp;</text>' +
+        '<text x="34" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  peristalsis piston the</text>' +
+        '<text x="34" y="126" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#B41C1C">  2.5 cm needle-like bone</text>' +
+        '<text x="34" y="142" font-family="Inter,sans-serif" font-size="10.5" fill="#B41C1C">  through muscularis</text>' +
+        '<rect x="254" y="20" width="212" height="172" rx="8" fill="#FDF2F2" stroke="#B41C1C" stroke-width="1.6"/>' +
+        '<text x="268" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">02 · CLEAN-SCOPE ILLUSION</text>' +
+        '<text x="268" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">Outside the Camera Pipe</text>' +
+        '<text x="268" y="94" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• Mucosa heals over entry;</text>' +
+        '<text x="268" y="110" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  laryngoscopy &amp; EGD look</text>' +
+        '<text x="268" y="126" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">  reassuringly empty</text>' +
+        '<text x="268" y="146" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• Day 7: hoarse voice /</text>' +
+        '<text x="268" y="162" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">  vocal cord palsy / carotid</text>' +
+        '<rect x="488" y="20" width="212" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="502" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">03 · IMAGING PROTOCOL</text>' +
+        '<text x="502" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">1. NEVER swallow bread or</text>' +
+        '<text x="502" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   rice to push a bone down.</text>' +
+        '<text x="502" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">2. Persistent pain / voice</text>' +
+        '<text x="502" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   change + negative scope</text>' +
+        '<text x="502" y="144" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#4ADE80">   = THIN-SLICE NECK CT.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">ENDOSCOPY ONLY INSPECTS THE INSIDE OF THE TUBE—NECK CT FINDS BONES THAT WALKED THROUGH THE WALL.</text>' +
+        '</svg>'
+    },
+
+    /* 39. Sudden Unexpected Postnatal Collapse (#287) */
+    'first-two-hours-on-the-chest-supc': {
+      badge: 'FORENSIC INFOGRAPHIC · SAFE SKIN-TO-SKIN POSITIONING',
+      title: 'Apgar 10 & Silent on the Chest: Protecting the First Two Hours of Life (SUPC)',
+      caption: 'During the first two hours after birth, high perinatal prostaglandin E2 blunts newborn CO2/hypoxia respiratory arousal—so prone nose-and-mouth burial against skin, bedding, or a distracted caregiver occurs in total silence.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Safe newborn skin-to-skin airway positioning checklist during the first two hours after birth">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">WHY HEALTHY NEWBORNS DON’T CRY OUT</text>' +
+        '<text x="36" y="70" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="700" fill="#18181B">Perinatal PGE₂ Arousal Blunting</text>' +
+        '<text x="36" y="96" font-family="Inter,sans-serif" font-size="11" fill="#44403C">• Peak incidence: first 2 hours of life</text>' +
+        '<text x="36" y="112" font-family="Inter,sans-serif" font-size="11" fill="#44403C">  (483,284-birth cohort data).</text>' +
+        '<text x="36" y="134" font-family="Inter,sans-serif" font-size="11" fill="#B41C1C" font-weight="700">• Prone face-down seal + flexed neck</text>' +
+        '<text x="36" y="150" font-family="Inter,sans-serif" font-size="11" fill="#B41C1C" font-weight="700">  + exhausted parent / phone distraction</text>' +
+        '<text x="36" y="166" font-family="Inter,sans-serif" font-size="11" fill="#7F1D1D">  → silent bradycardic hypoxia.</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">SKIN-TO-SKIN 5-POINT CHECKLIST</text>' +
+        '<text x="388" y="68" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">✓ Face fully visible; nose &amp; mouth FREE</text>' +
+        '<text x="388" y="90" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">✓ Head turned to one side, neck straight</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">✓ Shoulders &amp; chest flat against parent</text>' +
+        '<text x="388" y="134" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">✓ Parent awake &amp; semi-reclined (not flat)</text>' +
+        '<text x="388" y="156" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">✓ If sleepy → move baby to flat crib!</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">SKIN-TO-SKIN IS WONDERFUL WHEN AWAKE &amp; WATCHED—DEADLY WHEN A NEWBORN’S NOSE PRESSES FLAT.</text>' +
+        '</svg>'
+    },
+
+    /* 40. Canine Iceberg Bite Mechanics (#290) */
+    'bite-marks-that-cleared-the-suspect-dogs': {
+      badge: 'FORENSIC INFOGRAPHIC · “ICEBERG BITE” THORACIC MECHANICS',
+      title: 'Fourteen 8 mm Punctures Over a Collapsed Lung: The Canine “Iceberg Bite”',
+      caption: 'Elastic skin slides with canine teeth to leave deceptively minor 7–10 mm oval holes while high-force jaw compression and shaking shear underlying intercostal muscles, ribs, and pleura.',
+      svg:
+        '<svg viewBox="0 0 720 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section diagram of canine iceberg bite showing small 8 millimeter skin punctures concealing deep intercostal and pleural perforation">' +
+        '<rect width="720" height="275" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">SURFACE vs. DEEP TISSUE REALITY</text>' +
+        '<text x="36" y="70" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#18181B">Surface Layer: 7–10 mm Oval Holes</text>' +
+        '<text x="36" y="90" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">• Mobile dermis glides with canine crown;</text>' +
+        '<text x="36" y="106" font-family="Inter,sans-serif" font-size="10.5" fill="#44403C">  minimal external bleeding fools triage.</text>' +
+        '<text x="36" y="132" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#B41C1C">Deep Layer: Torn Intercostals &amp; Lung</text>' +
+        '<text x="36" y="152" font-family="Inter,sans-serif" font-size="10.5" fill="#7F1D1D">• Jaw crush + lateral shake rips muscle,</text>' +
+        '<text x="36" y="168" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#7F1D1D">  cracks ribs &amp; triggers pneumothorax.</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">HUMAN &amp; VET ER TRIAGE PROTOCOL</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. NEVER judge a chest, neck, or belly</text>' +
+        '<text x="388" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   dog bite by skin hole diameter.</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Image thorax/abdomen immediately</text>' +
+        '<text x="388" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   for free air, effusion, or herniation.</text>' +
+        '<text x="388" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Irrigate deep tracks; never suture</text>' +
+        '<text x="388" y="170" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   contaminated puncture pockets tight.</text>' +
+        '<rect x="20" y="208" width="680" height="44" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="235" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">EVERY CHEST OR NECK BITE IS AN “ICEBERG WOUND”—IMAGE FOR PNEUMOTHORAX EVEN IF SKIN LOOKS MINOR.</text>' +
+        '</svg>'
+    },
+
+    /* 41. 5F-ADB Synthetic Cannabinoid 290x Potency & Screen Blindspot (#291) */
+    'vape-liquid-off-the-standard-screen-5f-adb': {
+      badge: 'FORENSIC INFOGRAPHIC · RECEPTOR POTENCY & IMMUNOASSAY GAP',
+      title: '290× Stronger Than THC—and 100% Invisible to a Routine Urine Cannabis Screen',
+      caption: 'Unlabeled e-liquids spiked with synthetic indazole carboxamides like 5F-ADB act as subnanomolar full CB1 agonists (EC50 0.59 nM vs partial-agonist THC at 171 nM) while sharing zero antibody cross-reactivity with THC-COOH strips.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of partial agonist THC versus 290-fold more potent full agonist 5F-ADB and negative routine urine immunoassay">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">CB₁ RECEPTOR EFFICACY CLIFF</text>' +
+        '<rect x="36" y="58" width="296" height="44" rx="6" fill="#F3F1EC" stroke="#D1CCC2"/>' +
+        '<text x="48" y="76" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#18181B">Δ⁹-THC · Partial Agonist (EC₅₀ 171 nM)</text>' +
+        '<text x="48" y="92" font-family="Inter,sans-serif" font-size="10" fill="#57534E">Detected on standard THC-COOH urine screen ✓</text>' +
+        '<rect x="36" y="112" width="296" height="64" rx="6" fill="#FDF2F2" stroke="#B41C1C" stroke-width="1.5"/>' +
+        '<text x="48" y="132" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#B41C1C">5F-ADB · FULL Agonist (EC₅₀ 0.59 nM = 290×)</text>' +
+        '<text x="48" y="150" font-family="Inter,sans-serif" font-size="10" fill="#7F1D1D">Coronary spasm / tachyarrhythmia / seizure</text>' +
+        '<text x="48" y="166" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#B41C1C">Routine THC urine immunoassay = NEGATIVE ✗</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">BEDSLIDE &amp; VAPE SAFETY RULES</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. BRING THE ACTUAL VAPE BOTTLE / POD</text>' +
+        '<text x="388" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   to the ER for LC-MS/MS tox testing.</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Never dismiss acute chest pain after</text>' +
+        '<text x="388" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   vaping because a rapid drug cup is clean.</text>' +
+        '<text x="388" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Zero unsealed street “CBD/THC” oils.</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">A NEGATIVE RAPID DRUG SCREEN NEVER CLEARS UNLABELED VAPE LIQUID—SAVE THE CARTRIDGE FOR LC-MS/MS.</text>' +
+        '</svg>'
+    },
+
+    /* 42. Subglottic Poiseuille Resistance 1/r^4 & Chest X-Ray Blindzone (#295) */
+    'tumor-behind-the-teenage-collapse-ales': {
+      badge: 'FORENSIC INFOGRAPHIC · POISEUILLE 1/r⁴ AIRWAY CLIFF',
+      title: '99% Oxygen on Wednesday, Asphyxia on Friday: Subglottic Obstruction Above the Chest X-Ray',
+      caption: 'Because laminar airway resistance scales with 1/r⁴, losing half the subglottic radius multiplies breathing work 16-fold while resting SpO2 and lower-lung chest X-rays still look deceptively normal.',
+      svg:
+        '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Poiseuille fourth-power airway resistance diagram showing subglottic obstruction above standard chest X-ray field">' +
+        '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+        '<rect x="20" y="20" width="328" height="172" rx="8" fill="#FFF" stroke="#F5C6C6" stroke-width="1.6"/>' +
+        '<text x="36" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">HAGEN–POISEUILLE LAW (R ∝ 1 / r⁴)</text>' +
+        '<circle cx="88" cy="108" r="34" fill="#F3F1EC" stroke="#18181B" stroke-width="2"/>' +
+        '<text x="88" y="112" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#18181B">100% r = 1× R</text>' +
+        '<circle cx="236" cy="108" r="34" fill="#FDF2F2" stroke="#B41C1C" stroke-width="2"/>' +
+        '<circle cx="236" cy="108" r="14" fill="#FFF" stroke="#B41C1C" stroke-width="2"/>' +
+        '<text x="236" y="158" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#B41C1C">50% r = 16× R · 25% r = 256× R!</text>' +
+        '<text x="36" y="178" font-family="Inter,sans-serif" font-size="10" fill="#44403C">Sits ABOVE clavicles → missed on routine CXR!</text>' +
+        '<rect x="372" y="20" width="328" height="172" rx="8" fill="#181B20"/>' +
+        '<text x="388" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">FIXED UPPER-AIRWAY RED FLAGS</text>' +
+        '<text x="388" y="70" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FCA5A5">1. “Asthma” unresponsive to inhalers</text>' +
+        '<text x="388" y="86" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   with inspiratory/biphasic stridor.</text>' +
+        '<text x="388" y="112" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#FFF">2. Request flow-volume loops (flattened</text>' +
+        '<text x="388" y="128" font-family="Inter,sans-serif" font-size="10.5" fill="#D6D3D1">   inspiratory/expiratory plateau) +</text>' +
+        '<text x="388" y="144" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#4ADE80">3. Direct laryngoscopy / neck CT!</text>' +
+        '<rect x="20" y="208" width="680" height="46" rx="7" fill="#181B20"/>' +
+        '<text x="360" y="236" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#FCA5A5">NOISY THROAT BREATHING THAT IGNORES ALBUTEROL IS NOT ASTHMA—LOOK ABOVE THE CHEST X-RAY.</text>' +
+        '</svg>'
     }
   };
 
   /* ========================================================================
      DYNAMIC FORENSIC CASE MECHANISM BLUEPRINT (FOR EVERY OTHER STORY!)
-     Guarantees 100% of all 136 stories has a crisp, tailored vector visual!
+     Guarantees 100% of all 295+ stories has a crisp, tailored vector visual!
      ======================================================================== */
   var PART_META = {
     garage:   { tag: 'WORKSHOP PHYSICS BLUEPRINT', accent: '#B41C1C', icon: '⚡' },

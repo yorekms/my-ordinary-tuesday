@@ -55,6 +55,13 @@ If they lose consciousness, lower them safely and start CPR beginning with chest
 | **Historical 2006 Baseline** | 2006 forensic abstract (1993–2002, 44 food-asphyxia deaths: 1 infant, 43 adults): 22/44 (50%) in nursing homes (autopsy denominator, not resident risk); 27 neuro/psych history & 27 missing teeth (overlapping traits—do not sum to 54) |
 | **First-Aid & Caveats** | AHA 2025: alternate 5 back blows + 5 abdominal thrusts (chest thrusts if pregnant/unable to encircle), CPR compression-first if unresponsive; RCUK 2025: NO blind finger sweeps, mandatory post-thrust ER check; patent coronaries do not exclude arrhythmia, vagal arrest unproven |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Sonwani et al. (2025) — Café Coronary Deaths: Medicolegal Observations From a Tertiary Care Center (Cureus · PMID 41479468)](https://pubmed.ncbi.nlm.nih.gov/41479468/)

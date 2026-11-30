@@ -53,6 +53,13 @@ Never cut brodifacoum therapy to a 7–10-day warfarin course—dogs require 28 
 | **1.99-Å Clamp & K₃ Toxicity** | Liu S, Li W et al. (2021, Science, PMID 33154105 · PDB 6WVH, 1.99 Å): ~14-Å tail locks Phe55/Phe63/Phe87 VKORC1 tunnel (canine >88% conserved); K₁ + fat boosts bioavailability 4–5× (IV ≤1 mg/min vs Cremophor ~3/10,000); K₃ (menadione) causes Heinz-body hemolysis & renal necrosis (Rebhun et al. 1984, PMID 6735842) |
 | **Audit Boundary** | Transcript synthesizes the Labrador and 34-yr Illinois clinical intake trajectories alongside verified CDC MMWR outbreak, Rebhun (1984), Hadler (1975), and PDB 6WVH (+142 fusion-numbering offset in raw PDB coordinates) without standalone case-report DOIs for the individual intake files |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Crystal Structure:** [Liu S, Li W et al. (2021) — Structural basis of antagonizing the vitamin K catalytic cycle for anticoagulation (Science · PDB 6WVH · PMID 33154105)](https://doi.org/10.1126/science.abc5667)

@@ -53,6 +53,13 @@ Mechanically, a third-ventricle colloid cyst behaves like a loose rubber sink st
 | **Colloid Cyst Report** | Alzahrani et al. (2023), Egypt J Forensic Sci · 8F admitted with intense headaches, died pre-diagnosis; 1,700 g edematous brain + PAS+ third-ventricle mucoid cyst (queried colloid vs. enterogenous cyst); vitals/imaging not reported |
 | **Shared Diagnostic Trap** | All 3 bypass textbook expectations: normal-sized spleen + 99% SpO₂, 'stomach bug' retching without vomit, and 'migraine' headache that turns off when lying down |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Longi et al. (2025) — Splenic Rupture in Infectious Mononucleosis: A Case Report (Cureus · PMID 40322602 · PMC12049665)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12049665/)

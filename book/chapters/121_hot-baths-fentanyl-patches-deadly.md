@@ -57,6 +57,13 @@ Peeling off a patch stops fresh drug from entering the sponge; it never wrings o
 | **Re-Narcotization Clocks** | Stopped breathing again 45 min after stopping IV naloxone despite patch removal & skin wash; post-removal apparent serum fentanyl t½ ~17 h vs. naloxone t½ 60–90 min → required 24-h continuous IV naloxone for full neurological recovery |
 | **Audit Boundary** | Verbatim audio transcript cites no inline journal author, DOI, or PMID for the 62-yr emergency-medicine case, and renders the 1984 ALZA patent number/co-inventor with ASR distortion (omitted rather than guessed); internal md header ('Ep C112' vs. catalog 'Ep C113') preserved transparently |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Podcast Transcript:** [Ep C113 Verbatim Transcript in Google Drive (6,100 words)](https://drive.google.com/file/d/1ZMxiY7vPj7is5jK4F_zDg1O6fjB2p_-M/view)

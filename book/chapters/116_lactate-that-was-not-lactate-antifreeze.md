@@ -53,6 +53,13 @@ Two ICU dosing traps remain: CYP2E1 auto-induction (PDB 3E4E) slashes fomepizole
 | **2.20-Å ADH1B & CYP2E1 Structures** | PDB 1DEH (Davis GJ et al. 1996, J Biol Chem 271:17057–17061 · PMID 8663387; 2.20 Å): 4-substituted pyrazole bridges Zn376 (N1 2.12 Å) & NAD⁺ C4N (N2 1.78 Å), 4-methyl in Phe93/Leu116 (Ki ~0.1 µM); PDB 3E4E (CYP2E1): hour-48 auto-induction cuts fomepizole t½ from 15 h to 1.5–3 h |
 | **Audit Boundary** | 44-yr mechanic case is Ep 2053's structured bedside teaching case anchored to META 1999, EXTRIP dialysis thresholds (pH <7.15, glycolate >8–12 mmol/L, AKI), and verified PDB 1DEH/3E4E coordinates; note 1DEH uses 4-iodopyrazole as a heavy-atom structural isostere for 4-methylpyrazole |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Landmark Clinical Trial:** [Brent J et al., META Study Group (1999) — Fomepizole for the Treatment of Ethylene Glycol Poisoning (NEJM · PMID 10080812)](https://doi.org/10.1056/NEJM199903183401102)

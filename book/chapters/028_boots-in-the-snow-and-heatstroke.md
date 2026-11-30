@@ -57,6 +57,13 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 | **Heat Multi-Organ Clocks** | ED pH 7.24, lactate 8.06 mmol/L (<1.0 Day 2), HCO₃⁻ 14.8, K 3.37, Cr 149 µmol/L (eGFR 53 → 86 → 81); CK 247 → 3,745 U/L (15.2×); hs-TnI 0.38 → 3.87 ng/mL (3,870 ng/L) at 12 h; LVEF 60%; discharged Day 4 (pace/weather & rectal temp not reported) |
 | **Falmouth Race Cohort** | Stearns RL et al. (2024), J Athl Train 59(3):304–309 · DOI 10.4085/1062-6050-0065.23 · PMC10976335 · 180 new EHS (+274 prior = 454 total; 43.0% of 419 heat-tent visits); 180/180 (100%) survived with on-site cold-water immersion (age n=167, cooling time n=59) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper (Heat):** [Nguyen NX et al. (2025) — Exertional heat stroke with multiorgan dysfunction in a community sports event (IJEM · PMID 41272441 · PMC12777464)](https://doi.org/10.1186/s12245-025-01071-3)

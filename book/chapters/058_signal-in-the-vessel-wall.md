@@ -57,6 +57,13 @@ For patients and families, the CDC’s recognition prompts—confusion or disori
 | **Postmortem PCT Caveat** | Femoral blood (72 h PMI + 48 h frozen): 0.92 ng/mL (= 920 pg/mL = 0.92 µg/L); lab cutoff '0.5' printed without units; living 25–30 h half-life CANNOT back-calculate premortem level |
 | **Comparator & ICU Rules** | Tsokos et al. (2000, DOI 10.1007/s004149900105) lung cohort n = 37 (6 definite, 7 possible, 24 non-sepsis); 2026 SCCM guidelines (DOI 10.1097/CCM.0000000000007075): start antibiotics clinically without PCT; use PCT to stop after source control |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
+- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Bohnert et al. (2024) — Multiorgan immunohistochemical endothelial expression of E-selectin in sepsis (FSMP · PMC10944402)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10944402/)

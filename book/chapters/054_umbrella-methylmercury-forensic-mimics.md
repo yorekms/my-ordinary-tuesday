@@ -53,6 +53,13 @@ Thermodynamics misfired just as dangerously in a German cell. Potente and collea
 | **Hypothermic Sepsis vs. Henßge** | Potente S et al. (2024), IJLM (10.1007/s00414-024-03193-4 · PMC11164732): 59 kg prisoner alive on CCTV at 13:23, apneic 13:28, tricuspid endocarditis, Wischnewski spots, renal HSP70 +2/+3; invalidated 37.2 °C Henßge nomogram |
 | **Elder-Abuse CT & Pediatric BHB** | Zhou Y et al. (2025, PMC12302708): 66F & 57F elder abuse, 0% rib-palpation tenderness vs. multi-stage 3D chest CT fractures. Haghandish N et al. (2026, PMC12967725): 20/512 pediatric autopsies vitreous BHB 2.0–11.86 mmol/L (#1 infection; renal vacuoles p = 0.014) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Albers M et al. (2020) — Another umbrella murder? A rare case of Minamata disease (FSMP · PMC7449996)](https://doi.org/10.1007/s12024-020-00247-y)

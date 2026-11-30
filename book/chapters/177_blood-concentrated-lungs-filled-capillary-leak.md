@@ -58,6 +58,13 @@ Upstream prevention targets invisible aerosols rather than visible bites. Under 
 | **1993 Outbreak Series** | Duchin JS et al. (1994, N Engl J Med, PMID 8121458, abstract only): first 17 confirmed Four Corners cases (severe early-outbreak selection bias—NOT modern personal odds); 15/17 (88.2%, printed 88%) acute pulmonary edema; 13/17 (76.5%, printed 76%) died (keep denominator 17) |
 | **Public Health Guardrails** | CDC clinician brief (May 8, 2026): treat suspected HPS urgently before reference confirmation; CDC environmental guidance (May 13, 2024): seal entry points, remove food/shelter, never dry-sweep droppings/nests, use qualified pros (no DIY hazmat recipes); Andes virus note: strain spread varies geographically |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
+- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Sindu D et al. (2026) — A Case Report of Hantavirus Capillary Leak Syndrome in the Southwestern United States (Case Rep Infect Dis · PMID 42953741 · PMC13715490)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13715490/)

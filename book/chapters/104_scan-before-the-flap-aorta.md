@@ -53,6 +53,13 @@ Population averages save hundreds of patients from unnecessary CT radiation, and
 | **ADvISED Diagnostic Cohort** | Nazerian et al. (2018), Circulation (PMID 29030346; abstract scope): 1,850 suspected AAS across 6 hospitals; among 924 with ADD-RS 0–1 + negative D-dimer, 3 had AAS (3/924 = 0.325% ≈ 0.3% failure rate, 95% CI 0.1%–1.0%) |
 | **Audit Boundary** | Published Introduction misprints D-dimer cutoff as '<500 mg/mL' (standard clinical unit is ng/mL) and omits FEU/DDU assay convention; PDF lists CC-BY 4.0 vs. XML 3.0; exact discharge day unspecified; Day-1 IMH was inferred in hindsight |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kanaan et al. (2023) — Type A Aortic Dissection With Intramural Hematoma: A Challenging Diagnosis (Cureus · PMID 36741665)](https://pubmed.ncbi.nlm.nih.gov/36741665/)

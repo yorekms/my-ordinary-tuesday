@@ -54,6 +54,13 @@ Together with current CDC and Cornell veterinary guidance, these two records han
 | **Arizona Outbreak & Daycare Odds** | Iverson SA et al. (2021), JAVMA 258(6):616–629 (PMID 33683958 · PMC8786034 · doi: 10.2460/javma.258.6.616) · 71 Maricopa County cases (54 confirmed, 17 probable): 8-dog household cluster (1 typed L. kirschneri) + 63-dog community outbreak (6 typed L. interrogans). Table 5 daycare nested case-control: 26/18 cases vs. 42/238 controls (n=280) -> crude OR ~8.2; adjusted OR 7.7 (95% CI 3.5–16.7) |
 | **Epidemiological & Prevention Boundaries** | Convenience non-matched controls, recall-window gaps, untested controls, awareness/detection bias & probable-case exposure criteria mean OR 7.7 is an association, NOT a personal risk multiplier; incomplete control vaccine records prevented VE% calculation. CDC (Feb 10, 2026) & Cornell (Nov 2024): prompt human care, cross-clinic record sharing, fluid hygiene & vet-tailored canine vaccination |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Nakashiro H, Umakoshi K, Tanaka K, Tachibana N (2024) — Leptospirosis transmitted from a pet dog (BMJ Case Reports 17:e261369 · PMID 39106996 · PMC11308896 · doi: 10.1136/bcr-2024-261369)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11308896/)

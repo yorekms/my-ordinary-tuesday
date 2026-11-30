@@ -54,6 +54,13 @@ Second, once an unresponsive drowning victim reaches firm ground, override the H
 | **Toxicology Gap, Alcohol, & Putrefactive Ethanol** | Toxicology commissioned in 79/158 (50.0%): 41.8% alcohol-only, 20.3% analgesics/psychotropics-only, 11.4% both (53.2% any alcohol; 31.6% any medication), 3.8% illicit, and 22.8% (18/79) negative (14/56 = 25.0% of tested men)—with 7/18 (38.9%) negatives showing endogenous putrefactive ethanol |
 | **2024 AHA/AAP & WHO Drowning Standards** | AHA/AAP 2024 Resuscitation Following Drowning Update (Circulation), WHO Global Status Report on Drowning Prevention 2024, & RLSS UK Water Safety Code: Reach-Throw-Don't-Go, 60–90 s Float to Live, oxygenation-first CPR with rescue breaths + compressions, zero abdominal thrusts, & 4–8 h hospital oximetry observation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
+- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+
 ### Primary Sources & Companion Links
 
 - **Primary PMCT Biopsy Study:** [Rutty GN, Johnson C, Amoroso J, Robinson C, Bradley CJ, Morgan B (2017) — Post-mortem computed tomography coaxial cutting needle biopsy to facilitate the detection of bacterioplankton using PCR probes as a diagnostic indicator for drowning (Int J Legal Med 131(1):211–216 · PMID 27817167 · PMC5203821 · doi: 10.1007/s00414-016-1473-6)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5203821/)

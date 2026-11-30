@@ -1,0 +1,2607 @@
+{
+  "meta": {
+    "updated": "2026-11-30",
+    "totalChaptersMapped": 295,
+    "totalDomains": 16,
+    "namedCountriesRepresented": 28,
+    "methodology": "Every statistic is sourced verbatim from open-access peer-reviewed epidemiology (The Lancet, Lancet Public Health, NEJM, BMJ Quality & Safety, Pediatrics, Clinical Toxicology NPDS) and official agency open data (World Bank Open Data API, WHO Global Health Estimates, CDC NIOSH/NVSS, CARES, ASPCA APCC). Case country provenance reflects explicit clinical/geographic settings reported in each case file; anonymized clinical settings map to the World (WLD) baseline.",
+    "primaryPortals": [
+      {
+        "label": "World Bank Open Data API",
+        "url": "https://data.worldbank.org/"
+      },
+      {
+        "label": "WHO Global Health Observatory",
+        "url": "https://www.who.int/data/gho"
+      },
+      {
+        "label": "America's Poison Centers (NPDS)",
+        "url": "https://poisoncenters.org/national-poison-data-system"
+      },
+      {
+        "label": "GBD Results & Lancet Open Access",
+        "url": "https://www.healthdata.org/research-analysis/gbd"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "diagnostic-error-vascular-mimics",
+      "title": "Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts",
+      "shortTitle": "ER Diagnostic Traps",
+      "icon": "🩺",
+      "headlineNumber": "795,000",
+      "headlineUnit": "U.S. serious diagnostic harms / yr",
+      "secondaryStat": "Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms",
+      "demographicSkew": "Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.",
+      "clinicalTakeaway": "A single normal non-contrast CT, single troponin, serogroup-limited antigen test, or hemolyzed/anticoagulated blood-tube artifact never overrides an evolving high-risk bedside syndrome.",
+      "sourceCitation": "Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)",
+      "sourceUrl": "https://doi.org/10.1136/bmjqs-2021-014130",
+      "archiveCases": 58
+    },
+    {
+      "id": "veterinary-surgical-internal",
+      "title": "Veterinary Surgical, Airway & Metabolic Emergencies",
+      "shortTitle": "Vet Surgical & Metabolic ER",
+      "icon": "🐕",
+      "headlineNumber": "Minutes – Hours",
+      "headlineUnit": "surgical window in GDV, urethral block & torsion",
+      "secondaryStat": "Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults",
+      "demographicSkew": "Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.",
+      "clinicalTakeaway": "Unproductive retching, repeated empty litter-box visits, open-mouth feline breathing, or quiet prey-species anorexia are surgical or metabolic time-bombs—never wait overnight to 'see if they eat tomorrow.'",
+      "sourceCitation": "ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature",
+      "sourceUrl": "https://www.aspcapro.org/resource/top-pet-toxins",
+      "archiveCases": 39
+    },
+    {
+      "id": "otc-prescription-poisoning",
+      "title": "OTC Analgesics, Prescription Drug Traps & Toxic Alcohols",
+      "shortTitle": "Medications & Toxicología",
+      "icon": "💊",
+      "headlineNumber": "2,092,689",
+      "headlineUnit": "U.S. human poison exposures / yr (NPDS)",
+      "secondaryStat": "Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters",
+      "demographicSkew": "Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.",
+      "clinicalTakeaway": "Sustained-release coatings, prodrug conversion, enzyme inhibition hangovers, and topical/transdermal heat absorption routinely delay peak lethal drug levels 12–72 hours past an asymptomatic ER check.",
+      "sourceCitation": "Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)",
+      "sourceUrl": "https://doi.org/10.1080/15563650.2025.2571299",
+      "archiveCases": 36
+    },
+    {
+      "id": "thermal-extremes-exertion",
+      "title": "Heatstroke, Hypothermia, Exertional Rhabdo & Altitude",
+      "shortTitle": "Heat, Cold & Exertion",
+      "icon": "🌡️",
+      "headlineNumber": "Thousands / yr",
+      "headlineUnit": "U.S. heat deaths + surging ≥65 global toll",
+      "secondaryStat": "Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities",
+      "demographicSkew": "Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.",
+      "clinicalTakeaway": "Core temperatures >40 °C denature cellular proteins minute by minute—cold-water immersion ('cool first, transport second') saves lives where antipyretics like acetaminophen or ibuprofen fail completely.",
+      "sourceCitation": "The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)",
+      "sourceUrl": "https://www.cdc.gov/nceh/tracking/topics/Heat.htm",
+      "archiveCases": 29
+    },
+    {
+      "id": "electrical-blast-workshop",
+      "title": "Electrical Arcs, Pressurized Vessels & Workshop Physics",
+      "shortTitle": "Electrical & Workshop Physics",
+      "icon": "⚡",
+      "headlineNumber": "100 – 150+",
+      "headlineUnit": "U.S. workplace electrocution deaths / yr",
+      "secondaryStat": "Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)",
+      "demographicSkew": "Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.",
+      "clinicalTakeaway": "Household 110–240 V AC at 60 Hz locks flexor muscles above the let-go threshold and triggers ventricular fibrillation or delayed rhabdomyolysis even when entry burns look tiny.",
+      "sourceCitation": "CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)",
+      "sourceUrl": "https://www.cdc.gov/niosh/electrical/",
+      "archiveCases": 24
+    },
+    {
+      "id": "foodborne-natural-toxins",
+      "title": "Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons",
+      "shortTitle": "Foodborne & Natural Toxins",
+      "icon": "🍄",
+      "headlineNumber": "1.52 million",
+      "headlineUnit": "foodborne deaths / yr globally (WHO)",
+      "secondaryStat": "866 million foodborne illnesses annually across biological and chemical food hazards worldwide",
+      "demographicSkew": "Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.",
+      "clinicalTakeaway": "Boiling kills vegetative bacteria—it does NOT destroy preformed heat-stable small molecules such as bongkrekic acid, cereulide, ciguatoxin, scombroid histamine, grayanotoxin, or cucurbitacins.",
+      "sourceCitation": "World Health Organization (WHO) Global Burden of Foodborne Diseases",
+      "sourceUrl": "https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases",
+      "archiveCases": 21
+    },
+    {
+      "id": "veterinary-pet-toxicology",
+      "title": "Companion-Animal & Livestock Toxicología (One Medicine)",
+      "shortTitle": "Pet & Livestock Toxins",
+      "icon": "🐾",
+      "headlineNumber": "451,000+",
+      "headlineUnit": "animal poison exposure calls / yr (ASPCA)",
+      "secondaryStat": "Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)",
+      "demographicSkew": "Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.",
+      "clinicalTakeaway": "Human bathroom counters, purses, and bouquets hold lethal species-specific traps: a trace lick of minoxidil or lily pollen kills cats, and sugar-free xylitol gum triggers canine insulin shock plus delayed liver necrosis.",
+      "sourceCitation": "ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)",
+      "sourceUrl": "https://www.aspcapro.org/resource/top-pet-toxins",
+      "archiveCases": 17
+    },
+    {
+      "id": "mechanical-falls-asphyxia-trauma",
+      "title": "Falls, Positional/Suspension Asphyxia & Occult Trauma",
+      "shortTitle": "Falls & Mechanical Trauma",
+      "icon": "🦴",
+      "headlineNumber": "842,000",
+      "headlineUnit": "fatal falls / yr globally (WHO)",
+      "secondaryStat": "Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)",
+      "demographicSkew": "Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.",
+      "clinicalTakeaway": "Standing-height falls in older or anticoagulated patients routinely hide unstable C1/C2 fractures or slow subdural bleeds, and thoracic compression or harness suspension can arrest venous return within minutes.",
+      "sourceCitation": "World Health Organization (WHO) Fact Sheet: Falls",
+      "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "archiveCases": 13
+    },
+    {
+      "id": "sepsis-occult-infection",
+      "title": "Sepsis, Necrotizing Infections & Fastidious Pathogens",
+      "shortTitle": "Sepsis & Occult Infection",
+      "icon": "🦠",
+      "headlineNumber": "48.9M cases · 11.0M deaths",
+      "headlineUnit": "global sepsis toll / yr (19.7% of all deaths)",
+      "secondaryStat": "Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates",
+      "demographicSkew": "Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.",
+      "clinicalTakeaway": "Normal temperature and an early clean skin surface do NOT exclude sepsis or necrotizing fasciitis—lactate, mental status, pain out of proportion, and culture-negative zoonotic/fungal histories carry the truth.",
+      "sourceCitation": "Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)",
+      "sourceUrl": "https://doi.org/10.1016/S0140-6736(19)32989-7",
+      "archiveCases": 13
+    },
+    {
+      "id": "choking-foreign-body-battery",
+      "title": "Airway Choking, Ingested Sharps & Button-Battery Burns",
+      "shortTitle": "Choking & Foreign Bodies",
+      "icon": "🔋",
+      "headlineNumber": "7,032",
+      "headlineUnit": "U.S. pediatric battery ED visits / yr",
+      "secondaryStat": "84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually",
+      "demographicSkew": "Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.",
+      "clinicalTakeaway": "A lodged 3-volt lithium coin battery generates caustic hydroxide at its negative pole within 2 hours—and can still rupture an aortoesophageal fistula days after passing into the stomach.",
+      "sourceCitation": "Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts",
+      "sourceUrl": "https://doi.org/10.1542/peds.2022-056709",
+      "archiveCases": 8
+    },
+    {
+      "id": "supplements-herbal-adulterants",
+      "title": "Dietary Supplements, Botanicals & Unlisted Adulterants",
+      "shortTitle": "Supplements & Botanicals",
+      "icon": "🌿",
+      "headlineNumber": "23,005",
+      "headlineUnit": "U.S. ED visits / yr from supplements",
+      "secondaryStat": "2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events",
+      "demographicSkew": "Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.",
+      "clinicalTakeaway": "'Natural' retail packets bypass pre-market pharmaceutical batch testing—routinely hiding undeclared phosphodiesterase inhibitors, synthetic cannabinoids, glycyrrhizin, aristolochic acids, or heavy metals.",
+      "sourceCitation": "Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)",
+      "sourceUrl": "https://doi.org/10.1056/NEJMsa1504267",
+      "archiveCases": 8
+    },
+    {
+      "id": "envenomation-zoonoses-vectors",
+      "title": "Venomous Bites, Stings & Environmental Zoonoses",
+      "shortTitle": "Venoms & Zoonoses",
+      "icon": "🐍",
+      "headlineNumber": "81,410 – 137,880",
+      "headlineUnit": "snakebite deaths / yr globally (WHO)",
+      "secondaryStat": "~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths",
+      "demographicSkew": "Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.",
+      "clinicalTakeaway": "Many neurotoxic venoms and environmental zoonoses (rabies, leptospirosis, hantavirus, Naegleria, Capnocytophaga) begin with painless punctures or mild flu-like prodromes before abrupt respiratory or vascular collapse.",
+      "sourceCitation": "World Health Organization (WHO) Fact Sheet: Snakebite Envenoming",
+      "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming",
+      "archiveCases": 8
+    },
+    {
+      "id": "co-asphyxiation-gases",
+      "title": "Carbon Monoxide, Toxic Fumes & Asphyxiant Gases",
+      "shortTitle": "CO & Toxic Gases",
+      "icon": "🫁",
+      "headlineNumber": "28,900 – 30,890",
+      "headlineUnit": "global unintentional CO deaths / yr",
+      "secondaryStat": "641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000",
+      "demographicSkew": "Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).",
+      "clinicalTakeaway": "Standard two-wavelength pulse oximeters cannot separate carboxyhemoglobin from oxyhemoglobin, and odorless displaced-oxygen pockets incapacitate rescuers before a second breath.",
+      "sourceCitation": "GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)",
+      "sourceUrl": "https://doi.org/10.1016/S2468-2667(23)00185-8",
+      "archiveCases": 7
+    },
+    {
+      "id": "drowning-submersion-water",
+      "title": "Drowning, Submersion Hypoxia & Aquatic Entrapment",
+      "shortTitle": "Drowning & Water Hazards",
+      "icon": "🌊",
+      "headlineNumber": "236,000 – 300,000",
+      "headlineUnit": "drowning deaths / yr globally (WHO)",
+      "secondaryStat": "Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries",
+      "demographicSkew": "Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.",
+      "clinicalTakeaway": "Real drowning is silent, upright, and completed in 20–60 seconds even on crowded pool decks—and aspirated water strips surfactant to trigger lethal secondary ARDS hours after a conscious rescue.",
+      "sourceCitation": "World Health Organization (WHO) Fact Sheet: Drowning",
+      "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drowning",
+      "archiveCases": 5
+    },
+    {
+      "id": "thermal-chemical-burns",
+      "title": "Thermal Burns, Flash Fires & Caustic Chemical Injuries",
+      "shortTitle": "Thermal & Chemical Burns",
+      "icon": "🔥",
+      "headlineNumber": "180,000",
+      "headlineUnit": "burn deaths / yr globally (WHO)",
+      "secondaryStat": "Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls",
+      "demographicSkew": "Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.",
+      "clinicalTakeaway": "An unhurt mouth never rules out esophageal liquefaction after alkali ingestion, and hydrofluoric or phenol skin splashes kill via systemic calcium chelation or arrhythmias before deep burns appear.",
+      "sourceCitation": "WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)",
+      "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/burns",
+      "archiveCases": 5
+    },
+    {
+      "id": "cardiac-arrest-arrhythmia-anaphylaxis",
+      "title": "Sudden Cardiac Arrest, Channelopathies & Anaphylaxis",
+      "shortTitle": "Cardiac Arrest & Anaphylaxis",
+      "icon": "❤️‍🩹",
+      "headlineNumber": "10.2% → 37%+",
+      "headlineUnit": "OHCA survival (overall vs. witnessed + CPR/AED)",
+      "secondaryStat": "137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival",
+      "demographicSkew": "Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.",
+      "clinicalTakeaway": "Agonal gasping and brief anoxic jerks mimic breathing or seizure while ventricular fibrillation ticks away—immediate chest compressions, AED shock, or intramuscular thigh epinephrine decide survival in minutes.",
+      "sourceCitation": "Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report",
+      "sourceUrl": "https://mycares.net/",
+      "archiveCases": 4
+    }
+  ],
+  "countries": {
+    "WLD": {
+      "iso3": "WLD",
+      "name": "Global / Multi-Country Clinical Record",
+      "short": "Global",
+      "flag": "🌍",
+      "region": "Global Aggregate",
+      "archiveCases": 159,
+      "metrics": {
+        "population": {
+          "value": 8215424893,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 73.48,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 10.4,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 42.17,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.75,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 16.75,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 1.86,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/"
+    },
+    "USA": {
+      "iso3": "USA",
+      "name": "United States",
+      "short": "United States",
+      "flag": "🇺🇸",
+      "region": "North America",
+      "archiveCases": 33,
+      "metrics": {
+        "population": {
+          "value": 341784857,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 78.89,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 18.39,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 19.81,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.53,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 12.7,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.68,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/usa"
+    },
+    "GBR": {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "short": "United Kingdom",
+      "flag": "🇬🇧",
+      "region": "Europe",
+      "archiveCases": 13,
+      "metrics": {
+        "population": {
+          "value": 69487000,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 81.39,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 19.7,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 16.68,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.33,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.2,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.3,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/gbr"
+    },
+    "JPN": {
+      "iso3": "JPN",
+      "name": "Japan",
+      "short": "Japan",
+      "flag": "🇯🇵",
+      "region": "East Asia",
+      "archiveCases": 8,
+      "metrics": {
+        "population": {
+          "value": 123366734,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 84.04,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 29.99,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 7.7,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.18,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.6,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.65,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/jpn"
+    },
+    "CHE": {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "short": "Switzerland",
+      "flag": "🇨🇭",
+      "region": "Europe",
+      "archiveCases": 10,
+      "metrics": {
+        "population": {
+          "value": 9092436,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 84.41,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.43,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 14.27,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.12,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 2.2,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.48,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/che"
+    },
+    "DEU": {
+      "iso3": "DEU",
+      "name": "Germany",
+      "short": "Germany",
+      "flag": "🇩🇪",
+      "region": "Europe",
+      "archiveCases": 7,
+      "metrics": {
+        "population": {
+          "value": 83491249,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 80.79,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 23.7,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 17.86,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.4,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.8,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.53,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/deu"
+    },
+    "CHN": {
+      "iso3": "CHN",
+      "name": "China",
+      "short": "China",
+      "flag": "🇨🇳",
+      "region": "East Asia",
+      "archiveCases": 12,
+      "metrics": {
+        "population": {
+          "value": 1406585000,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 78.02,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 14.91,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 33.66,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 1.47,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 17.4,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.11,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/chn"
+    },
+    "EGY": {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "short": "Egypt",
+      "flag": "🇪🇬",
+      "region": "Middle East & North Africa",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 118365995,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 71.81,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 5.27,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 57.1,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.21,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 10.1,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 0.67,
+          "year": 2020
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/egy"
+    },
+    "ITA": {
+      "iso3": "ITA",
+      "name": "Italy",
+      "short": "Italy",
+      "flag": "🇮🇹",
+      "region": "Europe",
+      "archiveCases": 6,
+      "metrics": {
+        "population": {
+          "value": 58915656,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 83.95,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 25.1,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 30.32,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.31,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 5.3,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.19,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/ita"
+    },
+    "AUS": {
+      "iso3": "AUS",
+      "name": "Australia",
+      "short": "Australia",
+      "flag": "🇦🇺",
+      "region": "Oceania",
+      "archiveCases": 9,
+      "metrics": {
+        "population": {
+          "value": 27614411,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 83.05,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 18.09,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 12.28,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.12,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 4.9,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.09,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/aus"
+    },
+    "BRA": {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "short": "Brazil",
+      "flag": "🇧🇷",
+      "region": "Latin America",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 212812405,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 76.02,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 11.48,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 11.82,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.14,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 16,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.36,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/bra"
+    },
+    "TUR": {
+      "iso3": "TUR",
+      "name": "Türkiye",
+      "short": "Türkiye",
+      "flag": "🇹🇷",
+      "region": "Europe & West Asia",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 85878556,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 77.42,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 10.57,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 10.51,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.34,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 6.7,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.24,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/tur"
+    },
+    "IND": {
+      "iso3": "IND",
+      "name": "India",
+      "short": "India",
+      "flag": "🇮🇳",
+      "region": "South Asia",
+      "archiveCases": 0,
+      "metrics": {
+        "population": {
+          "value": 1463865525,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 72.23,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 7.38,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 64.31,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.12,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 15.6,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 0.72,
+          "year": 2020
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/ind"
+    },
+    "CAN": {
+      "iso3": "CAN",
+      "name": "Canada",
+      "short": "Canada",
+      "flag": "🇨🇦",
+      "region": "North America",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 41651653,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.11,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.26,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 17.12,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.3,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 5.3,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.82,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/can"
+    },
+    "SWE": {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "short": "Sweden",
+      "flag": "🇸🇪",
+      "region": "Europe",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 10596620,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 84.06,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.91,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 10.92,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.15,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.1,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.41,
+          "year": 2021
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/swe"
+    },
+    "AUT": {
+      "iso3": "AUT",
+      "name": "Austria",
+      "short": "Austria",
+      "flag": "🇦🇹",
+      "region": "Europe",
+      "archiveCases": 2,
+      "metrics": {
+        "population": {
+          "value": 9208163,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.0,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 21.09,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 30.28,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.18,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 4.9,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 5.51,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/aut"
+    },
+    "DNK": {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "short": "Denmark",
+      "flag": "🇩🇰",
+      "region": "Europe",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 6009169,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.25,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 21.12,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 11.15,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.0,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.7,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.5,
+          "year": 2021
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/dnk"
+    },
+    "ESP": {
+      "iso3": "ESP",
+      "name": "Spain",
+      "short": "Spain",
+      "flag": "🇪🇸",
+      "region": "Europe",
+      "archiveCases": 4,
+      "metrics": {
+        "population": {
+          "value": 49355143,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 83.89,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 21.64,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 19.49,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.34,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 3.9,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.29,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/esp"
+    },
+    "NLD": {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "short": "Netherlands",
+      "flag": "🇳🇱",
+      "region": "Europe",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 18087633,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 81.97,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.87,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 4.06,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.08,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 4,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.88,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/nld"
+    },
+    "MYS": {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "short": "Malaysia",
+      "flag": "🇲🇾",
+      "region": "Southeast Asia",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 35977838,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 76.82,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 8.03,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 22.61,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.65,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 22.5,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.34,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/mys"
+    },
+    "BEL": {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "short": "Belgium",
+      "flag": "🇧🇪",
+      "region": "Europe",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 11941781,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.3,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.96,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 12.33,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.42,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 5.8,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.57,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/bel"
+    },
+    "PRT": {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "short": "Portugal",
+      "flag": "🇵🇹",
+      "region": "Europe",
+      "archiveCases": 2,
+      "metrics": {
+        "population": {
+          "value": 10804871,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.38,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 24.94,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 38.5,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.33,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 8.2,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 5.85,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/prt"
+    },
+    "NZL": {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "short": "New Zealand",
+      "flag": "🇳🇿",
+      "region": "Oceania",
+      "archiveCases": 3,
+      "metrics": {
+        "population": {
+          "value": 5324700,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.01,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 17.61,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 16.0,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.2,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 9.6,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.61,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/nzl"
+    },
+    "THA": {
+      "iso3": "THA",
+      "name": "Thailand",
+      "short": "Thailand",
+      "flag": "🇹🇭",
+      "region": "Southeast Asia",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 71619863,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 76.56,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 16.02,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 37.2,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.38,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 32.2,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 0.54,
+          "year": 2021
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/tha"
+    },
+    "FRA": {
+      "iso3": "FRA",
+      "name": "France",
+      "short": "France",
+      "flag": "🇫🇷",
+      "region": "Europe",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 68720337,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 82.98,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 22.54,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 21.16,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.34,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 5.1,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 3.28,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/fra"
+    },
+    "KOR": {
+      "iso3": "KOR",
+      "name": "South Korea",
+      "short": "South Korea",
+      "flag": "🇰🇷",
+      "region": "East Asia",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 51684564,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 83.63,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.33,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 18.83,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.25,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 8.6,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 2.61,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/kor"
+    },
+    "POL": {
+      "iso3": "POL",
+      "name": "Poland",
+      "short": "Poland",
+      "flag": "🇵🇱",
+      "region": "Europe",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 36435861,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 78.41,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 20.75,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 39.91,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 1.22,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 9.4,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 4.03,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/pol"
+    },
+    "NPL": {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "short": "Nepal",
+      "flag": "🇳🇵",
+      "region": "South Asia",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 29618118,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 70.64,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 6.62,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 33.0,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 2.93,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 16.3,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 1.01,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/npl"
+    },
+    "ZAF": {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "short": "South Africa",
+      "flag": "🇿🇦",
+      "region": "Sub-Saharan Africa",
+      "archiveCases": 2,
+      "metrics": {
+        "population": {
+          "value": 64747319,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 66.31,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 6.89,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 36.18,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 1.69,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 22.2,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 0.79,
+          "year": 2022
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/zaf"
+    },
+    "IRN": {
+      "iso3": "IRN",
+      "name": "Iran",
+      "short": "Iran",
+      "flag": "🇮🇷",
+      "region": "Middle East",
+      "archiveCases": 1,
+      "metrics": {
+        "population": {
+          "value": 92417681,
+          "year": 2025
+        },
+        "lifeExpectancy": {
+          "value": 77.85,
+          "year": 2024
+        },
+        "pctAge65Plus": {
+          "value": 8.58,
+          "year": 2025
+        },
+        "pctRural": {
+          "value": 22.62,
+          "year": 2025
+        },
+        "poisoningDeathsPer100k": {
+          "value": 0.62,
+          "year": 2021
+        },
+        "trafficDeathsPer100k": {
+          "value": 21.5,
+          "year": 2019
+        },
+        "physiciansPer1k": {
+          "value": 1.81,
+          "year": 2023
+        }
+      },
+      "wbSourceUrl": "https://data.worldbank.org/country/irn"
+    }
+  },
+  "storyMap": {
+    "fractal-wood-burning": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "driveway-ied-truck-tire": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "ottoman-bed-and-gravity": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "dry-ice-riding-shotgun": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "GBR"
+    },
+    "pressure-washer-pinhole": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "nail-gun-normal-xray": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "generator-beyond-the-wall": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "USA"
+    },
+    "wire-behind-the-pain": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "DNK"
+    },
+    "lunch-looked-like-allergy": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "USA"
+    },
+    "room-not-safe-to-finish": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "WLD"
+    },
+    "licorice-tea-paralysis": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "JPN"
+    },
+    "wild-garlic-deadly-twin": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "reheated-rice-and-botulism": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "durian-rum-and-auto-brewery": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "JPN"
+    },
+    "chocolate-brown-blood": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "sleep-aids-caffeine-nitrous": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "JPN"
+    },
+    "ten-year-prescription-airway": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "USA"
+    },
+    "steroid-cream-adrenal-crisis": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "GBR"
+    },
+    "bottle-that-wasnt-a-feed": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "heart-medicine-and-ketones": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "JPN"
+    },
+    "laundry-pod-unhurt-mouth": {
+      "domainId": "thermal-chemical-burns",
+      "countryIso3": "WLD"
+    },
+    "spin-class-rhabdo": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "meal-and-the-match": {
+      "domainId": "cardiac-arrest-arrhythmia-anaphylaxis",
+      "countryIso3": "WLD"
+    },
+    "jumping-spanish-mackerel": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "CHE"
+    },
+    "reusable-contacts-tap-water": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "WLD"
+    },
+    "lightning-fake-stroke": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "GBR"
+    },
+    "bee-stings-and-silent-kraits": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "WLD"
+    },
+    "boots-in-the-snow-and-heatstroke": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "one-finger-varicose-vein": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "plaster-cast-pain-and-bubbles": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "headache-after-the-birth": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "GBR"
+    },
+    "negative-test-ectopic-bleed": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "testicular-torsion-doppler": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "fall-beneath-the-scalp": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "shoulder-pain-spleen-and-stomach": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "bouquet-and-silent-bladder": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "hair-treatment-reached-the-cat": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "USA"
+    },
+    "dog-flea-drops-on-kitten": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "gum-and-second-emergency": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "grapes-and-puppy-bloat": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "blackened-silver-h2s-traps": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "WLD"
+    },
+    "unbruised-chests-silent-hearts": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "seatbelt-geometry-helmet-rings": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "ITA"
+    },
+    "nitazenes-fake-ct-bullets-otzi": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "DEU"
+    },
+    "migrating-heart-valves-air-sprays": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "silicone-airway-plugs-tube-traps": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "dieulafoy-arteries-sauna-gut-stasis": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "green-blue-organs-smoked-pills": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "USA"
+    },
+    "meth-gut-infarction-rubbing-alcohol": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "calcified-heart-toothpaste-micro-tumors": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "silent-push-pin-choking-maternal": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "ITA"
+    },
+    "shark-strikes-car-jacks-pepper-myths": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "live-burial-traps-skin-warnings": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "DEU"
+    },
+    "umbrella-methylmercury-forensic-mimics": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "ZAF"
+    },
+    "autopsy-that-reached-the-family": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "dust-that-outlasted-the-work": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "night-that-was-not-sleep": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "signal-in-the-vessel-wall": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "fractures-that-began-in-the-kidney": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "specimen-that-changed-the-story": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "pattern-was-not-the-poison": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "lesion-that-needed-a-name": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "headache-needed-second-question": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "AUS"
+    },
+    "tests-that-would-not-agree": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "NZL"
+    },
+    "placenta-they-shared": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHN"
+    },
+    "test-beyond-the-scan-porphyria": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "bone-that-would-not-pass": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "USA"
+    },
+    "level-that-looked-reassuring-valproate": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "bracelet-became-a-blood-test": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "GBR"
+    },
+    "hammock-that-tightened": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "GBR"
+    },
+    "lesson-after-the-rescue-drowning": {
+      "domainId": "drowning-submersion-water",
+      "countryIso3": "DEU"
+    },
+    "toy-that-kept-growing-water-beads": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "flash-after-the-procedure-retina": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "infection-looked-like-bowel-pyometra": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "fever-was-not-the-whole-story": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "new-tablet-missing-clearance-baclofen": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "CAN"
+    },
+    "throat-looked-too-ordinary-epiglottis": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "sleepiness-began-in-the-bowel": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "AUS"
+    },
+    "breathlessness-long-prescription": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "old-injury-and-crowded-chest": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "blockage-in-the-less-likely-cat": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "small-stick-persistent-pain": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "WLD"
+    },
+    "headache-that-changed-the-chemistry": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "awn-beside-the-heart": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "shared-root-in-two-prescriptions": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "JPN"
+    },
+    "lungs-that-did-not-complain-silica": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "new-antibiotic-slowing-heart": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "CAN"
+    },
+    "lithium-that-came-from-the-tube": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "danger-after-the-puppy-woke": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "chest-pain-after-the-vomiting": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "USA"
+    },
+    "sore-throat-reached-the-bloodstream": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "illness-after-the-mushroom": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "USA"
+    },
+    "abdominal-pain-without-a-wound": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHN"
+    },
+    "tank-after-the-collapse-h2s": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "CHN"
+    },
+    "chest-that-could-not-move": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "van-that-was-not-empty": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "MYS"
+    },
+    "shower-that-became-a-pool": {
+      "domainId": "drowning-submersion-water",
+      "countryIso3": "CAN"
+    },
+    "meal-that-blocked-the-airway": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "WLD"
+    },
+    "preparation-that-changed-the-blood": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "charger-between-phone-and-wall": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "room-was-warm-indoor-hypothermia": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "JPN"
+    },
+    "pasture-that-stopped-the-fuel": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "battery-already-in-the-stomach": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "scan-before-the-flap-aorta": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "oil-on-the-wing-tea-tree": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "hook-and-the-changed-pupil": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "test-with-a-smaller-target-legionella": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "NZL"
+    },
+    "plant-and-the-swollen-brain-sago-palm": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "ESP"
+    },
+    "when-the-screen-fell-tv-tipover": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "TUR"
+    },
+    "count-and-unfinished-recovery-ttp": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "GBR"
+    },
+    "quiet-gut-silent-blood-flow-rabbit": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "THA"
+    },
+    "twisted-stomachs-button-batteries-sleep-off": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "WLD"
+    },
+    "puppy-with-the-twisted-stomach-gdv": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "current-left-no-mark-wet-voltage": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "burn-that-stole-calcium-hf-acid": {
+      "domainId": "thermal-chemical-burns",
+      "countryIso3": "WLD"
+    },
+    "lactate-that-was-not-lactate-antifreeze": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "GBR"
+    },
+    "glaze-in-the-pitcher-citrus-lead": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "when-ice-water-burns-ciguatera": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "black-sea-mad-honey-bradycardia": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "TUR"
+    },
+    "monkshood-aconitine-channel-lock": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "hot-baths-fentanyl-patches-deadly": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "sleep-aid-and-dark-urine-doxylamine": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "overdose-that-hadnt-arrived-bupropion": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "level-that-rose-after-last-pill": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "antidepressant-opioid-screen-missed": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "USA"
+    },
+    "poppy-seed-bagel-and-kratom-loophole": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "WLD"
+    },
+    "gas-station-royal-honey-blue-vision": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "WLD"
+    },
+    "remedy-that-left-a-mark-in-dna": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "BEL"
+    },
+    "why-common-diabetes-pills-turn-deadly": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "pressure-behind-the-reading-topiramate": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "potassium-that-rose-in-the-tube": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "CHN"
+    },
+    "piece-the-camera-couldnt-see-eoe": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "anesthetic-that-triggered-the-furnace": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "AUS"
+    },
+    "metallic-taste-before-cardiac-arrest": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "USA"
+    },
+    "cherry-red-blood-and-burgundy-antidote": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "GBR"
+    },
+    "super-rat-bait-and-vitamin-k-trap": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "USA"
+    },
+    "wound-hard-to-see-lawnmower-wire": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "USA"
+    },
+    "line-not-the-retina-valsalva": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "eye-that-found-two-diabetics-guinea-pigs": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "AUT"
+    },
+    "small-hands-moving-treadmill-belt": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "AUS"
+    },
+    "thyroid-that-changed-in-the-test-biotin": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "WLD"
+    },
+    "seizure-between-normal-days-ferret": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "step-that-kept-moving-escalator": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "CHE"
+    },
+    "one-entrance-injured-branch-scad": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "GBR"
+    },
+    "egg-that-would-not-leave-gecko": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "thread-beneath-the-swelling-hair-tourniquet": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "vitamin-brain-could-not-spare-wernicke": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "lump-not-lymph-node-hedgehog": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "injury-that-outlasted-crash-bowel": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "WLD"
+    },
+    "bruises-needed-different-question-hemophilia": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "clot-before-thick-wall-kitten-ate": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "burn-looked-like-infection-wet-cement": {
+      "domainId": "thermal-chemical-burns",
+      "countryIso3": "WLD"
+    },
+    "pulse-that-did-not-race-pheochromocytoma": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "tilt-needed-more-than-one-test-rabbit": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "handlebar-and-hidden-pancreatic-duct": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "antibody-and-falling-glucose-ias": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "WLD"
+    },
+    "cream-reached-blood-zinc-oxide-dog": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "missing-denture-faint-line-esophagus": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "flush-behind-falling-count-hit": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "discharge-not-ending-iron-edta-dog": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "AUS"
+    },
+    "burn-that-reached-the-heart-hf-acid": {
+      "domainId": "thermal-chemical-burns",
+      "countryIso3": "USA"
+    },
+    "bleeding-behind-kidney-retroperitoneal": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "swelling-not-just-bone-disease-synovial": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "cloth-the-machine-caught-entanglement": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "twist-could-not-wait-for-scan-volvulus": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "NZL"
+    },
+    "pill-and-narrowed-passage-esophagitis": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "thread-across-the-road-kite-string": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "CHN"
+    },
+    "sample-taken-after-crisis-water-intox": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "bird-and-falling-blood-count-avian": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "BRA"
+    },
+    "air-beyond-the-eye-orbital-emphysema": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "EGY"
+    },
+    "antibody-test-stayed-negative-parasite": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "paw-bore-weight-chinchilla-fracture": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "nodules-before-sneezing-epoxy": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "liver-failure-falling-hemoglobin-wilson": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "USA"
+    },
+    "swelling-beneath-scales-pet-fish": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "ring-and-unbroken-bone-avulsion": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "blood-concentrated-lungs-filled-capillary-leak": {
+      "domainId": "drowning-submersion-water",
+      "countryIso3": "USA"
+    },
+    "door-closed-to-rabbit-rhdv2": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "PRT"
+    },
+    "two-matching-labels-wrong-patient": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "vein-beneath-first-rib-paget-schroetter": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "NLD"
+    },
+    "paralysis-beneath-the-hair-tick": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "WLD"
+    },
+    "water-had-another-route-naegleria": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "DNK"
+    },
+    "toxin-reheating-could-not-undo-cereulide": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "USA"
+    },
+    "fish-had-two-identities-ciguatera": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "USA"
+    },
+    "scaffold-body-could-not-build-scurvy": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "aquarium-more-than-one-patient-palytoxin": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "USA"
+    },
+    "foam-was-not-neck-safeguard-trampoline": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "KOR"
+    },
+    "fruit-kidneys-could-not-clear-starfruit": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "USA"
+    },
+    "fume-left-different-record-welding": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "TUR"
+    },
+    "ration-and-racing-heart-monensin-horse": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "BRA"
+    },
+    "vitamin-that-left-crystals-oxalate": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "WLD"
+    },
+    "scan-and-the-sound-mri-physics": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "teeth-beneath-the-face-dental-abscess": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "mist-was-part-of-history-humidifier": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "pressure-after-the-shift-decompression": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "water-around-and-within-axolotl": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "AUS"
+    },
+    "pool-had-another-hazard-drain-suction": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "family-behind-the-enzyme-g6pd": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "BEL"
+    },
+    "eggs-carried-yards-history-lead": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "USA"
+    },
+    "sun-completed-the-exposure-phytophoto": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "infection-culture-could-not-grow": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "BEL"
+    },
+    "stone-not-the-whole-illness-tortoise": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "spleen-after-the-ascent-altitude": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "antibody-and-the-scar-kidney": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "hazard-along-winter-shore-dog": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "USA"
+    },
+    "missing-spot-after-the-light-laser": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "cataract-pointed-beyond-the-eye": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "worm-in-lungs-blood-supply-dog": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "adhesive-behind-the-marrow-zinc": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "iron-beyond-the-age-label-hemochromatosis": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "newt-and-the-trading-network-bsal": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "ESP"
+    },
+    "gate-between-farmer-and-cow-polytrauma": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "parrot-and-four-different-records-psittacosis": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHN"
+    },
+    "feeding-tool-became-foreign-body-pet": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "IRN"
+    },
+    "leak-that-opened-second-door-csf": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "WLD"
+    },
+    "swelling-connected-twenty-years-hae": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "NPL"
+    },
+    "artery-in-the-other-hand-hammer": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "vessel-skipped-the-filter-pavm": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "antiseptic-beside-anesthetic-chlorhexidine": {
+      "domainId": "cardiac-arrest-arrhythmia-anaphylaxis",
+      "countryIso3": "WLD"
+    },
+    "weakness-inside-spinal-cord-wnv": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "lead-and-cough-that-changed-dog": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "DEU"
+    },
+    "well-and-the-other-lactate-dlactate": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "fever-before-the-antibody-window": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "USA"
+    },
+    "wire-beyond-stomach-wall-cattle": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "jaw-and-missing-protection-tetanus": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "potassium-changed-compartments-tpp": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHN"
+    },
+    "clerk-and-the-granulomas-beryllium": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "pressure-without-a-wave-achalasia": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "sand-that-stayed-behind-horse": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "CHE"
+    },
+    "needle-and-missing-safety-plan-vaccinia": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "nosebleed-beside-the-artery-horse": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "bite-and-rippling-muscles-rattlesnake": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "USA"
+    },
+    "hemoglobin-behind-diabetes-label-wayne": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "air-sacs-could-not-clear-pap": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "GBR"
+    },
+    "iron-inside-the-liver-animal": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "CHN"
+    },
+    "acid-in-recycling-loop-pyroglutamic": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "threads-that-stayed-in-place-iud": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "water-system-behind-seizures-salt": {
+      "domainId": "veterinary-pet-toxicology",
+      "countryIso3": "WLD"
+    },
+    "variant-below-first-test-mosaic": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHE"
+    },
+    "breath-against-closed-airway-nppe": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "bubbles-after-the-net-turtles": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "WLD"
+    },
+    "urine-that-came-back-pseudo-aki": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "eye-chart-and-thinning-nerve-ethambutol": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "calcium-behind-the-seizures-serval": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "biopsy-that-looked-like-celiac-olmesartan": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "burn-marks-and-pellets-eagles": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "USA"
+    },
+    "mass-that-was-made-of-gauze-gossypiboma": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "GBR"
+    },
+    "gene-that-was-not-diagnosis-allopurinol": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "CHN"
+    },
+    "two-infections-same-intestine-raccoons": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "gas-beyond-stomach-liquid-nitrogen": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "obstruction-outside-lining-endometriosis": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "storage-inside-heart-cell-hcq": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "WLD"
+    },
+    "hormone-behind-changed-behavior-cat": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "signal-from-the-foot-tio": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "pressure-in-spinal-veins-sdavf": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHN"
+    },
+    "protein-leaving-stomach-menetrier": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "hip-in-metabolic-investigation-metallosis": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "collapse-and-two-copies-dnm1-dog": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "wounds-and-failing-circulation-sporotrichosis": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "BRA"
+    },
+    "growth-behind-snoring-acromegaly": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "WLD"
+    },
+    "pill-that-dissolved-airway-iron": {
+      "domainId": "thermal-chemical-burns",
+      "countryIso3": "WLD"
+    },
+    "livers-unexpected-outlet-shunt-cat": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "WLD"
+    },
+    "parasite-and-antibody-babesiosis": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "WLD"
+    },
+    "deposit-between-injection-blood-amyloid": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "JPN"
+    },
+    "patient-in-other-clinic-leptospirosis": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "USA"
+    },
+    "mushroom-that-outlasted-boiling-bongkrekic": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "CHN"
+    },
+    "bitter-remedy-in-gourd-colocynth": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "GBR"
+    },
+    "harness-and-sudden-drop-suspension": {
+      "domainId": "mechanical-falls-asphyxia-trauma",
+      "countryIso3": "AUT"
+    },
+    "three-spoonfuls-same-table-hemlock": {
+      "domainId": "otc-prescription-poisoning",
+      "countryIso3": "FRA"
+    },
+    "eight-hours-after-cough-nitric-acid": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "DNK"
+    },
+    "thirty-seconds-on-pitch-vf-arrest": {
+      "domainId": "cardiac-arrest-arrhythmia-anaphylaxis",
+      "countryIso3": "WLD"
+    },
+    "wheel-without-the-guard-angle-grinder": {
+      "domainId": "electrical-blast-workshop",
+      "countryIso3": "WLD"
+    },
+    "barb-beneath-the-current-stingray": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "WLD"
+    },
+    "clear-bottle-on-counter-perchloroethylene": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "ITA"
+    },
+    "bone-beyond-the-scope-fish-bone": {
+      "domainId": "choking-foreign-body-battery",
+      "countryIso3": "CHN"
+    },
+    "four-days-faster-than-flask-capnocytophaga": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "AUS"
+    },
+    "when-water-moves-the-clock-adipocere": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "ZAF"
+    },
+    "prodrug-in-the-bottle-lisdexamfetamine": {
+      "domainId": "co-asphyxiation-gases",
+      "countryIso3": "JPN"
+    },
+    "needle-before-the-blade-drowning-dna": {
+      "domainId": "drowning-submersion-water",
+      "countryIso3": "WLD"
+    },
+    "fever-after-the-flight-embalmed-malaria": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "POL"
+    },
+    "artery-behind-the-collarbone-subclavian": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "AUS"
+    },
+    "proteins-in-the-cold-lake-muscle-clock": {
+      "domainId": "drowning-submersion-water",
+      "countryIso3": "WLD"
+    },
+    "tumor-in-the-quiet-crib-rhabdomyoma": {
+      "domainId": "envenomation-zoonoses-vectors",
+      "countryIso3": "WLD"
+    },
+    "bleed-along-the-rib-spine-aorta": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "DEU"
+    },
+    "duplex-kidney-and-infant-valve": {
+      "domainId": "sepsis-occult-infection",
+      "countryIso3": "ESP"
+    },
+    "roots-that-dated-the-scene-botany": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "ESP"
+    },
+    "first-two-hours-on-the-chest-supc": {
+      "domainId": "cardiac-arrest-arrhythmia-anaphylaxis",
+      "countryIso3": "SWE"
+    },
+    "all-that-glitters-in-the-jaw-xrf": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "PRT"
+    },
+    "beetles-behind-the-closed-window": {
+      "domainId": "foodborne-natural-toxins",
+      "countryIso3": "DEU"
+    },
+    "bite-marks-that-cleared-the-suspect-dogs": {
+      "domainId": "veterinary-surgical-internal",
+      "countryIso3": "ITA"
+    },
+    "vape-liquid-off-the-standard-screen-5f-adb": {
+      "domainId": "supplements-herbal-adulterants",
+      "countryIso3": "DEU"
+    },
+    "cathinone-without-a-co-ingestant-mdphp": {
+      "domainId": "thermal-extremes-exertion",
+      "countryIso3": "ITA"
+    },
+    "gravity-map-inside-the-skull-pmct": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "AUS"
+    },
+    "fingerprint-inside-the-forehead-sinus": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "ITA"
+    },
+    "tumor-behind-the-teenage-collapse-ales": {
+      "domainId": "diagnostic-error-vascular-mimics",
+      "countryIso3": "CHE"
+    }
+  }
+}

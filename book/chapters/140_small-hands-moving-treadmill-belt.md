@@ -59,6 +59,13 @@ If the barrier fails and a hand is physically trapped, call emergency services i
 | **Historical Context & Typo Audit** | Borschel et al. (2003), J Trauma (PMID 12855892) · 9 children, 14 treadmill injuries (1.56/child), 2/9 (22.2%) needed operations; Zhang text misprinted 9/46 as 9.6% instead of 19.6% |
 | **Verified Prevention Authorities** | ACCC, NSW Government, UK HSE & NHS (verified Nov 20, 2026): locked-door or second-adult active separation, unplug + remove key when idle, zero DIY retrofits, zero ice/butter, urgent clinical burn review |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Zhang et al. (2021) — Treadmill Hand Injuries Among Children: A Retrospective Case Series From Hospitalized Patients (Front Pediatr · PMID 33681106)](https://pubmed.ncbi.nlm.nih.gov/33681106/)

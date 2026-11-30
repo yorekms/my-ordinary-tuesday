@@ -53,6 +53,13 @@ Here sits the darkest irony of the fairground booth: the FDA strongly warns agai
 | **Reference Value & RCT Context** | CDC BLRV lowered from 5 to 3.5 µg/dL (97.5th percentile NHANES ages 1–5 · DOI 10.15585/mmwr.mm7043a4; no safe level exists); Rogan et al. (2001, NEJM · DOI 10.1056/NEJM200105103441902, n=780, 12–33 mo, 20–44 µg/dL): succimer cut 6-mo lead by 4.5 µg/dL (95% CI 3.7–5.3) with no significant 36-mo cognitive gain |
 | **Audit Boundary** | No hemoglobin, MCV, ferritin, blood smear, enzyme assay, capillary-vs-venous method, chelation course, repeat lead value, developmental recovery, or fatality documented in the published report |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Garcia & Haile (2017) — Notes from the Field: Lead Poisoning in an Infant Associated with a Metal Bracelet — Connecticut, 2016 (MMWR · PMC5657790)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5657790/)

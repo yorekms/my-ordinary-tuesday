@@ -56,6 +56,13 @@ Between emergencies, follow-up must look past the microchip. Institutional proto
 | **25-Year Dog Cohort** | Noszczyk-Nowak A et al. (2019), J Vet Res (PMID 30989145 · PMC6458549) · 31 dogs (1992–2017; 22 complete AV block): complications in 11/31 dogs (35.5%) across 15 events (patients ≠ events!); 3 echogenic lead cuffs (probable clots, not proven histologically) |
 | **Care Boundaries** | Cornell (Mar 2025): dyspnea/cyanosis/collapse = immediate ER oxygen without paperwork delay. LMU Munich: routine pacing follow-up (institutional, not rigid universal calendar). Authors’ UPC screening & prophylactic anticoagulant ideas = single-case proposals, NOT proven guidelines |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Szatmári V & Thomas R (2024) — Pulmonary Thromboembolism and Myocarditis Resulting from a Large Pacing-Lead-Associated Right Ventricular Thrombus in a Dog with Chronic Cough as Presenting Sign (Vet Sci · PMID 38921984 · PMC11209049)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11209049/)

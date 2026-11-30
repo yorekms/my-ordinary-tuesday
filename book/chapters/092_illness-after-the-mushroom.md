@@ -57,6 +57,13 @@ Surviving Hospital Act One never clears Act Two. Clinical signs always outrank p
 | **Day 24–25 Addison’s** | ALT down to 85 IU/L, glucose 43 mg/dL, Na⁺ 131 mmol/L, K⁺ 5.1 (prose, Na:K 25.7) vs 5.6 mmol/L (Table 3); ACTH stim flatlined at 0.4 → 0.4 µg/dL; stored Day 1 citrated plasma showed aldosterone 42 pmol/L, baseline cortisol 2.0 µg/dL (cause unproven, no histopathology); stable on therapy Day 106 |
 | **Referral Cohort Note** | 2021 Northern California specialty-hospital abstract (2006–2019): 13/59 confirmed alpha-amanitin dogs survived to discharge = 22.0% (Cohen et al. intro printed 26%); severe referral cohort, not universal yard risk |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Cohen et al. (2023) — Hypoadrenocorticism in a Dog Following Recovery from Alpha-Amanitin Intoxication (Vet Sci · PMID 37624287)](https://pubmed.ncbi.nlm.nih.gov/37624287/)

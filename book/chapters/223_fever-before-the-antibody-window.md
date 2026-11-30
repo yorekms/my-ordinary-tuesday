@@ -56,6 +56,13 @@ If you feel healthy after a possible recent exposure, CDC guidance urges immedia
 | **CDC 2013 MMWR Data** | CDC (2013), MMWR 62(24) (PMID 23784012 · PMC4604890) · Phoenix ED: 12/37 new HIV cases acute (some via Western blot). STOP (NY/NC/SF convenience sample, do NOT pool with Phoenix): 37,876 screened → 654 reactive combo → 99 discordant Multispot |
 | **Discordant Split** | Among 99 STOP discordant panels: 55 (55.6%) RNA+ acute HIV vs 44 (44.4%) uninfected false alarms—split inside 99 discordant tests ONLY (≠ population prevalence or test accuracy), proving RNA tiebreaker is mandatory |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Griffin DO (2018) — The diagnosis of symptomatic acute antiretroviral syndrome during the window period with antigen/antibody testing and HIV viral load (IDCases · PMID 29942779 · PMC6011141)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6011141/)

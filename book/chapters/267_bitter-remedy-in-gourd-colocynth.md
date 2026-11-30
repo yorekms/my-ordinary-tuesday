@@ -54,6 +54,13 @@ Poison Control and Hong Kong Centre for Food Safety (Issue 172) guidance turn bo
 | **Drought Induction Trial (Mkhize 2023)** | Mkhize P, Shimelis H, Mashilo J (2023), Plants 12(19):3492 (PMID 37836232 · PMC10574769 · doi: 10.3390/plants12193492) · 12 Lagenaria siceraria accessions (11 Limpopo landraces + retail GC, 3 reps) at ~40% moisture vs 7/14/21-d drought (to ~0–5%). 230 nm LC-UV: 0/12 Cuc E; non-stressed leaves 0/12 (0%) Cuc B/I. Drought: prose cites 6/12 (50%), whereas Table 1 prints 3/12 (25%) leaves & 7/12 (58.3%) roots |
 | **2.0x Root Doubling & Scope Limits** | Root Cuc B doubled 2.0-fold from mild to severe drought in BG-81 (0.04 -> 0.05 -> 0.08 mg/g) & retail GC (0.03 -> 0.04 -> 0.06 mg/g; GC root Cuc I +75%, 0.04 -> 0.07); BG-48 prints 0.3/0.5/0.6 in prose vs 0.03/0.05/0.06 mg/g in Table 1 (both 2.0-fold). DPPH/FRAP scavenging = plant oxidative defense, NOT human safety; pot leaf/root data != safe fruit threshold. Poison Control (2026) & HK CFS Issue 172: stop at bitterness; heat-stable |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Alemseged NM, Ibrahim MA, Sheikabdullahi MA (2025) — Colocynth induced multiorgan toxicity: a case report (Journal of Medical Case Reports 19:506 · PMID 41088384 · PMC12522648 · doi: 10.1186/s13256-025-05542-2)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12522648/)

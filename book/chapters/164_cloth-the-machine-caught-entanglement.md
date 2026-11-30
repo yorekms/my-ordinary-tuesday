@@ -58,6 +58,13 @@ When entanglement still happens, emergency protocols from Gloucestershire Hospit
 | **Clinical Survivor Cohort** | Singh et al. (2017), Chin J Traumatol (PMID 28336419 · PMC5392724) · 76 northern India scarf injuries: 35 (46.1%) spoke wheels, 22 (28.9%) belt machines; 41 minor, 12 major soft-tissue/head, 14 fractures, 6 mangled/amputated, 3 deaths (3.9%) |
 | **Audit Boundaries** | Case 1 guard presence/task unreported (strictly 'tractor axle,' not assumed PTO); Singh 35 spoke-wheel injuries and 35 admissions are unlinked table counts; hospital cohorts lack exposed population denominators |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Gharbaoui M et al. (2018) — Accidental and occupational ligature strangulation in northern Tunisia: four-case study (Egypt J Forensic Sci)](https://doi.org/10.1186/s41935-018-0081-7)

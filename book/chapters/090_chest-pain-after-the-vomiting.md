@@ -55,6 +55,13 @@ Beware statistical shortcuts when reading older Boerhaave numbers. A 2007 retros
 | **Surgery & Recovery** | Emergency primary suture repair + chest drains + feeding jejunostomy; ICU extubated <24 h (SpO₂ 100%, BP 112/72, HR 98); Day 10 barium swallow leak-free; discharged Day 12; tube out Day 30; normal Day 60 |
 | **Audit Boundaries** | Original table prints WBC 15.09 with malformed units (preserved); no ABG/lactate/CRP/cultures or CK baseline reported; 2007 retrospective abstract (34 cases, 1991–2006) 17/22 (77.3%) swallow & 4/11 CT rates reflect denominator selection & older tech |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Eremia et al. (2024) — Early Presentation of Boerhaave Syndrome in the Emergency Department: A Case Report and Review of the Literature (Diagnostics · PMID 39125468)](https://pubmed.ncbi.nlm.nih.gov/39125468/)

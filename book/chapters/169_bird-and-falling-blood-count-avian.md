@@ -58,6 +58,13 @@ Source skepticism saves birds from bad chemicals too: Philadelpho’s 2015 paper
 | **Negative-Test Studies** | Phalen et al. (2000, abstract): 92 parrots, 6 nestlings & 3 adults viremic with inconsistent cloacal swabs (viremic denominator missing); Rahaus & Wolff (2005, abstract): 0/85 feather PCR+ (idealized binomial 95% upper bound ~3.46% illustrates zero-sample limits) |
 | **Audit & Retraction Alert** | No renal chemistry, EPO assay, or bone-marrow cytology performed (anemia mechanism unproven); 2015 paper cited Potti et al. (2007) ectoparasite APV claim that was formally retracted in 2013—excluded from guidance |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Philadelpho NA, Guimarães MB & Ferreira AJP (2015) — Avian Polyomavirus Infection in a Blue Fronted Parrot Associated with Anemia (Case Rep Vet Med)](https://doi.org/10.1155/2015/350794)

@@ -1,0 +1,86 @@
+name: Archive Integrity & Commercial License Firewall
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: JS Syntax, Data Parity & License Firewall
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check JavaScript syntax & parse all bespoke SVGs
+        run: |
+          node --check assets/app.js
+          node --check assets/diagrams.js
+          node --check carrd/embed.js
+          node -e 'global.window={}; require("./assets/diagrams.js"); const n=Object.keys(window.OT_DIAGRAMS||{}).length; if(n<42) throw new Error("Expected >=42 bespoke diagrams, got "+n); console.log("Verified "+n+" bespoke diagrams.");'
+
+      - name: Validate JSON parity, Carrd CRLF limits & Commercial Copyright Firewall
+        run: |
+          python3 - <<'EOF'
+          import json, re, xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          root = Path(".")
+          cat = json.loads((root / "data/catalog.json").read_text(encoding="utf-8"))
+          stories = json.loads((root / "data/stories.json").read_text(encoding="utf-8"))
+          exhibits = json.loads((root / "data/exhibits.json").read_text(encoding="utf-8"))
+          epi = json.loads((root / "data/epidemiology.json").read_text(encoding="utf-8"))
+          sidx = json.loads((root / "data/search_index.json").read_text(encoding="utf-8"))
+
+          slugs = [c["slug"] for c in cat["cases"]]
+          assert len(slugs) == len(set(slugs)), "Duplicate slugs in catalog.json"
+          assert set(slugs) == set(stories.keys()), "catalog.json vs stories.json slug mismatch"
+          assert set(slugs).issubset(set(exhibits["stories"].keys())), "Missing slugs in exhibits.json"
+          assert set(slugs) == set(epi["storyMap"].keys()), "Missing slugs in epidemiology.json"
+          assert set(slugs) == set(sidx["previews"].keys()), "Missing slugs in search_index.json"
+          assert set(slugs) == set(sidx["search"].keys()), "Missing search slugs in search_index.json"
+
+          # Carrd 16,384 CRLF limit check
+          for fn in ("carrd/carrd_embed.html", "carrd/carrd_dynamic_embed.html"):
+              txt = (root / fn).read_text(encoding="utf-8")
+              crlf = len(txt.replace("\n", "\r\n"))
+              assert crlf < 16384, f"{fn} exceeds 16,384 CRLF limit: {crlf}"
+
+          # Commercial Book Copyright Firewall (Zero NC / ND / SA / GFDL; Zero EXCLUDE_SLUGS)
+          exclude = {
+              "room-not-safe-to-finish",
+              "fall-beneath-the-scalp",
+              "migrating-heart-valves-air-sprays",
+              "lesion-that-needed-a-name",
+              "thread-across-the-road-kite-string",
+          }
+          img_count = 0
+          for sl, ex in exhibits["stories"].items():
+              figs = ex.get("clinicalFigures") or []
+              if sl in exclude:
+                  assert all(fg.get("tier") != "primary" for fg in figs), f"Excluded slug has primary figure: {sl}"
+              for fg in figs:
+                  img_count += 1
+                  fp = root / fg["src"]
+                  assert fp.exists(), f"Missing image file: {fp}"
+                  lic = (fg.get("license", "") + " " + fg.get("licenseUrl", "")).lower()
+                  assert not re.search(r"by-sa|sharealike|by-nc|noncommercial|-nd|noderiv|gfdl", lic), f"Forbidden license on {sl}: {lic}"
+
+          # Core Safety & Credit Invariants
+          c198 = json.dumps(stories["family-behind-the-enzyme-g6pd"])
+          assert "PMC5134135" in c198, "Case 198 missing PMC5134135 citation"
+
+          print(f"ALL CHECKS PASSED: {len(slugs)} chapters, {img_count} commercial-cleared exhibits, {len(epi['domains'])} epi domains, {len(epi['countries'])} countries.")
+          EOF

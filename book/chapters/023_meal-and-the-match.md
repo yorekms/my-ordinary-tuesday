@@ -57,6 +57,13 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 | **Allergy Workup** | Day-after eosinophils normal (0.10 × 10⁹/L), normal chest CT/PFTs; total IgE 480 IU/mL (ref 0–100), wheat sIgE 1.47 kUA/L (cutoff >0.35, Grade 2); SPT wheat 4 mm, unstandardized wet gluten 6 mm, wormwood 16 mm |
 | **Audit & Cohort Context** | Omega-5 gliadin sIgE, acute tryptase, gut permeability & provocation challenge not performed; Kennard et al. (2018) 132 UK adults: 80% exercise cofactor, 11% no identifiable cofactor, sIgE did not predict severity |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
+- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Zhao et al. (2026) — Wheat-Dependent Exercise-Induced Anaphylaxis Mimicking Acute Asthma in an Adolescent (Case Reports Immunol · PMID 42775235)](https://pubmed.ncbi.nlm.nih.gov/42775235/)

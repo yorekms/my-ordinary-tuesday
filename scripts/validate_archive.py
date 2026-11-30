@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""
+Standalone Archive Integrity, JS Syntax, Carrd CRLF & Commercial License Firewall Validator.
+Automatically invoked by scripts/publish_release.py (and ready for GitHub Actions CI).
+"""
+import json
+import re
+import subprocess
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+EXCLUDE_SLUGS = {
+    "room-not-safe-to-finish",
+    "fall-beneath-the-scalp",
+    "migrating-heart-valves-air-sprays",
+    "lesion-that-needed-a-name",
+    "thread-across-the-road-kite-string",
+}
+
+
+def main():
+    for js_rel in ("assets/app.js", "assets/diagrams.js", "carrd/embed.js"):
+        subprocess.run(["node", "--check", str(ROOT / js_rel)], check=True)
+
+    diag_out = subprocess.check_output(
+        ["node", "-e", f"global.window={{}}; require({json.dumps(str(ROOT / 'assets/diagrams.js'))}); console.log(JSON.stringify(window.OT_DIAGRAMS||{{}}));"],
+        text=True,
+    )
+    diags = json.loads(diag_out)
+    assert len(diags) >= 42, f"Expected >=42 bespoke diagrams, got {len(diags)}"
+    for k, v in diags.items():
+        ET.fromstring(v["svg"])
+
+    cat = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+    stories = json.loads((ROOT / "data/stories.json").read_text(encoding="utf-8"))
+    exhibits = json.loads((ROOT / "data/exhibits.json").read_text(encoding="utf-8"))
+    epi = json.loads((ROOT / "data/epidemiology.json").read_text(encoding="utf-8"))
+    sidx = json.loads((ROOT / "data/search_index.json").read_text(encoding="utf-8"))
+
+    slugs = [c["slug"] for c in cat["cases"]]
+    assert len(slugs) == len(set(slugs)), "Duplicate slugs in catalog.json"
+    assert set(slugs) == set(stories.keys()), "catalog.json vs stories.json slug mismatch"
+    assert set(slugs).issubset(set(exhibits["stories"].keys())), "Missing slugs in exhibits.json"
+    assert set(slugs) == set(epi["storyMap"].keys()), "Missing slugs in epidemiology.json"
+    assert set(slugs) == set(sidx["previews"].keys()), "Missing preview slugs in search_index.json"
+    assert set(slugs) == set(sidx["search"].keys()), "Missing search slugs in search_index.json"
+
+    for fn in ("carrd/carrd_embed.html", "carrd/carrd_dynamic_embed.html"):
+        txt = (ROOT / fn).read_text(encoding="utf-8")
+        crlf = len(txt.replace("\n", "\r\n"))
+        assert crlf < 16384, f"{fn} exceeds 16,384 CRLF limit: {crlf}"
+
+    img_count = 0
+    for sl, ex in exhibits["stories"].items():
+        figs = ex.get("clinicalFigures") or []
+        if sl in EXCLUDE_SLUGS:
+            assert all(fg.get("tier") != "primary" for fg in figs), f"Excluded slug has primary figure: {sl}"
+        for fg in figs:
+            img_count += 1
+            fp = ROOT / fg["src"]
+            assert fp.exists(), f"Missing image file: {fp}"
+            lic = (fg.get("license", "") + " " + fg.get("licenseUrl", "")).lower()
+            assert not re.search(r"by-sa|sharealike|by-nc|noncommercial|-nd|noderiv|gfdl", lic), f"Forbidden license on {sl}: {lic}"
+
+    assert "PMC5134135" in json.dumps(stories["family-behind-the-enzyme-g6pd"]), "Case 198 missing PMC5134135"
+    print(f"  [validate_archive] PASSED: {len(slugs)} chapters, {img_count} commercial-cleared exhibits, {len(diags)} valid XML SVGs, {len(epi['domains'])} epi domains.")
+
+
+if __name__ == "__main__":
+    main()

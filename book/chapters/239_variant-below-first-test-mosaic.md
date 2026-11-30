@@ -58,6 +58,13 @@ Ending two belongs to family counseling, where mosaicism shatters the clean 50% 
 | **5.5-Year High Excreter** | At 5.5 yr post-attack: urine ALA 12.5 & PBG 25.0 remained above reference limits while patient stayed completely attack-free through writing (no exact final date or lifetime guarantee)—proving elevated baseline labs ≠ acute clinical crisis |
 | **2016 Wet-Lab Reality** | Chen B, Solis-Villa C, Hakenberg J, et al. (2016), Hum Mutat (PMID 27539938 · PMC5063710) · 69,530 database genomes (45,955 European ancestry) → 58 protein-changing HMBS variants (NOT 58 sick patients). E. coli assays (≥3 replicates): 7 ≤3% activity + 3 thermolabile = 10/58 (17.2% lab subset, NOT penetrance). Variant R225Q scored 0.93 deleterious across 16 algorithms yet ran at 102% ± 19% wild-type activity (14 total prediction mismatches) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Belosevic A, Barman-Aksözen J, et al. (2023) — First Report of a Low-Frequency Mosaic Mutation in the Hydroxymethylbilane Synthase Gene Causing Acute Intermittent Porphyria (Life (Basel) · PMID 37763293 · PMC10533070)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10533070/)

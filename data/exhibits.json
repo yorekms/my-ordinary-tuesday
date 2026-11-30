@@ -1,14 +1,14 @@
 {
   "meta": {
-    "updated": "2026-11-28",
+    "updated": "2026-11-30",
     "totalStoriesEnriched": 295,
-    "ccByClinicalExhibitStories": 253,
-    "ccByClinicalExhibitImages": 262,
+    "ccByClinicalExhibitStories": 285,
+    "ccByClinicalExhibitImages": 294,
     "primaryClinicalExhibitStories": 154,
-    "referenceClinicalExhibitStories": 64,
-    "hazardFieldPhotoStories": 35,
-    "bespokeInfographics": 30,
-    "dynamicBlueprintStories": 265,
+    "referenceClinicalExhibitStories": 88,
+    "hazardFieldPhotoStories": 43,
+    "bespokeInfographics": 42,
+    "dynamicBlueprintStories": 253,
     "perStoryQuizzes": 295,
     "examPoolSize": 121,
     "externalFigureLinkoutStories": 61
@@ -72,7 +72,21 @@
             "feedback": "If steel sidewall cords unzip under pressure, the air wave throws nearby bodies across the bay."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_MB_1850_semi_trailor_truck_Spielvogel1_999f0d.jpg",
+          "caption": "Heavy commercial semi-trailer truck running high-pressure multi-axle tires (700–850 kPa / 100–120+ psi).",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "For a gallery of some more of my uploaded pictures see: here . · Wikimedia Commons (MB 1850 semi-trailor truck. Spielvogel1.jpg)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MB_1850_semi-trailor_truck._Spielvogel1.jpg"
+        }
+      ]
     },
     "dry-ice-riding-shotgun": {
       "diagramId": "dry-ice-riding-shotgun",
@@ -922,7 +936,21 @@
             "feedback": "Survived Tuesday! Mapping the 1–2-week enzyme-turnover clock with exact pre-dose troughs lets your prescribing team step doses safely instead of getting blindsided by delayed toxicity."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC4058267_bn2014-931808.002.jpg",
+          "caption": "MRI evolutions in Patient 1. (a) Deep white matter vasogenic edema. (b) Incomplete regression of vasogenic edema with cytotoxic edema in corpus callosum and parietal regions. (c) A remarkable resolution of vasogenic/cytotoxic edema.",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 2 from Wu et al. (2014), Behavioural Neurology · PMC4058267 (Reference Case)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4058267/"
+        }
+      ]
     },
     "migrating-heart-valves-air-sprays": {
       "externalFigureLinks": [
@@ -996,7 +1024,21 @@
             "feedback": "Survived Tuesday! Treating any canine xylitol ingestion as an immediate ER run—even after a deceptive perk-up—lets vets guard blood sugar and the liver before clotting fails."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Xylitol_chewing_gum_in_a_blue_bowl_00356f.jpg",
+          "caption": "Xylitol chewing gum in a blue bowl ( Pandora by Markku Salo for Nuutajärvi)",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Kotivalo · Wikimedia Commons (Xylitol chewing gum in a blue bowl.jpg)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xylitol_chewing_gum_in_a_blue_bowl.jpg"
+        }
+      ]
     },
     "meth-gut-infarction-rubbing-alcohol": {
       "externalFigureLinks": [
@@ -1070,7 +1112,21 @@
             "feedback": "One nitrous relapse oxidizes fresh B₁₂ right back into thrombosis risk, while massive caffeine overdoses rebound from gut and metabolite stores without prolonged continuous hemodiafiltration (≥24–48 h)."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Discarded_nitrous_oxide_canisters_079997.jpg",
+          "caption": "Discarded nitrous oxide canisters",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Tim Sheerman-Chase · Wikimedia Commons (Discarded nitrous oxide canisters.jpg)",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Discarded_nitrous_oxide_canisters.jpg"
+        }
+      ]
     },
     "sleepiness-began-in-the-bowel": {
       "externalFigureLinks": [
@@ -1307,7 +1363,21 @@
             "feedback": "Never squeeze, massage, tube, needle, or give peroxide to a distended dog—clockwise rotation seals off the outflow and turns home fixes lethal."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC8025634_vms3-7-593-g001.jpg",
+          "caption": "(a) Whole body CT showing marked gas accumulation in multiple locations. Transverse image. There is an extensive dendritic hypoattenuating pattern throughout the liver (arrow), consistent with intravascular gas. (b) Whole body CT showing marked gas accumulation in multiple locations.…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "FIGURE 3 from Spiller et al. (2020), Veterinary Medicine and Science · PMC8025634 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8025634/"
+        }
+      ]
     },
     "test-with-a-smaller-target-legionella": {
       "externalFigureLinks": [
@@ -1337,7 +1407,21 @@
             "feedback": "Quitting prescribed immunosuppressants solo risks dangerous flares, and severe breathlessness demands emergency hospital care rather than trusting a 96% clip behind the wheel."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · RADIOGRAPH",
+          "src": "assets/exhibits/REF_PMC12669938_cureus-0017-00000098196-i01.jpg",
+          "caption": "X-ray findings at the time of the onset of Legionnaires' disease (POD 28)An infiltrative shadow appeared in the right upper lung field. Right pleural effusion was noted, consistent with findings following right lower lobectomy. Infiltrative shadow (yellow arrow); pleural effusion (red…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Nabe et al. (2025), Cureus · PMC12669938 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12669938/"
+        }
+      ]
     },
     "headache-needed-second-question": {
       "externalFigureLinks": [
@@ -1593,7 +1677,21 @@
             "feedback": "Pumping heparin and donor platelets into an anti-PF4 immune storm is like dumping dry kindling onto a grease fire—it feeds the exact microvascular clots wrecking cerebral and adrenal veins."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC12913572_fmed-13-1698359-g001.jpg",
+          "caption": "Imaging findings with parts (A–H). (A–D) Abdominal contrast-enhanced computed tomography (CT) images. The red arrows indicate the pancreas, and the blue arrows indicate the liver. CT findings include: (1) Diffusely decreased hepatic parenchymal density with indistinct visualization of…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Liu et al. (2026), Frontiers in Medicine · PMC12913572 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913572/"
+        }
+      ]
     },
     "tests-that-would-not-agree": {
       "externalFigureLinks": [
@@ -2948,7 +3046,21 @@
             "feedback": "Survived Tuesday! Even a battery that reaches the stomach can leave behind an active aortoesophageal burn, so immediate emergency evaluation and raw timing windows save lives."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · RADIOGRAPH",
+          "src": "assets/exhibits/REF_PMC3725977_bmri2013-846091.001.jpg",
+          "caption": "Plain X-ray: a right nasal button battery foreign body. (a) Lateral view (double contour), (b) Anteroposterior view.",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Thabet et al. (2013), BioMed Research International · PMC3725977 (Reference Case)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725977/"
+        }
+      ]
     },
     "spin-class-rhabdo": {
       "diagramId": "spin-class-rhabdo",
@@ -2971,7 +3083,21 @@
             "feedback": "Chugging gallons while urine output falters or playing home chemist with Reddit baking-soda mixes can turn a renal-tubule emergency into a dangerous electrolyte crisis."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/REF_PMC5007013_pone.0161855.g001.jpg",
+          "caption": "a) US image obtained in axial plane showing the different areas of interest within the quadriceps muscle: the RF, rectus femoris (red); the VL, vastus lateralis (pink); and the VM, vastus medialis (green). b) Elastographic data collection: 5 circular 5 mm-diameter ROIs (Q boxes) were…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Fig 1 from Andonian et al. (2016), PLoS ONE · PMC5007013 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007013/"
+        }
+      ]
     },
     "van-that-was-not-empty": {
       "diagramId": "van-that-was-not-empty",
@@ -3286,7 +3412,21 @@
             "feedback": "Waiting hands trapped bone pressure the hours it needs to necrose the esophageal wall—and WSAVA warns that both cooked and raw bones carry real fracture and impaction risks."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · RADIOGRAPH",
+          "src": "assets/exhibits/REF_PMC3671744_isrn.vs2012-238505.001.jpg",
+          "caption": "(a) A right lateral thoracic radiograph depicts a 1-year-old spayed female Yorkshire terrier with an acute onset of retching and regurgitation. A rawhide foreign body is present in the cranial thoracic esophagus (black arrows). Notice that the foreign body is difficult to see because…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Pollard et al. (2012), ISRN Veterinary Science · PMC3671744 (Reference Case)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671744/"
+        }
+      ]
     },
     "lesson-after-the-rescue-drowning": {
       "quiz": {
@@ -3308,7 +3448,21 @@
             "feedback": "Diffusion of responsibility makes a crowd of watchers act like zero watchers—and a deck pulse can conceal extreme acidosis (pH 6.67) and delayed post-aspiration lung failure needing ER care."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · RADIOGRAPH",
+          "src": "assets/exhibits/REF_PMC11139453_cureus-0016-00000059392-i01.jpg",
+          "caption": "Initial chest X-ray showed bilateral diffuse opacification of the lungs",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Pokhrel et al. (2024), Cureus · PMC11139453 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11139453/"
+        }
+      ]
     },
     "new-antibiotic-slowing-heart": {
       "quiz": {
@@ -3366,7 +3520,21 @@
             "feedback": "Irregular gasps are agonal breaths, not ventilation—and guessing unseen details misleads heavy rescue, whereas reporting only what you see from safety keeps response accurate."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC3626248_crim.em2013-857131.002.jpg",
+          "caption": "Thorax CT image of the patient.",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 2 from Kamali et al. (2013), Case Reports in Emergency Medicine · PMC3626248 (Reference Case)",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3626248/"
+        }
+      ]
     },
     "preparation-that-changed-the-blood": {
       "quiz": {
@@ -3388,7 +3556,21 @@
             "feedback": "Inducing vomiting in a neurologically dull pet risks aspiration, double-dosing piles more phosphate and sodium onto the fire, and tremors with blank staring are metabolic toxicity—not routine prep diarrhea."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · ELECTROCARDIOGRAM",
+          "src": "assets/exhibits/REF_PMC12296704_cureus-0017-00000087434-i01.jpg",
+          "caption": "ECG of the patient A 12-lead electrogram showing QTc interval of 486 ms on ECG (suggestive of borderline prolongation) and pattern of acute anteroseptal injuryECG: electrocardiogram",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Aloke et al. (2025), Cureus · PMC12296704 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296704/"
+        }
+      ]
     },
     "twisted-stomachs-button-batteries-sleep-off": {
       "quiz": {
@@ -3446,7 +3628,21 @@
             "feedback": "Survived Tuesday! Naming ethylene glycol early gets IV fomepizole locking down ADH1B immediately and prompts clinicians to compare bedside ABG lactate against core-lab LDH lactate and freezing-point osmometry."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC10719550_cureus-0015-00000048779-i01.jpg",
+          "caption": "Magnetic resonance image of the brain of the patient in FLAIR sequence showing diffuse cerebral edema (red arrow).FLAIR: fluid-attenuated inversion recovery",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Reddy et al. (2023), Cureus · PMC10719550 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10719550/"
+        }
+      ]
     },
     "monkshood-aconitine-channel-lock": {
       "quiz": {
@@ -3922,7 +4118,21 @@
             "feedback": "Standard ACLS backfires in bupivacaine LAST: ASRA protocol explicitly forbids propofol, lidocaine, and vasopressin and caps epinephrine at ≤1 µg/kg while rushing 20% Intralipid."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · ELECTROCARDIOGRAM",
+          "src": "assets/exhibits/REF_PMC13322873_fphar-17-1812943-g006.jpg",
+          "caption": "Representative 12-lead ECG traces during the peak of ropivacaine toxicity (3 min post-bolus) (A) Baseline and (B) peak intoxication traces from a single subject. The labels and red calipers, based on the methodology described in Figure 2, illustrate the measurement of QT and Tp-Te…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "FIGURE 6 from Rodríguez-Rodríguez et al. (2026), Frontiers in Pharmacology · PMC13322873 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13322873/"
+        }
+      ]
     },
     "generator-beyond-the-wall": {
       "quiz": {
@@ -4016,7 +4226,21 @@
             "feedback": "Deep laryngeal swelling hides behind normal lips and a lagging 95% pulse oximeter until the airway closes abruptly—the worst possible moment to be gripping a steering wheel."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC4344982_qmj-2014-015-g001.jpg",
+          "caption": "Transverse section of a soft tissue neck CT scan 48 hours after onset showing edema around ETT with no peritubal air.",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1. from Tharayil et al. (2014), Qatar Medical Journal · PMC4344982 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344982/"
+        }
+      ]
     },
     "laundry-pod-unhurt-mouth": {
       "quiz": {
@@ -4168,7 +4392,21 @@
             "feedback": "Survived Tuesday! Immediate EMS handles sudden arrhythmias or stroke safely, and reconciling every single bottle exposes duplicate licorice roots hiding behind different clinic names."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · ELECTROCARDIOGRAM",
+          "src": "assets/exhibits/REF_PMC10530313_omad098f1.jpg",
+          "caption": "Electrocardiograms. (a–e) The 12-lead ECG obtained preoperation; 1 h after the operation; 1, 3 and 7 days after the operation. U wave was observed at the preoperative visit. ST-T-U wave morphology became normal along with treatments. (f) Rhythm strip at the event. T wave inversion and…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Kawatani et al. (2023), Oxford Medical Case Reports · PMC10530313 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530313/"
+        }
+      ]
     },
     "danger-after-the-puppy-woke": {
       "quiz": {
@@ -4190,7 +4428,21 @@
             "feedback": "Standing upright with an unburned lip proves nothing after a 110 V AC zap—CNS catecholamine shunting can drown a puppy's lungs on dry land hours after he seemed to shake it off."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Yellow_extension_cord_68481a.jpg",
+          "caption": "A yellow extension cord being held by a human hand on top of a hardwood floor.",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Punker1999 · Wikimedia Commons (Yellow extension cord.jpg)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_extension_cord.jpg"
+        }
+      ]
     },
     "shower-that-became-a-pool": {
       "quiz": {
@@ -4212,7 +4464,21 @@
             "feedback": "Survived Tuesday! Water cancels the five-minute seizure timer on the spot, and flagging 'water' while checking breathing immediately keeps a blocked-drain floor pool from becoming fatal."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC10881215_cureus-0016-00000052745-i02.jpg",
+          "caption": "CT chest with contrast on initial presentation showing patchy consolidations and ground glass opacities in both lungs with basilar predominance denoted by black arrows",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 2 from Bansari et al. (2024), Cureus · PMC10881215 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881215/"
+        }
+      ]
     },
     "oil-on-the-wing-tea-tree": {
       "quiz": {
@@ -4270,7 +4536,21 @@
             "feedback": "Immune TTP can rage behind a spotless head CT and normal creatinine or aPTT while shearing red blood cells and packing microvessels with platelet clots."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/REF_PMC11057214_cureus-0016-00000057252-i01.jpg",
+          "caption": "Peripheral blood smearPeripheral blood smear showed four to five schistocytes per high power field (HPF). The yellow arrow marks the schistocyte.",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Waleed et al. (2024), Cureus · PMC11057214 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11057214/"
+        }
+      ]
     },
     "when-ice-water-burns-ciguatera": {
       "quiz": {
@@ -4682,7 +4962,21 @@
             "feedback": "Survived Tuesday! Immediate equine vet triage avoids trailer collapse on dying muscles and protects every herd mate sharing the same hypoglycin A pasture."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Paperbark_Maple_Acer_griseum_seeds_4a41b4.jpg",
+          "caption": "Two-wing and three-wings samaras from a Paperbark Maple tree",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Statr · Wikimedia Commons (Paperbark Maple (Acer griseum) seeds.png)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paperbark_Maple_(Acer_griseum)_seeds.png"
+        }
+      ]
     },
     "quiet-gut-silent-blood-flow-rabbit": {
       "quiz": {
@@ -4740,7 +5034,21 @@
             "feedback": "Delaying copious water flushing leaves unreacted HF soaking deeper into tissue, and peripheral or intra-arterial calcium chloride destroys limbs—calcium gluconate is the safe antidote."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/REF_PMC13271673_ftox-08-1859979-g003.jpg",
+          "caption": "Clinical progression and surgical management of severe hydrofluoric acid burns. (A–C) Clinical presentation at admission, showing extensive deep partial-thickness to full-thickness burns with characteristic dark gray, leathery eschars on the head, neck, and anterior trunk (A), the…",
+          "spoilerNote": "Illustrative peer-reviewed clinical exhibit from a separate CC BY report showing the same mechanism (not the index patient). Contains graphic surgical/burn medical photography—click to unseal.",
+          "blurredByDefault": true,
+          "citation": "FIGURE 3 from Tian et al. (2026), Frontiers in Toxicology · PMC13271673 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13271673/"
+        }
+      ]
     },
     "black-sea-mad-honey-bradycardia": {
       "quiz": {
@@ -5190,7 +5498,21 @@
             "feedback": "A UTI cannot explain torsional or upbeat nystagmus, and classic acute Wernicke’s MRI sensitivity is only about 53%—meaning an atypical scan never rules out brain thiamine starvation."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC10388443_12883_2023_3337_fig1_html.jpg",
+          "caption": "Fig. 1 MRI of the brain. T2-FLAIR imaging demonstrated symmetric hyperintensities (arrows) in the bilateral medial dorsal thalamus (A), periventricular region around the third ventricle and tectum (B), and dorsal medulla oblongata (C). DWI demonstrated symmetric hyperintensities…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure from Xu et al. (2023), BMC Neurology · PMC10388443 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10388443/"
+        }
+      ]
     },
     "lump-not-lymph-node-hedgehog": {
       "quiz": {
@@ -5502,7 +5824,21 @@
             "feedback": "Only supervised hospital teams with IV dextrose in hand draw diagnostic blood during active hypoglycemia—delaying emergency rescue at work risks seizures, brain injury, or death."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Glucose_meters_740c00.jpg",
+          "caption": "Four blood glucose meters. Top left: Reflolux S (Accu-Chek III in the U.S.), by Boehringer Mannheim, introduced 1991. (Reflolux series introduced 1983.) 2 minute read time, based on reflectance. Top right: ExacTech Card, by MediSense (now Abbott).…",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Christidy at English Wikipedia · Wikimedia Commons (Glucose meters.jpg)",
+          "license": "Public Domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glucose_meters.jpg"
+        }
+      ]
     },
     "cream-reached-blood-zinc-oxide-dog": {
       "quiz": {
@@ -5524,7 +5860,21 @@
             "feedback": "Survived Tuesday! Immediate emergency care enables blood-smear review and transfusion if needed, while honest unknown-dose reporting keeps triage safely calibrated."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Zinc_oxide_ointment_9a5060.jpg",
+          "caption": "Zinc oxide ointment",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Benff · Wikimedia Commons (Zinc oxide ointment.jpg)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zinc_oxide_ointment.jpg"
+        }
+      ]
     },
     "missing-denture-faint-line-esophagus": {
       "quiz": {
@@ -6651,6 +7001,20 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11462407/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
         }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC3040609_ehp-119-219f1.jpg",
+          "caption": "(A) Representative axial, coronal, and sagittal T1-weighted MRI brain images of a subject from the Mn-exposed group, depicting the hyperintense signal associated with brain Mn deposition. (B) ROIs used for the determination of the PI. (C) Distribution of the PI values for all 10…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Dydak et al. (2011), Environmental Health Perspectives · PMC3040609 (Reference Case)",
+          "license": "Public Domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3040609/"
+        }
       ]
     },
     "ration-and-racing-heart-monensin-horse": {
@@ -7156,6 +7520,20 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12951059/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
         }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CT / IMAGING SCAN",
+          "src": "assets/exhibits/REF_PMC12070840_animals-15-01275-g004.jpg",
+          "caption": "Transverse CT view of the middle of the coelomic cavity in Chelonoidis carbonarius. Multiple follicles in different stages are present (courtesy of Ospedale Universitario Veterinario di Lodi).",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 4 from Lubian et al. (2025), Animals : an Open Access Journal from MDPI · PMC12070840 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070840/"
+        }
       ]
     },
     "spleen-after-the-ascent-altitude": {
@@ -7329,7 +7707,21 @@
             "feedback": "Cataract morphology requires specialist slit-lamp evaluation and is not a standalone diagnostic test, and unproven DIY dietary changes never substitute for specialized biochemical and genetic workups."
           }
         ]
-      }
+      },
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC7939202_medi-100-e24687-g001.jpg",
+          "caption": "Brain abnormality detected by MRI in the patient. (A) to (E) Axial T1W, (F) to (J) T2W, and (K) to (O) FLAIR images show symmetric hyperintensities in the posterior limbs of internal capsules, paraventricular white matter, cerebral peduncles and anterior region of the pons on T2W and…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 1 from Ma et al. (2021), Medicine · PMC7939202 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7939202/"
+        }
+      ]
     },
     "worm-in-lungs-blood-supply-dog": {
       "quiz": {
@@ -7723,6 +8115,20 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978536/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
         }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · MRI SCAN",
+          "src": "assets/exhibits/REF_PMC12360676_cureus-0017-00000088315-i02.jpg",
+          "caption": "MRI of the brainA) T1 with gadolinium, showing a ring-shaped contrast enhancement suggestive of a brain abscess (arrow); B) T2 showing perilesional oedema (arrows).MRI, Magnetic resonance imaging",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Figure 2 from Pilate et al. (2025), Cureus · PMC12360676 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12360676/"
+        }
       ]
     },
     "antiseptic-beside-anesthetic-chlorhexidine": {
@@ -8076,6 +8482,20 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13263091/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
         }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · CLINICAL EVIDENCE",
+          "src": "assets/exhibits/REF_PMC11785603_12328_2024_2066_fig3_html.jpg",
+          "caption": "EUS image of thickened muscular layer of the upper third of the esophagus, white two-sided arrow points at muscularis propria, white arrow points at mucosal and submucosal layer represented by hyperechogenic and hypoechogenic line between the muscularis propria and the probe",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Fig. 3 from Vážanová et al. (2024), Clinical Journal of Gastroenterology · PMC11785603 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11785603/"
+        }
       ]
     },
     "sand-that-stayed-behind-horse": {
@@ -8371,6 +8791,20 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11323620/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
         }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "hazard",
+          "exhibitCode": "HAZARD REFERENCE · VERIFIED PHOTO",
+          "src": "assets/exhibits/HAZ_WM_Paracetamol_01_896bfd.jpg",
+          "caption": "Generic paracetamol (acetaminophen for the US), Russian market, Pharmstandard Kursk production",
+          "spoilerNote": "Verified real-world reference photograph of the hazard or organism (illustrative; not the index incident).",
+          "blurredByDefault": false,
+          "citation": "Retired electrician · Wikimedia Commons (Парацетамол, Фармстандарт Курск (Paracetamol) 01.jpg)",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%B0%D1%86%D0%B5%D1%82%D0%B0%D0%BC%D0%BE%D0%BB,_%D0%A4%D0%B0%D1%80%D0%BC%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82_%D0%9A%D1%83%D1%80%D1%81%D0%BA_(Paracetamol)_01.jpg"
+        }
       ]
     },
     "threads-that-stayed-in-place-iud": {
@@ -8615,6 +9049,20 @@
           "label": "Peterson et al. (2022), American Journal of Ophthalmology Case Reports — 5 clinical figure(s) on PMC",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9218146/",
           "licenseNote": "CC BY-NC-ND (view directly on PMC)"
+        }
+      ],
+      "clinicalFigures": [
+        {
+          "tier": "reference",
+          "exhibitCode": "REFERENCE EXHIBIT · OPHTHALMIC EXHIBIT",
+          "src": "assets/exhibits/REF_PMC11127293_12967_2024_5334_fig2_html.jpg",
+          "caption": "Retinal imaging in a normal patient, showing a normal appearance of the right optic nerve head on a colour photograph (upper left corner). Optical coherence tomography (OCT) images show a cross sectional analysis or the peripapillary retinal nerve fiber layer (RNFL) thickness, compared…",
+          "spoilerNote": "Illustrative peer-reviewed imaging/diagnostic exhibit from a separate CC BY report showing the same mechanism (not the index patient).",
+          "blurredByDefault": false,
+          "citation": "Fig. 2 from Delibes et al. (2024), Journal of Translational Medicine · PMC11127293 (Reference Case)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127293/"
         }
       ]
     },
@@ -9527,7 +9975,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8786034/",
           "licenseNote": "Author Manuscript / Non-CC (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "patient-in-other-clinic-leptospirosis"
     },
     "mushroom-that-outlasted-boiling-bongkrekic": {
       "quiz": {
@@ -9570,7 +10019,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661036/",
           "licenseNote": "CC BY-NC-ND 4.0 (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "mushroom-that-outlasted-boiling-bongkrekic"
     },
     "bitter-remedy-in-gourd-colocynth": {
       "quiz": {
@@ -9613,7 +10063,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12522648/",
           "licenseNote": "CC BY-NC-ND 4.0 (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "bitter-remedy-in-gourd-colocynth"
     },
     "harness-and-sudden-drop-suspension": {
       "quiz": {
@@ -9656,7 +10107,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911898/",
           "licenseNote": "CC BY-NC-ND 4.0 (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "harness-and-sudden-drop-suspension"
     },
     "three-spoonfuls-same-table-hemlock": {
       "quiz": {
@@ -9747,7 +10199,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12224870/"
         }
-      ]
+      ],
+      "diagramId": "eight-hours-after-cough-nitric-acid"
     },
     "thirty-seconds-on-pitch-vf-arrest": {
       "quiz": {
@@ -9802,7 +10255,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13662531/",
           "licenseNote": "CC BY-NC 4.0 (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "thirty-seconds-on-pitch-vf-arrest"
     },
     "wheel-without-the-guard-angle-grinder": {
       "quiz": {
@@ -9845,7 +10299,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2263029/",
           "licenseNote": "CC BY 2.0 (view clinical facial photography directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "wheel-without-the-guard-angle-grinder"
     },
     "barb-beneath-the-current-stingray": {
       "quiz": {
@@ -9960,7 +10415,8 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040845/",
           "licenseNote": "CC BY-NC-ND 4.0 (view directly on PMC)"
         }
-      ]
+      ],
+      "diagramId": "bone-beyond-the-scope-fish-bone"
     },
     "four-days-faster-than-flask-capnocytophaga": {
       "quiz": {
@@ -10392,7 +10848,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306263/"
         }
-      ]
+      ],
+      "diagramId": "first-two-hours-on-the-chest-supc"
     },
     "all-that-glitters-in-the-jaw-xrf": {
       "quiz": {
@@ -10500,7 +10957,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9495123/"
         }
-      ]
+      ],
+      "diagramId": "bite-marks-that-cleared-the-suspect-dogs"
     },
     "vape-liquid-off-the-standard-screen-5f-adb": {
       "quiz": {
@@ -10536,7 +10994,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847293/"
         }
-      ]
+      ],
+      "diagramId": "vape-liquid-off-the-standard-screen-5f-adb"
     },
     "cathinone-without-a-co-ingestant-mdphp": {
       "quiz": {
@@ -10680,7 +11139,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9490726/"
         }
-      ]
+      ],
+      "diagramId": "tumor-behind-the-teenage-collapse-ales"
     }
   },
   "exam": [
@@ -13375,10 +13835,11 @@
     },
     {
       "id": "visual-pilot",
-      "label": "🩻 All Verified Exhibits (253)",
-      "tagline": "All 253 chapters featuring commercial-cleared primary case imaging (154), peer-reviewed reference exhibits (64), and verified hazard field photos (35).",
+      "label": "🔬 All 285 Illustrated Cases",
+      "tagline": "285 chapters featuring 100% commercial-book-safe clinical imaging, pathology, or verified hazard photos (154 primary case reports, 88 peer-reviewed reference scans, 43 verified hazard photos).",
       "slugs": [
         "fractal-wood-burning",
+        "driveway-ied-truck-tire",
         "ottoman-bed-and-gravity",
         "dry-ice-riding-shotgun",
         "pressure-washer-pinhole",
@@ -13392,10 +13853,13 @@
         "reheated-rice-and-botulism",
         "durian-rum-and-auto-brewery",
         "chocolate-brown-blood",
+        "sleep-aids-caffeine-nitrous",
+        "ten-year-prescription-airway",
         "steroid-cream-adrenal-crisis",
         "bottle-that-wasnt-a-feed",
         "heart-medicine-and-ketones",
         "laundry-pod-unhurt-mouth",
+        "spin-class-rhabdo",
         "meal-and-the-match",
         "jumping-spanish-mackerel",
         "reusable-contacts-tap-water",
@@ -13412,6 +13876,7 @@
         "bouquet-and-silent-bladder",
         "hair-treatment-reached-the-cat",
         "dog-flea-drops-on-kitten",
+        "gum-and-second-emergency",
         "grapes-and-puppy-bloat",
         "blackened-silver-h2s-traps",
         "unbruised-chests-silent-hearts",
@@ -13425,6 +13890,7 @@
         "calcified-heart-toothpaste-micro-tumors",
         "silent-push-pin-choking-maternal",
         "shark-strikes-car-jacks-pepper-myths",
+        "live-burial-traps-skin-warnings",
         "autopsy-that-reached-the-family",
         "dust-that-outlasted-the-work",
         "signal-in-the-vessel-wall",
@@ -13434,8 +13900,10 @@
         "headache-needed-second-question",
         "placenta-they-shared",
         "test-beyond-the-scan-porphyria",
+        "bone-that-would-not-pass",
         "level-that-looked-reassuring-valproate",
         "bracelet-became-a-blood-test",
+        "lesson-after-the-rescue-drowning",
         "toy-that-kept-growing-water-beads",
         "flash-after-the-procedure-retina",
         "infection-looked-like-bowel-pyometra",
@@ -13449,31 +13917,44 @@
         "small-stick-persistent-pain",
         "headache-that-changed-the-chemistry",
         "awn-beside-the-heart",
+        "shared-root-in-two-prescriptions",
         "lungs-that-did-not-complain-silica",
         "new-antibiotic-slowing-heart",
         "lithium-that-came-from-the-tube",
+        "danger-after-the-puppy-woke",
         "chest-pain-after-the-vomiting",
         "sore-throat-reached-the-bloodstream",
         "illness-after-the-mushroom",
         "abdominal-pain-without-a-wound",
         "tank-after-the-collapse-h2s",
+        "chest-that-could-not-move",
         "van-that-was-not-empty",
+        "shower-that-became-a-pool",
+        "preparation-that-changed-the-blood",
         "charger-between-phone-and-wall",
         "room-was-warm-indoor-hypothermia",
+        "pasture-that-stopped-the-fuel",
+        "battery-already-in-the-stomach",
         "scan-before-the-flap-aorta",
         "oil-on-the-wing-tea-tree",
         "hook-and-the-changed-pupil",
+        "test-with-a-smaller-target-legionella",
         "plant-and-the-swollen-brain-sago-palm",
         "when-the-screen-fell-tv-tipover",
+        "count-and-unfinished-recovery-ttp",
         "quiet-gut-silent-blood-flow-rabbit",
         "twisted-stomachs-button-batteries-sleep-off",
+        "puppy-with-the-twisted-stomach-gdv",
         "current-left-no-mark-wet-voltage",
+        "burn-that-stole-calcium-hf-acid",
+        "lactate-that-was-not-lactate-antifreeze",
         "glaze-in-the-pitcher-citrus-lead",
         "when-ice-water-burns-ciguatera",
         "black-sea-mad-honey-bradycardia",
         "monkshood-aconitine-channel-lock",
         "hot-baths-fentanyl-patches-deadly",
         "overdose-that-hadnt-arrived-bupropion",
+        "level-that-rose-after-last-pill",
         "antidepressant-opioid-screen-missed",
         "poppy-seed-bagel-and-kratom-loophole",
         "gas-station-royal-honey-blue-vision",
@@ -13483,6 +13964,7 @@
         "potassium-that-rose-in-the-tube",
         "piece-the-camera-couldnt-see-eoe",
         "anesthetic-that-triggered-the-furnace",
+        "metallic-taste-before-cardiac-arrest",
         "cherry-red-blood-and-burgundy-antidote",
         "super-rat-bait-and-vitamin-k-trap",
         "wound-hard-to-see-lawnmower-wire",
@@ -13494,6 +13976,7 @@
         "one-entrance-injured-branch-scad",
         "egg-that-would-not-leave-gecko",
         "thread-beneath-the-swelling-hair-tourniquet",
+        "vitamin-brain-could-not-spare-wernicke",
         "lump-not-lymph-node-hedgehog",
         "injury-that-outlasted-crash-bowel",
         "bruises-needed-different-question-hemophilia",
@@ -13502,6 +13985,8 @@
         "pulse-that-did-not-race-pheochromocytoma",
         "tilt-needed-more-than-one-test-rabbit",
         "handlebar-and-hidden-pancreatic-duct",
+        "antibody-and-falling-glucose-ias",
+        "cream-reached-blood-zinc-oxide-dog",
         "missing-denture-faint-line-esophagus",
         "burn-that-reached-the-heart-hf-acid",
         "bleeding-behind-kidney-retroperitoneal",
@@ -13531,6 +14016,7 @@
         "aquarium-more-than-one-patient-palytoxin",
         "foam-was-not-neck-safeguard-trampoline",
         "fruit-kidneys-could-not-clear-starfruit",
+        "fume-left-different-record-welding",
         "ration-and-racing-heart-monensin-horse",
         "vitamin-that-left-crystals-oxalate",
         "scan-and-the-sound-mri-physics",
@@ -13543,10 +14029,12 @@
         "eggs-carried-yards-history-lead",
         "sun-completed-the-exposure-phytophoto",
         "infection-culture-could-not-grow",
+        "stone-not-the-whole-illness-tortoise",
         "spleen-after-the-ascent-altitude",
         "antibody-and-the-scar-kidney",
         "hazard-along-winter-shore-dog",
         "missing-spot-after-the-light-laser",
+        "cataract-pointed-beyond-the-eye",
         "worm-in-lungs-blood-supply-dog",
         "adhesive-behind-the-marrow-zinc",
         "iron-beyond-the-age-label-hemochromatosis",
@@ -13557,6 +14045,7 @@
         "leak-that-opened-second-door-csf",
         "swelling-connected-twenty-years-hae",
         "artery-in-the-other-hand-hammer",
+        "vessel-skipped-the-filter-pavm",
         "antiseptic-beside-anesthetic-chlorhexidine",
         "weakness-inside-spinal-cord-wnv",
         "lead-and-cough-that-changed-dog",
@@ -13566,6 +14055,7 @@
         "jaw-and-missing-protection-tetanus",
         "potassium-changed-compartments-tpp",
         "clerk-and-the-granulomas-beryllium",
+        "pressure-without-a-wave-achalasia",
         "sand-that-stayed-behind-horse",
         "needle-and-missing-safety-plan-vaccinia",
         "nosebleed-beside-the-artery-horse",
@@ -13573,12 +14063,14 @@
         "hemoglobin-behind-diabetes-label-wayne",
         "air-sacs-could-not-clear-pap",
         "iron-inside-the-liver-animal",
+        "acid-in-recycling-loop-pyroglutamic",
         "threads-that-stayed-in-place-iud",
         "water-system-behind-seizures-salt",
         "variant-below-first-test-mosaic",
         "breath-against-closed-airway-nppe",
         "bubbles-after-the-net-turtles",
         "urine-that-came-back-pseudo-aki",
+        "eye-chart-and-thinning-nerve-ethambutol",
         "calcium-behind-the-seizures-serval",
         "biopsy-that-looked-like-celiac-olmesartan",
         "burn-marks-and-pellets-eagles",
@@ -13635,8 +14127,8 @@
     },
     {
       "id": "primary-exhibits",
-      "label": "🏥 Primary Case Exhibits (154)",
-      "tagline": "The 154 chapters featuring verified CC BY / Public Domain clinical scans and photos directly from each story’s own primary peer-reviewed case report.",
+      "label": "🩻 154 Primary Case Photos",
+      "tagline": "154 chapters illustrated directly from the index patient or scene's CC BY / Public Domain peer-reviewed publication.",
       "slugs": [
         "fractal-wood-burning",
         "dry-ice-riding-shotgun",
@@ -13796,39 +14288,51 @@
     },
     {
       "id": "infographics",
-      "label": "📐 Signature Forensic Diagrams (30)",
-      "tagline": "All 30 chapters featuring hand-crafted “Airline Safety Card meets NTSB” original vector infographics across all 6 rooms.",
+      "label": "📐 42 Bespoke Infographics",
+      "tagline": "All 42 hand-crafted Airline-Safety-meets-NTSB vector forensic mechanism diagrams.",
       "slugs": [
-        "puppy-with-the-twisted-stomach-gdv",
-        "potassium-that-rose-in-the-tube",
-        "tank-after-the-collapse-h2s",
-        "hair-treatment-reached-the-cat",
-        "anesthetic-that-triggered-the-furnace",
-        "hot-baths-fentanyl-patches-deadly",
-        "thread-across-the-road-kite-string",
-        "small-hands-moving-treadmill-belt",
-        "room-not-safe-to-finish",
-        "battery-already-in-the-stomach",
-        "chocolate-brown-blood",
         "fractal-wood-burning",
-        "one-finger-varicose-vein",
-        "thread-beneath-the-swelling-hair-tourniquet",
-        "reheated-rice-and-botulism",
-        "wire-behind-the-pain",
-        "aquarium-more-than-one-patient-palytoxin",
-        "dry-ice-riding-shotgun",
-        "pool-had-another-hazard-drain-suction",
         "driveway-ied-truck-tire",
-        "family-behind-the-enzyme-g6pd",
-        "charger-between-phone-and-wall",
-        "thyroid-that-changed-in-the-test-biotin",
-        "boots-in-the-snow-and-heatstroke",
+        "dry-ice-riding-shotgun",
+        "wire-behind-the-pain",
+        "room-not-safe-to-finish",
+        "reheated-rice-and-botulism",
+        "chocolate-brown-blood",
         "spin-class-rhabdo",
-        "super-rat-bait-and-vitamin-k-trap",
-        "handlebar-and-hidden-pancreatic-duct",
+        "boots-in-the-snow-and-heatstroke",
+        "one-finger-varicose-vein",
+        "hair-treatment-reached-the-cat",
+        "tank-after-the-collapse-h2s",
         "van-that-was-not-empty",
+        "charger-between-phone-and-wall",
+        "battery-already-in-the-stomach",
+        "puppy-with-the-twisted-stomach-gdv",
+        "hot-baths-fentanyl-patches-deadly",
+        "potassium-that-rose-in-the-tube",
+        "anesthetic-that-triggered-the-furnace",
+        "super-rat-bait-and-vitamin-k-trap",
+        "small-hands-moving-treadmill-belt",
+        "thyroid-that-changed-in-the-test-biotin",
+        "thread-beneath-the-swelling-hair-tourniquet",
+        "burn-looked-like-infection-wet-cement",
+        "handlebar-and-hidden-pancreatic-duct",
+        "thread-across-the-road-kite-string",
         "ring-and-unbroken-bone-avulsion",
-        "burn-looked-like-infection-wet-cement"
+        "aquarium-more-than-one-patient-palytoxin",
+        "pool-had-another-hazard-drain-suction",
+        "family-behind-the-enzyme-g6pd",
+        "patient-in-other-clinic-leptospirosis",
+        "mushroom-that-outlasted-boiling-bongkrekic",
+        "bitter-remedy-in-gourd-colocynth",
+        "harness-and-sudden-drop-suspension",
+        "eight-hours-after-cough-nitric-acid",
+        "thirty-seconds-on-pitch-vf-arrest",
+        "wheel-without-the-guard-angle-grinder",
+        "bone-beyond-the-scope-fish-bone",
+        "first-two-hours-on-the-chest-supc",
+        "bite-marks-that-cleared-the-suspect-dogs",
+        "vape-liquid-off-the-standard-screen-5f-adb",
+        "tumor-behind-the-teenage-collapse-ales"
       ]
     },
     {

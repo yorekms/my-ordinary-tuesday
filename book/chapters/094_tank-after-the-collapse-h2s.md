@@ -57,6 +57,13 @@ OSHA and UK HSE draw one uncompromising line: the rescue decision belongs outsid
 | **Imaging & Follow-Up** | March 6 MRI: unilateral left basal ganglia 'softening foci' + left frontal signals; Chest CT: right lower-lobe exudation & pleural thickening; March 26 scans improved but lesions persisted; phone follow-up (timing unstated) lacked neurocognitive/PFT testing |
 | **Refinery Denominator** | 2013 Sri Lankan petroleum-refinery H₂S series: 7 survivors + 2 dead on admission = 7/9 (77.8%) among hospital-transported patients (not universal survival; excludes uncounted site exposures) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
+- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Genjiafu et al. (2023) — Case report: Analysis of a case of hydrogen sulfide poisoning in a waste treatment plant (Front Public Health · PMID 37965501)](https://pubmed.ncbi.nlm.nih.gov/37965501/)

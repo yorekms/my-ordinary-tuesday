@@ -57,6 +57,13 @@ Whenever someone dies alone with severe neck compression, investigators must rig
 | **Bed Autopsy & Micro-CT** | Pale rectangular lividity-sparing band across anterior neck/clavicles/wrists; Skyscan 1275 micro-CT (15.7 µm voxel) proved zero hyoid/laryngeal microfractures; ethanol negative, subtherapeutic diazepam/flurazepam/escitalopram |
 | **Audit Boundary** | EMS moved bed victim supine prior to DSI (position reconstructed via lividity sparing); numeric drug levels and bed-case organ weights not reported; 8/17/2022 OA funding update noted |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper (Tank):** [D'Elia F et al. (2025) — Fatal Asphyxia in the Head-down Position: An Uncommon Case of Accidental Work-related Death (AJFMP · PMC12617309)](https://doi.org/10.1097/paf.0000000000001068)

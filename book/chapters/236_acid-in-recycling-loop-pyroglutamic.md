@@ -56,6 +56,13 @@ For slower declines in chronic care, trigger a blame-free professional medicatio
 | **2016 Teaching-Hospital Series** | Hunter RW, Lawson C, Galitsiou E, Gifford F & Neary JJ (2016), Clin Med (Lond) 16(6):524–529 (PMID 27927815 · PMC6297337) · 5 selected recognized cases over 7 yr (descriptive ONLY—no population incidence or sensitivity). All 5 had regular paracetamol + nutritional trouble + urinary pyroglutamate; 3/5 renal failure, 3/5 flucloxacillin |
 | **Timing, Sepsis & EMA 2024** | Hunter outcomes: 4/5 (80%) resolved within 1 wk (NOT guaranteed efficacy—Case 4 stayed acidotic for weeks with recurrent sepsis & renal failure). Blood/urine paired ≤48 hr in Cases 1–4 vs. split 7 & 4 days earlier in Case 5. EMA (adopted Oct 31, 2024): paracetamol pyroglutamic acidosis risk wording (unknown frequency; distinct from flucloxacillin) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Eid R, Zamparini E, Ouchrif Y, Snanoudj R, Ottolenghi C & Zaidan M (2024) — A case report of Paracetamol related pyroglutamic acidosis: mind the gap in a malnourished patient (BMC Nephrol 25(1):260 · PMID 39138387 · PMC11323620)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11323620/)

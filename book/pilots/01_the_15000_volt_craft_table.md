@@ -57,6 +57,13 @@ The autopsy ledger strips away any lingering romanticism about backyard lightnin
 | **Case 2 Key Findings** | Autopsy: hand-to-hand trans-torso electrical burns, high-voltage 'crocodile skin' blistering; preexisting IHD/CABG |
 | **Audit Boundary** | Exact numeric ages, organ weights, and histology not reported; 35 literature deaths & 8 Herb et al. cases kept distinct from primary count |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Byard RW & Langlois NEI (2025) — Fractal wood burning remains a potentially lethal recreational activity (FSMP · PMC12491081)](https://doi.org/10.1007/s12024-025-00948-2)

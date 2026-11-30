@@ -53,6 +53,13 @@ Second, protect cranial anatomy at both the recovery scene and the autopsy table
 | **100% Sensitivity & Specificity at 0.96 mm RMS** | Across 50 matches + 50 mismatches x 4 protocols (400 runs), matches averaged 0.18 mm RMS in all 4 groups (SD 0.07–0.08 mm) vs. 2.26–2.76 mm for mismatches (12.6x–15.3x higher); 200/200 matches (<0.96 mm) and 200/200 mismatches (>0.96 mm) separated with 0/400 overlaps, led by sinus breadth (R^2 = 54.5%–61.3%, p < 0.001) |
 | **INTERPOL DVI 2023 & HIPAA DICOM Access Rules** | INTERPOL Disaster Victim Identification Guide (2023), NIST OSAC Radiographic ID Standards & HHS HIPAA 45 CFR 164.524 (paired with LGPD/GDPR): raw uncompressed DICOM retrieval, recovery-site soil sifting for loose anterior teeth, pre-craniotomy sinus X-rays, and high-vault saw cuts above the glabella |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary 3D–2D Sinus Identification Case:** [Gabolli S, Oliveira AC, Miamoto P, Villalobos MI (2026) — 3D modeling of the frontal sinus as a contribution tool for human identification - a case report (Int J Legal Med 140(5):3011–3017 · PMID 42036444 · PMC13499824 · doi: 10.1007/s00414-026-03815-z)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13499824/)

@@ -56,6 +56,13 @@ Real-world survival relies on acute escalation and bridging specialist silos. Fa
 | **Qualified 3-Month Recovery** | HCQ discontinued alongside non-HCQ lupus immunosuppression, fluid control, and renal support. At 3 months, dyspnea eased and LVEF returned to 30–35% (still an abnormal postpartum cardiomyopathy baseline—NOT a pristine cure). Zero repeat biopsy was done; cellular burden and clearance remain unquantified |
 | **2015 Rat Mechanistic Study** | Chaanine AH et al. (2015), Physiol Rep (PMID 26152691 · PMC4552516 · doi: 10.14814/phy2.12413) · Rat aortic-banding pressure overload using chloroquine (NOT human HCQ); n=6/group (saline, chloroquine, 3-methyladenine) + 4 sham. Lower cardiac mass accompanied systemic weight loss and worse mechanics: Table 2 terminal catheter mean LVEF 57.96% (saline) vs. 53.04% (chloroquine) = 4.92 percentage-point group snapshot (cannot subtract from Table 1 echo 80.82%); lamellar bodies, mitochondrial injury & altered LC3 confirmed mechanism without dictating human protocols |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ramahi A, Heider A, Kahlenberg JM (2022) — Rapid Onset and Resolution of Hydroxychloroquine Cardiomyopathy: A Case Report (Case Reports in Rheumatology · PMID 36200000 · PMC9529523 · doi: 10.1155/2022/6503453)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9529523/)

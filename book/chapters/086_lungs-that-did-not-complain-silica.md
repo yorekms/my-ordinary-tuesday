@@ -55,6 +55,13 @@ Historical data require equal discipline. A 2012 Chest cohort by Kramer and coll
 | **Serology & Therapy** | 18-mo CT worsening + GGO suggestive of alveolar proteinosis; ANA 1:640 centromere, anti-SSA, anti-Ro52 without overt CTD; nintedanib 150 mg BID paused at 1.5 yr (AST 36, ALT 153 U/L), restarted 100 mg daily Yr 3 |
 | **Cohort & Boundaries** | Kramer et al. (2012, Chest, 10.1378/chest.12-2254): 10/25 (40%) transplanted in highly selected Israeli referral cohort (not worker-wide risk); worker awaiting transplant assessment, no airborne exposure data |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Yuen et al. (2026) — Silicosis from dry-cutting engineered stone in the fabrication of countertops (CMAJ · PMID 42767691)](https://pubmed.ncbi.nlm.nih.gov/42767691/)

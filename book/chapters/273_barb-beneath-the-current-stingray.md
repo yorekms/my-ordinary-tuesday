@@ -54,6 +54,13 @@ So survival splits cleanly across two windows. In the first 60 minutes, exit the
 | **Natural History & Indication Confounding** | Pain-free in 163/313 (52.1%) at wk 1; resolved/improved in 261/279 (93.5%) at mo 1 (5.4% unchanged). 245/313 (78.3%) needed no doctor, 259/313 (82.7%) took no antibiotics, 2 foreign bodies removed, 0 admissions (ambulance transfers excluded; Table 4 antibiotic-pain link P<.001 reflects indication bias) |
 | **StatPearls (2026) & CDC Yellow Book Rules** | Charnigo et al., StatPearls Stingray Sting (updated Sept 14, 2026) & CDC Yellow Book: 30–90 min soak at 43–45°C, clean water/saline irrigation, tetanus update, non-removal of proximal/trunk/joint barbs, and targeted Aeromonas (freshwater) or Vibrio (saltwater) therapy for high-risk hosts or evolving cellulitis |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Amazonian Series:** [Nattrodt JJM et al. (2025) — Case report: Clinical management of freshwater stingray wounds using negative pressure therapy (Front Med 12:1536540 · PMID 40130256 · PMC11931577 · doi: 10.3389/fmed.2025.1536540)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11931577/)

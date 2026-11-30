@@ -55,6 +55,13 @@ Blast physics offer the same invisible lesson. After an extension-cord welding s
 | **Hyperacute <12-h PE** | Thivaharan Y et al. (2023), EJFS (10.1186/s41935-023-00327-4 · PMC9869291): 41-yr M driver, chest hit + R femur fracture; SpO₂ 97%, clear CXR/ECG/TTE & negative leg DVT duplex; Troponin I 1.7 ng/mL, D-dimer 3.40 mg/L -> CTPA proved L posterior segmental PE <12 h (survived) |
 | **Audit Caveats** | Bell 2017 PMCT-only (internal autopsy/tox not reported); Zerbo Table 2 prints Death number: 1 beside Pilot + Referee & Ethics says 'systematic review'; Thivaharan omits CK ('creatinine kinase' 1826) & CRP (122) units and anticoagulation details |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Timonov P et al. (2018) — Safety belt abdominal trauma associated with anthropometric characteristics (EJFS · DOI 10.1186/s41935-018-0085-3)](https://doi.org/10.1186/s41935-018-0085-3)

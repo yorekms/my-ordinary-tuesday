@@ -57,6 +57,13 @@ Spain’s medicines agency (AEMPS, October 26, 2026) puts the triage rule bluntl
 | **Outcome & Audit Limit** | Discharged Hospital Day 11; bloodwork & chest X-rays normal Day 18 (7 days post-discharge); NO minoxidil blood levels, creatinine, K⁺, lactate, troponin, or EF measured |
 | **APCC Historical Bounds** | 2021 ASPCA APCC review (2001–2019): 211 total reports → 87 symptomatic (62 cats, 25 dogs; 41.2% caller-selected); 8/62 symptomatic cats died (12.9% symptomatic-cohort mortality) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ahn et al. (2024) — Successful Treatment of Minoxidil Toxicosis Using Hemodialysis in a Cat (Vet Sci · PMID 39453079)](https://pubmed.ncbi.nlm.nih.gov/39453079/)

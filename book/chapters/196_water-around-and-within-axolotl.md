@@ -57,6 +57,13 @@ Finally, stop trusting crystal-clear water or a single panic-day test strip. A o
 | **Multimodal Rescue & Gap** | Simultaneous drainage + oral enrofloxacin + 15–20°C cooling + larger tank + lighting + high-pH water buffering + varied diet; improved Wks 1 & 3, no fluid return Wk 2; follow-up text says 6 mo vs abstract 1 yr (discrepancy preserved) |
 | **7-Year Japanese Cohort** | Takami & Une (2017), J Vet Med Sci (PMID 28529268 · PMC5487785) · Jan 2008–Oct 2014 single-hospital review: 97 sick pet axolotls, 116 disease entries, 32 hydrocoelom (27.6% of clinic disease entries — hospital-biased, not general annual risk) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Cirit et al. (2025) — Management of Hydrocoelom in an Axolotl (Ambystoma mexicanum) (Vet Med Sci · PMID 40387063 · PMC13045757)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13045757/)

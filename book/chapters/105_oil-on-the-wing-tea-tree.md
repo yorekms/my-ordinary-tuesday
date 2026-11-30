@@ -53,6 +53,13 @@ Nor should dog-and-cat statistics lull bird owners into false safety. Khan, McLe
 | **Mammalian Toxicosis Series** | Khan et al. (2014), JAVMA (PMID 24344857; abstract scope): 443 ASPCA APCC concentrated tea tree oil incidents (2002–2012) — 337 dogs (76.1%) & 106 cats (23.9%); reflects call/reporting selection, NOT species susceptibility or avian risk |
 | **Audit Boundary** | No terpene chemical assay, biopsy, or histology performed; swallowed preening volume unmeasured; exact feather-cleaning agent unspecified; direct dermal case kept distinct from ASPCA diffuser-inhalation prevention advice |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Vetere et al. (2020) — Acute tea tree oil intoxication in a pet cockatiel (Nymphicus hollandicus): a case report (BMC Vet Res · PMID 32005244 · PMC6995176)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6995176/)

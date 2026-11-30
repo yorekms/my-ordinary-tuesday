@@ -54,6 +54,13 @@ Second, eliminate sleep hazards under AAP 2022 rules by placing infants supine i
 | **Liveborn Epilepsy & Regression Divergence** | After 77.5% (62/80) pregnancy termination (87.5% TSC+ vs 62.5% TSC-), among 18/80 liveborns (6 TSC+, 12 TSC-): TSC+ neonates had 450 g lower median birth weight (3,050 vs 3,500 g, P = 0.025), 0% (0/6) spontaneous tumor regression vs 50.0% (6/12) in TSC-, and 100% (6/6) postnatal epilepsy vs 0% (0/12) in TSC- (P < 0.001) |
 | **AHA 2025 BLS, AAP 2022 Sleep, & TSC Consensus** | 2025 AHA Infant BLS (two-thumb encircling hands or heel of one hand at 100–120/min, ~4 cm deep, eliminating two-finger compressions), AAP 2022 Safe Sleep (Pediatrics e2022057990: firm flat crib, stop swaddling at rolling ~3–4 mo), & 2021 International TSC Consensus (proactive neonatal EEG + familial cascade testing) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Infant Autopsy Case:** [Mecklenburg KL, Mitchell EK, Prahlow JA (2024) — Cardiac rhabdomyoma: an uncommon culprit in sudden infant death (Forensic Sci Med Pathol 20(3):977–982 · PMID 38963610 · PMC11525385 · doi: 10.1007/s12024-023-00737-9)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11525385/)

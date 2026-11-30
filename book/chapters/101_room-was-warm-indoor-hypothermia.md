@@ -53,6 +53,13 @@ One survivor case proves biological possibility, not population odds—Parkinson
 | **Historical Context** | Fox et al. (1973), Br Med J (PMID 4686555 · PMC1588152; abstract scope): winter 1972 home surveys found deep temp <35.5°C in 10% of elderly studied (half a degree above modern <35.0°C hypothermia definition; not modern prevalence) |
 | **Audit Boundary** | Prose describes electrolytes as normal while Table 1 lists K⁺ 5.3 mEq/L (ULN 5.0); single N=1 case with no hypothalamic lesion or acute autonomic testing (Parkinson's role remains hypothesis); NHS hypothermia guidance page last reviewed Jun 9, 2023 (displayed overdue vs. CDC Aug 25, 2026) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kikui et al. (2026) — Hypothermia Associated With Impaired Consciousness in an Older Woman With Parkinson's Disease (Cureus · PMID 41909339)](https://pubmed.ncbi.nlm.nih.gov/41909339/)

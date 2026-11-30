@@ -55,6 +55,13 @@ One bedside subtlety deserves flashing neon tape: clinicians withheld intramuscu
 | **Airway Rescue** | Failed nebulized racemic epinephrine + IV methylprednisolone/famotidine/diphenhydramine → OR intubation (2 difficult attempts; severe posterior pharyngeal edema & pooled secretions); extubated Day 4 |
 | **Evidence Context** | Brown et al. (1997, n=82, 189 patient-years): 18.7 vs. 1.8 recurrences/100 patient-years continuing vs. stopping ACEi (~10.4×); Sinert (2017, n=118 treated): icatibant vs. placebo both median 4 h to discharge criteria |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Flinn & Massaro (2024) — Isolated Laryngeal Angioedema in a Patient with Long-term ACE Inhibitor Use (CPCEM · PMC10966495)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10966495/)

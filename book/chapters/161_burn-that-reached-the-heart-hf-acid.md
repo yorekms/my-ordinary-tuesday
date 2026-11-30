@@ -58,6 +58,13 @@ That volatility is why the NIOSH hierarchy of controls puts personal protective 
 | **Texas Poison Audit** | Forrester MB (2012), Int J Occup Med Environ Health (10.2478/S13382-012-0052-4) · 409 work-related HF calls (2000–2010): 211 non-serious (42 unfollowed), 194 serious (66 unfollowed; 2 deaths), 4 unrelated; 437 overlapping routes across 409 patients |
 | **Audit Boundary** | Factory failure mechanism and scene PPE unreported; single-case concurrent care cannot isolate surgery alone as a universal mortality cure; voluntary poison calls lack exposed-worker denominators |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
+- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Tian et al. (2026) — Ultra-early tangential excision combined with NPWT as surgical detoxification for severe HF burns (Front Toxicol · PMID 42311753)](https://pubmed.ncbi.nlm.nih.gov/42311753/)

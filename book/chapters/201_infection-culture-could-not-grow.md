@@ -57,6 +57,13 @@ Before the next fever, current CDC Q fever guidance emphasizes targeted risk red
 | **Serology, PCR & Therapy** | Screen Phase II IgG >1:400; reference Phase I & II IgG both >1:8,192 (right-censored limits — no exact ratio or serial rise); blood PCR positive for C. burnetii SNP1 (linked to sheep/goats; local animal tests negative); 6 mo targeted therapy -> ongoing improvement, not declared cure |
 | **1996 Duke Modification** | Fournier et al. (1996), Am J Med (PMID 8678083, abstract only) · 20 pathology-proven Q fever cases: old Duke 16/20 (80%) definite -> modified 20/20 (100%, +20 pp scoring change, not assay sensitivity); prospective 4/5 -> 5/5; zero non-disease controls in abstract |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Van Noten H et al. (2022) — A zoonotic cause of blood culture-negative infective endocarditis in Belgium: Case report and review of the literature on Q fever (IDCases · PMID 36032176 · PMC9399264)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9399264/)

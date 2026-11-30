@@ -53,6 +53,13 @@ If muffled hearing or ringing starts after a scan, switch to NIDCD guidance (Mar
 | **1988 Landmark Cohort** | Brummett et al. (1988 abstract), Radiology (PMID 3175004) · 24 MRI patients: temporary hearing shifts in 6/14 (42.9%) unprotected vs 1/10 (10.0%) protected (−32.9 pts; high small-sample volatility); returned within 10 dB of baseline by 15 min post-second test (never a modern wait-it-out rule) |
 | **Official Safety Guidance** | FDA MRI safety guidance (checked Nov 2026; no visible revision date): staff-approved MR-safe protection only, zero consumer electronics; NIDCD sudden hearing loss guidance (Mar/Sept 2018, checked Nov 22, 2026): treat sudden change as emergency; MedWatch triggers review concurrently without proving individual causation |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Mollasadeghi et al. (2013) — Sensorineural hearing loss after magnetic resonance imaging (Case Rep Radiol · PMID 23844303 · PMC3703385)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3703385/)

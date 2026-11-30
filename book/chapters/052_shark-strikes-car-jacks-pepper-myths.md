@@ -53,6 +53,13 @@ On land, canine attacks fool both rescuers and crime labs. Di Nunzio and colleag
 | **JPX/JPX6 Pepper-Jet Ballistics** | Weber B et al. (2023, PMC9902301): 45M neck shot at ~0.3 m (>0.1 J/mm² skin / 0.03 J/mm² eye). Hajdu S et al. (2026 [© 2025]), IJLM (PMC12957625): 53M (ethanol 2.5‰), groin JPX6 shot transecting BOTH walls of R internal iliac artery; orange stain mimicked iodine |
 | **Backblast & Aviation Series** | Jellinghaus K et al. (2020, PMC7578127): 22M PzF 3 backblast at 1.5 m thrown 8 m (13 cm evisceration) + Swiss gas-jet heart/lung tear. de Bakker HM et al. (2018, PMC5830469): 29 Dutch crash deaths (69% pelvic, 66% acetabular fx); Dahal S et al. (2022, PMC9930785) Makalu DVI |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Byard RW & Perumal R (2025 [© 2024]) — Identifying osseous trauma from shark attacks by PMCT and Mikrosil casting (FSMP · PMC11953084)](https://doi.org/10.1007/s12024-024-00823-6)

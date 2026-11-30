@@ -53,6 +53,13 @@ First-minute physics follows December 2023 JOIN first-aid guidance and 2025 Resu
 | **ICU Course & Altered Recovery** | Day 3 fever & VAP (ETT grew S. aureus & Klebsiella, susceptible to linezolid/amikacin); weaned off ventilator Day 5; discharged Day 21 with no speech, recognizing mother, walking only with support; 6 weeks post-discharge began speaking & tiptoe walking (upper-motor-neuron hypertonia, not documented full baseline recovery) |
 | **Audit Boundary & Statistics** | Exact hammock geometry/force and compression interval unknown; Davies, Lang & Watts (1997–2007 Canadian review) 41/109 (37.6%) is strictly a chart-selection fraction, NOT a hammock incidence or survival rate |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kumar et al. (2011) — Accidental self-strangulation in a child (J Pediatr Neurosci · PMC3296424)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3296424/)

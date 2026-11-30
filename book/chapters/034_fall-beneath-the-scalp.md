@@ -55,6 +55,13 @@ One supreme rule overrides even spinal stillness. Under the 2025 Resuscitation C
 | **Strict Audit Boundaries** | NO AUTOPSY performed (no histology, toxicology, direct cord inspection, or terminal ECG) → imaging established probable severe cervical trauma; 3 m = structure height, NOT witnessed fall distance or known ladder-break sequence |
 | **Guidance Anchors** | AHA/ARC (2024): activate EMS, keep still, ZERO improvised collars; Resuscitation Council UK (2025): airway/CPR override spinal alignment in arrest; NICE NG41: CT bone + MRI if neuro signs persist; OSHA ladder inspection |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Gassend JL et al. (2021) — Classic but unexpected: a case of Jefferson fracture (FSMP · PMID 33151522)](https://pubmed.ncbi.nlm.nih.gov/33151522/)

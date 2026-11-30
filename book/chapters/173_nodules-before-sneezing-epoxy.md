@@ -58,6 +58,13 @@ When skin lumps, hand inflammation, or work-tied nasal symptoms appear, bring cl
 | **Negative Screens & IgE** | Standard patch test (with epoxy series) & inhalation panels IP6/IP7 negative; total serum IgE rose 325 → 435 units (+110 / ~33.8%, assay/ref unreported; epoxy-specific IgE not tested); SIC declined (travel + symptom fear); migration & cross-route sensitization unproven |
 | **Allergy Series (2015)** | Aalto-Korte et al. (2015, Contact Dermatitis, PMID 26230376, abstract only): 209 confirmed epoxy allergy cases—41/209 (19.6%) painters, 19/209 (9.1%) floor layers (cohort share, NOT workforce risk); ~82% DGEBA+ (~18% non-DGEBA); hand/arm 69% & face 60% (overlap = 129%) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Roth S & Fell AK (2016) — Multiple subcutaneous granulomas and severe rhinitis after intradermal deposition of epoxy (J Occup Med Toxicol · PMID 27340424 · PMC4917976)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4917976/)

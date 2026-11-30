@@ -54,6 +54,13 @@ Because hospital care saves lives rather than running single-variable experiment
 | **Genetic Case-Control Math** | Uchigata et al. (1992), Lancet (PMID 1346661 · 27 IAS vs. 51 controls = 78): HLA-DR4 in 27/27 (100%) patients vs. 43% controls (57 percentage-point gap, NOT 57× risk); 3-marker combo in 19/27 (~70.4%, absent in 8) |
 | **Regulatory Reviews** | Health Canada safety review (June 30, 2016) & EFSA Scientific Opinion (adopted Apr 8 / published June 3, 2021 · 49 IAS case reports): missing user denominator prevents calculating incidence or a universally safe ALA intake threshold |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [Sehgal et al. (2023) — A Case of Insulin Autoimmune Syndrome in an Indian Male Taking Alpha-Lipoic Acid (Cureus · PMC10506126)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10506126/)

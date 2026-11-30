@@ -56,6 +56,13 @@ If someone does fall or get caught, call emergency services and facility staff i
 | **U.S. Senior Surveillance Context** | O’Neil et al. (2008), Accid Anal Prev (PMID 18329403) · U.S. NEISS 1991–2005 (15 inclusive yr), adults ≥65 yr: 39,850 estimated injuries (~2,656.7/yr smoothed mean), 0 abstract fatalities (non-comparable methodology) |
 | **Verified Official Guidance** | State of Maryland & Singapore BCA Safety Playbook (released Nov 20, 2026) + UK NHS head-injury advice (reviewed May 29, 2025): free hand for rail, lifts for strollers/bags, zero DIY extraction, factual witness reporting |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Schminke et al. (2013) — Riding the Escalator: How Dangerous is it Really? (West J Emerg Med · PMID 23599850)](https://pubmed.ncbi.nlm.nih.gov/23599850/)

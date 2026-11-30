@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
-<body data-page="index">
+<body data-page="index" data-build-v="2026-11-30-295">
 
   <div class="ot-ledger-bar">
     <div class="ot-ledger-inner">
@@ -19,6 +19,7 @@
         <a href="#daily-triage">Daily Triage</a> ·
         <a href="#featured">Featured</a> ·
         <a href="#house-map">House Map</a> ·
+        <a href="#by-the-numbers">By the Numbers</a> ·
         <a href="#catalog" id="nav-catalog-link">All Stories</a> ·
         <a href="#book-editions">Book &amp; Stock</a> ·
         <a href="cards.html">Fridge 6-Pack</a> ·
@@ -35,14 +36,14 @@
       <div class="ot-masthead-meta">
         <span>VOL. I · DIGITAL EDITION</span>
         <span>EST. AT THE AUTOPSY TABLE</span>
-        <span id="meta-updated">UPDATED 2026-11-21</span>
+        <span id="meta-updated">UPDATED 2026-11-30</span>
       </div>
       <h1>How Not to Die<br /><em>on an Ordinary Tuesday</em></h1>
       <p class="ot-masthead-sub">
         True stories from peer-reviewed forensic journals and emergency rooms. We roast bad physics, smug household appliances, and deceptive normal test results—never the people caught in them—so you know what to do in the first 60 seconds.
       </p>
       <div class="ot-masthead-stats" id="masthead-stats">
-        <span class="ot-stat-chip crimson">202 Stories Live</span>
+        <span class="ot-stat-chip crimson">295 Stories Live</span>
         <span class="ot-stat-chip">6 Everyday Danger Zones</span>
         <span class="ot-stat-chip">Audio + Primary DOIs Linked</span>
       </div>
@@ -72,6 +73,9 @@
       <div id="house-map-root"></div>
     </section>
 
+    <!-- By the Numbers: Country Demographics & Open-Source Epidemiology Burden Atlas -->
+    <section id="by-the-numbers" class="ot-no-print"></section>
+
     <!-- Full Book & Site Catalog -->
     <section id="catalog">
       <div class="ot-section-head">
@@ -90,7 +94,8 @@
             <button type="button" class="ot-sort-pill" data-sort="unread">○ Unread First</button>
           </div>
           <button type="button" class="ot-btn small" id="surprise-room-btn" title="Open a random unread story from the active view">🎲 Surprise Me</button>
-          <input type="search" id="search-input" class="ot-search" placeholder="Search case, trap, drug, or Ep #..." aria-label="Search cases" />
+          <input type="search" id="search-input" class="ot-search" placeholder="Search case, toxin, lab, author, country, or Ep #..." aria-label="Search cases" />
+          <button type="button" class="ot-btn small" id="copy-search-btn" style="display:none;" title="Copy shareable link for this search">🔗 Share Search</button>
         </div>
       </div>
 
@@ -177,7 +182,6 @@
     <div class="ot-exam-panel ot-lab-panel" id="ot-passport-panel"></div>
   </div>
 
-  <script src="data/bundle.js"></script>
   <script src="assets/diagrams.js"></script>
   <script src="assets/app.js"></script>
 </body>

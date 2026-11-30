@@ -53,6 +53,13 @@ Treat those numbers with forensic discipline. That 80% figure describes anatomy 
 | **Historical Series & WSES** | Peking Union series (2000–2018): 40 delayed surgical cases (ages 15–65), 32/40 (80%) left-sided, 36 with prior trauma 4 mo–21 yr earlier, 40/40 pre-op CT positive, 39 elective / 1 emergency, 1 later obstruction & 1 2-yr recurrence; WSES 2023 (PMC10373334): individualized surgical planning |
 | **Audit Boundary** | Arrival BP, arterial blood gas, serial SpO₂, original 2-yr-old CT films, and post-discharge long-term follow-up not reported; zero evidence of prior clinical negligence |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Yunus Shah et al. (2022) — Delayed Presentation of Post-traumatic Multiorgan Left Diaphragmatic Hernia (Cureus · PMC9374115)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374115/)

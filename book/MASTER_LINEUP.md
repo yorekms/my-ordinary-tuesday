@@ -2,8 +2,8 @@
 *True Stories From the Autopsy Table, Deceptive Normal Tests, and the 60-Second Moves That Keep You Alive*
 
 - **Edition:** Vol. I · The Morgue Gazette & Book Incubator
-- **Last Updated:** 2026-11-28
-- **Status:** **295 Full Stories Live** · **295 Curated Chapters Across 6 Rooms** · **Rolling Pipeline Ready for Ep 1005+**
+- **Last Updated:** 2026-11-30
+- **Status:** **295 Full Stories Live** · **295 Curated Chapters Across 6 Rooms** · **Rolling Pipeline Ready for Ep 3042+**
 - **Editorial Tone Charter:** Wicked, razor-sharp wit aimed exclusively at bad physics, smug consumer contraptions, and deceptive normal test results—never at victims or families. Every chapter obeys the 5-Pillar Forensic-Survival Schema and strictly separates Cause, Mechanism, and Manner.
 - **Live Web Reader:** [https://yorekms.github.io/my-ordinary-tuesday/](https://yorekms.github.io/my-ordinary-tuesday/)
 - **Key Drive Vaults:** [Forensic Medicine Show Bible](https://docs.google.com/document/d/1paOx0iSE3D_sUN3y3qcSTKIxdTBbWFi35ODoj09BMcc/edit) · [How Not to Die Notebook Folder](https://drive.google.com/drive/folders/1ftNpMmbgLw2Rw7Be6--C7yML3SsjNv9U) · [Master Transcript Sheet](https://docs.google.com/spreadsheets/d/1BeAwVdAlCSZ7dxurF03hOJmdDzfxFPWcPcO1tnA4FR0/edit)
@@ -343,7 +343,7 @@
 | `265` | **70/50 Shock, Silent Blood Cultures—and the Missing Clue Filing Away in a Vet Clinic** | [**Read Live ↗**](https://yorekms.github.io/my-ordinary-tuesday/story.html?case=patient-in-other-clinic-leptospirosis) | [Ep 3011](https://drive.google.com/file/d/1aMkzITEB1aTVYv6aXcQiFguLMW1ZYTL3/view) (58:23) | Culture-negative human septic shock—or a dog’s resolved ‘routine infectious enterocolitis’ safely unrelated to its owner’s mysterious fever a month later → **Severe systemic leptospirosis (L. interrogans flaB PCR+, creatinine 3.28 mg/dL, platelets 40,000/µL) unlocked only when clinicians connected the owner’s chart to her unvaccinated dog’s earlier illness** | If you develop fever, muscle pain, or GI illness after caring for a sick pet—especially with urine or vomit contact—seek human medical care immediately and volunteer the veterinary timeline so both clinics can share records. |
 | `290` | **Fourteen Oval Punctures, Blamed Foxes—and the Shed Hairs Caught in a Terrier’s Teeth** | [**Read Live ↗**](https://yorekms.github.io/my-ordinary-tuesday/story.html?case=bite-marks-that-cleared-the-suspect-dogs) | [Ep 3036](https://drive.google.com/file/d/1b_ni4TRxWb6l_rE2WFlRYoQfoC2leOMt/view) (50:21) | A nocturnal wild fox or nutria raid through a torn boarding-kennel net—or a surviving pet with just a few 7–10 mm skin punctures and blood-stained fur → **Custodial dog-on-dog mauling proven by 99–100% Canis lupus familiaris cytochrome b mtDNA in four oral/forepaw hairs, with fatal 8th–9th intercostal pleural perforation and a 74.2% ‘iceberg’ rate of hidden internal ruptures** | Never separate fighting dogs bare-handed, rush any bitten pet straight to veterinary chest imaging even when outer fur hides tiny or zero punctures, and preserve unwashed oral/claw hairs and pre-scrub double swabs whenever custodial negligence is in dispute. |
 
-## Fresh From the Studio — Rolling Expansion Watchlist (Ep 1005+)
+## Fresh From the Studio — Rolling Expansion Watchlist (Ep 3042+)
 
 | Batch | Suggested Room | Working Title | Hook & Primary Source |
 | --- | --- | --- | --- |
@@ -409,6 +409,13 @@ The autopsy ledger strips away any lingering romanticism about backyard lightnin
 | **Case 1 Key Findings** | External exam + PMCT: right-hand charring, thermal fractures of distal radius/ulna, right-torso arcing burns; ethanol 0, COHb 3% |
 | **Case 2 Key Findings** | Autopsy: hand-to-hand trans-torso electrical burns, high-voltage 'crocodile skin' blistering; preexisting IHD/CABG |
 | **Audit Boundary** | Exact numeric ages, organ weights, and histology not reported; 35 literature deaths & 8 Herb et al. cases kept distinct from primary count |
+
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -477,6 +484,13 @@ The second trap kicks in when you actually DO feel a sharp prick in your throat 
 | **Labs & Imaging** | CRP 125 mg/L (= 12.5 mg/dL, elevated); CT showed focal small-bowel inflammation + high-attenuation metallic streak (Fig. 1 caption mislabels CT as MRI) |
 | **Surgical Finding** | Diagnostic laparoscopy: wire emerging through small bowel ~50 cm from ligament of Treitz inside 5-cm indurated zone + localized abscess; resected, discharged Day 3 |
 | **Population Context** | CDC MMWR (2012): 6 Providence cases after grilled meat; Baugh et al. (2016): 43 NEISS sampled cases → est. 1,698 US ED visits (95% CI 1,468–1,927) |
+
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 
@@ -547,6 +561,13 @@ Emergency clinicians and a medical toxicologist gave him intravenous methylene b
 | **Co-Oximetry Proof** | ABG pH 7.32, PaO₂ 178.0 mmHg, misleading calculated SaO₂ 99% vs. true fractional oxyhemoglobin 71.9% & MetHb 27.4% |
 | **Antidote Response** | IV methylene blue → symptoms improved in 15 min; MetHb fell 27.4% → 0.9% (96.7% relative drop), oxyhemoglobin 94.5%; discharged at 4 h |
 | **Evidence Context** | Moore et al. (2004): 132/198 FDA benzocaine AE cases methemoglobinemia (2 deaths; pharmacovigilance, not incidence); Hersh et al. (2013): 0 cases in 120-min trial |
+
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

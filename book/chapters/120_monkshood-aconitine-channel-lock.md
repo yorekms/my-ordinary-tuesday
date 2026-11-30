@@ -57,6 +57,13 @@ Even when forensic teams suspect monkshood, postmortem redistribution turns raw 
 | **Forensic PMR & Stability** | Invisible on routine tox panels; illustrative PMR spread 3.2 ng/mL femoral blood vs. 88 ng/mL heart blood vs. >1,000 ng/mL stomach; ester bond spontaneously hydrolyzes if warm/alkaline → requires cold pH-stabilized storage & targeted LC-MS/MS for benzoylaconine in bile/urine |
 | **Audit Boundary** | Verbatim audio transcript cites no inline DOIs/PMIDs and contains ASR proper-noun distortion in the herbal-soup couple's name (preserved without guessing unverified names); internal md header ID ('Ep C113' vs. catalog 'Ep C136') logged transparently |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Podcast Transcript:** [Ep C136 Verbatim Transcript in Google Drive (3,849 words)](https://drive.google.com/file/d/1Ma5llGtwaA5uVu2y1IXShuImHdVRPtwE/view)

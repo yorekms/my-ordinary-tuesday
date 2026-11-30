@@ -54,6 +54,13 @@ Healthy family dogs need zero stigma—just two disciplined habits anchored in U
 | **Host Myth-Busting & Outcome Rates** | Only 7/73 (9.6%) were immunocompromised (splenectomy 2/73 = 2.7%, both survived) -> 66/73 (90.4%) non-immunocompromised! Exposure: bitten 50.7%, non-bite contact 20.5%, unknown 28.8% (4/5 = 80% rare non-ABC serovars had bites). 25/70 (35.7%) needed HDU/ICU, 30-d mortality 4.1%, amputations 8.2% |
 | **U.S. CDC Capnocytophaga Guidance (2025)** | CDC About Capnocytophaga & HCP Clinical Overview (Aug 26, 2025): immediate soap-and-water irrigation, broken-skin barriers, urgent triage disclosure for any systemic/GI/purpuric symptoms 1–14 d post-contact, pre-antibiotic smear/cultures, and standing rapid-care plans for asplenic (30–60× mortality risk) or hepatic patients |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
+- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+
 ### Primary Sources & Companion Links
 
 - **Primary Metagenomic ICU Report:** [Bialasiewicz S et al. (2019) — Rapid diagnosis of Capnocytophaga canimorsus septic shock in an immunocompetent individual using real-time Nanopore sequencing: a case report (BMC Infect Dis 19:660 · PMID 31340776 · PMC6657077 · doi: 10.1186/s12879-019-4173-2)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657077/)

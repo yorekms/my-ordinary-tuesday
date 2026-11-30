@@ -55,6 +55,13 @@ Current FDA DailyMed prescribing guidance (Divalproex ER v3.1, September 2026) w
 | **Mechanistic & Cohort Context** | Aires et al. (2011, J Hepatol): rat-liver LC-MS/MS NAGS/NAG inhibition; Murphy & Marquardt (1982): 29/55 (52.7%) asymptomatic valproate users (10/11 on valproate+phenytoin) had high ammonia vs. 0/12 controls (hypothetical 10% risk gives 0.9^12 = 28.2% zero-case odds); Alqahtani et al. (2007, CMAJ): separate 18F case (valproate 507 µmol/L, ammonia 185 µmol/L, diffuse EEG slowing) |
 | **Audit Boundary & FDA Label** | Raw LFTs, GCS, EEG, free valproate, carnitine, valproate metabolites, and exact urea-cycle panel unpublished; Sept 2026 FDA DailyMed Divalproex ER label directs ammonia testing for unexplained mental-status change/lethargy/vomiting EVEN WITH normal LFTs |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Tarafdar et al. (2011) — A case of valproate induced hyperammonemic encephalopathy (Case Rep Med · PMC3099231)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3099231/)

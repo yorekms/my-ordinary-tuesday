@@ -60,6 +60,13 @@ When a dog’s back legs fold on Tuesday afternoon, leave math in the drawer and
 | **Allele Frequency vs. Dog Risk Math** | 313 dogs = 626 DNM1 gene copies: 11 EE (~3.5% of dogs; 22 mutant alleles), 91 EN carriers (91 mutant alleles), 211 NN clear → 113/626 = 18.05% selected allele frequency (NOT 18% of Labradors collapsing and NOT per-run risk). EE split: 8 in ruptured-CCL group vs. 3 in controls—11 total EE dogs is severely underpowered (wide confidence intervals; neither proves nor excludes CCL association) |
 | **Emergency Triage & Planning Rules** | Merck emergency triage principles: sudden collapse, inability to walk, altered consciousness, or breathing difficulty = immediate emergency. High-drive alert demeanor never proves safety; some dogs die during collapse episodes. Ban home provocation, delayed filming, ice-water dousing (shock risk), and forced oral pastes/water (aspiration risk); pair individualized vet care plans with handler handoffs and veterinary genetic counseling |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Basso RM, Oliveira-Filho JP, Palumbo MIP, Zakia LS, Araújo Júnior JP, Borges AS (2014) — Colapso induzido pelo exercício em um Labrador Retriever (Ciência Rural · doi: 10.1590/0103-8478cr20131549)](https://doi.org/10.1590/0103-8478cr20131549)

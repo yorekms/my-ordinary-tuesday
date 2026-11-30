@@ -55,6 +55,13 @@ Prevention starts by destroying the Instagram laundry-room aesthetic: decanting 
 | **Endoscopy & Follow-Up** | IV fluids (no ventilator); next-day 'acidosis resolved' (no repeat numbers) + endoscopy Zargar Grade 1 mild proximal erythema; 4-wk upper GI series normal, oral intake still below baseline; missed subsequent follow-up |
 | **Surveillance & Audit Limits** | CDC MMWR (May 17–Jun 17, 2012; age ≤5 known outcomes): 364/454 (80.2%) packet vs. 261/414 (63.0%) non-packet minor/moderate/major outcomes (+17.1 pp; call surveillance, not population incidence); zero pod ingredients assayed in Case 3 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
+- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Smith et al. (2014) — Laundry Detergent Pod Ingestions: Is There a Need for Endoscopy? (J Med Toxicol · PMC4141927 · PMID 25048605)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4141927/)

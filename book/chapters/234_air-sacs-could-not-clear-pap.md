@@ -58,6 +58,13 @@ If autoimmune PAP is suspected or confirmed (remembering tailored workups do not
 | **1999 Mechanism & Math Guardrail** | Kitamura T et al. (1999), J Exp Med 190(6):875–880 (PMID 10499925 · PMC2195627) · Lavage n = 80 selected donors (11/11 idiopathic PAP IgG+ vs. 0 in 2 secondary PAP, 14 other lung disease, 53 healthy). Overlapping serum subset n = 36 (30 normal, 1 secondary, only 5/11 = 45.5% idiopathic tested; 5/5 positive—NEVER inflate to 11/11 or 116 donors) |
 | **TF-1 Proof & Remission Paradox** | Isolated PAP IgG blocked GM-CSF–supported TF-1 cell proliferation in vitro while leaving IL-3–supported growth intact (specific neutralization, not generic toxicity; cell line ≠ patient’s living macrophages). 3 deep-remission patients with clear chest X-rays still had detectable blood antibody. Guidance: NHS (early 2024) & ERS follow-up (2025) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Acharya A, Mahaseth A, Poudel S, Paudel S, Rijal SS & Reddy R (2025) — A Rare Case of Pulmonary Alveolar Proteinosis (Cureus 17(8):e90921 · PMID 41001287 · PMC12457922)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12457922/)

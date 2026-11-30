@@ -53,6 +53,13 @@ Nor are all tube-and-valve hazards instant. In MacDonald, Langlois, and Byard (2
 | **Lung Valve Hemoptysis** | MacDonald E, Langlois NEI, Byard RW (2025), FSMP (10.1007/s12024-025-01009-4 · PMC12799741): 80-yr M with LUL EBVs on apixaban, ~1 tbsp hemoptysis, normal Hb/CXR -> same-day discharge & death; benign perivalvular granulation bleed (no cancer recurrence), IHD + cor pulmonale |
 | **Audit Note** | Ep 912 also contrasts rapid breaches against multi-year M. chimaera HCU latency (Natanti et al. 2021, 10.1007/s00414-021-02630-y); Wittschieber prosecutor closed criminal inquiry citing lack of formal safety guidelines |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
+- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Wittschieber D, Schulz R, Schmidt PF (2022) — Fatal airway obstruction by silicone during tracheostomal molding (IJLM · PMC8813825)](https://doi.org/10.1007/s00414-021-02720-x)

@@ -54,6 +54,13 @@ In the first 60 seconds after spotting bones, shoes, or abandoned sacks outdoors
 | **12-Month Cortical Etching & Crop Signatures** | 6/7 (85.7%) exhumed ribs showed root marks—4/5 (80.0%) already marked at 1 year, and 5/5 (100%) at 40–50 cm depth vs 1/2 (50%) at 25 cm—distinguishing Quercus ilex (pH 5 clay, dense grooves/pits), Vitis vinifera (pH 6 loam, 51–75% at 3 yr), and Olea europaea (pH 7 sand, slower marks + hyphae) |
 | **ENFSI & NamUs Recovery Standards** | Zero-wait missing-person reporting; 60-s scene freeze by hikers/road crews; 4-zone botanical sampling (under/on/beside/control); sawing roots intact with bark into breathable paper bags; <=3-min ultrasonic bone cleaning + SEM |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary 8-Case Forensic Botany Series:** [Caccianiga M, Caccia G, Mazzarelli D et al., Cattaneo C (2021) — Common and much less common scenarios in which botany is crucial for forensic pathologist and anthropologists: a series of eight case studies (Int J Legal Med 135(3):1067–1077 · PMID 33341910 · PMC8036206 · doi: 10.1007/s00414-020-02456-0)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8036206/)

@@ -58,6 +58,13 @@ Long-term prevention runs on counterintuitive discipline, even as official docum
 | **Referral Cohort** | Boother EJ et al. (2017), Clin Infect Dis (PMID 28430880 · PMC5849101) · 445 consecutive PAVM adults (2005–2016): 37/445 (8.3%) had neurosurgically drained brain abscesses (32 prior, 5 after)—referral-clinic prevalence, NOT annual risk |
 | **Cohort Discrepancies** | Residual neurological deficits in drained subgroup: 19/37 (51.4%) in Results vs 21/37 in Abstract; adjusted rate 6.1% text vs 6.2% Table 1; strong dental bacteremia link; observational iron/hypoxemia models NEVER justify stopping prescribed iron |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Hernández-de Sosa N, Cardona Corrales R & Casademont J (2023) — A 37-Year-Old Man with Familial Hereditary Hemorrhagic Telangiectasia and Pulmonary Arteriovenous Malformations Presenting with Seizures and a Diagnosis of Brain Abscesses (Am J Case Rep · PMID 36841939 · PMC9978536)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9978536/)

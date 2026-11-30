@@ -54,6 +54,13 @@ One tragic timeline is never a blanket prognosis for every tilted rabbit; plenty
 | **Necropsy Friction** | Bilateral renal subcapsular petechiae, perivascular lymphoplasmacytic encephalitis & renal fibrosis—yet ZERO microsporidian spores seen microscopically, and liver/eye sections appeared normal; fenbendazole withheld over liver-failure concern |
 | **Italian Serology Lower Bound** | Dipineto et al. (2008), Zoonoses Public Health (PMID 18331521 · n=125 pet rabbits): 78 symptomatic (62.4%), 47 healthy, 84 seropositive (67.2%) → at least 84 − 78 = 6 healthy rabbits positive; no significant link between antibodies and illness |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [Doboși et al. (2024) — Antemortem and Postmortem Diagnosis of Encephalitozoon cuniculi in a Pet Rabbit (Pathogens · PMC11676482)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11676482/)

@@ -53,6 +53,13 @@ In a 2023 International Journal of Legal Medicine report, Alunni and colleagues 
 | **Silent Brain AVM & 8-mm Papilloma** | Zain Elabedin O et al. (2025), EJFS (10.1186/s41935-025-00472-y): 60M silent L parietal AVM (1,500 g brain) mimicking balcony assault. Zaara M et al. (2021), EJFS (10.1186/s41935-021-00249-z): 61M 0.8×1 cm 4th-ventricle papilloma (1,550 g brain) after 1 mo unimaged headaches |
 | **Remyelinated CPM & AMA Hypothermia** | Haynes HR et al. (2018 [© 2017]), FSMP (10.1007/s12024-017-9933-y · PMC5830465): 47M normonatremic alcoholic with remyelinated 25 mm pontine CPM cavity dying 72 h post-AMA of paradoxical-undressing hypothermia + Wischnewski spots |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Halasi A et al. (2026 [© 2025]) — Severe illness as a risk factor for live burial (FSMP · PMC13132908)](https://doi.org/10.1007/s12024-025-01070-z)

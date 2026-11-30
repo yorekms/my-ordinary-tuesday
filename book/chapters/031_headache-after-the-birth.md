@@ -57,6 +57,13 @@ What keeps a new parent alive is not memorizing MRV physics or trying to diagnos
 | **Definitive Imaging & Recovery** | MRV: left transverse & sigmoid dural venous sinus thrombosis + bilateral acute infarcts; ICU recovery in 3 d (GCS 10 → 15, ONSD 6.2 → 3.2 mm); discharged 7 d from symptom onset (1-y visit planned, not observed) |
 | **Critical Correction & Cohort** | Authors' claim that normal prior BP excluded eclampsia is rejected by current guidelines; Ferro et al. (2004) ISCVT (624 mixed adults): 540/624 (86.5%) mRS 0–2, 356/624 (57.1%) mRS 0 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Jain et al. (2024) — Post-partum cerebral venous sinus thrombosis: A case report (Qatar Med J · PMID 38567103)](https://pubmed.ncbi.nlm.nih.gov/38567103/)

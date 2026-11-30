@@ -58,6 +58,13 @@ At the kitchen tap, CDC private-well guidance draws a bright boundary: unlike mu
 | **2013 Adult SBS Study** | Mayeur C et al. (2013), PLoS One (PMID 23372709 · PMC3553129) · 16 adults with SBS + intact colon: 9/16 (56.25%) fecal lactate accumulators; 6/9 (66.7%) D-predominant = 6/16 (37.5%) of full cohort; 2 had prior encephalopathy yet were asymptomatic at sampling (signature ≠ predictive rule) |
 | **Hydration & Well Rules** | NIDDK: plain hypotonic water worsens osmotic electrolyte losses in SBS—use specialist ORS only; no DIY probiotics/fasting. CDC: private wells need annual state-certified lab testing (coliforms, nitrates, dissolved solids, pH) + certified safe water if positive |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Murayi JA, Flahive C & Mezoff E (2024) — Contaminated well water driving d-lactic acidosis in child with short bowel syndrome (JPGN Rep · PMID 39610434 · PMC11600369)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11600369/)

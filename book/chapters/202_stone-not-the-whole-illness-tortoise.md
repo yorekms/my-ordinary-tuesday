@@ -57,6 +57,13 @@ After stone removal, redefine success from “cured” to actively managing an u
 | **Gross Necropsy Findings** | Markedly distended bladder with fluid, sludge & 8 cm solid deposit (regrowth vs de novo unresolved); dark-green biliverdin-stained liver + stone on right lobe; renal cortex clogged with fine white urate sand; fibrous-encapsulated chalky gouty tophi in knees & jaw |
 | **20-Year Japanese Survey** | Takami et al. (2021), J Vet Med Sci (PMID 33473048 · PMC8025420) · 3 hospitals (1998–2019): 101 tortoises with urolithiasis (42 African spurred), 86 operated, 66/66 analyzed stones ammonium acid urate; 23/86 (26.7%) clinically normal return-visit coverage (NOT cure/survival rate; 3 perioperative deaths; no healthy controls) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ozawa et al. (2026) — A case of calculus in a male African spurred tortoise (Centrochelys sulcata) (J Vet Med Sci · PMID 41320252 · PMC12951059)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12951059/)

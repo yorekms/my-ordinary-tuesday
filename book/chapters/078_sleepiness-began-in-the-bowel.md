@@ -53,6 +53,13 @@ If that feels like an unfair outlier, the broader numbers are worse. In Blanch a
 | **Resolution & Cohort** | RLQ target sign on US → failed hydrostatic enema → laparotomy reduction, viable bowel, no resection, no lead point → BP 90/40 (50th pct), nicardipine stopped; Blanch et al. (2007, PMID 17305660): only 46% of 141 cases had ≥3 of 4 classic features (median confirmation 19 h) |
 | **Audit Boundary** | Text states water-soluble contrast enema vs. table labeling barium enema; exact numeric CBC/lactate/ammonia, discharge clock, neurohormone assays, and long-term recurrence not reported; PDF license CC BY-NC-ND 3.0 vs. XML CC BY-NC 3.0 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [de Vries et al. (2013) — Intussusception presenting with malignant hypertension and lethargy (Case Rep Nephrol Urol · PMC3731624)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3731624/)

@@ -54,6 +54,13 @@ Once professionals take custody, the rule is simple: match prevention to the dia
 | **2022 Telemetry Twin (175)** | Millsap BA et al. (2022), Ecol Appl 32(3):e2544 (PMID 35080801 · PMC9286660) · 1997–2016 survival analyses of 512 transmitter-marked golden eagles + banding + Bayesian IPM: 175 recovered dead, 126 assigned causes (49 unknown), 16/126 (12.7%) shot. Coincidental 175 count ≠ Thomason’s 175—NEVER pool or subtract 12.7% from 66.3% to claim a time trend |
 | **Telemetry & Effort Limits** | Stationary GPS dots can reflect dead batteries, fouled solar panels, broken antennas, or shed Teflon harnesses (observation process modeled mathematically); IPM posterior estimates ≠ literal extra necropsies or current legal take quotas; unlogged survey effort doubles apparent mortality when search crews double |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Thomason EC, Turley NJS, Belthoff JR, Conkling TJ & Katzner TE (2023) — Illegal shooting is now a leading cause of death of birds along power lines in the western USA (iScience 26(8):107274 · PMID 37609628 · PMC10440709 · doi: 10.1016/j.isci.2023.107274)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10440709/)

@@ -60,6 +60,13 @@ Survival splits into two calm, simultaneous lanes: veterinary vigilance and huma
 | **Clinical Outcome & Zero Human Spread** | Continued decline after 8 days of targeted antifungal therapy (depressed consciousness, hypothermia, worsening facial abscesses); refractory hypotension and irreversible multi-system failure led to humane euthanasia on day 21. No human transmission reported in this case; lab dish susceptibility does not guarantee living-host recovery |
 | **Rio de Janeiro Outbreak Context (2005)** | Schubach A et al. (2005), Emerg Infect Dis (PMID 16485488 · PMC3367617) · 1998–2001 subset (178 humans, 347 cats) nested inside cumulative total through 2003 (497 humans, 1,056 cats). Cat contact in 421/497 (84.7% clinic-case proportion, NOT petting risk); 284 recalled bite/scratch, 137 did not; 10/101 healthy-looking contact cats positive (selected contacts, NOT population prevalence); historical S. schenckii naming predates modern molecular typing |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Cartes A, Thomson P, González C, Dos Santos AR, Díaz R (2025) — Case report: Severe ulcerative dermatitis leading to sepsis in a cat with sporotrichosis by Sporothrix brasiliensis (Frontiers in Veterinary Science · PMID 40357190 · PMC12067789 · doi: 10.3389/fvets.2025.1573924)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12067789/)

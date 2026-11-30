@@ -53,6 +53,13 @@ Worst of all are the well-meaning chores and barn panics that boomerang. Per Nat
 | **Pasture Ecology & Taxonomy** | Valberg et al. (2013), Equine Vet J (PMID 23167695; abstract scope): 12 North American cases, 11 affected pastures vs. 23 control farms; Acer negundo (box elder) seeds on 100% affected & 61% healthy control pastures; distinguish Acer pseudoplatanus (sycamore maple) & Acer negundo from Platanus occidentalis |
 | **Audit Boundary** | Exact seed ingestion time/dose unknown; parent MCPG undetected in diluted dried blood spots (does not exclude involvement); 40 L/day IV fluids + multimodal ICU drugs prevent isolating any single therapy; plant tests are single-day snapshots |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
+- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Jahn et al. (2022) — Dynamics of acylcarnitines, hypoglycin A, MCPG and metabolites in a Kladruber stallion with atypical myopathy (Vet Q · PMID 36114619 · PMC9518284)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9518284/)

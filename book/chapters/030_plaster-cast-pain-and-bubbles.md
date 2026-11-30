@@ -55,6 +55,13 @@ Worse still, on the arterial left side of the heart, it takes less than a quarte
 | **ERCP Air Embolism Audit** | Ali Z et al. (2016, PMC6197118): 77F post-Whipple ERCP, HR 40 bpm on withdrawal, Egger Grade III cardiac air; Abstract claims CO₂ vs. History line 56 verbatim 'Normal air was used instead of CO₂' |
 | **Lung Biopsy Air Embolism** | Pigaiani N et al. (2024, PMC10944409): 81M (Table 1 prints 80), 17G/18G coaxial RLL biopsy; post-removal cough → LV/aorta/RCA air (0.5–1.0 mL lethal); proven by underwater pericardial syringe test |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
+- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Alghaithi A et al. (2025) — Necrotizing fasciitis in a plaster-casted upper extremity: a forensic autopsy case report (Int J Legal Med · PMC12532656)](https://doi.org/10.1007/s00414-025-03548-5)

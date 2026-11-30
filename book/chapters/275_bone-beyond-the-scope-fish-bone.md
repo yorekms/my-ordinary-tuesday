@@ -54,6 +54,13 @@ Why the 30-year age jump? Upper dentures roof over palatal touch receptors that 
 | **Serial 1-mm MPR Extraluminal Series (Yew 2024)** | Yew TT, Tang IP, Lim LY et al. (2024), J Med Case Rep 18:382 (PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5) · 4/4 extraluminal cervical fish bones (1.5–3.1 cm, ages 50–70) missed initially, requiring serial 1-mm MPR CTs (including 4-segment fracture + pneumomediastinum and 80 mL bilateral submandibular abscess) |
 | **ESGE & Hong Kong Clinical Guidelines** | ESGE Upper-GI Foreign Body Guideline (Endoscopy 2016) & Hong Kong Adventist / Elderly Health Service guidance: stop eating immediately, zero rice/bread/vinegar boluses or blind finger probing, avoid barium contrast, obtain thin-slice CT for persistent symptoms after negative scope, and debone fish on the plate |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
+- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+
 ### Primary Sources & Companion Links
 
 - **Primary Surgical Case Report:** [Shi Z, Zha Y, Liu C (2026) — Right vocal cord paralysis caused by a fish bone - a case report (Int J Emerg Med 19:80 · PMID 41735831 · PMC13040845 · doi: 10.1186/s12245-026-01147-8)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13040845/)

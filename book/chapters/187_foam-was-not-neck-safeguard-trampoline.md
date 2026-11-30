@@ -53,6 +53,13 @@ The American Academy of Pediatrics (updated September 3, 2024) advises children 
 | **Crash-Dummy Biomechanics** | Whyte et al. (2022), Ann Biomed Eng (PMID 35381914 · PMC9079033) · Adult Hybrid-III head-first drops into loose foam (independent post-2019 study; 1 author commercial disclosure); test TFP-21: −5.74 kN peak compression (1.435× / ~44% over 4 kN ref) & 76.1 ms >2.7 kN (3.044× the 25 ms ref) |
 | **Surrogate & Guidance Limits** | Small samples, high repeat cube variability, vertical drops, borrowed automotive/aerospace thresholds (favorable tests never certify safety); AAP (Sept 3, 2024) discourages recreational trampolines & bans age <6; AAOS warns nets don't alter surface physics; Australian Healthdirect (Feb 2026) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (South Korea — World Bank Open Data):** Pop. 51.7M (2025) · Life expectancy 83.63 yrs · Age >=65: 20.33% · Rural: 18.83% · Unintentional poisoning: 0.25 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Clinical Case:** [Lee et al. (2019) — Are safe guards at trampoline parks safe enough?: Complete spinal cord injury in a foam pit (Medicine · PMID 31770249 · PMC6890358)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6890358/)

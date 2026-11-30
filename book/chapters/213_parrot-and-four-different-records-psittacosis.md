@@ -58,6 +58,13 @@ Solving a zoonotic puzzle also demands linking human medicine to veterinary and 
 | **2018 Poultry Outbreak** | Shaw KA, Szablewski CM et al. (2019), Emerg Infect Dis (PMID 31625859 · PMC6810211) · VA (50 clinical / 5 confirmed) + GA (30 clinical / 8 confirmed) = 80 clinical cases, 13 PCR-confirmed (16.25%), 29 hospitalized (36.25%), 3 ICU, 0 deaths |
 | **Clean-Swab Boundary** | 67 unconfirmed plant workers ≠ 67 proven false negatives (16.25% ≠ PCR sensitivity); 108/108 environmental swabs (62 VA, 46 GA) were negative AFTER plant shutdown & deep cleaning—later negatives never erase prior exposure |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Xu W, Wang Q, Li L, Zhu B, Cai Q, Yi X, Fang R & Wang Q (2023) — Case Report: Metagenomic next-generation sequencing applied in diagnosing psittacosis caused by Chlamydia psittaci infection (Front Cell Infect Microbiol · PMID 37799338 · PMC10548267)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10548267/)

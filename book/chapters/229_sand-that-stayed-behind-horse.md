@@ -58,6 +58,13 @@ Once a horse recovers, drop blame and examine the whole habitat with qualified v
 | **2008 Swedish Control Proof** | Kendall et al. (2008), Acta Vet Scand (PMID 18554381 · PMC2467425) · 30 asymptomatic GI-healthy control horses vs 37 archived clinical sand-impaction cases (1 ungradable excluded): 20/30 (66.7%, printed 66%; clinic sample, NOT national prevalence) healthy controls showed visible sand |
 | **Overlap & Projection Limits** | Kendall medians: sand-positive controls 83 × 9 mm vs clinical cases 265 × 90 mm—YET one healthy control had high-grade rounded sand; older 0–4 scale ≠ 2026 12-point rubric; 2D beam-distance magnification distorts size; Table 1 preserves 28 control site counts under n = 20 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Lousberg et al. (2026) — Efficiency of a Combination of Polyethylene Glycol and Psyllium on the Evacuation of Sand Compared to Established Treatment Regimes in Sand Enteropathy of the Horse (Animals (Basel) · PMID 42651911 · PMC13508846)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13508846/)

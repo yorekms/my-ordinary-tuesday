@@ -53,6 +53,13 @@ PDSA (July 2020) and Blue Cross (March 2023) guidance translates that botanical 
 | **Surgery & Microbiology** | Median sternotomy extracted 5 grass awns embedded in thickened pericardial tissue beside heart (not inside chambers); tissue culture grew Actinomyces canis, Peptostreptococcus canis & Prevotella heparinolytica; Day 1 post-op TTE normalized filling |
 | **Cohorts & Audit Boundary** | 1983 review: 182 awn cases (61% of foreign-body cases, 8 cats); 2016 cohort (43 intrathoracic dogs): initial US saw 23/43 (53.5%), 1st-try removal 21/23 (91.3%), 16/20 unseen later formed draining tracts, 4 never seen; 8-mo outcome was owner phone call (no repeat TTE); fluid protein/cell counts unreported |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Genovese et al. (2024) — Five migrating grass awns embedded in the canine pericardium (CASE · DOI 10.1016/j.case.2023.11.002)](https://doi.org/10.1016/j.case.2023.11.002)

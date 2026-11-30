@@ -55,6 +55,13 @@ In 2007, Arthur Grollman and colleagues solved a decades-old riddle along Europe
 | **DNA Adducts & 150 Mut/Mb Signature** | Grollman AP et al. (2007, PNAS · PMC1913550): dA-AL-I adducts in 4/4 Balkan endemic nephropathy kidneys vs. 0/5 CKD controls, TP53 A:T→T:A in 11 tumors; Poon SL et al. (2013, Sci Transl Med · PMID 23926199; n=9 tumors): 150 mutations/Mb (vs. ~8 tobacco lung, ~111 UV melanoma), A[C/T]AGG motif on non-transcribed strand, KDM6A mutations, reproduced in vitro |
 | **Audit Boundary** | 46% cancer prevalence applies strictly to Nortier's 39 heavily exposed ESRD surgical patients (not general herbal users); ancient Dioscorides texts document recorded belief, not ancient pathology; Ep 2141's spoken ASR reference 'PMC 1332722' for the Balkan soil/bread/groundwater review resolves to an unrelated PMC record and is omitted from source links |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **Outbreak Discovery:** [Vanherweghem JL et al. (1993) — Rapidly progressive interstitial renal fibrosis in young women: association with slimming regimen including Chinese herbs (Lancet · PMID 8094166)](https://pubmed.ncbi.nlm.nih.gov/8094166/)

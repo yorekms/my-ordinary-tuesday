@@ -58,6 +58,13 @@ After any crash, defeat old-test reassurance. A Day-1 CT captures one millisecon
 | **Seatbelt-Sign Math** | Chandler, Lane & Waxman (1997), Am Surg (PMID 9322665, abstract): 117 consecutive crash adults; sign+ 9/14 (64.29%, 3 perforations; 5 uninjured) vs sign− 9/103 (8.74%, 2 perforations) -> RR 7.36, ARD 55.55 percentage points |
 | **Clinical Boundaries** | Zero proof of belt misuse; brief subjective relief from unspecified traditional Chinese medicine is patient timeline history, not efficacy; post-traumatic ischemia is forensic deduction |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Ma et al. (2020) — Delayed bowel obstruction after seat belt injury: a case report (BMC Gastroenterol · PMID 32770945)](https://pubmed.ncbi.nlm.nih.gov/32770945/)

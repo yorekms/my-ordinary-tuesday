@@ -55,6 +55,13 @@ Second, never read three days of prior tenderness as proof that torsion carries 
 | **Surgical Finding & Gaps** | 720° twist (2 full turns); detorsion showed adequate color & no visible ischemia → bilateral orchiopexy; triage vitals, labs, door-to-OR time, discharge day, & long-term atrophy/fertility data not reported |
 | **Multicenter Context** | Kalfa et al. (2004, PMID 15371792): absent flow 31/44 vs. cord twist 44/44; Kalfa et al. (2007, PMID 17162068; 919 acute scrotums, 11 centers): absent flow 158/208 (missed 50/208 = ~24%) vs. cord twist 199/208 (~96%) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Scheier E (2024) — Testicular Torsion with Intact Blood Flow: A Point of Care Ultrasound Case-Series (POCUS J · PMID 38681172)](https://pubmed.ncbi.nlm.nih.gov/38681172/)

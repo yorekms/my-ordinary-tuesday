@@ -54,6 +54,13 @@ Against the 15 drowning, trauma, and lightning arrests—where 10 of 15 (66.7%, 
 | **Non-Shockable Gap & Registry Blind Spot** | Other 15 external sports OHCAs (8 drownings [5 pools, 2 canal/river ball retrieval, 1 rowboat], 3 head injuries [falling goalpost, baseball, ski], 2 lightning, 1 ski chest, 1 avalanche): 53.3% witnessed, 26.7% VF, 66.7% asystole, 1/15 (6.7%) shocked & 1/15 (6.7%) CPC 1–2 (73.3 percentage-point descriptive contrast). SPIRITS lacked universal inpatient MRI/genetics/autopsy to exclude underlying cardiomyopathy or channelopathy |
 | **Sideline EAPs, Equity & Venue Controls** | AHA Commotio Cordis (Nov 2025), UConn Korey Stringer Institute EAPs & ERC 2025: rehearsed venue EAPs applying unlocked AEDs within 3–5 min across youth & community adult fields (countering lower survival tied to delayed CPR/lower AED access), specialist cardiac clearance before return to play, recognition that chest protectors do not prevent VF, and primary hazard controls (goalpost anchoring, waterway non-entry, pool lifeguards, lightning suspension) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
+- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Patel N, Pena C, Nesheiwat Z, Zafrullah F, Eltahawy E (2022) — Ventricular fibrillation arrest after blunt chest trauma in a 33-year-old man, commotio cordis? (BMC Cardiovasc Disord 22:252 · PMID 35658897 · PMC9166514 · doi: 10.1186/s12872-022-02689-4)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9166514/)

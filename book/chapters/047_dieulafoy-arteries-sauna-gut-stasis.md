@@ -53,6 +53,13 @@ Severe stress stalls the gut in bizarre ways across the lifespan. In Gadsby, Tho
 | **Young Iliac FMD Tear** | Xu X et al. (2019), FSR (10.1080/20961790.2016.1274467 · PMC6968554): 25-yr healthy nonsmoker, 3 h loin/belly pain, Hb 10.8 g/dL, WBC 23.79 × 10⁹/L; given saline + dezocine -> arrested at 4 h with ~1.6 L hemoperitoneum from 2.5 cm R common iliac FMD tear |
 | **Companion Volume X** | Kovařík 2025 (45-yr cirrhosis, zero esophageal varices, subdiaphragmatic ectopic varices); Bonasoni 2025 (84-yr EVAR, 'enteritis' discharge -> 6 h blackish gastric infarct); Gadsby 2024 (DKA 'black duodenum', BHB 2.4 mmol/L); Piras 2023 (4-yr, zero alopecia, 425 g trichobezoars) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Tan L, Gilbert JD, Byard RW (2025) — Fatal exulceratio simplex (Dieulafoy lesion) case report and review (FSMP · PMC12325514)](https://doi.org/10.1007/s12024-024-00895-4)

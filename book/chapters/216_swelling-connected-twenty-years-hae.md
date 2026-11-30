@@ -58,6 +58,13 @@ Between crises, survival runs on logistics as much as molecules, anchored by the
 | **Bounded Follow-Up** | IV plasma-derived C1-INH (500 U weekly + PRN): 1-mo qualitative reduction in attack frequency/severity (NO attack diary, NO repeat labs, NOT a cure; Fig 5 photo caption notes 7-wk follow-up vs 1-mo text) |
 | **1968 Proof & 2025 WAO** | Klemperer MR et al. (1968), J Clin Invest (PMID 4170149 · PMC297206): antihistamine blocked histamine wheal but NOT C1-esterase swelling in 2 normal volunteers (early C2-kinin hypothesis later refined to bradykinin) · Vázquez DO et al. (2026), WAO J (PMID 42165046 · PMC13184495): prophylaxis, family counseling & trigger review |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
+- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **Country Demographic Context (Nepal — World Bank Open Data):** Pop. 29.6M (2025) · Life expectancy 70.64 yrs · Age >=65: 6.62% · Rural: 33.0% · Unintentional poisoning: 2.93 / 100k
+- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Shrestha S, Yadav AK, Khadka D, Shrestha R & Paudel MS (2025) — A Two-Decade-Delayed Diagnosis of Hereditary Angioedema: A Case Report (Cureus · PMID 40585652 · PMC12205570)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12205570/)

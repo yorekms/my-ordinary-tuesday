@@ -58,6 +58,13 @@ Finally, separate your seafood physics cleanly. In Velut and colleagues’ 2019 
 | **Barcoding Gap Math** | Ward et al. (2005), Philos Trans R Soc Lond B (PMID 16214743 · PMC1609232, abstract) · 754 COI sequences across 207 fish species; mean K2P distance 0.39% within species vs 9.93% within genus (~25.46× gap)—averages, not universal cutoff or illness risk |
 | **Mechanism Contrast** | Reef food-web ciguatera (asbestos in the bricks—unstopped by icing/freezing/cooking) vs Velut et al. (2019), Euro Surveill (PMID 31164189 · PMC6549462) tuna histamine poisoning (cold-chain breakdown); CDC 2013 NYC cited separately as traceback model |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensics:** [Dao et al. (2021) — Identification of Fish Species and Toxins Implicated in a Snapper Food Poisoning Event in Sabah, Malaysia, 2017 (Toxins · PMC8470750)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8470750/)

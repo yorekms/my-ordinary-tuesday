@@ -58,6 +58,13 @@ Prevention starts before you walk out of the pharmacy, following Merck/MSD Veter
 | **Qualified Recovery** | Gained almost 1 kg (starting weight omitted → no % gain); asymptomatic up to 6 mo strictly on a semi-solid diet; pill retention directly unobserved & owner-noncompliance guess unproven |
 | **Historical Cohort** | Adamama-Moraitou KK et al. (2002), Can J Vet Res (PMID 11858650 · PMC226983) · 20 referred strictures (13 dogs, 7 cats): 14/20 (70%) 'good' (includes dry-food regurgitation), 6 euthanized; 12/16 (75%) vs 2/4 (50%) reflects severity triage bias |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kaczmar E, Makowska K & Rychlik A (2022) — The use of Savary-Gilliard dilators in the treatment of an oesophageal stricture in a cat (Vet Res Commun · PMID 35107722)](https://pubmed.ncbi.nlm.nih.gov/35107722/)

@@ -57,6 +57,13 @@ Both halves of Ep 2258 enforce one ruthless forensic rule: labels and mirrors li
 | **One Medicine Genetic Parallel** | Recessive PDE6B loss-of-function in purebred Irish Setter dogs & rd1 mice mirrors human retinitis pigmentosa via chronic cGMP overload, open CNG channels, and Ca²⁺-mediated photoreceptor degeneration |
 | **Audit Boundary** | Ep 2258's 51-yr delivery driver (BP 82/48, neon blue headlights) is a teaching vignette anchored in FDA surveillance and modeled Hill-Langmuir PK; Ep 2258's companion half audits glabellar BoNT/A depression RCTs (Wollmer 2012, Finzi 2014, Bang 2004, PDB 1XTG) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
+- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+
 ### Primary Sources & Companion Links
 
 - **FDA Safety Alert:** [U.S. FDA Public Notification — Royal Honey Contains Hidden Drug Ingredient (Sildenafil / Tadalafil)](https://www.fda.gov/drugs/medication-health-fraud/public-notification-royal-honey-contains-hidden-drug-ingredient)

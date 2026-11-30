@@ -54,6 +54,13 @@ The National Kidney Foundation draws one clean, blame-free boundary: people with
 | **Historical Series & Toxin** | Neto et al. (2003 abstract, PMID 12480969): 32 selected uremic patients (20 HD, 8 PD, 4 pre-dialysis), 30/32 (93.75%) hiccups, 7/32 (21.9%) seizures; Garcia-Cairasco et al. (2013 abstract, PMID 24281890): isolated caramboxin (excitatory ionotropic glutamatergic neurotoxin, distinct from oxalate nephrotoxicity) |
 | **Guidance Dates** | National Kidney Foundation star-fruit avoidance page (no visible review date as of Nov 22, 2026); NHS poisoning emergency guidance (reviewed June 12, 2025; next review June 12, 2028) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Li et al. (2023) — Antiepileptic therapy in a patient with star fruit intoxication: A case report (Medicine · PMID 36862861 · PMC9981371)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9981371/)

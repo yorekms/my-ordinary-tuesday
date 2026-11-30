@@ -54,6 +54,13 @@ SA Health’s aquarium coral guidance cuts through the guesswork. Zoanthids can 
 | **Retail Trade Study** | Deeds et al. (2011), PLoS One (PMID 21483745 · PMC3070722) · Initial blind search 1/7 (14.29%) + visually targeted search 3/8 (37.5%) = 4/15 (26.67%) selected colony fraction (NOT random market prevalence); 16 genetic specimens incl. separate Virginia case (10 dual-marker, 6 single-marker) |
 | **Mechanism & Guidance** | Artigas & Gadsby (2003 abstract): palytoxin converts Na⁺/K⁺-ATPase into an open ion channel (literature mechanism, not measured in patient); SA Health undated coral guidance (checked Nov 21, 2026) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Hall et al. (2015) — A Case of Palytoxin Poisoning in a Home Aquarium Enthusiast and His Family (Case Rep Emerg Med · PMID 26587298 · PMC4637455)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4637455/)

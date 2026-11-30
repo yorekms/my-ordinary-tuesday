@@ -56,6 +56,13 @@ Before any future surgery or dental appointment, bring specialist documentation 
 | **Danish Cohort** | Opstrup MS et al. (2014), Allergy (PMID 24957973) · 343 perioperative-allergy referrals (2004–2012) → 228 completed full 4-test panel (115 / 33.5% excluded for incomplete panels) |
 | **Multi-Test Threshold** | 22/228 (9.65%, reported 9.6%) confirmed chlorhexidine allergy via reaction + ≥2 positive tests (referral fraction, NOT general surgery risk); 32 had ≥1 positive test (10 single-positives NOT labeled allergic); leave-one-test-out math cut circular bias |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
+- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Sandoval Morales F, Pelletier F, Aubin F & Castelain F (2025) — Chlorhexidine-Induced Contact Anaphylaxis (Cureus · PMID 40861673 · PMC12372950)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372950/)

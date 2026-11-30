@@ -58,6 +58,13 @@ Zooming upstream, both the Association of Avian Veterinarians (2021 handout) and
 | **Myna Wire Comparator** | Champour M & Ojrati N (2014), Veterinární medicína (DOI 10.17221/7577-VETMED) · 7-mo common myna (Iran), 2 days vomiting/anorexia/lost voice; X-ray shadow hid thick wire tangled in fine wires; ventriculotomy succeeded (3-mo clear follow-up)—YET authors claimed no heavy-metal toxicosis without measuring blood lead or zinc |
 | **Welfare & ER Guidance** | MSD Vet Manual (May 2026 updates; checked Nov 23, 2026): weakness, fluffed floor sitting, or dyspnea = emergency; NO feeding trials/blind retrieval. AAV (2021) & AVA (July 25, 2013 policy, not universal law): reject public sale of unweaned altricial chicks |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Iran — World Bank Open Data):** Pop. 92.4M (2025) · Life expectancy 77.85 yrs · Age >=65: 8.58% · Rural: 22.62% · Unintentional poisoning: 0.62 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Kim S, Kim N, Kim H, Na KJ, Hong EJ & Jeong DH (2023) — Various Endoscopic Approaches for Removal of Proventricular Foreign Bodies in Parrots—Three Case Reports (Animals · PMID 38136876 · PMC10741034)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10741034/)

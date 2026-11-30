@@ -53,6 +53,13 @@ If a heavy appliance ever does topple onto a child, switch instantly from hardwa
 | **U.S. Surveillance Benchmark** | Gottesman et al. (2009), Clin Pediatr (PMID 19414446; abstract scope): NEISS 1990–2007 (18 inclusive calendar yrs) estimated 264,200 pediatric furniture tip-over ED injuries (~14,677.8 ≈ 14,700/yr); TVs most common item; head/neck trauma prominent in young children |
 | **Audit Boundary** | Screen sizes, furniture types, climbing details, individual GCS, and long-term survivor testing unavailable; inconsistent age-table row totals excluded; neither study randomized anchoring; PDF p.307 states CC BY-NC (unversioned) vs. XML CC BY-NC 4.0 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
+- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+
 ### Primary Sources & Companion Links
 
 - **Primary Series:** [Gokhan et al. (2010) — Mortality and morbidity in children caused by falling televisions: retrospective analysis of 71 cases (Int J Emerg Med 3:305–308 · PMC3047844)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3047844/)

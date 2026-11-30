@@ -205,11 +205,12 @@
     }
   </style>
 </head>
-<body>
+<body data-build-v="2026-11-30-295">
   <div class="topbar no-print">
     <div>
       <a href="index.html">← All 295 Case Files</a> ·
       <a href="index.html#daily-triage">Daily Triage</a> ·
+      <a href="index.html#by-the-numbers">By the Numbers</a> ·
       <a href="poster.html">Lying Lab Poster (Vol. I &amp; II)</a> ·
       <a href="index.html?exam=1">Survival Exam</a> ·
       <a href="index.html?support=1">Open-Science Lab</a>
@@ -324,7 +325,6 @@
       <span>ALL 295 CASES &amp; FREE BOOK: yorekms.github.io/my-ordinary-tuesday · my-ordinary-tuesday.carrd.co</span>
     </footer>
   </main>
-  <script src="data/bundle.js"></script>
   <script>
     (function () {
       var toggleBtn = document.getElementById('toggle-custom-btn');
@@ -346,48 +346,81 @@
         return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       }
       var built = false;
+      var loading = false;
+      function loadPickerData() {
+        if (window.OT_BUNDLE && window.OT_BUNDLE.catalog && window.OT_BUNDLE.stories) {
+          return Promise.resolve({ catalog: window.OT_BUNDLE.catalog, stories: window.OT_BUNDLE.stories });
+        }
+        if (location.protocol === 'file:') {
+          return new Promise(function (resolve, reject) {
+            var sc = document.createElement('script');
+            sc.src = 'data/bundle.js';
+            sc.onload = function () {
+              if (window.OT_BUNDLE) resolve({ catalog: window.OT_BUNDLE.catalog, stories: window.OT_BUNDLE.stories });
+              else reject(new Error('Bundle empty'));
+            };
+            sc.onerror = reject;
+            document.body.appendChild(sc);
+          });
+        }
+        var bv = encodeURIComponent(document.body.getAttribute('data-build-v') || '1');
+        return Promise.all([
+          fetch('data/catalog.json?v=' + bv).then(function (r) { return r.json(); }),
+          fetch('data/stories.json?v=' + bv).then(function (r) { return r.json(); })
+        ]).then(function (res) {
+          return { catalog: res[0], stories: res[1] };
+        });
+      }
       toggleBtn.onclick = function () {
         var open = bar.style.display === 'none';
         bar.style.display = open ? 'block' : 'none';
-        if (open && !built && window.OT_BUNDLE && window.OT_BUNDLE.catalog && window.OT_BUNDLE.stories) {
-          built = true;
-          var cases = window.OT_BUNDLE.catalog.cases || [];
-          var stories = window.OT_BUNDLE.stories || {};
-          selGrid.innerHTML = rooms.map(function (rm, idx) {
-            var rCases = cases.filter(function (c) { return c.part === rm[0] && stories[c.slug]; });
-            return '<label style="display:block;"><span style="display:block;font-family:var(--mono);font-size:10px;color:#CBD5E1;margin-bottom:3px;">Slot ' + (idx + 1) + ' (' + esc(rm[0].toUpperCase()) + ')</span>' +
-              '<select data-slot="' + idx + '" style="width:100%;padding:5px 7px;border-radius:6px;border:1px solid #3F4754;background:#22272F;color:#FFF;font-size:11.5px;">' +
-              '<option value="">— Keep Default Room Summary —</option>' +
-              rCases.map(function (c) {
-                return '<option value="' + esc(c.slug) + '">Case ' + esc(c.fileNo) + ': ' + esc(c.title.slice(0, 48)) + '</option>';
-              }).join('') +
-              '</select></label>';
-          }).join('');
-          selGrid.addEventListener('change', function (ev) {
-            var sel = ev.target.closest('select[data-slot]');
-            if (!sel) return;
-            var slotIdx = parseInt(sel.getAttribute('data-slot'), 10);
-            var slug = sel.value;
-            var cards = gridEl.querySelectorAll('article.card');
-            if (!cards[slotIdx]) return;
-            if (!slug) {
-              var tmp = document.createElement('div');
-              tmp.innerHTML = defaultHTML;
-              var origCards = tmp.querySelectorAll('article.card');
-              if (origCards[slotIdx]) cards[slotIdx].innerHTML = origCards[slotIdx].innerHTML;
-              return;
-            }
-            var c = cases.find(function (x) { return x.slug === slug; });
-            var st = stories[slug];
-            if (!c || !st || !st.survivalCard) return;
-            resetBtn.style.display = 'inline-flex';
-            cards[slotIdx].innerHTML =
-              '<div class="card-top"><span>' + esc(rooms[slotIdx][1]) + ' · CASE ' + esc(c.fileNo) + '</span><span class="cut">' + esc(rooms[slotIdx][2]) + '</span></div>' +
-              '<h2>' + esc(st.survivalCard.headline || c.title) + '</h2>' +
-              '<ul>' + (st.survivalCard.steps || []).slice(0, 4).map(function (sp) {
-                return '<li><strong>' + esc(sp.action) + ':</strong> ' + esc(sp.detail) + '</li>';
-              }).join('') + '</ul>' +
-              '<div class="card-rule"><span>60-SEC RULE:</span> ' + esc(c.goldenRule) + '</div>';
+        if (open && !built && !loading) {
+          loading = true;
+          selGrid.innerHTML = '<div style="font-family:var(--mono);font-size:11px;color:#CBD5E1;">Loading case archive...</div>';
+          loadPickerData().then(function (d) {
+            built = true;
+            loading = false;
+            var cases = (d.catalog && d.catalog.cases) || [];
+            var stories = d.stories || {};
+            selGrid.innerHTML = rooms.map(function (rm, idx) {
+              var rCases = cases.filter(function (c) { return c.part === rm[0] && stories[c.slug]; });
+              return '<label style="display:block;"><span style="display:block;font-family:var(--mono);font-size:10px;color:#CBD5E1;margin-bottom:3px;">Slot ' + (idx + 1) + ' (' + esc(rm[0].toUpperCase()) + ')</span>' +
+                '<select data-slot="' + idx + '" style="width:100%;padding:5px 7px;border-radius:6px;border:1px solid #3F4754;background:#22272F;color:#FFF;font-size:11.5px;">' +
+                '<option value="">— Keep Default Room Summary —</option>' +
+                rCases.map(function (c) {
+                  return '<option value="' + esc(c.slug) + '">Case ' + esc(c.fileNo) + ': ' + esc(c.title.slice(0, 48)) + '</option>';
+                }).join('') +
+                '</select></label>';
+            }).join('');
+            selGrid.addEventListener('change', function (ev) {
+              var sel = ev.target.closest('select[data-slot]');
+              if (!sel) return;
+              var slotIdx = parseInt(sel.getAttribute('data-slot'), 10);
+              var slug = sel.value;
+              var cards = gridEl.querySelectorAll('article.card');
+              if (!cards[slotIdx]) return;
+              if (!slug) {
+                var tmp = document.createElement('div');
+                tmp.innerHTML = defaultHTML;
+                var origCards = tmp.querySelectorAll('article.card');
+                if (origCards[slotIdx]) cards[slotIdx].innerHTML = origCards[slotIdx].innerHTML;
+                return;
+              }
+              var c = cases.find(function (x) { return x.slug === slug; });
+              var st = stories[slug];
+              if (!c || !st || !st.survivalCard) return;
+              resetBtn.style.display = 'inline-flex';
+              cards[slotIdx].innerHTML =
+                '<div class="card-top"><span>' + esc(rooms[slotIdx][1]) + ' · CASE ' + esc(c.fileNo) + '</span><span class="cut">' + esc(rooms[slotIdx][2]) + '</span></div>' +
+                '<h2>' + esc(st.survivalCard.headline || c.title) + '</h2>' +
+                '<ul>' + (st.survivalCard.steps || []).slice(0, 4).map(function (sp) {
+                  return '<li><strong>' + esc(sp.action) + ':</strong> ' + esc(sp.detail) + '</li>';
+                }).join('') + '</ul>' +
+                '<div class="card-rule"><span>60-SEC RULE:</span> ' + esc(c.goldenRule) + '</div>';
+            });
+          }).catch(function () {
+            loading = false;
+            selGrid.innerHTML = '<div style="color:#FCA5A5;">Unable to load case picker. Default 6-Pack remains ready to print.</div>';
           });
         }
       };

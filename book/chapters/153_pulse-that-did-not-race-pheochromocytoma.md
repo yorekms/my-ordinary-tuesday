@@ -56,6 +56,13 @@ During open right adrenalectomy, surgeons peeled the tumor off the inferior vena
 | **Surgical Prep & Pathology** | Doxazosin 4 → 6 mg/day first, then atenolol 25 mg/day + IV fluids 84 → 100 cc/hr, IV phentolamine; open right adrenalectomy adherent to IVC/liver/renal hilum → brief SICU norepinephrine; pathology pT2N0, Ki-67 1–2%, lymphovascular invasion present; 6-month CT & labs unremarkable |
 | **Benchmark PPV Math** | Lenders et al. (2002), JAMA (PMID 11903030 · 214 pheo, 644 excluded): plasma free metanephrines 99% sensitivity, 89% specificity → in 10,000 tested, PPV is ~8.3% at 1% prevalence (99 TP / 1,188 pos) vs. 50% at 10% prevalence (990 TP / 1,980 pos) |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Free Full Text:** [Stojanovic et al. (2024) — A Case Report and Literature Review of Pheochromocytoma Without Tachycardia (Cureus · PMC11070207)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11070207/)

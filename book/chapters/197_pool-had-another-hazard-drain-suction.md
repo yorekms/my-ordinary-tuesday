@@ -57,6 +57,13 @@ If entrapment occurs, shout explicitly that pool equipment is trapping someone�
 | **Tour-Operator Survey** | Davison & Puntis (2003) · 42 UK firms contacted -> 24 offered pool holidays (valid denominator); only 7/24 (29.2%) ran own drain checks, 17/24 (70.8%) did not; 37.5% gave generic safety leaflets, 0% routine suction warnings |
 | **Regulatory Context** | US 2007 Virginia Graeme Baker Pool and Spa Safety Act / 16 CFR Part 1450 (US framework, not retroactive to European cases) + Sept 2026 CPSC drain-cover brand warning proving hardware degrades and requires continuous maintenance |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Pinna & Cherchi (2026) — Prevention and awareness of pool suction-drain injuries in children: two case reports (Pediatr Med Chir · PMID 41630615)](https://pubmed.ncbi.nlm.nih.gov/41630615/)

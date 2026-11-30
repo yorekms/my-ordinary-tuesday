@@ -54,6 +54,13 @@ Second, at aquatic death scenes and labs (NIJ 2024 Guide & Pittner’s 2022 mult
 | **2022 Multicenter Cold-Chain Protocol (PMC9576658)** | Pittner S et al. (2022), Int J Legal Med 136(6):1913–1923 (PMID 35710956 · PMC9576658) · Mid-depth vastus lateralis (avoiding trauma/atrophy/burns/freezing), <1 mm subdivision in 1 mL RIPA + protease inhibitor per 100 mg without formalin; 20 °C storage altered 31/320 (9.69%) bands (22.50% at 24 h) vs 3.44% at 4 °C -> freeze at -20 °C/dry ice |
 | **CDC/ACOG Strangulation & NIJ 2024 Scene Rules** | CDC/ACOG Intimate Partner Violence Guidance & U.S. NIJ Death Investigation Guide 2024 (NCJ 308955): urgent airway/CTA imaging and crisis safety planning after non-fatal strangulation regardless of external bruising; undisturbed aquatic temperature, rigor/lividity, and hairline petechiae logging before recovery |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
+- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic Case:** [Pittner S, Ehrenfellner B, Zissler A, Racher V, Trutschnig W, Bathke AC, Sänger AM, Stoiber W, Steinbacher P, Monticelli FC (2017; epub Oct 2016) — First application of a protein-based approach for time since death estimation (Int J Legal Med 131(2):479–483 · PMID 27770266 · PMC5591615 · doi: 10.1007/s00414-016-1459-4)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5591615/)

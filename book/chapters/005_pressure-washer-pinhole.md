@@ -57,6 +57,13 @@ Now watch the denominator sleight of hand that tricks headlines every year. Beca
 | **Industrial Cohort & Denominator Audit** | Vitale et al. (2019), J Clin Med (PMID 31744068 · PMC6912633): 71 industrial grease/oil/paint cases, 20 amputations (28.2%); ≤6 h: 5/26 (19.2%) vs. >6 h: 15/45 (33.3%)—NOT 75% personal risk (15/20 is share of amputations); 42 follow-up / 34 functional scores |
 | **Audit Boundaries** | Exact machine PSI, injected fluid volume, numeric lab values, stay duration, antibiotic names/doses & follow-up dates not reported; Vitale industrial chemical rates cannot be directly transplanted onto household water injuries |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Fortuna et al. (2022) — High-Pressure Injection Injury to the Hand – A Case Report (JETem · PMID 37465766)](https://pubmed.ncbi.nlm.nih.gov/37465766/)

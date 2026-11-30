@@ -58,6 +58,13 @@ Following FDA immediate-assessment guidance—never inventing a wait-and-see aft
 | **Freiburg Cohort (2023)** | Farassat N et al. (2023), Int Ophthalmol (PMID 36670265 · PMC10313552, main text): 13-yr tertiary archive (2007–2020); 8/12 suspected confirmed = 66.67% (clinic selection rate, NOT population risk); 8 children = 11 eyes (3 bilateral, 5 unilateral—paired eyes non-independent); 7 kids/10 eyes followed, 1 lost |
 | **Steroid Mirage** | 4/5 (80%) steroid-treated eyes vs 1/5 (20%) untreated improved acuity (non-random, correlated, small n) → interaction p = 0.37 (absence of proof ≠ proof of equivalence); confirmed long-term coexistence of good chart acuity with scotomas & OCT scars |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Naral G, Shetty SB, Kamath S & Nayak M (2025) — Photic Maculopathy Caused by a Laser Pointer (Cureus · PMID 41216082 · PMC12597123)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12597123/)

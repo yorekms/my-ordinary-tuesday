@@ -58,6 +58,13 @@ DailyMed oral desmopressin labels already warn plainly of water intoxication, hy
 | **ICU Recovery** | 1 L of 3% hypertonic saline over first 24 h → controlled Na rise 111 → 119 → 126 → 133 mEq/L by Day 3 (then normal saline); extubated with zero neurological deficit (muscle pain only) |
 | **Trial Denominators** | Mattiasson et al. (2002), BJU Int (PMID 12010228) · 224 run-in → 151 randomized (86/65) → 146 ITT (83/63): efficacy 28/83 (33.7%) vs 2/63 (3.2%); safety Na <130 in 10/224 (4.46%, ~4%), NOT 10/151 (6.6%); 8 coded adverse events in Table 3 |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
+- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Chiang TH et al. (2022) — Seizure from water intoxication following bowel preparation: a case report (BMC Nephrol · PMID 36522713)](https://pubmed.ncbi.nlm.nih.gov/36522713/)

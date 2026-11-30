@@ -53,6 +53,13 @@ Never misread that word. In pituitary apoplexy, as the Society for Endocrinology
 | **Follow-Up & 2004 Series** | Follow-up MRI involuted to 9 × 2 mm (no surgical histology); 6-mo pituitary recovery except residual GH deficiency; 2004 33-patient apoplexy series (1994–2004): 15 surgery vs. 18 conservative hospital care (54.5%), 1 regrowth in each group |
 | **Audit Boundary** | Day 6 ACTH (<5 pg/mL) drawn after IV steroids (confounded baseline); prose vs. Table 1 urine Osm 570 vs. 575; follow-up MRI lacks 3rd dimension (no valid % volume drop); GH stimulation details unreported |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
+- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Chandra et al. (2026) — Pituitary apoplexy presenting as refractory hyponatremia (JCEM Case Reports · DOI 10.1210/jcemcr/luag052)](https://doi.org/10.1210/jcemcr/luag052)

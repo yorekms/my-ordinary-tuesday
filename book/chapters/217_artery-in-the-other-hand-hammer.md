@@ -58,6 +58,13 @@ Out in the garage, Canadian Centre for Occupational Health and Safety (CCOHS) gu
 | **Durability & Necrosis** | 3/8 patients re-occluded (37.5% descriptive cohort fraction—NOT universal failure forecast or hand-level rate); group VAS pain 7 → 1.3 (−5.7 pts, NO non-surgical control); 2 patients needed limited fingertip amputations/debridements |
 | **Printed Contradictions** | Şahin Abstract/Discussion cite 3 revisions vs Results describing 2 re-operations + 1 asymptomatic non-operated occlusion; late recurrence dated 19 mo in Results vs 16 mo in Discussion—separating patency, recurrence, symptoms & function |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
+- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
+- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Estíbaliz AT et al. (2022) — Bilateral Hypothenar Hammer Syndrome Case Presentation and Literature Review (Case Rep Vasc Med · PMID 35800397 · PMC9256417)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9256417/)

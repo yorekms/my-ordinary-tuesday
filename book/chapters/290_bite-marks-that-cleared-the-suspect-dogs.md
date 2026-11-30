@@ -54,6 +54,13 @@ Second, before anyone hoses down a wounded pet or accepts a boarding facility’
 | **Claw Hairs vs. Frozen Wound Swabs** | In Hsiou et al. (2022), broken claws trapped attacker hairs in 5/16 cases (31.3%) and confirmed BLAST Canis lupus familiaris CytB in 4/5 cases (80.0%, 5/10 hairs = 50.0%) vs. 3/11 cases (27.3%, 7/42 swabs = 16.7%) on freeze-thawed wound swabs—a 2.93x higher case confirmation yield |
 | **ISFG, AVMA & CDC Bite/Forensic Standards** | ISFG Non-Human DNA Recommendations (2011), AVMA Dog Bite Prevention & Safe Handling Guidance, and CDC Bite Wound Care: barrier separation without bare hands, urgent occult-pneumothorax imaging, 5–15 min human bite soap-and-water flush, pre-wash paper-envelope swabs + claw/tooth hair recovery, and 4 °C full-skinning necropsy |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
+- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
+- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+
 ### Primary Sources & Companion Links
 
 - **Primary Forensic Genetics Case:** [Roccaro M, Bini C, Fais P, Merialdi G, Pelotti S, Peli A (2021) — Who killed my dog? Use of forensic genetics to investigate an enigmatic case (Int J Legal Med 135(2):387–392 · PMID 32783156 · PMC7870635 · doi: 10.1007/s00414-020-02388-9)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870635/)

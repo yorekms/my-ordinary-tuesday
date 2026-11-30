@@ -57,6 +57,13 @@ Because waggle dances recruit ~80 percent of one colony into one rhododendron ra
 | **Gamma Variance vs. Commercial Vat** | Single-comb Gamma (k=0.50, θ=72.6 µg/g; mean 36.3, SD 51.34, CV 141.4%): 25-g spoon P(≥100 µg/g / 2.50 mg) = 9.7%; 400-hive commercial vat (mean 12, SD 25/√400 = 1.25 µg/g): +70.4σ (p < 10⁻¹⁰⁰); heat decomposition >220–260°C |
 | **Audit Boundary** | Direct human NaV1.7/NaV1.5 cryo-EM structures bound to purified grayanotoxin are explicitly flagged as pending experiments; PDB 8T6L (batrachotoxin) & 7XVE/6J8J serve as verified Site-2 structural comparators; transcript's 'PDB 21TP' veratridine code noted verbatim without external re-attribution |
 
+### Population Scale & Open-Source Demographic Context
+
+- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
+- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
+- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+
 ### Primary Sources & Companion Links
 
 - **Primary Paper:** [Aygun et al. (2018) — Grayanotoxin levels in blood, urine and honey and their association with clinical status (Turk J Emerg Med 18:29–33 · PMID 29942880 · PMC6009811)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6009811/)
