@@ -161,23 +161,25 @@ def publish_github_book_release(cat, ex, pdf_path, images_zip, chapters_zip, com
         f"- **Vector Infographics:** {meta.get('bespokeInfographics', 0)} infinite-DPI forensic SVG diagrams embedded directly in the PDF\n"
         f"- **License Clearance:** 100% `CC BY` / `CC0` / `Public Domain` (zero `NC`/`ND`/`SA` encumbrances)\n"
     )
+    kdp_pdfs = sorted((REPO_ROOT / "book/kdp").glob("KDP_*.pdf"))
+    release_files = [str(latest_pdf), str(versioned_pdf), str(images_zip), str(chapters_zip)] + [str(p) for p in kdp_pdfs]
     exists = subprocess.run(["gh", "release", "view", GH_BOOK_TAG, "-R", GH_REPO], capture_output=True, text=True).returncode == 0
     if not exists:
         run([
             "gh", "release", "create", GH_BOOK_TAG, "-R", GH_REPO,
-            "--title", f"Illustrated Book & Image Stock ({total} Chapters)",
+            "--title", f"Illustrated Book, 6x9 KDP Print Editions & Image Stock ({total} Chapters)",
             "--notes", notes,
-            str(latest_pdf), str(versioned_pdf), str(images_zip), str(chapters_zip),
+            *release_files,
         ])
     else:
         run([
             "gh", "release", "edit", GH_BOOK_TAG, "-R", GH_REPO,
-            "--title", f"Illustrated Book & Image Stock ({total} Chapters)",
+            "--title", f"Illustrated Book, 6x9 KDP Print Editions & Image Stock ({total} Chapters)",
             "--notes", notes,
         ])
         run([
             "gh", "release", "upload", GH_BOOK_TAG, "-R", GH_REPO, "--clobber",
-            str(latest_pdf), str(versioned_pdf), str(images_zip), str(chapters_zip),
+            *release_files,
         ])
         # Prune any stale versioned assets from older chapter counts so latest-book stays clean!
         try:
@@ -315,6 +317,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "data/stories.json",
         REPO_ROOT / "data/exhibits.json",
         REPO_ROOT / "data/epidemiology.json",
+        REPO_ROOT / "data/kdp_editions.json",
         REPO_ROOT / "data/search_index.json",
         REPO_ROOT / "data/bundle.js",
         REPO_ROOT / "carrd/embed.js",
@@ -327,6 +330,9 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "README.md",
         REPO_ROOT / "scripts/build_all.py",
         REPO_ROOT / "scripts/build_epidemiology.py",
+        REPO_ROOT / "scripts/build_kdp_editions.py",
+        REPO_ROOT / "scripts/set_kdp_links.py",
+        REPO_ROOT / "scripts/validate_archive.py",
         REPO_ROOT / "scripts/fetch_new_episodes.py",
         REPO_ROOT / "scripts/harvest_exhibits.py",
         REPO_ROOT / "scripts/harvest_reference_exhibits.py",
@@ -352,6 +358,27 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
             run(["gdrive", "mutate", "upload", str(fp), "--parent", DRIVE_CHAPTERS_FOLDER])
         run(["gdrive", "mutate", "rename", DRIVE_CHAPTERS_FOLDER, f"Book_Chapters_001_to_{total:03d}"])
 
+    # Sync KDP_Print_and_Publisher_Packets folder in Vault (all 6x9 KDP color PDFs + publisher proposals, zero duplicates!)
+    kdp_folder_id = vault_by_name.get("KDP_Print_and_Publisher_Packets")
+    if not kdp_folder_id:
+        mk_k = subprocess.check_output(["gdrive", "mutate", "mkdir", "KDP_Print_and_Publisher_Packets", "--parent", DRIVE_VAULT_FOLDER], text=True)
+        m_kid = re.search(r"ID:\s*([a-zA-Z0-9_\-]+)", mk_k)
+        if m_kid:
+            kdp_folder_id = m_kid.group(1)
+        else:
+            v_ls_k = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", DRIVE_VAULT_FOLDER, "--max", "0", "--json"], text=True))
+            kdp_folder_id = next((x["id"] for x in v_ls_k if x["name"] == "KDP_Print_and_Publisher_Packets"), None)
+        print(f"  Created Drive folder KDP_Print_and_Publisher_Packets ({kdp_folder_id})")
+    if kdp_folder_id:
+        kdp_ls = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", kdp_folder_id, "--max", "0", "--json"], text=True))
+        kdp_existing = {x["name"]: x["id"] for x in kdp_ls}
+        pub_assets = sorted((REPO_ROOT / "book/kdp").glob("KDP_*.pdf")) + sorted((REPO_ROOT / "book/publishing").glob("*.md"))
+        for fp in pub_assets:
+            if fp.name in kdp_existing:
+                run(["gdrive", "mutate", "update", kdp_existing[fp.name], str(fp)])
+            else:
+                run(["gdrive", "mutate", "upload", str(fp), "--parent", kdp_folder_id])
+
     print("  Google Drive Vault sync complete!")
 
 
@@ -363,7 +390,9 @@ def main():
     ap.add_argument("--sync-doc", action="store_true", help="Also sync book/MASTER_LINEUP.md into the native Google Doc")
     args = ap.parse_args()
 
-    print("[0/5] Running scripts/build_all.py --pdf ...")
+    print("[0/5] Building 6x9 KDP Color Editions + Running scripts/build_all.py --pdf ...")
+    if (REPO_ROOT / "scripts/build_kdp_editions.py").exists():
+        run([sys.executable, str(REPO_ROOT / "scripts/build_kdp_editions.py")])
     run([sys.executable, str(REPO_ROOT / "scripts/build_all.py"), "--pdf"])
     run([sys.executable, str(REPO_ROOT / "scripts/validate_archive.py")])
 

@@ -616,7 +616,7 @@
         '<span class="ot-stat-chip">📐 ' + liveCases.length + ' Illustrated</span>' +
         '<button type="button" class="ot-stat-chip clickable" id="survived-counter-chip" title="Open your Forensic Field Passport &amp; 6-Room Progress">🎖️ ' + survivedSet.size + ' / ' + liveCases.length + ' Survived</button>' +
         '<button type="button" class="ot-btn primary small" id="open-exam-btn" style="border-radius:999px;">🧪 Take Survival Exam</button>' +
-        '<a class="ot-btn steel small" href="' + esc(bookPdfUrl) + '" target="_blank" rel="noopener" style="border-radius:999px;">📖 Book PDF (' + liveCases.length + ' Ch) ↗</a>' +
+        '<a class="ot-btn steel small" href="#book-editions" style="border-radius:999px;">📕 Full-Color Print Books</a>' +
         '<button type="button" class="ot-btn small" id="random-case-btn" style="border-radius:999px;">🎲 Random Case</button>' +
         '<a class="ot-btn small" href="cards.html" style="border-radius:999px;">🪪 Fridge 6-Pack</a>' +
         '<a class="ot-btn small" href="poster.html" style="border-radius:999px;">🖨 Lying Lab Poster</a>';
@@ -780,7 +780,7 @@
       renderDailyTriage();
     }
 
-    // Complete Illustrated Book & Commercial Image Stock Availability Shelf
+    // Full-Color Print Bookstore & Free Open-Access Archive Shelf
     const bookShelfEl = document.getElementById('book-editions');
     if (bookShelfEl) {
       const em = exhibits.meta || {};
@@ -793,15 +793,79 @@
       const stockDetail = (refN || hazN)
         ? (priN + ' Primary Case · ' + refN + ' Peer-Reviewed Reference · ' + hazN + ' Verified Hazard Photos')
         : (totExStories + ' Primary Peer-Reviewed CC BY Case Exhibits');
+      const printEds = (catalog.meta && catalog.meta.printEditions) || [];
+      const flagEd = printEds.find(function (e) { return e.id === 'flagship'; });
+      const volEds = printEds.filter(function (e) { return e.id !== 'flagship'; });
+
+      function buyBtnHtml(ed, extraCls) {
+        const priceStr = ed.suggestedRetailUsd ? ('$' + Number(ed.suggestedRetailUsd).toFixed(2)) : '';
+        if (ed.amazonUrl) {
+          return '<a class="ot-btn primary ' + (extraCls || '') + '" href="' + esc(ed.amazonUrl) + '" target="_blank" rel="noopener">📕 Buy on Amazon (' + priceStr + ') ↗</a>';
+        }
+        return '<button type="button" class="ot-btn primary ' + (extraCls || '') + '" data-order-edition="' + esc(ed.id) + '">📕 Order Full-Color Print (' + priceStr + ')</button>';
+      }
+
+      const flagshipHtml = flagEd ? (
+        '<div class="ot-bookstore-flagship">' +
+          '<div style="display:flex;justify-content:center;">' +
+            '<img class="ot-book-cover-img" src="' + esc(flagEd.coverThumb) + '" alt="' + esc(flagEd.fullTitle) + '" loading="lazy" data-order-edition="' + esc(flagEd.id) + '" style="cursor:pointer;" />' +
+          '</div>' +
+          '<div>' +
+            '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px;">' +
+              '<span style="font-family:var(--font-mono);font-size:10.5px;font-weight:700;color:#FCA5A5;letter-spacing:0.08em;">★ RECOMMENDED SINGLE-VOLUME GIFT &amp; DESK EDITION · 6" × 9" FULL COLOR</span>' +
+              '<span class="ot-vol-price">$' + Number(flagEd.suggestedRetailUsd || 27.95).toFixed(2) + '</span>' +
+            '</div>' +
+            '<h3 style="font-family:var(--font-serif);font-size:1.55rem;margin:0 0 6px;color:#FFF;line-height:1.15;">' + esc(flagEd.volumeTitle) + '</h3>' +
+            '<p style="margin:0 0 10px;font-size:0.94rem;color:#CBD5E1;line-height:1.52;">' + esc(flagEd.subtitle) + ' — ' + flagEd.chapterCount + ' signature illustrated chapters (' + flagEd.pageCount + ' pages, full-color clinical &amp; hazard exhibits + bespoke vector blueprints).</p>' +
+            '<div class="ot-btn-row">' +
+              buyBtnHtml(flagEd, '') +
+              '<a class="ot-btn" href="' + esc(flagEd.releaseInteriorUrl) + '" target="_blank" rel="noopener">⬇ Free 6"×9" Color PDF (' + flagEd.pageCount + ' pp) ↗</a>' +
+            '</div>' +
+          '</div>' +
+        '</div>'
+      ) : '';
+
+      const volsHtml = volEds.length ? (
+        '<div>' +
+          '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin:6px 0 8px;">' +
+            '<div style="font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--ink);">THE COMPLETE ' + liveCases.length + '-CHAPTER COLLECTOR’S SET · VOLUMES I–IV (6" × 9" FULL COLOR)</div>' +
+            '<span style="font-family:var(--font-mono);font-size:10.5px;color:var(--ink-muted);">Buy any individual room volume or collect all four</span>' +
+          '</div>' +
+          '<div class="ot-bookstore-vols">' +
+            volEds.map(function (v) {
+              return (
+                '<article class="ot-vol-card">' +
+                  '<div class="ot-vol-card-top">' +
+                    '<img src="' + esc(v.coverThumb) + '" alt="' + esc(v.fullTitle) + '" loading="lazy" data-order-edition="' + esc(v.id) + '" style="cursor:pointer;" />' +
+                    '<div>' +
+                      '<div style="font-family:var(--font-mono);font-size:9.5px;font-weight:700;color:var(--crimson);letter-spacing:0.05em;">' + esc(v.volumeLabel.replace('COMPLETE ARCHIVE · ', '')) + '</div>' +
+                      '<h4 style="font-family:var(--font-serif);font-size:1.06rem;margin:2px 0 4px;line-height:1.18;">' + esc(v.volumeTitle) + '</h4>' +
+                      '<div style="font-family:var(--font-mono);font-size:10px;color:var(--ink-muted);margin-bottom:5px;">' + v.chapterCount + ' Cases · ' + v.pageCount + ' pp · <span class="ot-vol-price">$' + Number(v.suggestedRetailUsd).toFixed(2) + '</span></div>' +
+                      '<p style="margin:0;font-size:11.6px;line-height:1.42;color:var(--ink-soft);">' + esc(v.subtitle.slice(0, 96)) + (v.subtitle.length > 96 ? '…' : '') + '</p>' +
+                    '</div>' +
+                  '</div>' +
+                  '<div class="ot-btn-row" style="margin-top:0;">' +
+                    buyBtnHtml(v, 'small') +
+                    '<a class="ot-btn small" href="' + esc(v.releaseInteriorUrl) + '" target="_blank" rel="noopener">Free PDF ↗</a>' +
+                  '</div>' +
+                '</article>'
+              );
+            }).join('') +
+          '</div>' +
+        '</div>'
+      ) : '';
+
       bookShelfEl.innerHTML =
         '<div class="ot-book-shelf">' +
           '<div class="ot-book-shelf-head">' +
             '<div>' +
-              '<div class="ot-book-shelf-kicker">COMPLETE ILLUSTRATED BOOK &amp; COMMERCIAL-SAFE IMAGE STOCK</div>' +
-              '<h2>Read, Print, or Download the Full ' + liveCases.length + '-Chapter Book</h2>' +
-              '<p class="ot-book-shelf-sub">Every chapter is sequentially typeset across Parts I–VI with a clickable Table of Contents, embedded vector forensic diagrams, tear-out First 60 Seconds cards, and verified commercial-book-safe photography (CC BY 3.0/4.0, CC0, &amp; Public Domain only—zero NC/ND/SA encumbrances).</p>' +
+              '<div class="ot-book-shelf-kicker">PRINT BOOKSTORE &amp; 100% OPEN-ACCESS DIGITAL EDITIONS</div>' +
+              '<h2>Own the Full-Color 6" × 9" Print Books — Or Read Free Forever</h2>' +
+              '<p class="ot-book-shelf-sub">Because a single 1,535-page volume exceeds physical paperback spines (and copy shops charge $300!), we typeset crisp 6" × 9" full-color print editions: grab the single-volume <strong>54-Case Flagship Edition</strong> or any volume of the <strong>Complete ' + liveCases.length + '-Chapter 4-Volume Collector’s Set</strong>—while every digital edition stays 100% free and ad-free.</p>' +
             '</div>' +
           '</div>' +
+          flagshipHtml +
+          volsHtml +
           '<div class="ot-book-metrics">' +
             '<div class="ot-book-metric"><strong>' + liveCases.length + ' Chapters</strong><span>Parts I–VI · Auto-Synced TOC</span></div>' +
             '<div class="ot-book-metric"><strong>' + totImgs + ' Verified Images</strong><span>' + esc(stockDetail) + '</span></div>' +
@@ -809,9 +873,9 @@
             '<div class="ot-book-metric"><strong>100% Cleared</strong><span>CC BY / CC0 / Public Domain Ledger</span></div>' +
           '</div>' +
           '<div class="ot-btn-row">' +
-            '<a class="ot-btn primary" href="' + esc(bookPdfUrl) + '" target="_blank" rel="noopener">⬇ Download Illustrated Book PDF (' + liveCases.length + ' Ch) ↗</a>' +
-            '<a class="ot-btn steel" href="book/Ordinary_Tuesday_Print.html" target="_blank" rel="noopener">📖 Open Browser Print Edition ↗</a>' +
-            '<a class="ot-btn" href="' + esc(imageStockZipUrl) + '" target="_blank" rel="noopener">📦 Download Full Image Stock (.zip) ↗</a>' +
+            '<a class="ot-btn steel" href="' + esc(bookPdfUrl) + '" target="_blank" rel="noopener">⬇ Master Single-File Omnibus PDF (' + liveCases.length + ' Ch · 1,535 pp) ↗</a>' +
+            '<a class="ot-btn" href="book/Ordinary_Tuesday_Print.html" target="_blank" rel="noopener">📖 Browser Print Layout ↗</a>' +
+            '<a class="ot-btn" href="' + esc(imageStockZipUrl) + '" target="_blank" rel="noopener">📦 Commercial Image Stock (.zip) ↗</a>' +
             '<a class="ot-btn" href="assets/exhibits/IMAGE_STOCK_MANIFEST.csv" target="_blank" rel="noopener">📋 License Ledger (.csv) ↗</a>' +
             '<a class="ot-btn" href="book/Ordinary_Tuesday_Manuscript.md" target="_blank" rel="noopener">📝 Markdown Manuscript ↗</a>' +
           '</div>' +
@@ -942,6 +1006,7 @@
     let activeCountryIso = '';
     let sortMode = 'book';
     let atlasTab = 'domains';
+    let domainsExpanded = false;
     let selectedCountryIso = 'USA';
 
     function fmtPop(n) {
@@ -972,9 +1037,11 @@
 
       let bodyHtml = '';
       if (atlasTab === 'domains') {
+        const showAllDoms = domainsExpanded || !!activeEpiDomain;
+        const visibleDoms = showAllDoms ? epiData.domains : epiData.domains.slice(0, 6);
         bodyHtml =
           '<div class="ot-epi-domain-grid">' +
-            epiData.domains.map(function (d) {
+            visibleDoms.map(function (d) {
               const isAct = activeEpiDomain === d.id;
               return (
                 '<article class="ot-epi-card' + (isAct ? ' active' : '') + '">' +
@@ -994,7 +1061,14 @@
                 '</article>'
               );
             }).join('') +
-          '</div>';
+          '</div>' +
+          (epiData.domains.length > 6 ? (
+            '<div style="text-align:center;margin-top:14px;">' +
+              '<button type="button" class="ot-btn small" data-toggle-epi-expand="1">' +
+                (showAllDoms ? '↑ Show Top 6 Domains Only' : ('↓ Expand All ' + epiData.domains.length + ' Epidemiological Domains')) +
+              '</button>' +
+            '</div>'
+          ) : '');
       } else {
         const topPills = ['WLD'].concat(cIsoList.slice(0, 13));
         bodyHtml =
@@ -1065,6 +1139,12 @@
 
     if (epiRoot) {
       epiRoot.addEventListener('click', function (e) {
+        const expBtn = e.target.closest('[data-toggle-epi-expand]');
+        if (expBtn) {
+          domainsExpanded = !domainsExpanded;
+          renderEpiAtlas();
+          return;
+        }
         const tabBtn = e.target.closest('[data-atlas-tab]');
         if (tabBtn) {
           atlasTab = tabBtn.getAttribute('data-atlas-tab') || 'domains';
@@ -1539,6 +1619,8 @@
     const isSurvived = survivedSet.has(story.slug);
 
     document.title = story.title + ' — How Not to Die on an Ordinary Tuesday';
+    const metaDescEl = document.querySelector('meta[name="description"]');
+    if (metaDescEl && story.deck) metaDescEl.setAttribute('content', story.deck);
 
     const topAllLink = document.getElementById('story-top-all-link');
     if (topAllLink) topAllLink.textContent = '← All ' + data.catalog.cases.length + ' Case Files';
@@ -1688,7 +1770,8 @@
     root.innerHTML =
       '<div class="ot-back-bar">' +
         '<a href="index.html">← Back to The Morgue Gazette (' + data.catalog.cases.length + ' Case Files)</a>' +
-        '<div style="display:flex;align-items:center;gap:10px;">' +
+        '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+          '<button type="button" class="ot-btn small ot-no-print" id="share-story-btn">🔗 Share Case</button>' +
           '<button type="button" class="ot-survive-toggle' + (isSurvived ? ' done' : '') + '" id="survive-toggle-btn">' + (isSurvived ? '✓ SURVIVED TUESDAY' : '○ Mark Case Survived') + '</button>' +
           '<span>FILE № ' + esc(story.fileNo) + ' · ' + esc(story.readTime) + '</span>' +
         '</div>' +
@@ -1846,6 +1929,35 @@
       '</section>' +
 
       seqNavHtml +
+
+      (function () {
+        const printEds = (data.catalog.meta && data.catalog.meta.printEditions) || [];
+        const partToVol = { garage: 'vol1', kitchen: 'vol1', medicine: 'vol2', outdoors: 'vol2', hospital: 'vol3', pets: 'vol4' };
+        const volId = partToVol[catCase.part] || 'flagship';
+        const volEd = printEds.find(function (e) { return e.id === volId; }) || printEds[0];
+        const flagEd = printEds.find(function (e) { return e.id === 'flagship'; });
+        if (!volEd) return '';
+        const vPrice = '$' + Number(volEd.suggestedRetailUsd || 29.95).toFixed(2);
+        const primaryBtn = volEd.amazonUrl
+          ? '<a class="ot-btn primary small" href="' + esc(volEd.amazonUrl) + '" target="_blank" rel="noopener">📕 Buy ' + esc(volEd.id.toUpperCase()) + ' on Amazon (' + vPrice + ') ↗</a>'
+          : '<button type="button" class="ot-btn primary small" data-order-edition="' + esc(volEd.id) + '">📕 Order Full-Color Print (' + vPrice + ')</button>';
+        return (
+          '<section class="ot-story-book-banner ot-no-print">' +
+            '<img src="' + esc(volEd.coverThumb) + '" alt="' + esc(volEd.fullTitle) + '" loading="lazy" data-order-edition="' + esc(volEd.id) + '" style="cursor:pointer;" />' +
+            '<div>' +
+              '<div style="font-family:var(--font-mono);font-size:10px;font-weight:700;color:#FCA5A5;letter-spacing:0.08em;text-transform:uppercase;">OWN THIS CHAPTER IN 6" × 9" FULL-COLOR PRINT · ' + esc(volEd.volumeLabel) + '</div>' +
+              '<h3 style="font-family:var(--font-serif);font-size:1.22rem;margin:3px 0 5px;color:#FFF;">' + esc(volEd.volumeTitle) + ' <span style="font-family:var(--font-mono);font-size:11px;color:#94A3B8;font-weight:500;">(' + volEd.chapterCount + ' Cases · ' + volEd.pageCount + ' pp)</span></h3>' +
+              '<p style="margin:0 0 10px;font-size:12.6px;color:#CBD5E1;line-height:1.45;">Typeset with full-color clinical/hazard exhibits, vector mechanism blueprints, and tear-out First 60 Seconds cards—or grab the single-volume 54-Case Flagship Edition.</p>' +
+              '<div class="ot-btn-row">' +
+                primaryBtn +
+                (flagEd && flagEd.id !== volEd.id ? '<button type="button" class="ot-btn small" data-order-edition="flagship">★ 54-Case Flagship ($' + Number(flagEd.suggestedRetailUsd || 27.95).toFixed(2) + ')</button>' : '') +
+                '<a class="ot-btn small" href="' + esc(volEd.releaseInteriorUrl) + '" target="_blank" rel="noopener">⬇ Free Volume PDF ↗</a>' +
+                '<a class="ot-btn small" href="index.html#book-editions">All 5 Print Editions →</a>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      })() +
 
       (relatedHtml ? (
         '<section class="ot-no-print" style="margin-top:26px;">' +
@@ -2320,6 +2432,118 @@
   }
 
   /* ========================================================================
+     FULL-COLOR PRINT EDITION ORDER & PREVIEW MODAL + GLOBAL UX SHORTCUTS
+     ======================================================================== */
+  function initPrintOrderModal(catalog) {
+    const modal = document.getElementById('ot-print-modal');
+    const panel = document.getElementById('ot-print-panel');
+    const eds = (catalog && catalog.meta && catalog.meta.printEditions) || [];
+    const lab = (catalog && catalog.meta && catalog.meta.openScienceLab) || {};
+    if (!modal || !panel || !eds.length) return;
+
+    function openForEdition(edId) {
+      const ed = eds.find(function (e) { return e.id === edId; }) || eds[0];
+      if (!ed) return;
+      if (ed.amazonUrl) {
+        window.open(ed.amazonUrl, '_blank', 'noopener');
+        return;
+      }
+      const rEmail = lab.email || 'yorekms@gmail.com';
+      const price = '$' + Number(ed.suggestedRetailUsd || 29.95).toFixed(2);
+      const mailSub = encodeURIComponent('Print Edition Order / Amazon Launch Alert: ' + ed.fullTitle);
+      const mailBody = encodeURIComponent(
+        'Hi Matthew,\n\nPlease notify me as soon as the 6"x9" full-color paperback of "' + ed.fullTitle + '" (' + price + ') is live on Amazon (or let me know how to order an author/institutional copy directly).\n\nQuantity interested in: 1\nNotes:\n'
+      );
+      panel.innerHTML =
+        '<div class="ot-exam-top">' +
+          '<span>6" × 9" FULL-COLOR PRINT EDITION · ' + esc(ed.volumeLabel) + '</span>' +
+          '<button type="button" class="ot-btn small" id="ot-print-close">Close ×</button>' +
+        '</div>' +
+        '<div style="display:grid;grid-template-columns:140px 1fr;gap:18px;align-items:start;margin:10px 0 16px;">' +
+          '<img src="' + esc(ed.coverThumb) + '" alt="' + esc(ed.fullTitle) + '" style="width:140px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:-4px 8px 20px rgba(0,0,0,0.28);" />' +
+          '<div>' +
+            '<h3 style="font-family:var(--font-serif);font-size:1.38rem;margin:0 0 6px;line-height:1.18;">' + esc(ed.fullTitle) + '</h3>' +
+            '<p style="margin:0 0 10px;font-size:13px;color:var(--ink-soft);line-height:1.5;">' + esc(ed.subtitle) + '</p>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:6px;font-family:var(--font-mono);font-size:10.5px;margin-bottom:10px;">' +
+              '<span class="ot-stat-chip crimson">Retail: ' + price + '</span>' +
+              '<span class="ot-stat-chip">' + ed.chapterCount + ' Illustrated Chapters</span>' +
+              '<span class="ot-stat-chip">' + ed.pageCount + ' Pages · 6" × 9" Color</span>' +
+              '<span class="ot-stat-chip">Spine: ' + ed.spineWidthIn + '"</span>' +
+            '</div>' +
+            '<p style="margin:0;font-size:12.4px;color:var(--ink-soft);line-height:1.48;"><strong>Print Rollout Status:</strong> Press-ready 6" × 9" full-color interior &amp; wraparound cover files are complete for Amazon KDP &amp; university-press review. Reserve an instant launch alert / signed author copy below—or download the exact 6" × 9" color interior PDF free right now!</p>' +
+          '</div>' +
+        '</div>' +
+        '<div class="ot-lab-support-box">' +
+          '<h4>Order Print Copy, Institutional Desk Set, or Free 6" × 9" Color PDF</h4>' +
+          '<p>Every dollar from print sales and patronage keeps the online 295-chapter forensic archive and 1,951-episode audio network 100% free and ad-free worldwide.</p>' +
+          '<div class="ot-btn-row">' +
+            '<a class="ot-btn primary" href="mailto:' + esc(rEmail) + '?subject=' + mailSub + '&amp;body=' + mailBody + '">✉️ Request Print Copy / Amazon Alert</a>' +
+            (lab.kofiUrl ? '<a class="ot-btn" href="' + esc(lab.kofiUrl) + '" target="_blank" rel="noopener">☕ Pre-Support Print Run (Ko-fi) ↗</a>' : '') +
+            '<a class="ot-btn" href="' + esc(ed.releaseInteriorUrl) + '" target="_blank" rel="noopener">⬇ Download 6"×9" Color PDF (' + ed.pageCount + ' pp) ↗</a>' +
+          '</div>' +
+        '</div>';
+      document.getElementById('ot-print-close').onclick = function () { modal.classList.remove('open'); };
+      modal.classList.add('open');
+    }
+
+    modal.addEventListener('click', function (ev) { if (ev.target === modal) modal.classList.remove('open'); });
+    document.body.addEventListener('click', function (ev) {
+      const trigger = ev.target.closest('[data-order-edition]');
+      if (!trigger) return;
+      ev.preventDefault();
+      openForEdition(trigger.getAttribute('data-order-edition'));
+    });
+  }
+
+  function initUXEnhancements(catalog) {
+    // 1. Reading progress bar + share button + arrow-key chapter nav on story.html
+    const prog = document.getElementById('ot-read-progress');
+    if (prog) {
+      window.addEventListener('scroll', function () {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+        prog.style.width = pct.toFixed(1) + '%';
+      }, { passive: true });
+    }
+    const shareStoryBtn = document.getElementById('share-story-btn');
+    if (shareStoryBtn) {
+      shareStoryBtn.addEventListener('click', function () {
+        if (navigator.share) {
+          navigator.share({ title: document.title, url: location.href }).catch(function () {});
+        } else if (navigator.clipboard) {
+          navigator.clipboard.writeText(location.href).then(function () {
+            shareStoryBtn.textContent = '✓ Link Copied!';
+            setTimeout(function () { shareStoryBtn.textContent = '🔗 Share Case'; }, 2000);
+          });
+        }
+      });
+    }
+    // 2. Keyboard shortcuts: '/' focuses search on index; ArrowLeft/ArrowRight switches case on story
+    document.addEventListener('keydown', function (ev) {
+      const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : '';
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      if (document.querySelector('.ot-exam-modal.open') || document.querySelector('.ot-lightbox.open')) {
+        if (ev.key === 'Escape') {
+          document.querySelectorAll('.ot-exam-modal.open').forEach(function (m) { m.classList.remove('open'); });
+        }
+        return;
+      }
+      if (ev.key === '/' && document.body.dataset.page === 'index') {
+        const sEl = document.getElementById('search-input');
+        if (sEl) { ev.preventDefault(); sEl.focus(); sEl.select(); }
+      } else if (document.body.dataset.page === 'story' && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) {
+        const curSlug = new URLSearchParams(location.search).get('case') || 'fractal-wood-burning';
+        const idx = catalog.cases.findIndex(function (c) { return c.slug === curSlug; });
+        if (ev.key === 'ArrowLeft' && idx > 0) {
+          location.href = 'story.html?case=' + encodeURIComponent(catalog.cases[idx - 1].slug);
+        } else if (ev.key === 'ArrowRight' && idx >= 0 && idx < catalog.cases.length - 1) {
+          location.href = 'story.html?case=' + encodeURIComponent(catalog.cases[idx + 1].slug);
+        }
+      }
+    });
+  }
+
+  /* ========================================================================
      BOOTSTRAP
      ======================================================================== */
   loadData().then(function (data) {
@@ -2331,6 +2555,8 @@
     }
     initOpenScienceLab(data.catalog);
     initPassportModal(data.catalog);
+    initPrintOrderModal(data.catalog);
+    initUXEnhancements(data.catalog);
     renderNetworkStrip(data.catalog);
   }).catch(function (err) {
     console.error('Failed to load Ordinary Tuesday bundle:', err);
