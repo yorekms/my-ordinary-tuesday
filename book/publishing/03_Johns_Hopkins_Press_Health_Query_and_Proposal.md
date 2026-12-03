@@ -1,7 +1,7 @@
 # Johns Hopkins University Press — Health & Wellness Two-Step Query & Proposal
 
 **Target Press:** Johns Hopkins University Press (`press.jhu.edu`) — **Health & Wellness / Consumer Health List**  
-**Target Acquisitions Editor:** **Suzanne Staszak-Silva**, Senior Acquisitions Editor (Health and Wellness)  
+**Target Acquisitions Editor:** **Suzanne Staszak-Silva**, Senior Acquisitions Editor, Health and Wellness (`sstasza1@jh.edu`)  
 **JHUP Submission Protocol:** **Two-Step Process** — (1) Send a brief, focused 2-paragraph email query to Suzanne Staszak-Silva *only* (do not attach files on initial cold email); (2) Upon invitation, send the 6-Section JHUP Proposal + CV + Sample Chapter below.
 
 ---
@@ -12,13 +12,14 @@
 
 Dear Ms. Staszak-Silva,
 
-I am writing to inquire whether ***How Not to Die on an Ordinary Tuesday: Evidence-Based Survival Stories From the ER, the Toxicology Desk, and Deceptive “Normal” Tests*** might be a strong fit for your Health and Wellness list at Johns Hopkins University Press. Written for everyday readers, patients, and families, this ~85,000-word illustrated guide translates 54 landmark peer-reviewed emergency, toxicology, and diagnostic case reports across six everyday settings—Workshop, Kitchen, Medicine Cabinet, Outdoors, the Emergency Room (*“The First Test Looked Normal”*), and Household Pets—into clear **First 60 Seconds** checklists and exact bedside questions patients can ask when routine tests mislead.
+I am writing to inquire whether ***How Not to Die on an Ordinary Tuesday: Evidence-Based Survival Stories From the ER, the Toxicology Desk, and Deceptive “Normal” Tests*** might be a strong fit for your Health and Wellness list at Johns Hopkins University Press. Written for everyday readers, patients, and families, this unpublished ~85,000-word illustrated guide translates 54 landmark peer-reviewed emergency, toxicology, and diagnostic case reports across six everyday settings—Workshop, Kitchen, Medicine Cabinet, Outdoors, the Emergency Room (*“The First Test Looked Normal”*, building directly on Johns Hopkins’ landmark findings on the ~795,000 annual U.S. serious diagnostic harms), and Household Pets—into clear **First 60 Seconds** checklists and exact bedside questions patients can ask when routine tests mislead.
 
-I am a biomedical research scientist (`ORCID: 0000-0002-4737-9367`) with 18 peer-reviewed publications across the *Journal of Clinical Investigation*, *Neuro-Oncology*, *eLife*, *Science Advances*, and *Nature Communications*, and creator of a 1,951-episode open-science medical audio network; the full text and 42 original vector diagrams + 54 commercial-cleared clinical/hazard figures (`CC BY` / `Public Domain`) are complete and can be previewed at https://yorekms.github.io/my-ordinary-tuesday/. Would you be open to reviewing a formal six-part JHUP proposal and sample chapter?
+I am a Research Scientist in the Department of Anesthesiology at the University of Virginia Health System (`M.S. in Neuropharmacology`; `ORCID: 0000-0002-4737-9367`) with 23 peer-reviewed publications (9 first-author) across the *Journal of Clinical Investigation*, *Neuro-Oncology*, *eLife*, *JCI Insight*, and *Neuropharmacology*, former Departmental Environmental Health & Safety Lead and VA Safety Committee member, and creator of a 1,951-episode open-science medical audio network; the full text, 42 original vector diagrams, and 54 commercial-cleared clinical/hazard figures (`CC BY` / `Public Domain`) are complete (companion project preview: https://yorekms.github.io/my-ordinary-tuesday/). Would you be open to reviewing a formal six-part JHUP proposal and sample chapter?
 
 Warm regards,
 
 **Matthew S. Yorek, M.S.**  
+Research Scientist, Department of Anesthesiology · University of Virginia Health System  
 `yorekms@gmail.com` · https://my-scientist.carrd.co
 
 ---
@@ -66,7 +67,7 @@ JHUP is uniquely renowned for authoritative, accessible consumer health guides (
 ---
 
 ### 5. About the Author
-**Matthew S. Yorek, M.S.** (`ORCID: 0000-0002-4737-9367`) is a biomedical research scientist trained in electrophysiology, ion-channel biophysics, neuropharmacology, and quantitative transcriptomics, with **18 peer-reviewed articles** in leading biomedical journals including *Journal of Clinical Investigation*, *Neuro-Oncology*, *eLife*, *Science Advances*, and *Nature Communications*. Through his independent open-science public-education initiative, he has produced 1,951 long-form audio deep dives (15.19 million transcribed words) across pharmacology, medical testing, forensic pathology, and physiology—building a proven voice for translating complex primary literature into crystal-clear, trustworthy guidance for general readers.
+**Matthew S. Yorek, M.S.** (`ORCID: 0000-0002-4737-9367`) is a Research Scientist in the Department of Anesthesiology at the University of Virginia Health System (Charlottesville, VA), trained in neuropharmacology, ion-channel biophysics, and quantitative transcriptomics. Over 18+ years across UVA Health, University of Iowa Healthcare, and the VA Health Care System, he has authored **23 peer-reviewed articles (9 first-author)** in leading biomedical journals including *Journal of Clinical Investigation*, *Neuro-Oncology*, *eLife*, *JCI Insight*, *Neuropharmacology*, and *Scientific Reports*, while also serving four years as Departmental Environmental Health & Safety (EHS) Lead (managing chemical SDS hazard tracking and HPLC/GC/LC-MS analytical QC) and four years on the VA Institutional Safety Committee. Through his independent open-science public-education initiative, he has produced 1,951 long-form audio deep dives (15.19 million transcribed words) across pharmacology, medical testing, forensic pathology, and physiology—building a proven voice for translating complex primary literature into crystal-clear, trustworthy guidance for general readers.
 
 ---
 

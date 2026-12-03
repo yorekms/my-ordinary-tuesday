@@ -331,6 +331,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "scripts/build_all.py",
         REPO_ROOT / "scripts/build_epidemiology.py",
         REPO_ROOT / "scripts/build_kdp_editions.py",
+        REPO_ROOT / "scripts/build_publisher_packets.py",
         REPO_ROOT / "scripts/set_kdp_links.py",
         REPO_ROOT / "scripts/validate_archive.py",
         REPO_ROOT / "scripts/fetch_new_episodes.py",
@@ -372,7 +373,11 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
     if kdp_folder_id:
         kdp_ls = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", kdp_folder_id, "--max", "0", "--json"], text=True))
         kdp_existing = {x["name"]: x["id"] for x in kdp_ls}
-        pub_assets = sorted((REPO_ROOT / "book/kdp").glob("KDP_*.pdf")) + sorted((REPO_ROOT / "book/publishing").glob("*.md"))
+        pub_assets = (
+            sorted((REPO_ROOT / "book/kdp").glob("KDP_*.pdf"))
+            + sorted((REPO_ROOT / "book/publishing").glob("*.md"))
+            + sorted((REPO_ROOT / "book/publishing/packets").glob("*.pdf"))
+        )
         for fp in pub_assets:
             if fp.name in kdp_existing:
                 run(["gdrive", "mutate", "update", kdp_existing[fp.name], str(fp)])

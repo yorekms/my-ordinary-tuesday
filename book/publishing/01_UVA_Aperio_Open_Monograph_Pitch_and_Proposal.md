@@ -3,17 +3,17 @@
 **Target Press:** *Aperio* (University of Virginia Library Open-Access Press)  
 **Initial Consultation Contact:** `publish@virginia.edu` (UVA Library Scholarly Communication & Publishing)  
 **Review Schedule:** Rolling intake; evaluated quarterly by the Aperio Advisory Board (January, April, July, October)  
-**Author:** Matthew S. Yorek, M.S. · ORCID: `0000-0002-4737-9367` · `yorekms@gmail.com`
+**Author:** Matthew S. Yorek, M.S. · Research Scientist, Department of Anesthesiology, University of Virginia Health System (Charlottesville, VA) · ORCID: `0000-0002-4737-9367` · `yorekms@gmail.com`
 
 ---
 
 ## PART 1: Ready-to-Send Initial Consultation Email (`publish@virginia.edu`)
 
-**Subject:** Initial Consultation Inquiry — Illustrated Open-Access Public Health & Forensic Monograph (*How Not to Die on an Ordinary Tuesday*)
+**Subject:** UVA Researcher Consultation Inquiry — Open-Access Illustrated Public Health & Forensic Monograph (*How Not to Die on an Ordinary Tuesday*)
 
 Dear Aperio Publishing Team,
 
-I am writing to request an initial consultation regarding an open-access illustrated monograph and public-health educational resource for consideration by the *Aperio* Books Program: ***How Not to Die on an Ordinary Tuesday: True Stories From the Autopsy Table, Deceptive Normal Tests, and the 60-Second Moves That Keep You Alive***.
+As a Research Scientist in the Department of Anesthesiology here at the University of Virginia Health System, I am writing to request an initial consultation regarding an open-access illustrated monograph and public-health educational resource for consideration by the *Aperio* Books Program: ***How Not to Die on an Ordinary Tuesday: True Stories From the Autopsy Table, Deceptive Normal Tests, and the 60-Second Moves That Keep You Alive***.
 
 The work translates peer-reviewed clinical, toxicological, and forensic case reports into short, rigorously cited preventive-medicine dispatches—pairing each narrative with a structured *First 60 Seconds* action protocol, verbatim clinical proof tables, open-source epidemiological benchmarks (WHO, America’s Poison Centers NPDS, Global Burden of Disease *Lancet*, CARES, World Bank), original vector mechanism diagrams, and commercial/open-access-cleared diagnostic exhibits.
 
@@ -31,9 +31,9 @@ I would welcome a brief conversation on whether *Aperio* would prefer to evaluat
 Warm regards,
 
 **Matthew S. Yorek, M.S.**  
-Research Scientist · Biomedical Electrophysiology, Condensate Pharmacology & Open Science  
+Research Scientist · Department of Anesthesiology, University of Virginia Health System (Charlottesville, VA)  
 ORCID: https://orcid.org/0000-0002-4737-9367  
-PubMed Bibliography (18 Peer-Reviewed Publications): https://www.ncbi.nlm.nih.gov/myncbi/1XAQAfuLLOMkz/bibliography/public/  
+PubMed Bibliography (23 Peer-Reviewed Publications; 9 First-Author): https://www.ncbi.nlm.nih.gov/myncbi/1XAQAfuLLOMkz/bibliography/public/  
 CV & Open-Science Lab: https://my-scientist.carrd.co
 
 ---

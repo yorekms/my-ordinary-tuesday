@@ -2,5 +2,6 @@ scripts/__pycache__/
 *.pyc
 book/*.pdf
 book/kdp/*.pdf
+book/publishing/packets/*.pdf
 *.zip
 .DS_Store

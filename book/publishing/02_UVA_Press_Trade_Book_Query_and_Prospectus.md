@@ -1,18 +1,18 @@
 # University of Virginia Press — Trade Nonfiction Query & Book Prospectus
 
 **Target Press:** University of Virginia Press (`upress.virginia.edu`)  
-**Target Acquisitions Editor:** **Angie Hogan**, Editor (Science, Environment, and Humanities)  
-**Submission Rule:** Send brief email query + Prospectus + Author CV + 3 Sample Chapters (`book/pilots/01_*.md`, `02_*.md`, `03_*.md`). *Do NOT attach the full manuscript unless invited.*
+**Target Acquisitions Editor:** **Angie Hogan**, Acquisitions Editor — Science, Environment, and Humanities (`arh2h@virginia.edu`)  
+**Submission Rule:** Send brief email query + Prospectus + Author CV + 3 Sample Chapters. *Do NOT attach the full manuscript unless invited.*
 
 ---
 
-## PART 1: Query Email to Angie Hogan (UVA Press)
+## PART 1: Query Email to Angie Hogan (UVA Press — `arh2h@virginia.edu`)
 
-**Subject:** Science / Trade Nonfiction Proposal: *How Not to Die on an Ordinary Tuesday* (Peer-Reviewed Forensic & ER Survival Dispatches)
+**Subject:** UVA Scientist / Trade Science Proposal: *How Not to Die on an Ordinary Tuesday*
 
 Dear Ms. Hogan,
 
-I am a biomedical research scientist (18 peer-reviewed publications across *JCI*, *Neuro-Oncology*, *eLife*, *Science Advances*, and *Nature Communications*) writing to share a general-interest science and preventive-medicine book proposal for your list at the University of Virginia Press: ***How Not to Die on an Ordinary Tuesday: What the Autopsy Table and Deceptive “Normal” Tests Reveal About Surviving Everyday Life***.
+I am a Research Scientist in the Department of Anesthesiology here at the University of Virginia Health System in Charlottesville (M.S. in Neuropharmacology; 23 peer-reviewed publications, 9 first-author, across *Journal of Clinical Investigation*, *Neuro-Oncology*, *eLife*, *JCI Insight*, and *Neuropharmacology*, as well as former Departmental Environmental Health & Safety Lead and VA Safety Committee member). I am writing to share an unpublished general-interest science and preventive-medicine book proposal for your list at the University of Virginia Press: ***How Not to Die on an Ordinary Tuesday: What the Autopsy Table and Deceptive “Normal” Tests Reveal About Surviving Everyday Life***.
 
 Across 54 brisk, five-minute narrative chapters (~85,000 words), the book turns real peer-reviewed forensic pathology, toxicology, and emergency-medicine case reports into an illustrated survival manual for everyday life—organized like an architectural walk through six ordinary places: the Garage & Yard, the Kitchen, the Medicine Cabinet, the Trail & Pool, the Emergency Room (*“The First Test Looked Normal”*), and a *One Medicine* finale on household pets.
 
@@ -68,7 +68,7 @@ Every chapter obeys a strict ethical and scientific charter:
 ---
 
 ### 4. About the Author
-**Matthew S. Yorek, M.S.** (`ORCID: 0000-0002-4737-9367`) is a biomedical research scientist specializing in electrophysiology, ion-channel biophysics, condensate pharmacology, and open-science bioinformatics, with **18 peer-reviewed scientific publications** in journals including the *Journal of Clinical Investigation (JCI)*, *Neuro-Oncology*, *eLife*, *Science Advances*, *Nature Communications*, and *Journal of Biological Chemistry*. He is the creator of the **Deep Dive Open-Science Audio Network** (1,951 episodes and 15.19 million transcribed words across 16 subject portals), giving the book a built-in, engaged audience of science-curious listeners and clinicians.
+**Matthew S. Yorek, M.S.** (`ORCID: 0000-0002-4737-9367`) is a Research Scientist in the Department of Anesthesiology at the University of Virginia Health System in Charlottesville, Virginia, specializing in ion-channel neuropharmacology, seizure electrophysiology, and quantitative biomedical modeling. Over an 18-year research career spanning UVA Health, University of Iowa Healthcare, and the VA Health Care System, he has authored **23 peer-reviewed scientific publications (9 first-author)** in journals including the *Journal of Clinical Investigation (JCI)*, *Neuro-Oncology*, *eLife*, *JCI Insight*, *Neuropharmacology*, and *Scientific Reports*, and previously led departmental Environmental Health & Safety (EHS) chemical-hazard operations (2017–2021) and served four years on the VA Institutional Safety Committee (2013–2016). He is also the creator of the **Deep Dive Open-Science Audio Network** (1,951 episodes and 15.19 million transcribed words across 16 subject portals), giving the book an active, built-in audience of science-curious readers and clinicians.
 
 ---
 
