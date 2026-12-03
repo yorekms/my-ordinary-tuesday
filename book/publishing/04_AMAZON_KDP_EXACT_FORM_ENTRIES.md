@@ -1,0 +1,159 @@
+# Amazon KDP Exact Form Entries & Live Bookshelf Ledger
+
+Every Title and Subtitle below is **70–85 characters combined** (well under Amazon KDP’s 200-character limit) and matches the printed Title Page, Spine, and Front Cover **word for word** so KDP automated and human review pass on the first submission.
+
+---
+
+## Live KDP Bookshelf Status (Updated 2026-12-03)
+
+- **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series)
+- **Book 1 — 54-Case Flagship Proof Edition (KEEP UNPUBLISHED DRAFT FOR JHUP / UVA PRESS!):**
+  - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
+  - **Status:** Tab 1, Tab 2 (`228 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$27.95` list price) **Saved as Draft**.
+  - **Exact KDP Color Print Cost:** **`$6.81` per copy** (+ shipping). Ready to click **`Request Proof`** as soon as KDP *Your Account* (Tax/Bank/2SV) is completed! **Do NOT click `Publish Your Paperback Book` on `TCY446A17WT`** while pitching Johns Hopkins University Press / UVA Press.
+- **Book 2 — Volume I: The Workshop, Backyard & Kitchen (PUBLIC AMAZON SALE):**
+  - **KDP Title ID:** `GHX9WPSCV40` · **Assigned Free KDP ISBN:** `979-8-1484-5075-7` (`9798148450757`) · **Series Book #:** `1`
+  - **Status:** Tab 1, Tab 2 (`253 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$29.95` list price → `$10.52` royalty/sale) **Saved as Draft**.
+  - **Exact KDP Color Print Cost:** **`$7.45` per copy**. Ready to click **`Publish Your Paperback Book`** immediately after completing KDP *Your Account*!
+- **Books 3–5 — Volumes II, III & IV (Weekly KDP Creation Cap Schedule):**
+  - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
+    - **Batch 2 (After Saturday, Dec 5 @ 7:00 PM EST):** Create & publish **Volume II** (`$32.95` retail · `$9.62` print cost) and **Volume III** (`$34.95` retail · `$10.49` print cost) into Series `82PJSC2BHJY`.
+    - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Create & publish **Volume IV** (`$27.95` retail · `$6.76` print cost) into Series `82PJSC2BHJY`.
+  - Once Amazon approves Volumes I–IV (typically 24–72 hours after clicking *Publish*), wire their live `https://www.amazon.com/dp/<ASIN>` URLs into the website bookstore with one command:
+    ```bash
+    ~/.ordinary-tuesday-venv/bin/python scripts/set_kdp_links.py --vol1 "https://www.amazon.com/dp/..."
+    ~/.ordinary-tuesday-venv/bin/python scripts/publish_release.py -m "Add live Amazon KDP purchase links"
+    ```
+
+---
+
+## Shared Settings Across All 5 Books
+
+- **Language:** English
+- **Author:** First Name: `Matthew S.` · Last Name: `Yorek`
+- **Publishing Rights:** *I own the copyright and I hold necessary publishing rights.*
+- **Primary Audience:** Adult (No sexually explicit content → select **No**; Minimum/Maximum age optional → leave blank)
+- **Marketplace:** `Amazon.com`
+- **Categories (pick up to 3 in KDP Category Chooser):**
+  1. `Books › Medical Books › Medicine › Internal Medicine › Emergency`
+  2. `Books › Health, Fitness & Dieting › Safety & First Aid`
+  3. `Books › Science & Math › Biological Sciences › Anatomy` *(for Vol. IV, swap #3 to `Books › Crafts, Hobbies & Home › Pets & Animal Care › Veterinary`)*
+- **Print Options (Tab 2 — Paperback Content):**
+  - **Print ISBN:** *Assign me a free KDP ISBN*
+  - **Publication Date:** Leave blank (auto-stamps live date)
+  - **Ink and paper type:** **Standard color interior with white paper** *(critical — gives the $6.76–$10.43 print cost!)*
+  - **Trim size:** **6 × 9 in (15.24 × 22.86 cm)**
+  - **Bleed settings:** **No Bleed (PDF only)**
+  - **Paperback cover finish:** **Matte**
+- **AI Disclosure Question (Tab 2):**
+  - If KDP asks whether AI tools assisted in workflow/editing: answer transparently per your workflow, noting all clinical facts, citations, and CC BY / CC0 / Public Domain diagnostic exhibits derive directly from cited peer-reviewed literature (`book/IMAGE_STOCK_LICENSE_LEDGER.md`).
+- **Territories & Pricing (Tab 3):**
+  - **Territories:** *All territories (worldwide rights)*
+  - **Expanded Distribution:** Optional (check if you want bookstores/libraries to order via Ingram wholesale)
+
+---
+
+## BOOK 1 (Start Here to Order a Single $6.81 Full-Color Book!): Flagship 54-Case Edition
+
+- **Book Title:** `How Not to Die on an Ordinary Tuesday`
+- **Subtitle:** `The 54 Essential Field Dispatches`
+- **Series:** *(Leave blank for standalone Flagship Edition, or create separate standalone listing)*
+- **Edition Number:** `1`
+- **Interior PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Interior_6x9_Color.pdf` (228 pages)
+- **Cover PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Cover_Wrap_Color.pdf` (`13.0135" × 9.25"`)
+- **Print Cost (Author Copy Price):** **$6.81** (+ shipping)
+- **List Price (`Amazon.com`):** **`$27.95`** (earns **$9.96** royalty per public sale)
+- **7 Search Keyword Boxes (≤50 chars each):**
+  1. `emergency medicine true medical stories`
+  2. `forensic pathology toxicology case reports`
+  3. `first aid household safety survival guide`
+  4. `diagnostic error medical mystery cases`
+  5. `poison control everyday hazards science`
+  6. `veterinary pet poison emergency guide`
+  7. `medical student er nurse gift book`
+- **HTML Description (Paste directly into KDP Description source/box):**
+```html
+<p><b>Physics doesn’t care that it’s Tuesday.</b></p>
+<p>Why do smart, careful people land in the emergency room—or the medical examiner’s logbook—on an ordinary afternoon? Almost never because they were reckless. Far more often, everyday physics or household chemistry quietly outpaced human intuition, or a routine screening test printed the word <i>“Normal”</i> while a crisis accelerated underneath.</p>
+<p><b><i>How Not to Die on an Ordinary Tuesday: The 54 Essential Field Dispatches</i></b> gathers 54 unforgettable, peer-reviewed forensic, toxicology, and emergency-medicine cases across six everyday danger zones—roasting bad product design, treacherous thermodynamics, and deceptive lab artifacts (never the patients or families caught in them) so you know what to do in the <b>first 60 seconds</b>:</p>
+<ul>
+  <li><b>Part I — Garage &amp; Workshop:</b> 15,000-volt craft arcs, split-rim tire blasts, dry ice in closed SUVs, 3,000-PSI pinhole injections, hydrofluoric acid calcium theft, and unguarded 288 km/h angle grinders.</li>
+  <li><b>Part II — Kitchen &amp; Table:</b> Invisible wire grill bristles, bleach-plus-acid chlorine clouds, temperature-reversed reef fish, Black Sea “mad honey,” and boiling-proof bongkrekic acid.</li>
+  <li><b>Part III — Medicine Cabinet Roulette:</b> Over-the-counter benzocaine turning blood chocolate-brown while pulse oximeters freeze at 85%, hot baths dumping fentanyl patches, ten-year blood-pressure pills closing airways, and 290x vape molecules invisible to drug screens.</li>
+  <li><b>Part IV — Gym, Trail &amp; Water:</b> First-session spin-class rhabdomyolysis, tap-water amoebas under contact lenses, 300-pound pool-drain vacuum traps, and 20-millisecond commotio cordis.</li>
+  <li><b>Part V — “The First Test Looked Normal”:</b> Falsely negative ER pregnancy strips during ruptured ectopic bleeds, extraluminal fish bones walking past endoscopes, and bedside counter-questions that break diagnostic deadlocks.</li>
+  <li><b>Part VI — One Medicine (Pets):</b> Zero-delay feline Easter lily kidney failure, minoxidil pillowcases, xylitol gum, 14-pound puppy bloat, and household dog-to-human leptospirosis.</li>
+</ul>
+<p>Every chapter includes <b>full-color clinical or hazard exhibits</b>, crisp <b>vector mechanism blueprints</b>, <b>open-source epidemiological benchmarks</b>, verbatim journal citations, and a tear-out <b>First 60 Seconds</b> survival card.</p>
+```
+
+---
+
+## BOOKS 2–5: The Complete 295-Chapter 4-Volume Collector’s Set
+
+For Volumes I–IV, click **Add to Series** in KDP Tab 1:
+- **Series Title:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` *(Ordered Series: Volume 1, 2, 3, 4)*
+
+### Volume I (64 Cases · 253 pp · Author Print Cost: **$7.48** · List Price: **`$29.95`**)
+- **Book Title:** `How Not to Die on an Ordinary Tuesday`
+- **Subtitle:** `Volume I: The Workshop, Backyard & Kitchen`
+- **Series Volume:** `1`
+- **Interior PDF:** `book/kdp/KDP_Vol1_Workshop_and_Kitchen_Interior_6x9_Color.pdf`
+- **Cover PDF:** `book/kdp/KDP_Vol1_Workshop_and_Kitchen_Cover_Wrap_Color.pdf`
+- **HTML Description:**
+```html
+<p><b>Volume I of the complete 295-chapter full-color forensic archive</b> covers all 64 peer-reviewed dispatches from the two most underestimated rooms in an ordinary home: the Saturday workshop and the Tuesday kitchen.</p>
+<ul>
+  <li><b>Part I — The Garage, Backyard &amp; Hardware Store (39 Cases):</b> High-voltage arcs, pressurized vessel blasts, confined-space H2S/CO2 pits, dermal hydrofluoric acid, welding manganese, and rotational tool physics.</li>
+  <li><b>Part II — The Kitchen &amp; Dining Table (25 Cases):</b> Household chloramine/chlorine gas mixes, ingested wire bristles and migrating bones, heat-stable cereulide and bongkrekic acid, reef-fish neurotoxins, lead glazes, and toxic botanicals.</li>
+</ul>
+<p>Illustrated throughout in full color with clinical/hazard exhibits, vector mechanism diagrams, WHO/NPDS/Lancet epidemiological context, and tear-out <b>First 60 Seconds</b> survival checklists.</p>
+```
+
+### Volume II (82 Cases · 338 pp · Author Print Cost: **$9.62** · List Price: **`$32.95`**)
+- **Book Title:** `How Not to Die on an Ordinary Tuesday`
+- **Subtitle:** `Volume II: Medicine Cabinet Roulette & The Trail`
+- **Series Volume:** `2`
+- **Interior PDF:** `book/kdp/KDP_Vol2_Medicine_and_Outdoors_Interior_6x9_Color.pdf`
+- **Cover PDF:** `book/kdp/KDP_Vol2_Medicine_and_Outdoors_Cover_Wrap_Color.pdf`
+- **HTML Description:**
+```html
+<p><b>Volume II of the complete 295-chapter full-color forensic archive</b> unites 82 peer-reviewed dispatches from bathroom shelves, supplement counters, indoor gyms, swimming pools, and backcountry trails.</p>
+<ul>
+  <li><b>Part III — Medicine Cabinet Roulette (46 Cases):</b> OTC methemoglobinemia, transdermal heat dumps, sustained-release time bombs, duplicate herbal/prescription electrolyte crashes, post-bariatric vitamin traps, and unlisted synthetic vape/supplement molecules.</li>
+  <li><b>Part IV — The Gym, Trail &amp; Vacation (36 Cases):</b> Exertional rhabdomyolysis, silent crowded-pool drowning, hydrostatic drain entrapment, thermal extremes, harness suspension trauma, envenomations, and commotio cordis.</li>
+</ul>
+<p>Features full-color clinical/hazard exhibits, vector mechanism diagrams, open-source epidemiological benchmarks, and tear-out <b>First 60 Seconds</b> survival protocols.</p>
+```
+
+### Volume III (93 Cases · 370 pp · Author Print Cost: **$10.43** · List Price: **`$34.95`**)
+- **Book Title:** `How Not to Die on an Ordinary Tuesday`
+- **Subtitle:** `Volume III: “The First Test Looked Normal”`
+- **Series Volume:** `3`
+- **Interior PDF:** `book/kdp/KDP_Vol3_ER_Diagnostic_Fakeouts_Interior_6x9_Color.pdf`
+- **Cover PDF:** `book/kdp/KDP_Vol3_ER_Diagnostic_Fakeouts_Cover_Wrap_Color.pdf`
+- **HTML Description:**
+```html
+<p><b>Diagnostic errors cause an estimated 795,000 serious harms every year in the United States.</b> Volume III of the complete 295-chapter full-color forensic archive documents all 93 peer-reviewed emergency and forensic fakeouts where the first test, monitor, or scan printed <i>“Normal”</i>—and the exact counter-question that exposed the truth.</p>
+<ul>
+  <li><b>Pre-Analytical &amp; Assay Blindspots:</b> Hook-effect negative pregnancy strips, frozen pulse oximeters, hemolyzed tube potassium, lithium-heparin sample artifacts, and serogroup-narrow antigen tests.</li>
+  <li><b>Anatomical &amp; Vascular Disguises:</b> Subclavian tears behind spotless aortas, pulmonary AVMs bypassing lung filters, extraluminal sharps, newborn skin-to-skin postnatal collapse, and Poiseuille airway cliffs above normal chest X-rays.</li>
+</ul>
+<p>Includes full-color radiology/pathology exhibits, vector mechanism blueprints, epidemiological risk profiles, and bedside <b>First 60 Seconds</b> checklists.</p>
+```
+
+### Volume IV (56 Cases · 226 pp · Author Print Cost: **$6.76** · List Price: **`$27.95`**)
+- **Book Title:** `How Not to Die on an Ordinary Tuesday`
+- **Subtitle:** `Volume IV: One Medicine: Four-Legged Roommates`
+- **Series Volume:** `4`
+- **Interior PDF:** `book/kdp/KDP_Vol4_One_Medicine_Pets_Interior_6x9_Color.pdf`
+- **Cover PDF:** `book/kdp/KDP_Vol4_One_Medicine_Pets_Cover_Wrap_Color.pdf`
+- **HTML Description:**
+```html
+<p><b>Over 451,000 animal poison emergencies hit U.S. toxicology hotlines every year.</b> Volume IV of the complete 295-chapter full-color forensic archive gathers all 56 companion-animal, exotic-pet, equine, and shared-household <i>One Medicine</i> cases.</p>
+<ul>
+  <li><b>Household Counter &amp; Bouquet Traps:</b> Easter lily pollen in cats, human minoxidil drops on pillowcases, dog permethrin spot-ons on kittens, sugar-free xylitol gum, zinc-oxide diaper cream, sago palms, and backyard soil lead.</li>
+  <li><b>Surgical &amp; Zoonotic Clues:</b> 14-pound puppy gastric dilatation-volvulus, migrating grass awns, female feline urethral stones, super-rat brodifacoum bait, canine “iceberg bites,” and household leptospirosis connecting vet clinic and human ICU charts.</li>
+</ul>
+<p>Illustrated in full color with veterinary radiology/hazard exhibits, vector mechanism blueprints, ASPCA/WHO epidemiology, and zero-delay <b>First 60 Seconds</b> emergency cards.</p>
+```

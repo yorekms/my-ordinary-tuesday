@@ -20,6 +20,7 @@ import math
 import re
 import shutil
 import subprocess
+import unicodedata
 from pathlib import Path
 from PIL import Image
 
@@ -41,6 +42,110 @@ CHROME = next((c for c in CHROME_CANDIDATES if c and Path(c).exists()), None)
 def count_pdf_pages(pdf_path: Path) -> int:
     raw = pdf_path.read_bytes()
     return len(re.findall(rb"/Type\s*/Page\b", raw))
+
+
+_SUB_MAP = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
+_SUP_MAP = {
+    "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5",
+    "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁺": "+", "⁻": "-",
+}
+_DIRECT_PRINT_MAP = {
+    "\u00a0": " ",
+    "\u200d": "",
+    "\ufe0f": "",
+    "‐": "-",
+    "−": "-",
+    "№": "No.",
+    "✂": "[60s]",
+    "📊": "",
+    "▸": "&raquo;",
+    "▼": "v",
+    "✓": "+",
+    "✗": "x",
+    "✕": "x",
+    "→": "-&gt;",
+    "↑": "(up)",
+    "↓": "(down)",
+    "⇄": "&lt;-&gt;",
+    "≈": "~",
+    "≠": "!=",
+    "≤": "&lt;=",
+    "≥": "&gt;=",
+    "√": "sqrt",
+    "∝": "prop.",
+    "‰": " per mille",
+}
+_SAFE_TYPO = set("©®°±×÷·–—‘’“”•…")
+
+
+def sanitize_kdp_print_html(html_str: str) -> str:
+    """
+    Guarantees 100% KDP RIP font compatibility by replacing dingbats, emojis,
+    Unicode sub/superscripts, arrows, and non-Latin fallback glyphs that trigger
+    macOS CoreText system fallback fonts (e.g. LucidaGrande-Bold, AppleMyungjo).
+    """
+    # Normalize SVG/CSS system font aliases to KDP-approved PostScript families
+    s = (
+        html_str
+        .replace("font-family: monospace", 'font-family: "Courier New", Courier')
+        .replace("font-family:monospace", 'font-family:"Courier New", Courier')
+        .replace('font-family="monospace"', "font-family=\"'Courier New', Courier\"")
+        .replace("font-family='monospace'", "font-family=\"'Courier New', Courier\"")
+        .replace("Menlo", "Courier New")
+        .replace("ui-monospace", "Courier New")
+        .replace("SFMono-Regular", "Courier New")
+        .replace("-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Arial, sans-serif", "Helvetica, Arial, sans-serif")
+        .replace("-apple-system, sans-serif", "Helvetica, Arial, sans-serif")
+        .replace("system-ui, -apple-system, sans-serif", "Helvetica, Arial, sans-serif")
+        .replace("system-ui, sans-serif", "Helvetica, Arial, sans-serif")
+    )
+    # Convert runs of Unicode subscripts/superscripts: plain digits inside <svg>, <sub>/<sup> outside <svg>
+    def _clean_svg_sub_sup(m_svg):
+        blk = m_svg.group(0).translate(_SUB_MAP)
+        return re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+", lambda ms: "".join(_SUP_MAP[c] for c in ms.group(0)), blk)
+
+    s = re.sub(r"<svg\b[\s\S]*?</svg>", _clean_svg_sub_sup, s, flags=re.IGNORECASE)
+    s = re.sub(r"[₀₁₂₃₄₅₆₇₈₉]+", lambda m: f"<sub>{m.group(0).translate(_SUB_MAP)}</sub>", s)
+    s = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+", lambda m: f"<sup>{''.join(_SUP_MAP[c] for c in m.group(0))}</sup>", s)
+    for k, v in _DIRECT_PRINT_MAP.items():
+        if k in s:
+            s = s.replace(k, v)
+
+    out = []
+    for ch in s:
+        cp = ord(ch)
+        if cp < 128 or ch in _SAFE_TYPO or (0x00C0 <= cp <= 0x00FF):
+            out.append(ch)
+        elif 0x0100 <= cp <= 0x024F:
+            # Strip diacritics on Extended-Latin characters missing in Georgia-Bold if needed, or decompose cleanly
+            decomp = "".join(c for c in unicodedata.normalize("NFKD", ch) if not unicodedata.combining(c))
+            out.append(decomp if decomp else "")
+        elif 0x0370 <= cp <= 0x03FF:
+            # Render Greek letters explicitly in Times New Roman (never LucidaGrande)
+            greek_names = {
+                "Δ": "Delta ", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta",
+                "θ": "theta", "μ": "u", "µ": "u", "π": "pi", "σ": "sigma", "ω": "omega",
+            }
+            out.append(greek_names.get(ch, ""))
+        elif ch == "µ":
+            out.append("u")
+        else:
+            # Drop emojis, flags, CJK/Cyrillic affiliation parentheticals that force OS fallback fonts
+            continue
+    return "".join(out)
+
+
+def assert_kdp_fonts(pdf_path: Path):
+    data = pdf_path.read_bytes()
+    fonts = sorted(set(m.decode("latin1") for m in re.findall(rb"/BaseFont\s*/([^\s/<>\[\]()]+)", data)))
+    bad = []
+    allowed_roots = ("Georgia", "TimesNewRoman", "Helvetica", "Arial", "CourierNew", "Menlo")
+    for f in fonts:
+        clean = f.split("+", 1)[-1]
+        if not clean.startswith(allowed_roots):
+            bad.append(clean)
+    if bad:
+        raise RuntimeError(f"KDP unsupported font(s) detected in {pdf_path.name}: {sorted(set(bad))} (all={fonts})")
 
 
 def select_flagship_54(catalog, stories, exhibits):
@@ -148,7 +253,7 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
         @top-right {{ content: normal; }}
         @bottom-center {{ content: normal; }}
       }}
-      * {{ box-sizing: border-box; }}
+      * {{ box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
       body {{
         font-family: Georgia, "Times New Roman", serif;
         font-size: 9.2pt;
@@ -302,8 +407,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
           <h1>How Not to Die<br><em>on an Ordinary Tuesday</em></h1>
           <p style="font-size:12pt;font-weight:bold;margin:4px 0 8px;color:#181B20;">{html_mod.escape(ed['volumeTitle'])}</p>
           <p class="sub">{html_mod.escape(ed['subtitle'])}</p>
-          <div class="au">MATTHEW S. YOREK, M.S.</div>
-          <div style="font-family:monospace;font-size:7.4pt;color:#57534E;margin-top:6px;">THE MORGUE GAZETTE PRESS · OPEN-SCIENCE FORENSIC ARCHIVE</div>
+          <div class="au">MATTHEW S. YOREK</div>
+          <div style="font-family:monospace;font-size:7.4pt;color:#57534E;margin-top:6px;">OPEN-SCIENCE FORENSIC ARCHIVE · PEER-REVIEWED CASE DISPATCHES</div>
         </section>""",
         f"""<section class="copyright-page">
           <p><strong>{html_mod.escape(ed['fullTitle'])}</strong><br>{html_mod.escape(ed['subtitle'])}</p>
@@ -311,8 +416,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
           <p><strong>Medical &amp; Safety Disclaimer:</strong> This book is a work of educational science, forensic pathology, and preventive public-health journalism grounded in peer-reviewed medical literature. It is not a substitute for individualized medical advice, diagnosis, treatment, or emergency dispatch. In any suspected medical, chemical, electrical, or veterinary emergency, call 911 (or your local emergency number) and Poison Control (1-800-222-1222 in the U.S.) immediately.</p>
           <p><strong>Companion Audio, Interactive Reader &amp; Verbatim DOIs:</strong><br>
           yorekms.github.io/my-ordinary-tuesday · my-ordinary-tuesday.carrd.co</p>
-          <p>Trim Size: 6.0" × 9.0" · Standard Color Interior · Printed in the United States / Global Print-on-Demand<br>
-          ISBN: [Assign Free KDP Print ISBN or Custom ISBN at Upload]</p>
+          <p>First Print Edition (2026) · Trim Size: 6.0" × 9.0" · Standard Color Interior{f'<br>ISBN: {html_mod.escape(ed["isbn"])}' if ed.get("isbn") else ''}<br>
+          Independently published · Printed in the United States / Global Print-on-Demand</p>
         </section>""",
     ]
 
@@ -414,7 +519,7 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
             parts_html.append("\n".join(ch_parts))
 
     parts_html.append("</body></html>")
-    return "\n".join(parts_html)
+    return sanitize_kdp_print_html("\n".join(parts_html))
 
 
 def render_kdp_wrap_cover(ed, page_count, wrap_pdf_path: Path, front_jpg_path: Path):
@@ -438,7 +543,7 @@ def render_kdp_wrap_cover(ed, page_count, wrap_pdf_path: Path, front_jpg_path: P
     wrap_html = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
     <style>
       @page {{ size: {total_w_in}in {total_h_in}in; margin: 0; }}
-      * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+      * {{ box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
       html, body {{
         width: {total_w_in}in;
         height: {total_h_in}in;
@@ -449,14 +554,15 @@ def render_kdp_wrap_cover(ed, page_count, wrap_pdf_path: Path, front_jpg_path: P
         position: relative;
       }}
       .grid-bg {{
-        position: absolute; inset: 0;
+        position: absolute; top: -0.08in; left: -0.08in; right: -0.08in; bottom: -0.08in;
+        background-color: #14171C;
         background-image:
           linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
           linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
         background-size: 0.25in 0.25in;
       }}
       .top-band {{
-        position: absolute; top: 0; left: 0; right: 0; height: 0.28in;
+        position: absolute; top: -0.08in; left: -0.08in; right: -0.08in; height: 0.36in;
         background: {accent};
       }}
       /* BACK COVER (6.0" trim starting at 0.125" bleed; keep text >=0.45" inside trim) */
@@ -518,21 +624,20 @@ def render_kdp_wrap_cover(ed, page_count, wrap_pdf_path: Path, front_jpg_path: P
         color: #94A3B8;
         max-width: 2.55in;
       }}
-      /* KDP MANDATORY CLEAR BARCODE ZONE: 2.0" wide x 1.2" tall in lower-right of back cover */
+      /* KDP MANDATORY CLEAR BARCODE ZONE: transparent spacer so KDP's own white barcode box lands cleanly on dark slate */
       .barcode-box {{
-        width: 2.05in;
-        height: 1.22in;
-        background: #FFFFFF;
-        border-radius: 3px;
+        width: 2.25in;
+        height: 1.35in;
+        background: transparent;
         flex-shrink: 0;
       }}
       /* SPINE */
       .spine {{
         position: absolute;
         left: {spine_left_in}in;
-        top: 0;
+        top: -0.08in;
         width: {spine_in}in;
-        height: {total_h_in}in;
+        height: {round(total_h_in + 0.16, 4)}in;
         background: #0E1014;
         border-left: 0.5pt solid rgba(255,255,255,0.12);
         border-right: 0.5pt solid rgba(255,255,255,0.12);
@@ -687,12 +792,13 @@ def render_kdp_wrap_cover(ed, page_count, wrap_pdf_path: Path, front_jpg_path: P
           </div>
         </div>
         <div class="front-author">
-          <strong>MATTHEW S. YOREK, M.S.</strong>
-          <span>THE MORGUE GAZETTE</span>
+          <strong>MATTHEW S. YOREK</strong>
+          <span>OPEN-SCIENCE ARCHIVE</span>
         </div>
       </div>
     </body></html>"""
 
+    wrap_html = sanitize_kdp_print_html(wrap_html)
     tmp_wrap_html = KDP_DIR / f"_tmp_cover_{ed['id']}.html"
     tmp_wrap_html.write_text(wrap_html, encoding="utf-8")
     subprocess.run([
@@ -840,7 +946,7 @@ def main():
             "volumeLabel": "COMPLETE ARCHIVE · VOLUME I OF IV",
             "spineShort": "VOL. I · WORKSHOP & KITCHEN",
             "runningHeader": "VOL. I · WORKSHOP, YARD & KITCHEN",
-            "volumeTitle": "The Workshop, Backyard & Kitchen",
+            "volumeTitle": "Volume I: The Workshop, Backyard & Kitchen",
             "fullTitle": "How Not to Die on an Ordinary Tuesday — Volume I: The Workshop, Backyard & Kitchen",
             "roomsLabel": "PARTS I & II · COMPLETE ILLUSTRATED CASES",
             "subtitle": "High-Voltage Craft Tables, Pressurized Tires, Confined Gas Pits, Domestic Chlorine Clouds & Heat-Stable Food Toxins",
@@ -859,7 +965,7 @@ def main():
             "volumeLabel": "COMPLETE ARCHIVE · VOLUME II OF IV",
             "spineShort": "VOL. II · MED CABINET & TRAIL",
             "runningHeader": "VOL. II · MEDICINE CABINET & OUTDOORS",
-            "volumeTitle": "Medicine Cabinet Roulette & The Trail",
+            "volumeTitle": "Volume II: Medicine Cabinet Roulette & The Trail",
             "fullTitle": "How Not to Die on an Ordinary Tuesday — Volume II: Medicine Cabinet Roulette & The Trail",
             "roomsLabel": "PARTS III & IV · COMPLETE ILLUSTRATED CASES",
             "subtitle": "OTC Overdoses, Drug-Herb Collisions, Unlisted Vape/Supplement Molecules, Spin-Class Rhabdo, Drowning & Thermal Extremes",
@@ -878,7 +984,7 @@ def main():
             "volumeLabel": "COMPLETE ARCHIVE · VOLUME III OF IV",
             "spineShort": "VOL. III · ER DIAGNOSTIC FAKEOUTS",
             "runningHeader": "VOL. III · THE FIRST TEST LOOKED NORMAL",
-            "volumeTitle": "“The First Test Looked Normal”",
+            "volumeTitle": "Volume III: “The First Test Looked Normal”",
             "fullTitle": "How Not to Die on an Ordinary Tuesday — Volume III: “The First Test Looked Normal”",
             "roomsLabel": "PART V · ALL 93 ER & FORENSIC FAKEOUTS",
             "subtitle": "Lying Lab Tubes, Assay Blindspots, Clear Scans Over Active Dissections, Occult Sepsis & Bedside Counter-Questions",
@@ -897,7 +1003,7 @@ def main():
             "volumeLabel": "COMPLETE ARCHIVE · VOLUME IV OF IV",
             "spineShort": "VOL. IV · ONE MEDICINE & PETS",
             "runningHeader": "VOL. IV · ONE MEDICINE & COMPANION ANIMALS",
-            "volumeTitle": "One Medicine: Four-Legged Roommates",
+            "volumeTitle": "Volume IV: One Medicine: Four-Legged Roommates",
             "fullTitle": "How Not to Die on an Ordinary Tuesday — Volume IV: One Medicine & Four-Legged Roommates",
             "roomsLabel": "PART VI · ALL 56 VETERINARY & ZOONOTIC CASES",
             "subtitle": "Easter Lilies, Minoxidil Pillows, Xylitol Gum, Puppy Bloat, Backyard Lead & Shared Household Zoonoses",
@@ -923,6 +1029,8 @@ def main():
 
     out_editions = []
     for ed in editions_spec:
+        prev = existing_kdp.get(ed["id"]) or {}
+        ed["isbn"] = prev.get("isbn", "")
         ed["chapterCount"] = len(ed["cases"])
         interior_html = render_kdp_interior_html(ed, catalog["parts"], ed["cases"], stories, exhibits, bespoke_diagrams, epi)
         tmp_int_html = KDP_DIR / f"_tmp_int_{ed['id']}.html"
@@ -943,6 +1051,8 @@ def main():
         assert 72 <= kdp_pages <= 600, f"KDP Standard Color requires 72..600 pages; {ed['id']} rendered {pages} pages!"
 
         spine_in, cov_w_in, cov_h_in = render_kdp_wrap_cover(ed, kdp_pages, wrap_pdf, front_jpg)
+        assert_kdp_fonts(int_pdf)
+        assert_kdp_fonts(wrap_pdf)
 
         std_color_cost = round(1.00 + 0.0255 * kdp_pages, 2)
         bw_cost = round(1.00 + 0.012 * kdp_pages, 2)
