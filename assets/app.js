@@ -2288,6 +2288,8 @@
           '</div>' +
           '<div class="ot-lab-bar-actions">' +
             '<button type="button" class="ot-lab-pill primary" id="open-lab-modal-btn">🔬 Open-Science Lab &amp; Support</button>' +
+            (lab.githubSponsorsUrl ? '<a class="ot-lab-pill" href="' + esc(lab.githubSponsorsUrl) + '" target="_blank" rel="noopener">♡ Sponsor on GitHub ↗</a>' : '') +
+            (lab.kofiUrl ? '<a class="ot-lab-pill" href="' + esc(lab.kofiUrl) + '" target="_blank" rel="noopener">☕ Support on Ko-fi ↗</a>' : '') +
             '<a class="ot-lab-pill" href="' + esc(cvUrl) + '" target="_blank" rel="noopener">🧬 Scientist CV ↗</a>' +
             '<a class="ot-lab-pill" href="' + esc(pubmedUrl) + '" target="_blank" rel="noopener">📚 PubMed ↗</a>' +
             '<a class="ot-lab-pill orcid" href="' + esc(orcidUrl) + '" target="_blank" rel="noopener"><span class="ot-orcid-dot">iD</span> ORCID ↗</a>' +
