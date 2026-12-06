@@ -22,9 +22,8 @@
       if (test.length > maxChars && cur) {
         lines.push(cur);
         cur = words[i];
-        if (lines.length >= maxLines - 1) {
+        if (maxLines && lines.length >= maxLines - 1) {
           var rest = words.slice(i).join(' ');
-          if (rest.length > maxChars) rest = rest.slice(0, maxChars - 1).trim() + '…';
           lines.push(rest);
           return lines;
         }
@@ -33,7 +32,7 @@
       }
     }
     if (cur) lines.push(cur);
-    return lines.slice(0, maxLines);
+    return maxLines ? lines.slice(0, maxLines) : lines;
   }
 
   function tspanLines(lines, x, y0, dy) {
@@ -1353,50 +1352,89 @@
 
   function renderCaseBlueprint(story, catCase) {
     var pm = PART_META[story.partId] || PART_META.hospital;
-    var looksLines = wrapSvgLines(story.looksLike, 26, 3);
-    var mechLines = wrapSvgLines((story.toeTag && story.toeTag.mechanism) || story.actuallyIs, 28, 4);
-    var ruleLines = wrapSvgLines((catCase && catCase.goldenRule) || (story.survivalCard && story.survivalCard.steps[0] ? story.survivalCard.steps[0].detail : ''), 28, 4);
-    var lieLines = wrapSvgLines((story.toeTag && story.toeTag.falseReassurance) || '', 84, 2);
+    var looksText = String(story.looksLike || '');
+    var mechText = String((story.toeTag && story.toeTag.mechanism) || story.actuallyIs || '');
+    var ruleText = String((catCase && catCase.goldenRule) || (story.survivalCard && story.survivalCard.steps[0] ? story.survivalCard.steps[0].detail : '') || '');
+    var lieText = String((story.toeTag && story.toeTag.falseReassurance) || '');
+    var avoidText = String((story.toeTag && story.toeTag.avoidability) || 'High');
+    var caseMeta = 'FILE № ' + String(story.fileNo || '') + (catCase && catCase.ep ? ' · ' + String(catCase.ep) : '');
+
+    var html =
+      '<div class="ot-bp-frame" role="region" aria-label="Forensic mechanism blueprint for ' + svgEsc(story.title) + '">' +
+        '<div class="ot-bp-cols">' +
+          '<div class="ot-bp-card">' +
+            '<div class="ot-bp-card-head">01 · TUESDAY DISGUISE</div>' +
+            '<div class="ot-bp-card-body">' + svgEsc(looksText) + '</div>' +
+            '<div class="ot-bp-card-foot">' + svgEsc(caseMeta) + '</div>' +
+          '</div>' +
+          '<div class="ot-bp-arrow" aria-hidden="true">→</div>' +
+          '<div class="ot-bp-card mech">' +
+            '<div class="ot-bp-card-head">02 · HIDDEN MECHANISM</div>' +
+            '<div class="ot-bp-card-body">' + svgEsc(mechText) + '</div>' +
+            '<div class="ot-bp-card-foot">AVOIDABILITY: ' + svgEsc(avoidText) + '</div>' +
+          '</div>' +
+          '<div class="ot-bp-arrow dark" aria-hidden="true">→</div>' +
+          '<div class="ot-bp-card action">' +
+            '<div class="ot-bp-card-head">03 · 60-SECOND COUNTER</div>' +
+            '<div class="ot-bp-card-body">' + svgEsc(ruleText) + '</div>' +
+            '<div class="ot-bp-card-foot">' + svgEsc(pm.icon) + ' SURVIVAL PROTOCOL</div>' +
+          '</div>' +
+        '</div>' +
+        (lieText ? (
+          '<div class="ot-bp-lie">' +
+            '<div class="ot-bp-lie-kicker">THE FALSE REASSURANCE THAT GETS PEOPLE KILLED:</div>' +
+            '<div class="ot-bp-lie-quote">' + svgEsc(lieText) + '</div>' +
+          '</div>'
+        ) : '') +
+      '</div>';
+
+    // Dynamic-height, zero-truncation vector SVG fallback
+    var looksLines = wrapSvgLines(looksText, 27);
+    var mechLines = wrapSvgLines(mechText, 28);
+    var avoidLines = wrapSvgLines('AVOIDABILITY: ' + avoidText, 30);
+    var ruleLines = wrapSvgLines(ruleText, 28);
+    var lieLines = wrapSvgLines(lieText, 86);
+
+    var h1 = 68 + looksLines.length * 16 + 34;
+    var h2 = 68 + mechLines.length * 16 + 14 + avoidLines.length * 13 + 14;
+    var h3 = 68 + ruleLines.length * 16 + 34;
+    var colH = Math.max(168, h1, h2, h3);
+    var arrowY = 20 + Math.round(colH / 2);
+    var footY = 20 + colH - 16;
+    var avoidY0 = footY - (avoidLines.length - 1) * 13;
+    var lieY = 20 + colH + 14;
+    var lieH = 44 + Math.max(1, lieLines.length) * 16;
+    var svgH = lieY + lieH + 18;
 
     var svg =
-      '<svg viewBox="0 0 720 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Forensic mechanism blueprint for ' + svgEsc(story.title) + '">' +
-      '<rect width="720" height="278" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
-      /* Column 1: The Disguise */
-      '<rect x="18" y="20" width="212" height="168" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
+      '<svg viewBox="0 0 720 ' + svgH + '" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Forensic mechanism blueprint for ' + svgEsc(story.title) + '">' +
+      '<rect width="720" height="' + svgH + '" rx="10" fill="#FAF9F6" stroke="#E4E0D8" stroke-width="1.5"/>' +
+      '<rect x="18" y="20" width="212" height="' + colH + '" rx="8" fill="#FFF" stroke="#E4E0D8" stroke-width="1.5"/>' +
       '<rect x="18" y="20" width="212" height="28" rx="8" fill="#F3F1EC"/>' +
       '<text x="30" y="38" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#57534E">01 · TUESDAY DISGUISE</text>' +
-      '<g font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#18181B">' + tspanLines(looksLines, 30, 74, 18) + '</g>' +
-      '<text x="30" y="172" font-family="IBM Plex Mono,monospace" font-size="9" fill="#78716C">FILE № ' + svgEsc(story.fileNo) + ' · ' + svgEsc((catCase && catCase.ep) || '') + '</text>' +
-
-      /* Arrow 1 -> 2 */
-      '<text x="242" y="108" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#B41C1C">→</text>' +
-
-      /* Column 2: Hidden Mechanism */
-      '<rect x="254" y="20" width="212" height="168" rx="8" fill="#FDF2F2" stroke="#F5C6C6" stroke-width="1.6"/>' +
+      '<g font-family="Inter,sans-serif" font-size="11.5" font-weight="600" fill="#18181B">' + tspanLines(looksLines, 30, 68, 16) + '</g>' +
+      '<text x="30" y="' + footY + '" font-family="IBM Plex Mono,monospace" font-size="9" fill="#78716C">' + svgEsc(caseMeta) + '</text>' +
+      '<text x="242" y="' + arrowY + '" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#B41C1C">→</text>' +
+      '<rect x="254" y="20" width="212" height="' + colH + '" rx="8" fill="#FDF2F2" stroke="#F5C6C6" stroke-width="1.6"/>' +
       '<rect x="254" y="20" width="212" height="28" rx="8" fill="#B41C1C"/>' +
       '<text x="266" y="38" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#FFF">02 · HIDDEN MECHANISM</text>' +
-      '<g font-family="Inter,sans-serif" font-size="11.5" font-weight="600" fill="#7F1D1D">' + tspanLines(mechLines, 266, 72, 17) + '</g>' +
-      '<text x="266" y="172" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="700" fill="#B41C1C">AVOIDABILITY: ' + svgEsc((story.toeTag && story.toeTag.avoidability) || 'HIGH').slice(0, 18) + '</text>' +
-
-      /* Arrow 2 -> 3 */
-      '<text x="478" y="108" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#181B20">→</text>' +
-
-      /* Column 3: 60-Second Counter-Move */
-      '<rect x="490" y="20" width="212" height="168" rx="8" fill="#181B20"/>' +
+      '<g font-family="Inter,sans-serif" font-size="11.2" font-weight="600" fill="#7F1D1D">' + tspanLines(mechLines, 266, 68, 16) + '</g>' +
+      '<g font-family="IBM Plex Mono,monospace" font-size="8.6" font-weight="700" fill="#B41C1C">' + tspanLines(avoidLines, 266, avoidY0, 13) + '</g>' +
+      '<text x="478" y="' + arrowY + '" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#181B20">→</text>' +
+      '<rect x="490" y="20" width="212" height="' + colH + '" rx="8" fill="#181B20"/>' +
       '<text x="502" y="42" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#4ADE80">03 · 60-SECOND COUNTER</text>' +
-      '<g font-family="Inter,sans-serif" font-size="11.5" fill="#F5F4F0">' + tspanLines(ruleLines, 502, 72, 17) + '</g>' +
-      '<text x="502" y="172" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="700" fill="#FCA5A5">' + svgEsc(pm.icon) + ' SURVIVAL PROTOCOL</text>' +
-
-      /* Bottom Strip: Fatal False Reassurance */
-      '<rect x="18" y="202" width="684" height="58" rx="8" fill="#FFF" stroke="#D1CCC2" stroke-dasharray="4 3"/>' +
-      '<text x="32" y="222" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">THE FALSE REASSURANCE THAT GETS PEOPLE KILLED:</text>' +
-      '<g font-family="Newsreader,Georgia,serif" font-style="italic" font-size="12.5" fill="#18181B">' + tspanLines(lieLines, 32, 242, 16) + '</g>' +
+      '<g font-family="Inter,sans-serif" font-size="11.2" fill="#F5F4F0">' + tspanLines(ruleLines, 502, 68, 16) + '</g>' +
+      '<text x="502" y="' + footY + '" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="700" fill="#FCA5A5">' + svgEsc(pm.icon) + ' SURVIVAL PROTOCOL</text>' +
+      '<rect x="18" y="' + lieY + '" width="684" height="' + lieH + '" rx="8" fill="#FFF" stroke="#D1CCC2" stroke-dasharray="4 3"/>' +
+      '<text x="32" y="' + (lieY + 20) + '" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">THE FALSE REASSURANCE THAT GETS PEOPLE KILLED:</text>' +
+      '<g font-family="Newsreader,Georgia,serif" font-style="italic" font-size="12.2" fill="#18181B">' + tspanLines(lieLines, 32, lieY + 39, 16) + '</g>' +
       '</svg>';
 
     return {
       badge: pm.tag,
       title: 'How This Tuesday Escalates — And Where to Break the Chain',
       caption: 'Visual summary grounded strictly in ' + ((catCase && catCase.ep) || 'this case file') + ': separating what looks reassuring on the surface from the underlying physiology.',
+      html: html,
       svg: svg
     };
   }

@@ -4,21 +4,28 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 
 ---
 
-## Live KDP Bookshelf Status (Updated 2026-12-03)
+## Live KDP Bookshelf Status (Updated 2026-12-06)
 
-- **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series)
-- **Book 1 — 54-Case Flagship Proof Edition (KEEP UNPUBLISHED DRAFT FOR JHUP / UVA PRESS!):**
+- **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series; Books #1–#3 attached; series review shown in Bookshelf)
+- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Proof Copy Ordered):**
   - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
-  - **Status:** Tab 1, Tab 2 (`228 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$27.95` list price) **Saved as Draft**.
-  - **Exact KDP Color Print Cost:** **`$6.81` per copy** (+ shipping). Ready to click **`Request Proof`** as soon as KDP *Your Account* (Tax/Bank/2SV) is completed! **Do NOT click `Publish Your Paperback Book` on `TCY446A17WT`** while pitching Johns Hopkins University Press / UVA Press.
-- **Book 2 — Volume I: The Workshop, Backyard & Kitchen (PUBLIC AMAZON SALE):**
+  - **Status:** Tab 1, Tab 2 (`228 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$27.95` list price) **Saved as Draft** (never published).
+  - **Exact KDP Color Print Cost:** **`$6.81` per copy** (+ shipping). **Proof Copy ordered Dec 3 (`#113-6220792-9050620`, arriving Dec 8).** **Do NOT click `Publish Your Paperback Book`** while UVA *Aperio* / UVA Press discussions are active.
+- **Book 2 — Volume I: The Workshop, Backyard & Kitchen (Series Book #1 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `GHX9WPSCV40` · **Assigned Free KDP ISBN:** `979-8-1484-5075-7` (`9798148450757`) · **Series Book #:** `1`
-  - **Status:** Tab 1, Tab 2 (`253 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$29.95` list price → `$10.52` royalty/sale) **Saved as Draft**.
-  - **Exact KDP Color Print Cost:** **`$7.45` per copy**. Ready to click **`Publish Your Paperback Book`** immediately after completing KDP *Your Account*!
-- **Books 3–5 — Volumes II, III & IV (Weekly KDP Creation Cap Schedule):**
+  - **Status:** Tab 1, Tab 2 (`253 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$29.95` list price) **Saved as Draft** (withheld from publication pending Dec 9 *Aperio* call).
+  - **Exact KDP Color Print Cost:** **`$7.45` per copy**.
+- **Book 3 — Volume II: Medicine, Emergencies, Outdoors & Wild Venoms (Series Book #2 — UNPUBLISHED DRAFT):**
+  - **KDP Title ID:** `R2364DSYHT0` · **Assigned Free KDP ISBN:** `979-8-1493-2507-8` (`9798149325078`) · **Series Book #:** `2`
+  - **Status:** Uploaded & formatted (`338 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), Tab 3 (`$32.95` list price) **Saved as Draft** (proof-ready; withheld from publication).
+  - **Exact KDP Color Print Cost:** **`$9.62` per copy**.
+- **Book 4 — Volume III: ER Diagnostic Fakeouts, Silent Organ Traps & Clinical Forensics (Series Book #3 — UNPUBLISHED DRAFT):**
+  - **KDP Title ID:** `REA1TGHD89R` · **Assigned Free KDP ISBN:** `979-8-1493-6051-2` (`9798149360512`) · **Series Book #:** `3`
+  - **Status:** Uploaded & formatted (`371 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), Tab 3 (`$34.95` list price) **Saved as Draft** (proof-ready; withheld from publication).
+  - **Exact KDP Color Print Cost:** **`$10.46` per copy**.
+- **Book 5 — Volume IV (Pending Weekly KDP Creation Cap Reset):**
   - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
-    - **Batch 2 (After Saturday, Dec 5 @ 7:00 PM EST):** Create & publish **Volume II** (`$32.95` retail · `$9.62` print cost) and **Volume III** (`$34.95` retail · `$10.49` print cost) into Series `82PJSC2BHJY`.
-    - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Create & publish **Volume IV** (`$27.95` retail · `$6.76` print cost) into Series `82PJSC2BHJY`.
+    - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
   - Once Amazon approves Volumes I–IV (typically 24–72 hours after clicking *Publish*), wire their live `https://www.amazon.com/dp/<ASIN>` URLs into the website bookstore with one command:
     ```bash
     ~/.ordinary-tuesday-venv/bin/python scripts/set_kdp_links.py --vol1 "https://www.amazon.com/dp/..."

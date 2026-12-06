@@ -489,6 +489,9 @@
     // First pass: measure dynamic height
     const titleLines = wrapLines(story.title, W - 120, 'bold 44px Georgia, serif');
     const subLines = wrapLines(story.survivalCard.subhead, W - 120, 'italic 23px Georgia, serif');
+    const looksLines = wrapLines('LOOKS LIKE: ' + String(story.looksLike || ''), W - 176, 'bold 19px sans-serif');
+    const actuallyLines = wrapLines('ACTUALLY IS: ' + String(story.actuallyIs || ''), W - 176, 'bold 19px sans-serif');
+    const stripH = Math.max(72, 24 + (looksLines.length + actuallyLines.length) * 26 + 12);
     const stepBlocks = story.survivalCard.steps.map(function (st, i) {
       const aLines = wrapLines('0' + (i + 1) + ' · ' + st.action, W - 160, 'bold 21px monospace');
       const dLines = wrapLines(st.detail, W - 160, '21px sans-serif');
@@ -496,7 +499,7 @@
     });
 
     const totalStepH = stepBlocks.reduce(function (s, b) { return s + b.h + 16; }, 0);
-    const H = 260 + titleLines.length * 52 + subLines.length * 32 + totalStepH + 115;
+    const H = 188 + stripH + titleLines.length * 52 + subLines.length * 32 + totalStepH + 115;
     canvas.width = W;
     canvas.height = H;
 
@@ -535,15 +538,17 @@
     // Looks Like vs Actually Is strip
     y += 14;
     ctx.fillStyle = '#FDF2F2';
-    ctx.fillRect(68, y, W - 136, 72);
+    ctx.fillRect(68, y, W - 136, stripH);
     ctx.fillStyle = '#B41C1C';
-    ctx.fillRect(68, y, 6, 72);
+    ctx.fillRect(68, y, 6, stripH);
+    let vy = y + 30;
     ctx.fillStyle = '#18181B';
     ctx.font = 'bold 19px sans-serif';
-    ctx.fillText('LOOKS LIKE: ' + String(story.looksLike || '').slice(0, 76), 88, y + 29);
+    looksLines.forEach(function (ln) { ctx.fillText(ln, 88, vy); vy += 26; });
+    vy += 2;
     ctx.fillStyle = '#B41C1C';
-    ctx.fillText('ACTUALLY IS: ' + String(story.actuallyIs || '').slice(0, 74), 88, y + 57);
-    y += 96;
+    actuallyLines.forEach(function (ln) { ctx.fillText(ln, 88, vy); vy += 26; });
+    y += stripH + 22;
 
     // Steps
     stepBlocks.forEach(function (blk) {
@@ -841,7 +846,7 @@
                       '<div style="font-family:var(--font-mono);font-size:9.5px;font-weight:700;color:var(--crimson);letter-spacing:0.05em;">' + esc(v.volumeLabel.replace('COMPLETE ARCHIVE · ', '')) + '</div>' +
                       '<h4 style="font-family:var(--font-serif);font-size:1.06rem;margin:2px 0 4px;line-height:1.18;">' + esc(v.volumeTitle) + '</h4>' +
                       '<div style="font-family:var(--font-mono);font-size:10px;color:var(--ink-muted);margin-bottom:5px;">' + v.chapterCount + ' Cases · ' + v.pageCount + ' pp · <span class="ot-vol-price">$' + Number(v.suggestedRetailUsd).toFixed(2) + '</span></div>' +
-                      '<p style="margin:0;font-size:11.6px;line-height:1.42;color:var(--ink-soft);">' + esc(v.subtitle.slice(0, 96)) + (v.subtitle.length > 96 ? '…' : '') + '</p>' +
+                      '<p style="margin:0;font-size:11.6px;line-height:1.42;color:var(--ink-soft);">' + esc(v.subtitle) + '</p>' +
                     '</div>' +
                   '</div>' +
                   '<div class="ot-btn-row" style="margin-top:0;">' +
@@ -1636,7 +1641,7 @@
       '<figure class="ot-diagram-card">' +
         '<div class="ot-diagram-badge">' + esc(diagObj.badge) + '</div>' +
         '<h3>' + esc(diagObj.title) + '</h3>' +
-        '<div class="ot-diagram-svg-wrap">' + diagObj.svg + '</div>' +
+        '<div class="ot-diagram-svg-wrap">' + (diagObj.html || diagObj.svg) + '</div>' +
         '<figcaption class="ot-diagram-cap">' + esc(diagObj.caption) + '</figcaption>' +
       '</figure>'
     ) : '';
