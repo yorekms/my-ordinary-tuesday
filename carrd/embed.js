@@ -2,18 +2,6 @@
   "use strict";
   if (window.__OTG_MOUNTED__) return;
   window.__OTG_MOUNTED__ = true;
-  try {
-    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost' && typeof window.gtag !== 'function') {
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function () { window.dataLayer.push(arguments); };
-      var _ga = document.createElement('script');
-      _ga.async = true;
-      _ga.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PSHWV3TC';
-      (document.head || document.documentElement).appendChild(_ga);
-      window.gtag('js', new Date());
-      window.gtag('config', 'G-EJ2SRH8M0G', { hub: 'ordinary-tuesday' });
-    }
-  } catch (_e) {}
   var curScript = document.currentScript;
   var R="https://yorekms.github.io/my-ordinary-tuesday/",P="https://culturesource-primary-archive-of-cultural-politic.ai.studio/api/audio-stream/",ST="https://yorekms.github.io/deep-dive-podcasts/resonance";
   var SH={"garage":"Garage & Yard","kitchen":"Kitchen","medicine":"Med Cabinet","outdoors":"Outdoors","hospital":"ER Fakeouts","pets":"Pets"};
