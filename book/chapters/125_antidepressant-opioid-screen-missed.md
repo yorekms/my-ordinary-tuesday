@@ -41,7 +41,7 @@ Science also marks what remains unseen: no experimental cryo-EM structure shows 
 *Treat the breathing in front of you—never the marketing label on the bottle.*
 
 1. **CALL 911 & CHECK BREATHING FIRST:** If someone is hard to wake, taking fewer than 8–10 slow breaths a minute, or showing pinpoint pupils, summon EMS immediately and open/support the airway.
-2. **GIVE NALOXONE & WATCH FOR RE-SEDATION:** Administer intranasal or IM naloxone immediately—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours.
+2. **GIVE NALOXONE IF AVAILABLE & WATCH FOR RE-SEDATION:** Administer intranasal or IM naloxone immediately if available—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours.
 3. **BRING THE BOTTLE—DON'T TRUST IT:** Hand the packaging to ER clinicians so they know a standard urine opiate screen will miss tianeptine AND so they watch for undeclared synthetic cannabinoids or co-ingestions.
 4. **LINK TO ADDICTION CARE BEFORE DISCHARGE:** After acute stabilization, ask about outpatient follow-up, take-home naloxone, and evidence-based options like buprenorphine-naloxone rather than trying to white-knuckle severe withdrawal alone.
 

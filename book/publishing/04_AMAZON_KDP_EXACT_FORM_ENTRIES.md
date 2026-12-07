@@ -4,25 +4,22 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 
 ---
 
-## Live KDP Bookshelf Status (Updated 2026-12-06)
+## Live KDP Bookshelf Status (Updated 2026-12-07)
 
 - **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series; Books #1–#3 attached; series review shown in Bookshelf)
-- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Proof Copy Ordered):**
+- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Proof Copy Ordered Dec 6):**
   - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
-  - **Status:** Tab 1, Tab 2 (`228 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$27.95` list price) **Saved as Draft** (never published).
-  - **Exact KDP Color Print Cost:** **`$6.81` per copy** (+ shipping). **Proof Copy ordered Dec 3 (`#113-6220792-9050620`, arriving Dec 8).** **Do NOT click `Publish Your Paperback Book`** while UVA *Aperio* / UVA Press discussions are active.
+  - **Status:** Dec 6 upload (`228 pp`, `6" × 9"` Standard Color, `$6.81` print cost, `$27.95` list price) **Saved as Draft** (never published). **Note:** Dec 7 safety edits + `survivalCard.subhead` updated local repo PDFs to **`233 pp`** (`$6.97` print cost, wrap `13.0270" × 9.25"`, Cases `009`, `023`, `121` edited) — **re-upload both interior & cover wrap PDFs to KDP Draft before publishing.**
+  - **Proof Copy Ordered Dec 3/6:** `#113-6220792-9050620` (arriving Dec 8). **Do NOT click `Publish Your Paperback Book`** while UVA *Aperio* / UVA Press discussions are active.
 - **Book 2 — Volume I: The Workshop, Backyard & Kitchen (Series Book #1 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `GHX9WPSCV40` · **Assigned Free KDP ISBN:** `979-8-1484-5075-7` (`9798148450757`) · **Series Book #:** `1`
-  - **Status:** Tab 1, Tab 2 (`253 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), and Tab 3 (`$29.95` list price) **Saved as Draft** (withheld from publication pending Dec 9 *Aperio* call).
-  - **Exact KDP Color Print Cost:** **`$7.45` per copy**.
+  - **Status:** Dec 6 upload (`253 pp`, `$7.45` print cost, `$29.95` list price) **Saved as Draft** (withheld from publication pending Dec 9 *Aperio* call). **Dec 7 rebuild:** **`257 pp`** (`$7.58` print cost, wrap `13.0810" × 9.25"`, includes `survivalCard.subhead` + Case `009` rule/card updates) — **re-upload interior & cover wrap before publishing.**
 - **Book 3 — Volume II: Medicine, Emergencies, Outdoors & Wild Venoms (Series Book #2 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `R2364DSYHT0` · **Assigned Free KDP ISBN:** `979-8-1493-2507-8` (`9798149325078`) · **Series Book #:** `2`
-  - **Status:** Uploaded & formatted (`338 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), Tab 3 (`$32.95` list price) **Saved as Draft** (proof-ready; withheld from publication).
-  - **Exact KDP Color Print Cost:** **`$9.62` per copy**.
+  - **Status:** Dec 6 upload (`338 pp`, `$9.62` print cost, `$32.95` list price) **Saved as Draft** (proof-ready; withheld from publication). **Dec 7 rebuild:** **`340 pp`** (`$9.67` print cost, wrap `13.2657" × 9.25"`, includes 7 safety-updated chapters: `023`, `027`, `049`, `051`, `121`, `125`, `126`) — **re-upload interior & cover wrap before publishing.**
 - **Book 4 — Volume III: ER Diagnostic Fakeouts, Silent Organ Traps & Clinical Forensics (Series Book #3 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `REA1TGHD89R` · **Assigned Free KDP ISBN:** `979-8-1493-6051-2` (`9798149360512`) · **Series Book #:** `3`
-  - **Status:** Uploaded & formatted (`371 pp`, `6" × 9"` Standard Color, `0` errors — **Print Previewer Approved**), Tab 3 (`$34.95` list price) **Saved as Draft** (proof-ready; withheld from publication).
-  - **Exact KDP Color Print Cost:** **`$10.46` per copy**.
+  - **Status:** Dec 6 upload (`371 pp`, `$10.46` print cost, `$34.95` list price) **Saved as Draft** (proof-ready; withheld from publication). **Dec 7 rebuild:** **`374 pp`** (`$10.54` print cost, wrap `13.3422" × 9.25"`, includes Case `044` + `survivalCard.subhead`) — **re-upload interior & cover wrap before publishing.**
 - **Book 5 — Volume IV (Pending Weekly KDP Creation Cap Reset):**
   - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
     - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
@@ -48,7 +45,7 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 - **Print Options (Tab 2 — Paperback Content):**
   - **Print ISBN:** *Assign me a free KDP ISBN*
   - **Publication Date:** Leave blank (auto-stamps live date)
-  - **Ink and paper type:** **Standard color interior with white paper** *(critical — gives the $6.76–$10.43 print cost!)*
+  - **Ink and paper type:** **Standard color interior with white paper** *(critical — gives the $6.86–$10.54 print cost!)*
   - **Trim size:** **6 × 9 in (15.24 × 22.86 cm)**
   - **Bleed settings:** **No Bleed (PDF only)**
   - **Paperback cover finish:** **Matte**
@@ -60,16 +57,16 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 
 ---
 
-## BOOK 1 (Start Here to Order a Single $6.81 Full-Color Book!): Flagship 54-Case Edition
+## BOOK 1 (Start Here to Order a Single $6.97 Full-Color Book!): Flagship 54-Case Edition
 
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `The 54 Essential Field Dispatches`
 - **Series:** *(Leave blank for standalone Flagship Edition, or create separate standalone listing)*
 - **Edition Number:** `1`
-- **Interior PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Interior_6x9_Color.pdf` (228 pages)
-- **Cover PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Cover_Wrap_Color.pdf` (`13.0135" × 9.25"`)
-- **Print Cost (Author Copy Price):** **$6.81** (+ shipping)
-- **List Price (`Amazon.com`):** **`$27.95`** (earns **$9.96** royalty per public sale)
+- **Interior PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Interior_6x9_Color.pdf` (233 pages)
+- **Cover PDF to Upload:** `book/kdp/KDP_Flagship_54_Cases_Cover_Wrap_Color.pdf` (`13.0270" × 9.25"`)
+- **Print Cost (Author Copy Price):** **$6.97** (+ shipping)
+- **List Price (`Amazon.com`):** **`$27.95`** (earns **$9.80** royalty per public sale)
 - **7 Search Keyword Boxes (≤50 chars each):**
   1. `emergency medicine true medical stories`
   2. `forensic pathology toxicology case reports`
@@ -101,7 +98,7 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 For Volumes I–IV, click **Add to Series** in KDP Tab 1:
 - **Series Title:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` *(Ordered Series: Volume 1, 2, 3, 4)*
 
-### Volume I (64 Cases · 253 pp · Author Print Cost: **$7.48** · List Price: **`$29.95`**)
+### Volume I (64 Cases · 257 pp · Author Print Cost: **$7.58** · List Price: **`$29.95`**)
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `Volume I: The Workshop, Backyard & Kitchen`
 - **Series Volume:** `1`
@@ -117,7 +114,7 @@ For Volumes I–IV, click **Add to Series** in KDP Tab 1:
 <p>Illustrated throughout in full color with clinical/hazard exhibits, vector mechanism diagrams, WHO/NPDS/Lancet epidemiological context, and tear-out <b>First 60 Seconds</b> survival checklists.</p>
 ```
 
-### Volume II (82 Cases · 338 pp · Author Print Cost: **$9.62** · List Price: **`$32.95`**)
+### Volume II (82 Cases · 340 pp · Author Print Cost: **$9.67** · List Price: **`$32.95`**)
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `Volume II: Medicine Cabinet Roulette & The Trail`
 - **Series Volume:** `2`
@@ -133,7 +130,7 @@ For Volumes I–IV, click **Add to Series** in KDP Tab 1:
 <p>Features full-color clinical/hazard exhibits, vector mechanism diagrams, open-source epidemiological benchmarks, and tear-out <b>First 60 Seconds</b> survival protocols.</p>
 ```
 
-### Volume III (93 Cases · 370 pp · Author Print Cost: **$10.43** · List Price: **`$34.95`**)
+### Volume III (93 Cases · 374 pp · Author Print Cost: **$10.54** · List Price: **`$34.95`**)
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `Volume III: “The First Test Looked Normal”`
 - **Series Volume:** `3`
@@ -149,7 +146,7 @@ For Volumes I–IV, click **Add to Series** in KDP Tab 1:
 <p>Includes full-color radiology/pathology exhibits, vector mechanism blueprints, epidemiological risk profiles, and bedside <b>First 60 Seconds</b> checklists.</p>
 ```
 
-### Volume IV (56 Cases · 226 pp · Author Print Cost: **$6.76** · List Price: **`$27.95`**)
+### Volume IV (56 Cases · 230 pp · Author Print Cost: **$6.86** · List Price: **`$27.95`**)
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `Volume IV: One Medicine: Four-Legged Roommates`
 - **Series Volume:** `4`

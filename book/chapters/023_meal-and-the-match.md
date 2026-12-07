@@ -40,12 +40,12 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 - Do not wait to see if an asthma inhaler or oral antihistamine fixes systemic wheezing plus dizziness—antihistamines cannot rescue collapsing blood pressure.
 
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · EXERCISE ANAPHYLAXIS
-*Stop playing, fire the adrenaline, and keep the victim flat on the floor.*
+*For suspected anaphylaxis, stop activity, use prescribed epinephrine (outer thigh) first, call 911 immediately, and lie flat (on your side if vomiting)—do not wait for hives or rely on inhalers or antihistamines.*
 
-1. **STOP ACTIVITY & INJECT EPINEPHRINE FIRST:** Halt exercise immediately; if a prescribed epinephrine auto-injector is available, inject promptly into the outer thigh—do NOT delay for an inhaler, Benadryl, or hives.
-2. **CALL 911 IMMEDIATELY:** Activate EMS right away (never drive yourself); if two people are present, one injects while the other dials.
-3. **LIE FLAT — DO NOT STAND OR WALK:** Keep the victim supine to prevent fatal empty ventricle syndrome (if breathing is unbearable flat, sit upright with legs stretched flat in front; use recovery position if unconscious and breathing).
-4. **BOOK AN ALLERGIST & BUILD AUTO-INJECTOR MUSCLE MEMORY:** Never treat a 4–6 hour wait window as a universal cure; get individualized allergist testing, check hidden wheat/cofactors (NSAIDs, alcohol), carry prescribed epinephrine, and avoid solo workouts while triggers remain unsettled.
+1. **STOP ACTIVITY & USE PRESCRIBED EPINEPHRINE FIRST:** Halt exercise immediately; for suspected anaphylaxis, use prescribed epinephrine (inject into the outer thigh, or prescribed nasal epinephrine per your action plan)—do NOT wait for hives or rely on an asthma inhaler or antihistamines (repeat after 5+ min if symptoms fail to improve or return before EMS arrives). If no prescribed epinephrine is on hand, call 911 immediately.
+2. **CALL 911 IMMEDIATELY:** Call 911 or emergency rescue right away before calling personal contacts (never drive yourself); if two people are present, one gives epinephrine while the other dials, and seek ER monitoring even if symptoms improve.
+3. **LIE FLAT (SIDE IF VOMITING) — DO NOT STAND OR WALK:** Keep the victim flat on their back (elevate legs if tolerated) to prevent empty ventricle syndrome; turn on their side if vomiting, sit upright only if severe breathing trouble prevents lying flat, and use recovery position if unconscious and breathing.
+4. **GET ALLERGIST FOLLOW-UP & AN ACTION PLAN:** Never treat a 4–6 hour wait window as a universal cure; arrange allergist testing for wheat/cofactors (exercise, NSAIDs, alcohol), carry prescribed epinephrine, and keep a signed AAAAI Anaphylaxis Emergency Action Plan.
 
 ### Autopsy & Clinical Proof Ledger
 
@@ -69,6 +69,8 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 - **Primary Paper:** [Zhao et al. (2026) — Wheat-Dependent Exercise-Induced Anaphylaxis Mimicking Acute Asthma in an Adolescent (Case Reports Immunol · PMID 42775235)](https://pubmed.ncbi.nlm.nih.gov/42775235/)
 - **Free Full Text:** [PubMed Central Open Access Full Text (PMC13596004)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13596004/)
 - **Clinical Cohort:** [Du et al. (2022) — Clinical features and outcomes of patients with wheat-dependent exercise-induced anaphylaxis (PMC9254488)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9254488/)
+- **Clinical Guideline:** [Golden et al. (2024) — Anaphylaxis: A 2023 practice parameter update (Ann Allergy Asthma Immunol · PMID 38103632)](https://pubmed.ncbi.nlm.nih.gov/38103632/)
+- **Action Plan:** [AAAAI Anaphylaxis Emergency Action Plan (American Academy of Allergy, Asthma & Immunology, 4/2026 PDF)](https://www.aaaai.org/Aaaai/media/MediaLibraryRedesign/Conditions%20Treatments/Allergies/Anaphylaxis-Emergency-Action-Plan.pdf)
 - **Podcast Transcript:** [Ep 2286 Verbatim Transcript in Google Drive (6,784 words)](https://drive.google.com/file/d/1ywr48hx1dFJ0WK78TwSKIRUpjbW3KThG/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2286 Audio](https://drive.google.com/file/d/1twB6EcYUf07N12h7qV1bRp0y3atf4JpG/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2286_PREV_949_The_Meal_and_the_Match.m4a)

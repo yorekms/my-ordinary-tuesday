@@ -38,8 +38,8 @@ In a companion series (Amadasi et al., 2025b), a 12-year-old girl’s irregular,
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · OVERDOSE & MIMIC CHECKS
 *Beat invisible street chemistry—and refuse to let an optical mimic ruin an innocent life.*
 
-1. **TREAT SNORING AS APNEA, NEVER SLEEP:** If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone—never sedatives.
-2. **STRIP PATCHES & WASH WITH COOL WATER:** In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and prepare continuous naloxone.
+1. **TREAT SNORING AS APNEA, NEVER SLEEP:** If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone if available—never sedatives.
+2. **STRIP PATCHES & WASH WITH COOL WATER:** In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and alert EMS for repeated or continuous naloxone.
 3. **CHECK CARBON MONOXIDE ON BATHROOM COLLAPSES:** Any unexplained collapse or radiator contact burn in a bathroom with a gas stove or water heater demands immediate evacuation, COHb oximetry, and gas-appliance shutoff.
 4. **INSIST ON SECOND-STEP VERIFICATION:** Demand two-visit photos (2–4 wk apart) before diagnosing bruises on dark skin, CSF/urine/stomach sampling + SAM for 'clean' synthetic deaths, and SEM-EDS/relocation mapping before trusting exotic trace hits.
 

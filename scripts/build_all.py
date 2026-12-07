@@ -1000,7 +1000,8 @@ for part, entries in book_structure:
                     f'<strong>{html_mod.escape(dom_p["headlineNumber"] + " " + dom_p["headlineUnit"])}</strong> — {html_mod.escape(dom_p["demographicSkew"])}{co_line} '
                     f'<span style="font-family:monospace;font-size:10px;color:#70685D;">[{html_mod.escape(dom_p["sourceCitation"])}]</span></div>'
                 )
-            ch.append(f'<div class="card"><div class="kicker">✂ {html_mod.escape(st["survivalCard"]["headline"])}</div><ol>' +
+            sub_p = f'<p style="margin:4px 0 8px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ''
+            ch.append(f'<div class="card"><div class="kicker">✂ {html_mod.escape(st["survivalCard"]["headline"])}</div>{sub_p}<ol>' +
                       ''.join(f'<li><strong>{html_mod.escape(s["action"])}:</strong> {html_mod.escape(s["detail"])}</li>' for s in st['survivalCard']['steps']) +
                       '</ol></div></article>')
             book_html_parts.append('\n'.join(ch))

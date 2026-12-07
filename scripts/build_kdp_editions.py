@@ -512,7 +512,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                 for s in st["survivalCard"]["steps"]
             )
             srcs_short = " · ".join(html_mod.escape(s["label"][:88]) for s in (st.get("sources") or [])[:2])
-            ch_parts.append(f'<div class="card"><div class="ch-kicker">✂ FIRST 60 SECONDS — {html_mod.escape(st["survivalCard"]["headline"])}</div><ol>{steps_li}</ol></div>')
+            sub_html = f'<p style="margin:2px 0 4px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ""
+            ch_parts.append(f'<div class="card"><div class="ch-kicker">✂ FIRST 60 SECONDS — {html_mod.escape(st["survivalCard"]["headline"])}</div>{sub_html}<ol>{steps_li}</ol></div>')
             if srcs_short:
                 ch_parts.append(f'<div class="src-foot"><strong>PRIMARY RECORD:</strong> {srcs_short}</div>')
             ch_parts.append("</article>")

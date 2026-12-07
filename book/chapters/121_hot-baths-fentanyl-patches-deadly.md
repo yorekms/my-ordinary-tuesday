@@ -43,7 +43,7 @@ Peeling off a patch stops fresh drug from entering the sponge; it never wrings o
 *Pull them from the heat, peel the sticker, push Narcan—and never walk away after they wake up.*
 
 1. **CALL 911 & REMOVE FROM HEAT:** Pull an unresponsive person out of a hot bath or away from heating blankets immediately, check breathing, and start rescue breathing/CPR if pulseless or apneic.
-2. **GIVE NALOXONE & CHECK EVERY PATCH SITE:** Administer naloxone (Narcan) right away, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat.
+2. **GIVE NALOXONE IF AVAILABLE & CHECK EVERY PATCH SITE:** Administer naloxone (Narcan) right away if available, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat.
 3. **INSIST ON HOSPITAL OBSERVATION:** Even if naloxone wakes the patient completely, do not let them sleep it off at home—naloxone fades in 60–90 minutes while the skin depot keeps releasing fentanyl for ~17 hours.
 4. **ENFORCE THE NO-HEAT RULE DAILY:** Never wear a fentanyl patch in hot baths, hot tubs, saunas, or under electric blankets, and call your prescriber immediately if a high fever develops.
 

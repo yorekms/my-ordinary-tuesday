@@ -38,7 +38,7 @@ Yet naloxone rescues only the lungs, not the liver or heart. Parent mitragynine 
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · CONCENTRATED KRATOM OVERDOSE OR DISPUTED SCREEN
 *Give naloxone for slow breathing—then hook up an ECG monitor before walking away.*
 
-1. **CALL 911 & GIVE NALOXONE FOR SLOW BREATHING:** Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone (EMS/ER IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative.
+1. **CALL 911 & GIVE NALOXONE IF AVAILABLE FOR SLOW BREATHING:** Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone if available (EMS/ER clinicians use IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative.
 2. **DEMAND CONTINUOUS 12-LEAD ECG MONITORING:** Naloxone reverses apnea in the brainstem but does NOT clear cardiac hERG blockade—tell ER clinicians about kratom use so they monitor for QTc prolongation and Type-1 Brugada arrhythmias.
 3. **DISCLOSE EVERY PRESCRIPTION CO-INGESTION:** Heavy mitragynine jams CYP2D6 and CYP3A4, multiplying blood levels of antidepressants, sedatives, antipsychotics, or other opioids two- to fivefold—give clinicians the full med list.
 4. **CHALLENGE ANY UNCONFIRMED IMMUNOASSAY:** Never accept discipline, firing, or pain-clinic discharge from a single presumptive screen—request confirmatory GC-MS/LC-MS (6-MAM/ATM4G for opiates; dedicated oxycodone panel for pain monitoring).

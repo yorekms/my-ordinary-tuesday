@@ -42,7 +42,7 @@ In snake country, bury two deadly folk habits forever. Never drink alcohol after
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · VENOM SHOCK & SILENT BITES
 *Two EpiPens for clonal mast cells, zero alcohol for adders, zero detours for kraits.*
 
-1. **STING COLLAPSE: EPINEPHRINE INTO OUTER THIGH NOW:** Inject 0.3–0.5 mg IM epinephrine immediately, call 911, lie flat with legs elevated, and repeat at 5 minutes if shock persists—mastocytosis patients must carry TWO injectors.
+1. **STING COLLAPSE: PRESCRIBED EPINEPHRINE INTO OUTER THIGH NOW:** Use prescribed outer-thigh epinephrine immediately (weight-appropriate dose per action plan), call 911, lie flat with legs elevated, and repeat at 5+ minutes if symptoms persist—mastocytosis patients must carry TWO prescribed injectors.
 2. **SCREEN TRYPTASE AFTER SYNCOPAL STINGS:** If you ever fainted or felt severely lightheaded after an insect sting without hives, ask an allergist for baseline serum tryptase (>20 ng/mL = high-risk mast-cell flag) and venom-matched immunotherapy.
 3. **ZERO ALCOHOL AFTER ANY SNAKEBITE:** Skip whiskey, pain-numbing drinks, and 'waiting until morning'—seek hospital observation for airway anaphylaxis and antivenom readiness even after a tiny single-fang bite.
 4. **SEAL ELEVATED BEDS & BYPASS FAITH HEALERS:** In krait country, sleep off the floor under tightly tucked nets; for paired painless pinpricks or drooping eyelids, race straight to an ER equipped for mechanical ventilation and antivenom.

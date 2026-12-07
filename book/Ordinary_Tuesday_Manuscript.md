@@ -5557,7 +5557,7 @@ His routine hospital urine amphetamine screen came back stone-cold negative; onl
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · METABOLIC & DESIGNER-DRUG RESCUE
 *Treat the crashing physiology—never wait for a blind urine strip.*
 
-1. **DIABETIC SEIZURE: GLUCAGON, NEVER INSULIN:** Never inject insulin or force food into a seizing mouth—give intranasal glucagon (3 mg) or IM glucagon (1 mg) immediately and call 911 for IV dextrose.
+1. **DIABETIC SEIZURE: PRESCRIBED GLUCAGON, NEVER INSULIN:** Never inject insulin or force food into a seizing mouth—call 911 immediately and use prescribed intranasal or IM glucagon if available per device instructions while awaiting EMS/IV dextrose.
 2. **METH BELLY PAIN: STAT CTA & LACTATE:** Order biphasic abdominal CT angiography and serum lactate immediately; rescue pre-infarction NOMI with aggressive IV crystalloids and intra-arterial papaverine/PGE1—or urgent resection if necrotic.
 3. **SKIP FOMEPIZOLE IN IPA; VENTILATE 2m2b:** For pure isopropanol (ketones + osmolar gap, normal pH), support airway and dialyze if severe—never block ADH with fomepizole; for 0.00-ethanol 2m2b coma, prepare for 24–48 h ICU ventilation.
 4. **2C-B STORM: NO SUCCINYLCHOLINE, GUARD DAY 5:** Cool aggressively (<38 °C), push benzodiazepines and cyproheptadine, intubate ONLY with non-depolarizing paralytics (never succinylcholine at high CK), and maintain isotonic/hypertonic neuro-ICU watch through Day 7.
@@ -5628,7 +5628,7 @@ First-trimester pregnancy hides even better behind triage stereotypes. In a 2021
 *Act on the silent mechanics—never wait for a cough, hive, or external bleed.*
 
 1. **TODDLER COLLAPSE: BACK BLOWS & MAGILL FORCEPS:** Ban clear push pins below 6 feet; deliver 5 back blows + 5 chest/abdominal thrusts immediately, inspect under direct/video laryngoscopy with Magill forceps ready, and pass an NG tube before ever needling a post-feed infant chest.
-2. **ANAPHYLAXIS: OUTER-THIGH EPI & LEGS UP:** Scrape honeybee stingers sideways in <15 seconds, inject 0.3–0.5 mg IM epinephrine into the outer thigh immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest.
+2. **ANAPHYLAXIS: PRESCRIBED OUTER-THIGH EPI & LEGS UP:** Call 911, scrape honeybee stingers sideways in <15 seconds, use prescribed outer-thigh epinephrine immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest.
 3. **WOODY PREGNANT BELLY: DIRECT TO SURGERY:** Bypass intermediate clinics for a board-hard painful third-trimester uterus even with zero vaginal bleeding—go straight to an operating theater with blood bank, tranexamic acid (1 g IV), and massive transfusion.
 4. **DYSPNEIC TEEN: β-hCG + SpO₂ + RV POCUS:** Never stamp 'anxiety' on acute shortness of breath before running pregnancy testing, oximetry, and bedside right-ventricle ultrasound; in massive pregnancy PE arrest, do not withhold systemic thrombolysis.
 
@@ -6266,7 +6266,7 @@ Peeling off a patch stops fresh drug from entering the sponge; it never wrings o
 *Pull them from the heat, peel the sticker, push Narcan—and never walk away after they wake up.*
 
 1. **CALL 911 & REMOVE FROM HEAT:** Pull an unresponsive person out of a hot bath or away from heating blankets immediately, check breathing, and start rescue breathing/CPR if pulseless or apneic.
-2. **GIVE NALOXONE & CHECK EVERY PATCH SITE:** Administer naloxone (Narcan) right away, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat.
+2. **GIVE NALOXONE IF AVAILABLE & CHECK EVERY PATCH SITE:** Administer naloxone (Narcan) right away if available, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat.
 3. **INSIST ON HOSPITAL OBSERVATION:** Even if naloxone wakes the patient completely, do not let them sleep it off at home—naloxone fades in 60–90 minutes while the skin depot keeps releasing fentanyl for ~17 hours.
 4. **ENFORCE THE NO-HEAT RULE DAILY:** Never wear a fentanyl patch in hot baths, hot tubs, saunas, or under electric blankets, and call your prescriber immediately if a high fever develops.
 
@@ -6555,7 +6555,7 @@ Science also marks what remains unseen: no experimental cryo-EM structure shows 
 *Treat the breathing in front of you—never the marketing label on the bottle.*
 
 1. **CALL 911 & CHECK BREATHING FIRST:** If someone is hard to wake, taking fewer than 8–10 slow breaths a minute, or showing pinpoint pupils, summon EMS immediately and open/support the airway.
-2. **GIVE NALOXONE & WATCH FOR RE-SEDATION:** Administer intranasal or IM naloxone immediately—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours.
+2. **GIVE NALOXONE IF AVAILABLE & WATCH FOR RE-SEDATION:** Administer intranasal or IM naloxone immediately if available—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours.
 3. **BRING THE BOTTLE—DON'T TRUST IT:** Hand the packaging to ER clinicians so they know a standard urine opiate screen will miss tianeptine AND so they watch for undeclared synthetic cannabinoids or co-ingestions.
 4. **LINK TO ADDICTION CARE BEFORE DISCHARGE:** After acute stabilization, ask about outpatient follow-up, take-home naloxone, and evidence-based options like buprenorphine-naloxone rather than trying to white-knuckle severe withdrawal alone.
 
@@ -6624,7 +6624,7 @@ Yet naloxone rescues only the lungs, not the liver or heart. Parent mitragynine 
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · CONCENTRATED KRATOM OVERDOSE OR DISPUTED SCREEN
 *Give naloxone for slow breathing—then hook up an ECG monitor before walking away.*
 
-1. **CALL 911 & GIVE NALOXONE FOR SLOW BREATHING:** Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone (EMS/ER IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative.
+1. **CALL 911 & GIVE NALOXONE IF AVAILABLE FOR SLOW BREATHING:** Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone if available (EMS/ER clinicians use IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative.
 2. **DEMAND CONTINUOUS 12-LEAD ECG MONITORING:** Naloxone reverses apnea in the brainstem but does NOT clear cardiac hERG blockade—tell ER clinicians about kratom use so they monitor for QTc prolongation and Type-1 Brugada arrhythmias.
 3. **DISCLOSE EVERY PRESCRIPTION CO-INGESTION:** Heavy mitragynine jams CYP2D6 and CYP3A4, multiplying blood levels of antidepressants, sedatives, antipsychotics, or other opioids two- to fivefold—give clinicians the full med list.
 4. **CHALLENGE ANY UNCONFIRMED IMMUNOASSAY:** Never accept discipline, firing, or pain-clinic discharge from a single presumptive screen—request confirmatory GC-MS/LC-MS (6-MAM/ATM4G for opiates; dedicated oxycodone panel for pain monitoring).
@@ -8355,12 +8355,12 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 - Do not wait to see if an asthma inhaler or oral antihistamine fixes systemic wheezing plus dizziness—antihistamines cannot rescue collapsing blood pressure.
 
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · EXERCISE ANAPHYLAXIS
-*Stop playing, fire the adrenaline, and keep the victim flat on the floor.*
+*For suspected anaphylaxis, stop activity, use prescribed epinephrine (outer thigh) first, call 911 immediately, and lie flat (on your side if vomiting)—do not wait for hives or rely on inhalers or antihistamines.*
 
-1. **STOP ACTIVITY & INJECT EPINEPHRINE FIRST:** Halt exercise immediately; if a prescribed epinephrine auto-injector is available, inject promptly into the outer thigh—do NOT delay for an inhaler, Benadryl, or hives.
-2. **CALL 911 IMMEDIATELY:** Activate EMS right away (never drive yourself); if two people are present, one injects while the other dials.
-3. **LIE FLAT — DO NOT STAND OR WALK:** Keep the victim supine to prevent fatal empty ventricle syndrome (if breathing is unbearable flat, sit upright with legs stretched flat in front; use recovery position if unconscious and breathing).
-4. **BOOK AN ALLERGIST & BUILD AUTO-INJECTOR MUSCLE MEMORY:** Never treat a 4–6 hour wait window as a universal cure; get individualized allergist testing, check hidden wheat/cofactors (NSAIDs, alcohol), carry prescribed epinephrine, and avoid solo workouts while triggers remain unsettled.
+1. **STOP ACTIVITY & USE PRESCRIBED EPINEPHRINE FIRST:** Halt exercise immediately; for suspected anaphylaxis, use prescribed epinephrine (inject into the outer thigh, or prescribed nasal epinephrine per your action plan)—do NOT wait for hives or rely on an asthma inhaler or antihistamines (repeat after 5+ min if symptoms fail to improve or return before EMS arrives). If no prescribed epinephrine is on hand, call 911 immediately.
+2. **CALL 911 IMMEDIATELY:** Call 911 or emergency rescue right away before calling personal contacts (never drive yourself); if two people are present, one gives epinephrine while the other dials, and seek ER monitoring even if symptoms improve.
+3. **LIE FLAT (SIDE IF VOMITING) — DO NOT STAND OR WALK:** Keep the victim flat on their back (elevate legs if tolerated) to prevent empty ventricle syndrome; turn on their side if vomiting, sit upright only if severe breathing trouble prevents lying flat, and use recovery position if unconscious and breathing.
+4. **GET ALLERGIST FOLLOW-UP & AN ACTION PLAN:** Never treat a 4–6 hour wait window as a universal cure; arrange allergist testing for wheat/cofactors (exercise, NSAIDs, alcohol), carry prescribed epinephrine, and keep a signed AAAAI Anaphylaxis Emergency Action Plan.
 
 ### Autopsy & Clinical Proof Ledger
 
@@ -8384,6 +8384,8 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 - **Primary Paper:** [Zhao et al. (2026) — Wheat-Dependent Exercise-Induced Anaphylaxis Mimicking Acute Asthma in an Adolescent (Case Reports Immunol · PMID 42775235)](https://pubmed.ncbi.nlm.nih.gov/42775235/)
 - **Free Full Text:** [PubMed Central Open Access Full Text (PMC13596004)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13596004/)
 - **Clinical Cohort:** [Du et al. (2022) — Clinical features and outcomes of patients with wheat-dependent exercise-induced anaphylaxis (PMC9254488)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9254488/)
+- **Clinical Guideline:** [Golden et al. (2024) — Anaphylaxis: A 2023 practice parameter update (Ann Allergy Asthma Immunol · PMID 38103632)](https://pubmed.ncbi.nlm.nih.gov/38103632/)
+- **Action Plan:** [AAAAI Anaphylaxis Emergency Action Plan (American Academy of Allergy, Asthma & Immunology, 4/2026 PDF)](https://www.aaaai.org/Aaaai/media/MediaLibraryRedesign/Conditions%20Treatments/Allergies/Anaphylaxis-Emergency-Action-Plan.pdf)
 - **Podcast Transcript:** [Ep 2286 Verbatim Transcript in Google Drive (6,784 words)](https://drive.google.com/file/d/1ywr48hx1dFJ0WK78TwSKIRUpjbW3KThG/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2286 Audio](https://drive.google.com/file/d/1twB6EcYUf07N12h7qV1bRp0y3atf4JpG/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-one-medicine/Ep2286_PREV_949_The_Meal_and_the_Match.m4a)
@@ -8650,7 +8652,7 @@ In snake country, bury two deadly folk habits forever. Never drink alcohol after
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · VENOM SHOCK & SILENT BITES
 *Two EpiPens for clonal mast cells, zero alcohol for adders, zero detours for kraits.*
 
-1. **STING COLLAPSE: EPINEPHRINE INTO OUTER THIGH NOW:** Inject 0.3–0.5 mg IM epinephrine immediately, call 911, lie flat with legs elevated, and repeat at 5 minutes if shock persists—mastocytosis patients must carry TWO injectors.
+1. **STING COLLAPSE: PRESCRIBED EPINEPHRINE INTO OUTER THIGH NOW:** Use prescribed outer-thigh epinephrine immediately (weight-appropriate dose per action plan), call 911, lie flat with legs elevated, and repeat at 5+ minutes if symptoms persist—mastocytosis patients must carry TWO prescribed injectors.
 2. **SCREEN TRYPTASE AFTER SYNCOPAL STINGS:** If you ever fainted or felt severely lightheaded after an insect sting without hives, ask an allergist for baseline serum tryptase (>20 ng/mL = high-risk mast-cell flag) and venom-matched immunotherapy.
 3. **ZERO ALCOHOL AFTER ANY SNAKEBITE:** Skip whiskey, pain-numbing drinks, and 'waiting until morning'—seek hospital observation for airway anaphylaxis and antivenom readiness even after a tiny single-fang bite.
 4. **SEAL ELEVATED BEDS & BYPASS FAITH HEALERS:** In krait country, sleep off the floor under tightly tucked nets; for paired painless pinpricks or drooping eyelids, race straight to an ER equipped for mechanical ventilation and antivenom.
@@ -11455,8 +11457,8 @@ In a companion series (Amadasi et al., 2025b), a 12-year-old girl’s irregular,
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · OVERDOSE & MIMIC CHECKS
 *Beat invisible street chemistry—and refuse to let an optical mimic ruin an innocent life.*
 
-1. **TREAT SNORING AS APNEA, NEVER SLEEP:** If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone—never sedatives.
-2. **STRIP PATCHES & WASH WITH COOL WATER:** In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and prepare continuous naloxone.
+1. **TREAT SNORING AS APNEA, NEVER SLEEP:** If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone if available—never sedatives.
+2. **STRIP PATCHES & WASH WITH COOL WATER:** In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and alert EMS for repeated or continuous naloxone.
 3. **CHECK CARBON MONOXIDE ON BATHROOM COLLAPSES:** Any unexplained collapse or radiator contact burn in a bathroom with a gas stove or water heater demands immediate evacuation, COHb oximetry, and gas-appliance shutoff.
 4. **INSIST ON SECOND-STEP VERIFICATION:** Demand two-visit photos (2–4 wk apart) before diagnosing bruises on dark skin, CSF/urine/stomach sampling + SAM for 'clean' synthetic deaths, and SEM-EDS/relocation mapping before trusting exotic trace hits.
 

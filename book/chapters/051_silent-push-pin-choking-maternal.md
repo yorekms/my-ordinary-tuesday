@@ -39,7 +39,7 @@ First-trimester pregnancy hides even better behind triage stereotypes. In a 2021
 *Act on the silent mechanics—never wait for a cough, hive, or external bleed.*
 
 1. **TODDLER COLLAPSE: BACK BLOWS & MAGILL FORCEPS:** Ban clear push pins below 6 feet; deliver 5 back blows + 5 chest/abdominal thrusts immediately, inspect under direct/video laryngoscopy with Magill forceps ready, and pass an NG tube before ever needling a post-feed infant chest.
-2. **ANAPHYLAXIS: OUTER-THIGH EPI & LEGS UP:** Scrape honeybee stingers sideways in <15 seconds, inject 0.3–0.5 mg IM epinephrine into the outer thigh immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest.
+2. **ANAPHYLAXIS: PRESCRIBED OUTER-THIGH EPI & LEGS UP:** Call 911, scrape honeybee stingers sideways in <15 seconds, use prescribed outer-thigh epinephrine immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest.
 3. **WOODY PREGNANT BELLY: DIRECT TO SURGERY:** Bypass intermediate clinics for a board-hard painful third-trimester uterus even with zero vaginal bleeding—go straight to an operating theater with blood bank, tranexamic acid (1 g IV), and massive transfusion.
 4. **DYSPNEIC TEEN: β-hCG + SpO₂ + RV POCUS:** Never stamp 'anxiety' on acute shortness of breath before running pregnancy testing, oximetry, and bedside right-ventricle ultrasound; in massive pregnancy PE arrest, do not withhold systemic thrombolysis.
 

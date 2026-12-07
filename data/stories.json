@@ -2809,23 +2809,23 @@
     ],
     "survivalCard": {
       "headline": "FIRST 60 SECONDS · EXERCISE ANAPHYLAXIS",
-      "subhead": "Stop playing, fire the adrenaline, and keep the victim flat on the floor.",
+      "subhead": "For suspected anaphylaxis, stop activity, use prescribed epinephrine (outer thigh) first, call 911 immediately, and lie flat (on your side if vomiting)—do not wait for hives or rely on inhalers or antihistamines.",
       "steps": [
         {
-          "action": "STOP ACTIVITY & INJECT EPINEPHRINE FIRST",
-          "detail": "Halt exercise immediately; if a prescribed epinephrine auto-injector is available, inject promptly into the outer thigh—do NOT delay for an inhaler, Benadryl, or hives."
+          "action": "STOP ACTIVITY & USE PRESCRIBED EPINEPHRINE FIRST",
+          "detail": "Halt exercise immediately; for suspected anaphylaxis, use prescribed epinephrine (inject into the outer thigh, or prescribed nasal epinephrine per your action plan)—do NOT wait for hives or rely on an asthma inhaler or antihistamines (repeat after 5+ min if symptoms fail to improve or return before EMS arrives). If no prescribed epinephrine is on hand, call 911 immediately."
         },
         {
           "action": "CALL 911 IMMEDIATELY",
-          "detail": "Activate EMS right away (never drive yourself); if two people are present, one injects while the other dials."
+          "detail": "Call 911 or emergency rescue right away before calling personal contacts (never drive yourself); if two people are present, one gives epinephrine while the other dials, and seek ER monitoring even if symptoms improve."
         },
         {
-          "action": "LIE FLAT — DO NOT STAND OR WALK",
-          "detail": "Keep the victim supine to prevent fatal empty ventricle syndrome (if breathing is unbearable flat, sit upright with legs stretched flat in front; use recovery position if unconscious and breathing)."
+          "action": "LIE FLAT (SIDE IF VOMITING) — DO NOT STAND OR WALK",
+          "detail": "Keep the victim flat on their back (elevate legs if tolerated) to prevent empty ventricle syndrome; turn on their side if vomiting, sit upright only if severe breathing trouble prevents lying flat, and use recovery position if unconscious and breathing."
         },
         {
-          "action": "BOOK AN ALLERGIST & BUILD AUTO-INJECTOR MUSCLE MEMORY",
-          "detail": "Never treat a 4–6 hour wait window as a universal cure; get individualized allergist testing, check hidden wheat/cofactors (NSAIDs, alcohol), carry prescribed epinephrine, and avoid solo workouts while triggers remain unsettled."
+          "action": "GET ALLERGIST FOLLOW-UP & AN ACTION PLAN",
+          "detail": "Never treat a 4–6 hour wait window as a universal cure; arrange allergist testing for wheat/cofactors (exercise, NSAIDs, alcohol), carry prescribed epinephrine, and keep a signed AAAAI Anaphylaxis Emergency Action Plan."
         }
       ]
     },
@@ -2844,6 +2844,16 @@
         "type": "Clinical Cohort",
         "label": "Du et al. (2022) — Clinical features and outcomes of patients with wheat-dependent exercise-induced anaphylaxis (PMC9254488)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9254488/"
+      },
+      {
+        "type": "Clinical Guideline",
+        "label": "Golden et al. (2024) — Anaphylaxis: A 2023 practice parameter update (Ann Allergy Asthma Immunol · PMID 38103632)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38103632/"
+      },
+      {
+        "type": "Action Plan",
+        "label": "AAAAI Anaphylaxis Emergency Action Plan (American Academy of Allergy, Asthma & Immunology, 4/2026 PDF)",
+        "url": "https://www.aaaai.org/Aaaai/media/MediaLibraryRedesign/Conditions%20Treatments/Allergies/Anaphylaxis-Emergency-Action-Plan.pdf"
       },
       {
         "type": "Podcast Transcript",
@@ -3313,8 +3323,8 @@
       "subhead": "Two EpiPens for clonal mast cells, zero alcohol for adders, zero detours for kraits.",
       "steps": [
         {
-          "action": "STING COLLAPSE: EPINEPHRINE INTO OUTER THIGH NOW",
-          "detail": "Inject 0.3–0.5 mg IM epinephrine immediately, call 911, lie flat with legs elevated, and repeat at 5 minutes if shock persists—mastocytosis patients must carry TWO injectors."
+          "action": "STING COLLAPSE: PRESCRIBED EPINEPHRINE INTO OUTER THIGH NOW",
+          "detail": "Use prescribed outer-thigh epinephrine immediately (weight-appropriate dose per action plan), call 911, lie flat with legs elevated, and repeat at 5+ minutes if symptoms persist—mastocytosis patients must carry TWO prescribed injectors."
         },
         {
           "action": "SCREEN TRYPTASE AFTER SYNCOPAL STINGS",
@@ -5439,11 +5449,11 @@
       "steps": [
         {
           "action": "TREAT SNORING AS APNEA, NEVER SLEEP",
-          "detail": "If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone—never sedatives."
+          "detail": "If someone snores heavily or slows breathing after vaping or using online powders, call 911, start rescue ventilation, and give escalating high-dose naloxone if available—never sedatives."
         },
         {
           "action": "STRIP PATCHES & WASH WITH COOL WATER",
-          "detail": "In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and prepare continuous naloxone."
+          "detail": "In unexplained opioid arrest, check beneath clothing for clear fentanyl patches (which outlast bolus naloxone), peel all off wearing gloves, wash with cool water + soap, and alert EMS for repeated or continuous naloxone."
         },
         {
           "action": "CHECK CARBON MONOXIDE ON BATHROOM COLLAPSES",
@@ -6079,8 +6089,8 @@
       "subhead": "Treat the crashing physiology—never wait for a blind urine strip.",
       "steps": [
         {
-          "action": "DIABETIC SEIZURE: GLUCAGON, NEVER INSULIN",
-          "detail": "Never inject insulin or force food into a seizing mouth—give intranasal glucagon (3 mg) or IM glucagon (1 mg) immediately and call 911 for IV dextrose."
+          "action": "DIABETIC SEIZURE: PRESCRIBED GLUCAGON, NEVER INSULIN",
+          "detail": "Never inject insulin or force food into a seizing mouth—call 911 immediately and use prescribed intranasal or IM glucagon if available per device instructions while awaiting EMS/IV dextrose."
         },
         {
           "action": "METH BELLY PAIN: STAT CTA & LACTATE",
@@ -6339,8 +6349,8 @@
           "detail": "Ban clear push pins below 6 feet; deliver 5 back blows + 5 chest/abdominal thrusts immediately, inspect under direct/video laryngoscopy with Magill forceps ready, and pass an NG tube before ever needling a post-feed infant chest."
         },
         {
-          "action": "ANAPHYLAXIS: OUTER-THIGH EPI & LEGS UP",
-          "detail": "Scrape honeybee stingers sideways in <15 seconds, inject 0.3–0.5 mg IM epinephrine into the outer thigh immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest."
+          "action": "ANAPHYLAXIS: PRESCRIBED OUTER-THIGH EPI & LEGS UP",
+          "detail": "Call 911, scrape honeybee stingers sideways in <15 seconds, use prescribed outer-thigh epinephrine immediately (skip oral antihistamines), and keep the patient flat with legs elevated to prevent empty-ventricle arrest."
         },
         {
           "action": "WOODY PREGNANT BELLY: DIRECT TO SURGERY",
@@ -15173,8 +15183,8 @@
           "detail": "Pull an unresponsive person out of a hot bath or away from heating blankets immediately, check breathing, and start rescue breathing/CPR if pulseless or apneic."
         },
         {
-          "action": "GIVE NALOXONE & CHECK EVERY PATCH SITE",
-          "detail": "Administer naloxone (Narcan) right away, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat."
+          "action": "GIVE NALOXONE IF AVAILABLE & CHECK EVERY PATCH SITE",
+          "detail": "Administer naloxone (Narcan) right away if available, inspect shoulders, chest, back, and arms for clear patches, peel every patch off safely (avoid skin contact), and wash the skin with cool water—never hot water or heat."
         },
         {
           "action": "INSIST ON HOSPITAL OBSERVATION",
@@ -15676,8 +15686,8 @@
           "detail": "If someone is hard to wake, taking fewer than 8–10 slow breaths a minute, or showing pinpoint pupils, summon EMS immediately and open/support the airway."
         },
         {
-          "action": "GIVE NALOXONE & WATCH FOR RE-SEDATION",
-          "detail": "Administer intranasal or IM naloxone immediately—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours."
+          "action": "GIVE NALOXONE IF AVAILABLE & WATCH FOR RE-SEDATION",
+          "detail": "Administer intranasal or IM naloxone immediately if available—it competitively reverses tianeptine at µ-opioid receptors—and stay with EMS because the active MC5 metabolite lingers for hours."
         },
         {
           "action": "BRING THE BOTTLE—DON'T TRUST IT",
@@ -15800,8 +15810,8 @@
       "subhead": "Give naloxone for slow breathing—then hook up an ECG monitor before walking away.",
       "steps": [
         {
-          "action": "CALL 911 & GIVE NALOXONE FOR SLOW BREATHING",
-          "detail": "Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone (EMS/ER IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative."
+          "action": "CALL 911 & GIVE NALOXONE IF AVAILABLE FOR SLOW BREATHING",
+          "detail": "Pinpoint pupils, unresponsiveness, or slow shallow breathing after kratom tablets or shots is a µ-opioid emergency—administer naloxone if available (EMS/ER clinicians use IV 0.4–2.0 mg titrated) even if a quick opiate screen is negative."
         },
         {
           "action": "DEMAND CONTINUOUS 12-LEAD ECG MONITORING",

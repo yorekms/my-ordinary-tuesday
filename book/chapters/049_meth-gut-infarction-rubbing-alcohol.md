@@ -38,7 +38,7 @@ His routine hospital urine amphetamine screen came back stone-cold negative; onl
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · METABOLIC & DESIGNER-DRUG RESCUE
 *Treat the crashing physiology—never wait for a blind urine strip.*
 
-1. **DIABETIC SEIZURE: GLUCAGON, NEVER INSULIN:** Never inject insulin or force food into a seizing mouth—give intranasal glucagon (3 mg) or IM glucagon (1 mg) immediately and call 911 for IV dextrose.
+1. **DIABETIC SEIZURE: PRESCRIBED GLUCAGON, NEVER INSULIN:** Never inject insulin or force food into a seizing mouth—call 911 immediately and use prescribed intranasal or IM glucagon if available per device instructions while awaiting EMS/IV dextrose.
 2. **METH BELLY PAIN: STAT CTA & LACTATE:** Order biphasic abdominal CT angiography and serum lactate immediately; rescue pre-infarction NOMI with aggressive IV crystalloids and intra-arterial papaverine/PGE1—or urgent resection if necrotic.
 3. **SKIP FOMEPIZOLE IN IPA; VENTILATE 2m2b:** For pure isopropanol (ketones + osmolar gap, normal pH), support airway and dialyze if severe—never block ADH with fomepizole; for 0.00-ethanol 2m2b coma, prepare for 24–48 h ICU ventilation.
 4. **2C-B STORM: NO SUCCINYLCHOLINE, GUARD DAY 5:** Cool aggressively (<38 °C), push benzodiazepines and cyproheptadine, intubate ONLY with non-depolarizing paralytics (never succinylcholine at high CK), and maintain isotonic/hypertonic neuro-ICU watch through Day 7.
