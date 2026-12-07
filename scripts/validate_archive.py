@@ -52,6 +52,18 @@ def main():
         crlf = len(txt.replace("\n", "\r\n"))
         assert crlf < 16384, f"{fn} exceeds 16,384 CRLF limit: {crlf}"
 
+    for ga_fn in (
+        "index.html",
+        "story.html",
+        "cards.html",
+        "poster.html",
+        "carrd/embed.js",
+        "carrd/carrd_embed.html",
+        "carrd/carrd_dynamic_embed.html",
+    ):
+        ga_txt = (ROOT / ga_fn).read_text(encoding="utf-8")
+        assert "G-EJ2SRH8M0G" in ga_txt and "GTM-PSHWV3TC" in ga_txt, f"{ga_fn} missing G-EJ2SRH8M0G / GTM-PSHWV3TC"
+
     img_count = 0
     for sl, ex in exhibits["stories"].items():
         figs = ex.get("clinicalFigures") or []

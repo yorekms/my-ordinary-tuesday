@@ -226,9 +226,18 @@ carrd_css = (
     '@media(max-width:600px){#otg .in{padding:18px 14px 0}#otg .gr{grid-template-columns:1fr}#otg .sr{width:100%}}'
 )
 
+carrd_ga_boot = (
+    'try{if(location.hostname!=="127.0.0.1"&&location.hostname!=="localhost"&&typeof window.gtag!=="function"){'
+    'window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments);};'
+    'var _gs=document.createElement("script");_gs.async=true;_gs.src="https://www.googletagmanager.com/gtm.js?id=GTM-PSHWV3TC";'
+    '(document.head||document.documentElement).appendChild(_gs);'
+    'window.gtag("js",new Date());window.gtag("config","G-EJ2SRH8M0G",{hub:"ordinary-tuesday"});}}catch(_e){}'
+)
+
 carrd_js = (
     '(function(){'
-    f'var R={json.dumps(reader_base)},P={json.dumps(proxy_base)},G={json.dumps(GH_PREFIX)},D="https://drive.google.com/file/d/",ST={json.dumps(studio_url)};'
+    + carrd_ga_boot
+    + f'var R={json.dumps(reader_base)},P={json.dumps(proxy_base)},G={json.dumps(GH_PREFIX)},D="https://drive.google.com/file/d/",ST={json.dumps(studio_url)};'
     f'var PARTS={json.dumps(part_meta_compact, ensure_ascii=False, separators=(",", ":"))},CASES={json.dumps(showcase_cases, ensure_ascii=False, separators=(",", ":"))};'
     'var $=function(i){return document.getElementById(i);},E=function(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");};'
     'var bar=$("otg-b"),grid=$("otg-g"),flt="all";'
@@ -330,6 +339,7 @@ dynamic_embed = f"""<style>{carrd_css}</style>
 </div>
 <script>
 (function(){{
+  {carrd_ga_boot}
   var R={json.dumps(reader_base)},P={json.dumps(proxy_base)},ST={json.dumps(studio_url)};
   var SH={{"garage":"Garage & Yard","kitchen":"Kitchen","medicine":"Med Cabinet","outdoors":"Outdoors","hospital":"ER Fakeouts","pets":"Pets"}};
   var $=function(i){{return document.getElementById(i);}},E=function(s){{return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}};
@@ -427,6 +437,18 @@ embed_js_code = (
     '  "use strict";\n'
     '  if (window.__OTG_MOUNTED__) return;\n'
     '  window.__OTG_MOUNTED__ = true;\n'
+    '  try {\n'
+    '    if (location.hostname !== "127.0.0.1" && location.hostname !== "localhost" && typeof window.gtag !== "function") {\n'
+    '      window.dataLayer = window.dataLayer || [];\n'
+    '      window.gtag = function () { window.dataLayer.push(arguments); };\n'
+    '      var _gs = document.createElement("script");\n'
+    '      _gs.async = true;\n'
+    '      _gs.src = "https://www.googletagmanager.com/gtm.js?id=GTM-PSHWV3TC";\n'
+    '      (document.head || document.documentElement).appendChild(_gs);\n'
+    '      window.gtag("js", new Date());\n'
+    '      window.gtag("config", "G-EJ2SRH8M0G", { hub: "ordinary-tuesday" });\n'
+    '    }\n'
+    '  } catch (_e) {}\n'
     '  var curScript = document.currentScript;\n'
     f'  var R={json.dumps(reader_base)},P={json.dumps(proxy_base)},ST={json.dumps(studio_url)};\n'
     '  var SH={"garage":"Garage & Yard","kitchen":"Kitchen","medicine":"Med Cabinet","outdoors":"Outdoors","hospital":"ER Fakeouts","pets":"Pets"};\n'
