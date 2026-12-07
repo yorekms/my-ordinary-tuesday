@@ -7,19 +7,19 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 ## Live KDP Bookshelf Status (Updated 2026-12-07)
 
 - **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series; Books #1–#3 attached; series review shown in Bookshelf)
-- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Proof Copy Ordered Dec 6):**
+- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Dec 7 Safety Update Uploaded):**
   - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
-  - **Status:** Dec 6 upload (`228 pp`, `6" × 9"` Standard Color, `$6.81` print cost, `$27.95` list price) **Saved as Draft** (never published). **Note:** Dec 7 safety edits + `survivalCard.subhead` updated local repo PDFs to **`233 pp`** (`$6.97` print cost, wrap `13.0270" × 9.25"`, Cases `009`, `023`, `121` edited) — **re-upload both interior & cover wrap PDFs to KDP Draft before publishing.**
-  - **Proof Copy Ordered Dec 3/6:** `#113-6220792-9050620` (arriving Dec 8). **Do NOT click `Publish Your Paperback Book`** while UVA *Aperio* / UVA Press discussions are active.
+  - **Status:** Dec 7 safety-updated Interior + Cover Wrap uploaded (`233 pp`, `6" × 9"` Standard Color, `0` Quality Check issues — **Print Previewer Approved**), Tab 3 (`$27.95` list price, `$6.94` exact KDP printing cost, `$9.83` royalty) **Saved as Draft** (never published).
+  - **Prior Proof Copy Order (Dec 3/6):** `#113-6220792-9050620` (printed from earlier `228 pp` file before Dec 7 safety edits; arriving Dec 8). **Do NOT click `Publish Your Paperback Book`** while UVA *Aperio* / UVA Press discussions are active.
 - **Book 2 — Volume I: The Workshop, Backyard & Kitchen (Series Book #1 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `GHX9WPSCV40` · **Assigned Free KDP ISBN:** `979-8-1484-5075-7` (`9798148450757`) · **Series Book #:** `1`
-  - **Status:** Dec 6 upload (`253 pp`, `$7.45` print cost, `$29.95` list price) **Saved as Draft** (withheld from publication pending Dec 9 *Aperio* call). **Dec 7 rebuild:** **`257 pp`** (`$7.58` print cost, wrap `13.0810" × 9.25"`, includes `survivalCard.subhead` + Case `009` rule/card updates) — **re-upload interior & cover wrap before publishing.**
+  - **Status:** Dec 7 safety-updated Interior + Cover Wrap uploaded (`257 pp`, `6" × 9"` Standard Color, `0` Quality Check issues — **Print Previewer Approved**), Tab 3 (`$29.95` list price, `$7.55` exact KDP printing cost) **Saved as Draft** (withheld from publication pending Dec 9 *Aperio* call).
 - **Book 3 — Volume II: Medicine, Emergencies, Outdoors & Wild Venoms (Series Book #2 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `R2364DSYHT0` · **Assigned Free KDP ISBN:** `979-8-1493-2507-8` (`9798149325078`) · **Series Book #:** `2`
-  - **Status:** Dec 6 upload (`338 pp`, `$9.62` print cost, `$32.95` list price) **Saved as Draft** (proof-ready; withheld from publication). **Dec 7 rebuild:** **`340 pp`** (`$9.67` print cost, wrap `13.2657" × 9.25"`, includes 7 safety-updated chapters: `023`, `027`, `049`, `051`, `121`, `125`, `126`) — **re-upload interior & cover wrap before publishing.**
+  - **Status:** Dec 7 safety-updated Interior + Cover Wrap uploaded (`340 pp`, `6" × 9"` Standard Color, `0` Quality Check issues — **Print Previewer Approved**), Tab 3 (`$32.95` list price) **Saved as Draft** (withheld from publication; includes Cases `023`, `027`, `049`, `051`, `121`, `125`, `126`).
 - **Book 4 — Volume III: ER Diagnostic Fakeouts, Silent Organ Traps & Clinical Forensics (Series Book #3 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `REA1TGHD89R` · **Assigned Free KDP ISBN:** `979-8-1493-6051-2` (`9798149360512`) · **Series Book #:** `3`
-  - **Status:** Dec 6 upload (`371 pp`, `$10.46` print cost, `$34.95` list price) **Saved as Draft** (proof-ready; withheld from publication). **Dec 7 rebuild:** **`374 pp`** (`$10.54` print cost, wrap `13.3422" × 9.25"`, includes Case `044` + `survivalCard.subhead`) — **re-upload interior & cover wrap before publishing.**
+  - **Status:** Dec 7 safety-updated Interior + Cover Wrap uploaded (`374 pp`, `6" × 9"` Standard Color, `0` Quality Check issues — **Print Previewer Approved**), Tab 3 (`$34.95` list price) **Saved as Draft** (withheld from publication; includes Case `044` + `survivalCard.subhead`).
 - **Book 5 — Volume IV (Pending Weekly KDP Creation Cap Reset):**
   - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
     - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
