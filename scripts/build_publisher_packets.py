@@ -340,12 +340,21 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
         if epi_html:
             sec_html.append(epi_html)
 
+        sc = st["survivalCard"]
+        sc_sub = (sc.get("subhead") or "").strip()
+        sub_html = (
+            f'<p style="font-weight:bold;color:#18181B;margin:2px 0 6px;">{html_mod.escape(sc_sub)}</p>'
+            if sc_sub
+            else ""
+        )
         steps_li = "".join(
             f'<li><strong>{html_mod.escape(s["action"])}:</strong> {html_mod.escape(s["detail"])}</li>'
-            for s in st["survivalCard"]["steps"]
+            for s in sc["steps"]
         )
         srcs_full = "<br>".join(html_mod.escape(s["label"]) for s in (st.get("sources") or []))
 
+        sc_head = sc["headline"].strip()
+        sc_kicker = sc_head if sc_head.upper().startswith("FIRST 60 SECONDS") else f"FIRST 60 SECONDS — {sc_head}"
         out.append(
             f'<section class="sample-divider">'
             f'<div class="kicker">COMPLETE ILLUSTRATED SAMPLE CHAPTER {idx} OF 3 · PART {c["part"].upper()}</div>'
@@ -354,7 +363,7 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
             f'<div class="verdict-strip"><div><b>Looks Like on Tuesday</b>{html_mod.escape(st["looksLike"])}</div>'
             f'<div><b style="color:#991B1B;">Actually Is</b>{html_mod.escape(st["actuallyIs"])}</div></div>'
             f'{"".join(sec_html)}'
-            f'<div class="card"><div class="kicker">FIRST 60 SECONDS — {html_mod.escape(st["survivalCard"]["headline"])}</div><ol>{steps_li}</ol></div>'
+            f'<div class="card"><div class="kicker">{html_mod.escape(sc_kicker)}</div>{sub_html}<ol>{steps_li}</ol></div>'
             f'<div class="src-foot"><strong>VERBATIM PEER-REVIEWED SOURCES:</strong><br>{srcs_full}</div>'
             f'</section>'
         )
@@ -452,7 +461,10 @@ def build_uva_press_pdf(toc_html, samples_html):
     render_pdf(html, PACKETS_DIR / "UVA_Press_Prospectus_and_Sample_Chapters_Yorek.pdf")
 
 
-def build_aperio_pdf(toc_html, samples_html):
+def build_aperio_pdf(toc_html, samples_html, kdp_editions=None):
+    ed_list = (kdp_editions or {}).get("editions") or []
+    flagship_pp = next((e.get("pageCount") for e in ed_list if e.get("id") == "flagship"), 233)
+    series_pp = sum(e.get("pageCount", 0) for e in ed_list if e.get("id") != "flagship") or 1201
     html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{BASE_CSS}</style></head><body>
       <div class="cover-banner">
         <div class="kicker">UVA LIBRARY APERIO · OPEN-ACCESS ILLUSTRATED MONOGRAPH PROPOSAL</div>
@@ -460,12 +472,12 @@ def build_aperio_pdf(toc_html, samples_html):
         <div class="sub">True Stories From the Autopsy Table, Deceptive Normal Tests, and the 60-Second Moves That Keep You Alive</div>
         <div class="meta-grid">
           <div><strong>Program:</strong> Aperio Open-Access Books (publish@virginia.edu)<br><strong>UVA Affiliation:</strong> Dept. of Anesthesiology, UVA Health System</div>
-          <div><strong>Author:</strong> Matthew S. Yorek, M.S. (ORCID: 0000-0002-4737-9367)<br><strong>Formats:</strong> 54-Ch Monograph OR 4-Vol (295-Ch) Reference Compendium</div>
+          <div><strong>Author:</strong> Matthew S. Yorek, M.S. (ORCID: 0000-0002-4737-9367)<br><strong>Formats:</strong> 54-Ch ({flagship_pp} pp) / 4-Vol ({series_pp:,} pp)</div>
         </div>
       </div>
 
       <div class="callout">
-        <strong>Turnkey Open-Access &amp; Fulcrum Readiness:</strong> Available immediately in either a curated <strong>54-Chapter Single-Volume Open Monograph</strong> (~85,000 words) or the complete <strong>295-Chapter, 4-Volume Reference Compendium</strong> (~542,000 words), with 100% open-license-audited figures (<code>CC BY</code> / <code>CC0</code> / <code>Public Domain</code>), 42 original SVG schematics, and 295 companion audio treatises ideal for Fulcrum multimodal hosting + DataCite DOIs + optional Print-on-Demand.
+        <strong>Turnkey Open-Access &amp; Fulcrum Readiness:</strong> Available immediately in either a curated <strong>54-Chapter Single-Volume Open Monograph</strong> (~85,000 words, {flagship_pp} pages at 6" &times; 9") or the complete <strong>295-Chapter, 4-Volume Reference Compendium</strong> (~542,000 words, {series_pp:,} pages across four 6" &times; 9" volumes), with 100% open-license-audited figures (<code>CC BY</code> / <code>CC0</code> / <code>Public Domain</code>), 42 original SVG schematics, and 295 companion audio treatises ideal for Fulcrum multimodal hosting + DataCite DOIs + optional Print-on-Demand.
       </div>
 
       <div class="sec-head">1. Mission Alignment &amp; Open Public-Health Impact</div>
@@ -535,6 +547,8 @@ def main():
     stories = json.loads((DATA_DIR / "stories.json").read_text(encoding="utf-8"))
     exhibits = json.loads((DATA_DIR / "exhibits.json").read_text(encoding="utf-8"))
     epi = json.loads((DATA_DIR / "epidemiology.json").read_text(encoding="utf-8"))
+    kdp_editions_path = DATA_DIR / "kdp_editions.json"
+    kdp_editions = json.loads(kdp_editions_path.read_text(encoding="utf-8")) if kdp_editions_path.exists() else {}
     diag_json = subprocess.check_output(
         ["node", "-e", f"global.window={{}}; require({json.dumps(str(ROOT / 'assets/diagrams.js'))}); console.log(JSON.stringify(window.OT_DIAGRAMS || {{}}));"],
         text=True,
@@ -547,7 +561,7 @@ def main():
 
     build_cv_pdf()
     build_uva_press_pdf(toc_html, samples_html)
-    build_aperio_pdf(toc_html, samples_html)
+    build_aperio_pdf(toc_html, samples_html, kdp_editions)
     build_jhup_pdf(toc_html, samples_html)
 
 
