@@ -197,7 +197,7 @@ BASE_CSS = """
   .diagram-box svg { width: 100%; max-height: 3.60in; height: auto; display: block; margin: 2px auto; }
   .diagram-box.svg-grid-2x2 svg { max-height: 4.10in; }
   .exhibit img { width: 100%; max-width: 100%; max-height: 3.25in; height: auto; display: block; margin: 4px auto 6px; object-fit: contain; }
-  .exhibit.mode-wrap-half { float: right; width: 3.15in; margin: 3px 0 8px 14px; padding: 7px 9px; }
+  .exhibit.mode-wrap-half { float: right; width: 3.00in; margin: 0.10in 0 0.14in 0.24in; padding: 7px 9px; }
   .exhibit.mode-wrap-half img { max-height: 3.70in; }
   .exhibit.mode-full-detail, .exhibit.mode-full-wide, .exhibit.mode-full-ecg { clear: both; }
   .diagram-box figcaption, .exhibit figcaption { font-size: 8.4pt; line-height: 1.36; color: #3F3A34; }

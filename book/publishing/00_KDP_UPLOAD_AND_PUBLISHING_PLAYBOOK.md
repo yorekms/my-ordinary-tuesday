@@ -15,9 +15,9 @@ Every volume below has been typeset to **exact 6.0" × 9.0" trim** with mirrored
 | **Flagship Trade Edition** (*54 Essential Dispatches*) | 54 | 232 pp (232) | `0.523"` | **$6.92** | $3.78 | **$27.95** | **$9.85** |
 | **Vol. I:** *Workshop, Backyard & Kitchen* (Parts I–II) | 64 | 257 pp (258) | `0.581"` | **$7.58** | $4.10 | **$29.95** | **$10.39** |
 | **Vol. II:** *Medicine Cabinet & Trail* (Parts III–IV) | 82 | 339 pp (340) | `0.766"` | **$9.67** | $5.08 | **$32.95** | **$10.10** |
-| **Vol. III:** *“The First Test Looked Normal”* (Part V) | 93 | 367 pp (368) | `0.829"` | **$10.38** | $5.42 | **$34.95** | **$10.59** |
+| **Vol. III:** *“The First Test Looked Normal”* (Part V) | 93 | 368 pp (368) | `0.829"` | **$10.38** | $5.42 | **$34.95** | **$10.59** |
 | **Vol. IV:** *One Medicine: Four-Legged Roommates* (Part VI) | 56 | 228 pp (228) | `0.514"` | **$6.81** | $3.74 | **$27.95** | **$9.96** |
-| **Complete 295-Case 4-Volume Collector’s Set Total** | **295** | **1,191 pp** | — | **$34.44 total!** | **$18.34 total!** | $125.80 set | **$41.04 / set** |
+| **Complete 295-Case 4-Volume Collector’s Set Total** | **295** | **1,192 pp** | — | **$34.44 total!** | **$18.34 total!** | $125.80 set | **$41.04 / set** |
 
 ---
 

@@ -916,7 +916,7 @@ book_html_parts = [
   .exhibit-note {{ font-family: monospace; font-size: 10.5px; color: #115E59; background: #F0FDFA; border: 1px solid #99F6E4; padding: 4px 8px; margin: 6px 0 8px; }}
   .exhibit.tier-hazard .exhibit-note {{ color: #92400E; background: #FFFBEB; border-color: #FDE68A; }}
   .exhibit img {{ width: 100%; max-width: 100%; max-height: 460px; height: auto; display: block; margin: 0 auto 8px; object-fit: contain; }}
-  .exhibit.mode-wrap-half {{ float: right; width: 47%; max-width: 336px; margin: 4px 0 12px 18px; padding: 10px; }}
+  .exhibit.mode-wrap-half {{ float: right; width: 45%; max-width: 320px; margin: 10px 0 16px 24px; padding: 10px; }}
   .exhibit.mode-wrap-half img {{ width: 100%; max-height: 460px; }}
   .exhibit.mode-wrap-half.tier-hazard img {{ max-height: 390px; }}
   .exhibit.mode-full-ecg {{ clear: both; }}

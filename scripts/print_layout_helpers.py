@@ -1245,13 +1245,12 @@ def compute_adaptive_chapter_overrides(
                         # Deduct approximate consumed vertical buffer before sizing SVG
                         budget_in = max(0.0, budget_in - max(0.5, cand_h - 1.15))
 
-                # Candidate 2: Keep half-page text wrap, but enlarge tall portrait scans inside a slightly wider float!
-                if "override_mode" not in ov and ar < 0.82 and free_in >= 0.85:
-                    float_cap_h = min(4.30 if tier != "hazard" else 3.45, dpi_max_h, cur_h + budget_in * 0.85)
-                    cand_fw = min(2.42, dpi_max_w, float_cap_h * ar)
+                # Candidate 2: Keep half-page text wrap, but allow tall portrait scans slightly more height inside the standard 2.24" float (preserving generous 0.22" text-wrap gutter!)
+                if "override_mode" not in ov and ar < 0.78 and free_in >= 0.85:
+                    float_cap_h = min(4.15 if tier != "hazard" else 3.35, dpi_max_h, cur_h + budget_in * 0.80)
+                    cand_fw = min(2.08, dpi_max_w, float_cap_h * ar)
                     cand_fh = cand_fw / max(0.25, ar)
-                    if cand_fw * cand_fh >= cur_area * 1.15:
-                        ov["float_box_w_in"] = 2.56
+                    if cand_fw * cand_fh >= cur_area * 1.12:
                         ov["img_max_h_in"] = round(cand_fh + 0.04, 2)
 
             else:

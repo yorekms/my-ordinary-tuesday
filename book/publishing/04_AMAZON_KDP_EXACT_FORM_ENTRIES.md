@@ -7,7 +7,7 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 ## Live KDP Bookshelf Status (Updated 2026-12-09 — Print Figure & Box Readability Edition Built Locally)
 
 - **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series; Books #1–#3 attached; series review shown in Bookshelf)
-- **Dec 9 Print-Figure, Orphan-Free & Adaptive Buffer Upgrade (`book/kdp/KDP_*.pdf` — all `< 14 MB`):** Rebuilt all 5 interiors and 5 wraparound covers with closed-loop per-chapter adaptive figure sizing (expanding 170 chapter instances into unused trailing buffer at `+0` page cost and eliminating all near-blank orphan pages), half-page prose wrapping around portrait/square scans, 2× Lanczos `4:4:4` dark-trace ECG sharpening, 2×2 print-reflowed vector diagrams, and enlarged callout/caption fonts (`Flagship` `232 pp` [`10.2 MB`], `Vol. I` `257 pp` [`10.1 MB`], `Vol. II` `339 pp` [`13.7 MB`], `Vol. III` `367 pp` [`11.9 MB`], `Vol. IV` `228 pp` [`9.0 MB`]). Ready to re-upload onto Unpublished Drafts `TCY446A17WT`, `GHX9WPSCV40`, `R2364DSYHT0`, `REA1TGHD89R` whenever desired.
+- **Dec 9 Print-Figure, Orphan-Free & Adaptive Buffer Upgrade (`book/kdp/KDP_*.pdf` — all `< 14 MB`):** Rebuilt all 5 interiors and 5 wraparound covers with closed-loop per-chapter adaptive figure sizing (expanding 170 chapter instances into unused trailing buffer at `+0` page cost and eliminating all near-blank orphan pages), half-page prose wrapping around portrait/square scans, 2× Lanczos `4:4:4` dark-trace ECG sharpening, 2×2 print-reflowed vector diagrams, and enlarged callout/caption fonts (`Flagship` `232 pp` [`10.2 MB`], `Vol. I` `257 pp` [`10.1 MB`], `Vol. II` `339 pp` [`13.7 MB`], `Vol. III` `368 pp` [`11.9 MB`], `Vol. IV` `228 pp` [`9.0 MB`]). Ready to re-upload onto Unpublished Drafts `TCY446A17WT`, `GHX9WPSCV40`, `R2364DSYHT0`, `REA1TGHD89R` whenever desired.
 - **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Dec 7 Safety Update Currently on KDP; Dec 9 Adaptive Figure PDF Ready):**
   - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
   - **Status:** Dec 7 safety-updated Interior + Cover Wrap currently on KDP Draft (`233 pp`); new Dec 9 adaptive-figure PDFs built locally at **`232 pp`** (`$6.92` Standard Color print cost, `$27.95` list price, `$9.85` royalty). **Saved as Draft** (never published).
@@ -20,7 +20,7 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
   - **Status:** Dec 7 file (`340 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`339 pp` (`340` KDP billed)** (`$9.67` Standard Color print cost, `$32.95` list price).
 - **Book 4 — Volume III: ER Diagnostic Fakeouts, Silent Organ Traps & Clinical Forensics (Series Book #3 — UNPUBLISHED DRAFT):**
   - **KDP Title ID:** `REA1TGHD89R` · **Assigned Free KDP ISBN:** `979-8-1493-6051-2` (`9798149360512`) · **Series Book #:** `3`
-  - **Status:** Dec 7 file (`374 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`367 pp` (`368` KDP billed)** (`$10.38` Standard Color print cost, `$34.95` list price).
+  - **Status:** Dec 7 file (`374 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`368 pp`** (`$10.38` Standard Color print cost, `$34.95` list price).
 - **Book 5 — Volume IV (Pending Weekly KDP Creation Cap Reset):**
   - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
     - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, **`228 pp`**, spine `0.514"`, `$6.81` print cost, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
@@ -131,7 +131,7 @@ For Volumes I–IV, click **Add to Series** in KDP Tab 1:
 <p>Features full-color clinical/hazard exhibits, vector mechanism diagrams, open-source epidemiological benchmarks, and tear-out <b>First 60 Seconds</b> survival protocols.</p>
 ```
 
-### Volume III (93 Cases · 367 pp [368 KDP billed] · Author Print Cost: **$10.38** · List Price: **`$34.95`**)
+### Volume III (93 Cases · 368 pp · Author Print Cost: **$10.38** · List Price: **`$34.95`**)
 - **Book Title:** `How Not to Die on an Ordinary Tuesday`
 - **Subtitle:** `Volume III: “The First Test Looked Normal”`
 - **Series Volume:** `3`

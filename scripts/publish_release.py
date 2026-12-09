@@ -70,6 +70,21 @@ def run(cmd, cwd=None, check=True):
     raise RuntimeError(f"Exhausted retries after transient Drive rate limits: {cmd}")
 
 
+def gdrive_ls_json(folder_id: str) -> list:
+    for attempt in range(5):
+        p = subprocess.run(["gdrive", "readonly", "ls", folder_id, "--max", "0", "--json"], cwd=REPO_ROOT, text=True, capture_output=True)
+        if p.returncode == 0:
+            return json.loads(p.stdout)
+        err = (p.stderr or p.stdout or "")
+        if any(tok in err for tok in ("rateLimitExceeded", "RATE_LIMIT_EXCEEDED", "Error 403", "Error 429")):
+            wait = 10 * (attempt + 1)
+            print(f"  [backoff {wait}s] transient Google Drive ls rate limit — retrying ({attempt + 1}/5)...")
+            time.sleep(wait)
+            continue
+        raise RuntimeError(f"gdrive ls failed ({p.returncode}): {err}")
+    raise RuntimeError(f"Exhausted retries on gdrive ls {folder_id}")
+
+
 def validate_repo():
     print("\n[1/5] Validating JS syntax, exhibits integrity, and inline Carrd scripts...")
     for js in ("assets/diagrams.js", "assets/app.js", "data/bundle.js", "carrd/embed.js"):
@@ -260,7 +275,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
     restore_md.unlink(missing_ok=True)
 
     # Sync Image Stock Zip + Ledger + CSV in Vault root (update in-place if present, upload once if new)
-    vault_ls = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", DRIVE_VAULT_FOLDER, "--max", "0", "--json"], text=True))
+    vault_ls = gdrive_ls_json(DRIVE_VAULT_FOLDER)
     vault_by_name = {x["name"]: x["id"] for x in vault_ls}
     for fp in (images_zip, REPO_ROOT / "book/IMAGE_STOCK_LICENSE_LEDGER.md", REPO_ROOT / "assets/exhibits/IMAGE_STOCK_MANIFEST.csv"):
         if not fp.exists():
@@ -282,7 +297,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
             img_folder_id = next((x["id"] for x in vault_ls2 if x["name"] == "Images_Stock_and_Exhibits"), None)
         print(f"  Created Drive folder Images_Stock_and_Exhibits ({img_folder_id})")
     if img_folder_id:
-        img_ls = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", img_folder_id, "--max", "0", "--json"], text=True))
+        img_ls = gdrive_ls_json(img_folder_id)
         img_existing = {x["name"]: x["id"] for x in img_ls}
         new_imgs = sorted(p for p in (REPO_ROOT / "assets/exhibits").glob("*.jpg") if p.name not in img_existing)
         if new_imgs:
@@ -307,8 +322,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
                 run(["gdrive", "mutate", "upload", str(manifest_fp), "--parent", img_folder_id])
 
     # Sync Data_and_Carrd_Files folder cleanly (update existing by name, upload only brand-new)
-    ls_out = subprocess.check_output(["gdrive", "readonly", "ls", DRIVE_DATA_FOLDER, "--max", "0", "--json"], text=True)
-    existing_by_name = {x["name"]: x["id"] for x in json.loads(ls_out)}
+    existing_by_name = {x["name"]: x["id"] for x in gdrive_ls_json(DRIVE_DATA_FOLDER)}
     sync_files = [
         REPO_ROOT / "assets/app.js",
         REPO_ROOT / "assets/styles.css",
@@ -351,8 +365,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
             run(["gdrive", "mutate", "upload", str(fp), "--parent", DRIVE_DATA_FOLDER])
 
     # Sync any brand-new individual markdown chapters into Book_Chapters folder (no duplicates)
-    ch_ls = subprocess.check_output(["gdrive", "readonly", "ls", DRIVE_CHAPTERS_FOLDER, "--max", "0", "--json"], text=True)
-    ch_existing = {x["name"] for x in json.loads(ch_ls)}
+    ch_existing = {x["name"] for x in gdrive_ls_json(DRIVE_CHAPTERS_FOLDER)}
     new_chs = sorted(p for p in (REPO_ROOT / "book/chapters").glob("*.md") if p.name not in ch_existing)
     if new_chs:
         print(f"  Uploading {len(new_chs)} newly added individual chapters to Drive chapters folder...")
@@ -372,7 +385,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
             kdp_folder_id = next((x["id"] for x in v_ls_k if x["name"] == "KDP_Print_and_Publisher_Packets"), None)
         print(f"  Created Drive folder KDP_Print_and_Publisher_Packets ({kdp_folder_id})")
     if kdp_folder_id:
-        kdp_ls = json.loads(subprocess.check_output(["gdrive", "readonly", "ls", kdp_folder_id, "--max", "0", "--json"], text=True))
+        kdp_ls = gdrive_ls_json(kdp_folder_id)
         kdp_existing = {x["name"]: x["id"] for x in kdp_ls}
         pub_assets = (
             sorted((REPO_ROOT / "book/kdp").glob("KDP_*.pdf"))

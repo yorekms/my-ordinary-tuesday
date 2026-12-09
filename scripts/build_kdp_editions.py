@@ -403,11 +403,13 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
       .exhibit.tier-reference {{ border-top-color: #0F766E; }}
       .exhibit.tier-hazard {{ border-top-color: #B45309; }}
       .exhibit img {{ width: 100%; max-width: 100%; max-height: 2.95in; height: auto; display: block; margin: 3px auto 4px; object-fit: contain; }}
-      .exhibit.mode-wrap-half {{
+      .exhibit.mode-wrap-half,
+      .chapter.tight-fit-mild .exhibit.mode-wrap-half,
+      .chapter.tight-fit-strong .exhibit.mode-wrap-half {{
         float: right;
-        width: 2.36in;
-        margin: 2px 0 6px 11px;
-        padding: 5px 6px;
+        width: 2.24in;
+        margin: 0.10in 0 0.14in 0.22in;
+        padding: 6px 7px;
       }}
       .exhibit.mode-wrap-half img {{
         width: 100%;
