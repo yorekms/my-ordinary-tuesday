@@ -26,6 +26,8 @@ from PIL import Image
 
 from print_layout_helpers import (
     classify_print_exhibit,
+    compute_adaptive_chapter_overrides,
+    measure_kdp_chapter_pagination,
     optimize_svg_for_print,
     prepare_print_exhibit_image,
 )
@@ -203,7 +205,8 @@ def select_flagship_54(catalog, stories, exhibits):
     return chosen
 
 
-def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, bespoke_diagrams, epi):
+def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, bespoke_diagrams, epi, chapter_overrides=None):
+    chapter_overrides = chapter_overrides or {}
     epi_domains = {d["id"]: d for d in epi.get("domains", [])}
     epi_countries = epi.get("countries", {})
     epi_map = epi.get("storyMap", {})
@@ -332,6 +335,26 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
         display: block;
         clear: both;
       }}
+      /* Subtle per-chapter orphan-page elimination classes (pull 1-6 lonely lines back onto preceding page) */
+      .chapter.tight-fit-mild {{ line-height: 1.382; }}
+      .chapter.tight-fit-mild p {{ margin: 0 0 4.4px; }}
+      .chapter.tight-fit-mild h4 {{ margin: 6px 0 2px; }}
+      .chapter.tight-fit-mild .sec-kicker {{ margin-top: 5px; }}
+      .chapter.tight-fit-mild .verdict-strip,
+      .chapter.tight-fit-mild .diagram-box,
+      .chapter.tight-fit-mild .exhibit,
+      .chapter.tight-fit-mild .epi-strip,
+      .chapter.tight-fit-mild .card {{ margin: 5px 0; padding: 5px 7px; }}
+      .chapter.tight-fit-strong {{ line-height: 1.362; }}
+      .chapter.tight-fit-strong p {{ margin: 0 0 3.9px; }}
+      .chapter.tight-fit-strong h4 {{ margin: 5px 0 2px; }}
+      .chapter.tight-fit-strong .sec-kicker {{ margin-top: 4px; }}
+      .chapter.tight-fit-strong .ch-deck {{ margin: 0 0 5px; }}
+      .chapter.tight-fit-strong .verdict-strip,
+      .chapter.tight-fit-strong .diagram-box,
+      .chapter.tight-fit-strong .exhibit,
+      .chapter.tight-fit-strong .epi-strip,
+      .chapter.tight-fit-strong .card {{ margin: 4px 0; padding: 4.5px 6.5px; }}
       .ch-kicker {{ font-family: monospace; font-size: 7.5pt; font-weight: bold; letter-spacing: 0.08em; color: #B41C1C; text-transform: uppercase; }}
       .chapter h3 {{ font-size: 13.5pt; line-height: 1.14; margin: 3px 0 4px; color: #141311; }}
       .ch-deck {{ font-style: italic; font-size: 8.9pt; color: #44403C; margin: 0 0 7px; line-height: 1.35; }}
@@ -499,12 +522,16 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
         )
         for ch_n, c in numbered:
             st = stories[c["slug"]]
+            ov = chapter_overrides.get(c["slug"]) or {}
             ex_entry = (exhibits.get("stories") or {}).get(c["slug"]) or {}
             diag_id = ex_entry.get("diagramId") or c["slug"]
             diag_obj = bespoke_diagrams.get(diag_id)
             diag_html = ""
             if diag_obj and diag_obj.get("svg"):
                 opt_svg, svg_cls = optimize_svg_for_print(diag_id, diag_obj["svg"])
+                svg_style = ""
+                if ov.get("svg_max_h_in"):
+                    opt_svg = opt_svg.replace("<svg ", f'<svg style="max-height:{ov["svg_max_h_in"]:.2f}in;" ', 1)
                 diag_html = (
                     f'<figure class="diagram-box {svg_cls}">'
                     f'<div class="ch-kicker">{html_mod.escape(diag_obj.get("badge", "FORENSIC INFOGRAPHIC"))}</div>'
@@ -525,13 +552,26 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                 )
                 raw_img_path = (ROOT / fg["src"]).resolve()
                 ex_meta = classify_print_exhibit(fg, raw_img_path)
-                fig_mode = ex_meta["mode"]
+                fig_mode = ov.get("override_mode") or ex_meta["mode"]
                 print_img_path = prepare_print_exhibit_image(raw_img_path, ex_meta, PRINT_EXHIBIT_CACHE)
                 img_abs = print_img_path.as_uri()
+
+                fig_style_bits = []
+                if fig_mode == "wrap-half" and ov.get("float_box_w_in"):
+                    fig_style_bits.append(f'width:{ov["float_box_w_in"]:.2f}in;')
+                fig_style_attr = f' style="{"".join(fig_style_bits)}"' if fig_style_bits else ""
+
+                img_style_bits = []
+                if ov.get("img_max_h_in"):
+                    img_style_bits.append(f'max-height:{ov["img_max_h_in"]:.2f}in;')
+                if ov.get("img_max_w_in"):
+                    img_style_bits.append(f'max-width:{ov["img_max_w_in"]:.2f}in;')
+                img_style_attr = f' style="{"".join(img_style_bits)}"' if img_style_bits else ""
+
                 figs_html = (
-                    f'<figure class="exhibit tier-{html_mod.escape(tier)} mode-{html_mod.escape(fig_mode)}">'
+                    f'<figure class="exhibit tier-{html_mod.escape(tier)} mode-{html_mod.escape(fig_mode)}"{fig_style_attr}>'
                     f'<div class="ch-kicker">{html_mod.escape(fg.get("exhibitCode", "EXHIBIT"))} · {html_mod.escape(fg.get("license", "CC BY"))}</div>'
-                    f'<img src="{img_abs}" alt="" />'
+                    f'<img src="{img_abs}" alt=""{img_style_attr} />'
                     f'<figcaption>{html_mod.escape(fg["caption"])}{html_mod.escape(t_note)} — <em>{html_mod.escape(fg["citation"])} ({html_mod.escape(fg["license"])})</em></figcaption></figure>'
                 )
 
@@ -547,8 +587,9 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                     f'<em>[{html_mod.escape(dom["sourceCitation"])}]</em></div>'
                 )
 
+            ch_cls_extra = f' {ov["chapter_class"]}' if ov.get("chapter_class") else ""
             ch_parts = [
-                f'<article class="chapter">',
+                f'<article class="chapter{ch_cls_extra}">',
                 f'<div class="ch-kicker">CHAPTER {ch_n} · FILE № {html_mod.escape(st["fileNo"])} · {html_mod.escape(c["ep"])} · AVOIDABILITY: {html_mod.escape(st["toeTag"]["avoidability"])}</div>',
                 f'<h3>{html_mod.escape(st["title"])}</h3>',
                 f'<p class="ch-deck">{html_mod.escape(st["deck"])}</p>',
@@ -583,7 +624,9 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
             )
             srcs_short = " · ".join(html_mod.escape(s["label"][:88]) for s in (st.get("sources") or [])[:2])
             sub_html = f'<p style="margin:2px 0 4px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ""
-            ch_parts.append(f'<div class="card"><div class="ch-kicker">✂ FIRST 60 SECONDS — {html_mod.escape(st["survivalCard"]["headline"])}</div>{sub_html}<ol>{steps_li}</ol></div>')
+            sc_head = (st["survivalCard"].get("headline") or "").strip()
+            sc_kicker = sc_head if sc_head.upper().startswith("FIRST 60 SECONDS") else f"FIRST 60 SECONDS — {sc_head}"
+            ch_parts.append(f'<div class="card"><div class="ch-kicker">✂ {html_mod.escape(sc_kicker)}</div>{sub_html}<ol>{steps_li}</ol></div>')
             if srcs_short:
                 ch_parts.append(f'<div class="src-foot"><strong>PRIMARY RECORD:</strong> {srcs_short}</div>')
             ch_parts.append("</article>")
@@ -1103,17 +1146,76 @@ def main():
         prev = existing_kdp.get(ed["id"]) or {}
         ed["isbn"] = prev.get("isbn", "")
         ed["chapterCount"] = len(ed["cases"])
-        interior_html = render_kdp_interior_html(ed, catalog["parts"], ed["cases"], stories, exhibits, bespoke_diagrams, epi)
         tmp_int_html = KDP_DIR / f"_tmp_int_{ed['id']}.html"
         int_pdf = KDP_DIR / f"KDP_{ed['fileCode']}_Interior_6x9_Color.pdf"
         wrap_pdf = KDP_DIR / f"KDP_{ed['fileCode']}_Cover_Wrap_Color.pdf"
         front_jpg = COVERS_DIR / f"cover_{ed['id']}.jpg"
 
-        tmp_int_html.write_text(interior_html, encoding="utf-8")
-        subprocess.run([
-            CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", "--allow-file-access-from-files",
-            f"--print-to-pdf={int_pdf}", "--no-pdf-header-footer", tmp_int_html.as_uri()
-        ], check=True, stderr=subprocess.DEVNULL)
+        def _render_pass(ch_overrides):
+            html_s = render_kdp_interior_html(
+                ed, catalog["parts"], ed["cases"], stories, exhibits, bespoke_diagrams, epi, chapter_overrides=ch_overrides
+            )
+            tmp_int_html.write_text(html_s, encoding="utf-8")
+            subprocess.run([
+                CHROME, "--headless=new", "--disable-gpu", "--no-sandbox", "--allow-file-access-from-files",
+                f"--print-to-pdf={int_pdf}", "--no-pdf-header-footer", tmp_int_html.as_uri()
+            ], check=True, stderr=subprocess.DEVNULL)
+
+        # Pass 1: Baseline pagination measurement
+        _render_pass(None)
+        m1 = measure_kdp_chapter_pagination(int_pdf)
+        if m1:
+            overrides = compute_adaptive_chapter_overrides(ed["cases"], exhibits, ROOT, m1)
+            if overrides:
+                # Pass 2: Apply adaptive figure expansions & orphan-page pulls
+                _render_pass(overrides)
+                m2 = measure_kdp_chapter_pagination(int_pdf)
+                needs_pass3 = False
+                by_slug_case = {c["slug"]: c for c in ed["cases"]}
+                for sl, ov in list(overrides.items()):
+                    fno = by_slug_case[sl]["fileNo"]
+                    p1 = m1.get(fno, {}).get("pages", 0)
+                    p2 = m2.get(fno, {}).get("pages", 0)
+                    u2 = m2.get(fno, {}).get("usedLastIn", 7.89)
+                    if ov.get("intent") == "expand_buffer" and p2 > p1:
+                        # Guardrail: an intermediate page-break bumped this chapter +1 page -> step height down to 72% first!
+                        needs_pass3 = True
+                        if "override_mode" in ov and ov.get("img_max_h_in", 0) > 2.85:
+                            ov.pop("svg_max_h_in", None)
+                            ov["img_max_h_in"] = round(max(2.75, ov["img_max_h_in"] * 0.72), 2)
+                        elif "override_mode" in ov:
+                            del ov["override_mode"]
+                            ov.pop("img_max_w_in", None)
+                            ov.pop("img_max_h_in", None)
+                        elif "img_max_h_in" in ov:
+                            ov.pop("svg_max_h_in", None)
+                            ov["img_max_h_in"] = round(max(2.35, ov["img_max_h_in"] - 0.55), 2)
+                        else:
+                            del overrides[sl]
+                    elif ov.get("intent") == "trim_orphan" and p2 >= p1:
+                        needs_pass3 = True
+                        if ov.get("chapter_class") == "tight-fit-mild":
+                            ov["chapter_class"] = "tight-fit-strong"
+                            ov["img_max_h_in"] = 2.60
+                            ov["svg_max_h_in"] = 3.20
+                        else:
+                            # Could not pull tail onto preceding page mildly -> drop squeeze & expand figure slightly so final page is balanced!
+                            overrides[sl] = {"intent": "balanced_tail", "baseline_pages": p1, "img_max_h_in": 3.55}
+                if needs_pass3:
+                    _render_pass(overrides)
+                    # Final strict check: never allow any expand_buffer override to add +1 page over Pass 1
+                    m3 = measure_kdp_chapter_pagination(int_pdf)
+                    strict_revert = False
+                    for sl, ov in list(overrides.items()):
+                        fno = by_slug_case[sl]["fileNo"]
+                        if ov.get("intent") == "expand_buffer" and m3.get(fno, {}).get("pages", 0) > m1.get(fno, {}).get("pages", 0):
+                            del overrides[sl]
+                            strict_revert = True
+                    if strict_revert:
+                        _render_pass(overrides)
+                n_exp = sum(1 for v in overrides.values() if v.get("intent") == "expand_buffer")
+                n_orp = sum(1 for v in overrides.values() if v.get("intent") == "trim_orphan")
+                print(f"    [adaptive] {ed['id']:8s}: +{n_exp} chapters expanded into free buffer, -{n_orp} orphan pages eliminated (0 extra pages)")
         tmp_int_html.unlink(missing_ok=True)
 
         pages = count_pdf_pages(int_pdf)

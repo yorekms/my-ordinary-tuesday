@@ -1033,7 +1033,9 @@ for part, entries in book_structure:
                     f'<span style="font-family:monospace;font-size:10.5px;color:#57534E;">[{html_mod.escape(dom_p["sourceCitation"])}]</span></div>'
                 )
             sub_p = f'<p style="margin:4px 0 8px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ''
-            ch.append(f'<div class="card"><div class="kicker">✂ {html_mod.escape(st["survivalCard"]["headline"])}</div>{sub_p}<ol>' +
+            sc_head_p = (st["survivalCard"].get("headline") or "").strip()
+            sc_kick_p = sc_head_p if sc_head_p.upper().startswith("FIRST 60 SECONDS") else f"FIRST 60 SECONDS — {sc_head_p}"
+            ch.append(f'<div class="card"><div class="kicker">✂ {html_mod.escape(sc_kick_p)}</div>{sub_p}<ol>' +
                       ''.join(f'<li><strong>{html_mod.escape(s["action"])}:</strong> {html_mod.escape(s["detail"])}</li>' for s in st['survivalCard']['steps']) +
                       '</ol></div></article>')
             book_html_parts.append('\n'.join(ch))

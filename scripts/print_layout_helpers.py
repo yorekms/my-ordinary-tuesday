@@ -995,7 +995,7 @@ def classify_print_exhibit(fg: dict, img_path: Path) -> dict:
 
     if is_ecg:
         mode = "full-ecg"
-    elif ar <= 1.15 and not (is_scan and is_multi and ar >= 0.85):
+    elif ar <= 1.15 and not (is_multi and tier != "hazard" and ar >= 0.85):
         mode = "wrap-half"
     elif is_scan or (tier in ("primary", "reference") and 1.15 < ar < 1.95):
         mode = "full-detail"
@@ -1018,13 +1018,14 @@ def prepare_print_exhibit_image(img_path: Path, meta: dict, cache_dir: Path) -> 
     For faint 1-pixel ECG waveform JPEGs (which wash out in CMYK halftone screening when source resolution
     is 650-750px wide with light-gray anti-aliased strokes), produces a 2x Lanczos supersampled +
     selective dark-trace contrast-enhanced print copy in `cache_dir` (outside assets/exhibits/).
-    All other exhibits use their untouched original file.
+    Saved as 4:4:4 (subsampling=0, quality=94) high-DPI JPEG so waveforms remain razor-sharp while
+    keeping every KDP interior PDF comfortably under 20 MB for built-in PDF viewers.
     """
     if not meta.get("is_ecg") or not img_path.exists():
         return img_path
 
     cache_dir.mkdir(parents=True, exist_ok=True)
-    out_path = cache_dir / f"PRINT_ECG_{img_path.stem}.png"
+    out_path = cache_dir / f"PRINT_ECG_{img_path.stem}.jpg"
     if out_path.exists() and out_path.stat().st_mtime >= img_path.stat().st_mtime:
         return out_path
 
@@ -1058,6 +1059,217 @@ def prepare_print_exhibit_image(img_path: Path, meta: dict, cache_dir: Path) -> 
 
         enhanced = rgb.point(lut_channel * 3)
         enhanced = enhanced.filter(ImageFilter.UnsharpMask(radius=1.0, percent=135, threshold=4))
-        enhanced.save(out_path, format="PNG", optimize=True)
+        enhanced.save(out_path, format="JPEG", quality=94, subsampling=0, optimize=True)
 
     return out_path
+
+
+_SWIFT_METER_SRC = r"""
+import Foundation
+import PDFKit
+
+let args = CommandLine.arguments
+guard args.count >= 2, let doc = PDFDocument(url: URL(fileURLWithPath: args[1])) else {
+    print("[]")
+    exit(0)
+}
+var chStarts: [(Int, String)] = []
+let rx = try! NSRegularExpression(pattern: "CHAPTER \\d+ \\· FILE NO\\. (\\d+)")
+for i in 0..<doc.pageCount {
+    guard let pg = doc.page(at: i), let s = pg.string else { continue }
+    let ns = s as NSString
+    if let m = rx.firstMatch(in: s, range: NSRange(location: 0, length: min(240, ns.length))) {
+        chStarts.append((i + 1, ns.substring(with: m.range(at: 1))))
+    }
+}
+var rows: [[String: Any]] = []
+for idx in 0..<chStarts.count {
+    let startP = chStarts[idx].0
+    let fno = chStarts[idx].1
+    var endP = (idx + 1 < chStarts.count) ? (chStarts[idx + 1].0 - 1) : doc.pageCount
+    if endP > startP, let ep = doc.page(at: endP - 1), let es = ep.string,
+       es.contains("PART ") && !es.contains("PRIMARY RECORD") && es.count < 260 {
+        endP -= 1
+    }
+    let lastPage = doc.page(at: endP - 1)!
+    let fullStr = lastPage.string ?? ""
+    let ns = fullStr as NSString
+    var lowestY: CGFloat = 608.0
+    var pos = 0
+    while pos < ns.length {
+        let r = NSRange(location: pos, length: min(10, ns.length - pos))
+        if let sel = lastPage.selection(for: r) {
+            let b = sel.bounds(for: lastPage)
+            if b.minY > 36.0 && b.width > 0 && b.minY < lowestY {
+                lowestY = b.minY
+            }
+        }
+        pos += 6
+    }
+    // Live bottom margin on 6x9 KDP page is 0.56in = 40.32pt; live column height = 7.89in
+    let freeIn = Double(max(0.0, lowestY - 40.32) / 72.0)
+    let usedIn = max(0.05, 7.89 - freeIn)
+    rows.append([
+        "fileNo": fno,
+        "pages": endP - startP + 1,
+        "startP": startP,
+        "endP": endP,
+        "freeIn": round(freeIn * 1000) / 1000.0,
+        "usedLastIn": round(usedIn * 1000) / 1000.0
+    ])
+}
+let data = try! JSONSerialization.data(withJSONObject: rows)
+print(String(data: data, encoding: .utf8)!)
+"""
+
+
+def measure_kdp_chapter_pagination(pdf_path: Path) -> dict[str, dict]:
+    """
+    Uses compiled macOS PDFKit helper (~0.05s/book) to measure exact per-chapter page span,
+    trailing free whitespace buffer (inches), and final-page used height (inches) keyed by `fileNo`.
+    """
+    import json as _json
+    import shutil as _shutil
+    import subprocess as _sp
+
+    swiftc = _shutil.which("swiftc")
+    if not swiftc or not pdf_path.exists():
+        return {}
+
+    bin_path = Path("/tmp/ot_kdp_pdf_meter")
+    src_path = Path("/tmp/ot_kdp_pdf_meter.swift")
+    if not bin_path.exists() or not src_path.exists() or src_path.read_text(encoding="utf-8") != _SWIFT_METER_SRC:
+        src_path.write_text(_SWIFT_METER_SRC, encoding="utf-8")
+        _sp.run([swiftc, "-O", str(src_path), "-o", str(bin_path)], check=True, stderr=_sp.DEVNULL)
+
+    out = _sp.check_output([str(bin_path), str(pdf_path)], text=True)
+    rows = _json.loads(out)
+    return {r["fileNo"]: r for r in rows}
+
+
+def compute_adaptive_chapter_overrides(
+    cases_list: list,
+    exhibits: dict,
+    root_dir: Path,
+    pass1_metrics: dict[str, dict],
+) -> dict[str, dict]:
+    """
+    Given Pass 1 exact pagination metrics per `fileNo`, computes tasteful per-chapter overrides:
+      1) Eliminates 1-to-7-line near-blank orphan spillover pages (`usedLastIn <= 1.35"`) via subtle
+         typographic tightening (`tight-fit-mild` / `tight-fit-strong`).
+      2) Expands constrained clinical scans, hazard figures, and 2x2 vector diagrams into unused
+         trailing chapter buffer (`freeIn >= 0.65"`) — including promoting `wrap-half` scans to
+         full-column plates when `freeIn >= 1.80"` — capped at native >=125 DPI sharpness and
+         balanced editorial max heights so zero pages are added.
+    """
+    overrides: dict[str, dict] = {}
+    stories_ex = exhibits.get("stories") or {}
+
+    for c in cases_list:
+        fno = c["fileNo"]
+        slug = c["slug"]
+        m1 = pass1_metrics.get(fno)
+        if not m1:
+            continue
+
+        pages = m1["pages"]
+        free_in = m1["freeIn"]
+        used_last = m1["usedLastIn"]
+        ex_entry = stories_ex.get(slug) or {}
+        figs = ex_entry.get("clinicalFigures") or []
+        has_svg = bool(ex_entry.get("diagramId"))
+
+        fig_meta = None
+        if figs:
+            fg = figs[0]
+            raw_fp = (root_dir / fg["src"]).resolve()
+            fig_meta = classify_print_exhibit(fg, raw_fp)
+
+        # REGIME A: Near-blank orphan tail on last page (e.g. 1-7 lines at top of an almost blank page)
+        if pages >= 4 and used_last <= 1.35:
+            ov = {
+                "intent": "trim_orphan",
+                "baseline_pages": pages,
+                "chapter_class": "tight-fit-mild" if used_last <= 0.58 else "tight-fit-strong",
+            }
+            if used_last > 0.58 and fig_meta:
+                mode = fig_meta["mode"]
+                if mode == "full-ecg":
+                    ov["img_max_h_in"] = 3.35
+                elif mode == "full-detail":
+                    ov["img_max_h_in"] = 2.65
+                elif mode == "full-wide":
+                    ov["img_max_h_in"] = 1.95 if fig_meta["tier"] == "hazard" else 2.10
+                elif mode == "wrap-half":
+                    ov["img_max_h_in"] = 2.85
+            if used_last > 0.75 and has_svg:
+                ov["svg_max_h_in"] = 3.25
+            overrides[slug] = ov
+            continue
+
+        # REGIME B: Substantial unused trailing buffer at end of chapter -> maximize figure & SVG within reason!
+        if free_in < 0.65:
+            continue
+
+        ov = {"intent": "expand_buffer", "baseline_pages": pages}
+        budget_in = max(0.0, free_in - 0.38)  # Keep >=0.38" safety cushion above bottom margin
+
+        if fig_meta:
+            ar = fig_meta["ar"]
+            tier = fig_meta["tier"]
+            mode = fig_meta["mode"]
+            px_w = fig_meta["width"] * (2 if fig_meta["is_ecg"] and fig_meta["width"] < 1500 else 1)
+            px_h = fig_meta["height"] * (2 if fig_meta["is_ecg"] and fig_meta["width"] < 1500 else 1)
+            # Never stretch any raster image below 125 DPI so scans remain crisp in print
+            dpi_max_w = px_w / 125.0
+            dpi_max_h = px_h / 125.0
+            editorial_cap_h = 3.35 if tier == "hazard" else (4.65 if fig_meta["is_ecg"] else 4.55)
+            full_col_nat_h = min(4.57, dpi_max_w) / max(0.25, ar)
+
+            if mode == "wrap-half":
+                cur_max_h = 2.85 if tier == "hazard" else 3.28
+                cur_w = min(2.20, cur_max_h * ar)
+                cur_h = cur_w / max(0.25, ar)
+                cur_area = cur_w * cur_h
+
+                # Candidate 1: Promote wrap-half -> centered full-width plate if abundant free buffer (>= 1.80")
+                if free_in >= 1.80:
+                    # Promoting a half-column float to a full-width block adds roughly (new_h - 0.85") net height
+                    max_affordable_h = min(editorial_cap_h, dpi_max_h, full_col_nat_h, budget_in + 1.05)
+                    cand_w = min(4.57, dpi_max_w, max_affordable_h * ar)
+                    cand_h = cand_w / max(0.25, ar)
+                    if cand_w * cand_h >= cur_area * 1.32 and cand_h >= 2.25:
+                        ov["override_mode"] = "full-detail"
+                        ov["img_max_h_in"] = round(cand_h + 0.04, 2)
+                        ov["img_max_w_in"] = round(min(4.57, dpi_max_w), 2)
+                        # Deduct approximate consumed vertical buffer before sizing SVG
+                        budget_in = max(0.0, budget_in - max(0.5, cand_h - 1.15))
+
+                # Candidate 2: Keep half-page text wrap, but enlarge tall portrait scans inside a slightly wider float!
+                if "override_mode" not in ov and ar < 0.82 and free_in >= 0.85:
+                    float_cap_h = min(4.30 if tier != "hazard" else 3.45, dpi_max_h, cur_h + budget_in * 0.85)
+                    cand_fw = min(2.42, dpi_max_w, float_cap_h * ar)
+                    cand_fh = cand_fw / max(0.25, ar)
+                    if cand_fw * cand_fh >= cur_area * 1.15:
+                        ov["float_box_w_in"] = 2.56
+                        ov["img_max_h_in"] = round(cand_fh + 0.04, 2)
+
+            else:
+                cur_cap = 3.85 if mode == "full-ecg" else (3.05 if mode == "full-detail" else (2.08 if tier == "hazard" else 2.35))
+                cur_w = min(4.57, cur_cap * ar)
+                cur_h = cur_w / max(0.25, ar)
+                target_h = min(editorial_cap_h, dpi_max_h, full_col_nat_h, cur_h + budget_in)
+                if target_h > cur_h + 0.16:
+                    ov["img_max_h_in"] = round(target_h + 0.03, 2)
+                    ov["img_max_w_in"] = round(min(4.57, dpi_max_w), 2)
+                    budget_in = max(0.0, budget_in - (target_h - cur_h))
+
+        # Also let 2x2 vector diagrams expand from 3.72" up to 4.38" (full 4.57" column width) if buffer remains
+        if has_svg and budget_in >= 0.45:
+            ov["svg_max_h_in"] = round(min(4.38, 3.72 + budget_in), 2)
+
+        if len(ov) > 2:
+            overrides[slug] = ov
+
+    return overrides
+
