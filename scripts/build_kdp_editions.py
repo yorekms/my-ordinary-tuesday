@@ -237,6 +237,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
           font-family: "Courier New", monospace;
           font-size: 8pt;
           color: #57534E;
+          vertical-align: top;
+          padding-top: 0.08in;
         }}
       }}
       @page :right {{
@@ -247,6 +249,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
           font-size: 6.9pt;
           letter-spacing: 0.08em;
           color: #78716C;
+          vertical-align: bottom;
+          padding-bottom: 0.08in;
         }}
       }}
       @page :left {{
@@ -257,6 +261,8 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
           font-size: 6.9pt;
           letter-spacing: 0.08em;
           color: #78716C;
+          vertical-align: bottom;
+          padding-bottom: 0.08in;
         }}
       }}
       @page :first {{
