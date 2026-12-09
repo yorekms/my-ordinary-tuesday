@@ -15,6 +15,7 @@ import subprocess
 from pathlib import Path
 
 from build_kdp_editions import select_flagship_54, sanitize_kdp_print_html
+from print_layout_helpers import classify_print_exhibit, optimize_svg_for_print
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -189,12 +190,19 @@ BASE_CSS = """
     border-top: 3px solid #181B20;
     background: #FAF9F6;
     page-break-inside: avoid;
+    break-inside: avoid;
   }
+  .diagram-box { clear: both; }
   .exhibit { border-top-color: #991B1B; }
-  .diagram-box svg { width: 100%; max-height: 2.05in; height: auto; display: block; }
-  .exhibit img { max-width: 100%; max-height: 2.15in; width: auto; display: block; margin: 4px auto 6px; object-fit: contain; }
-  .diagram-box figcaption, .exhibit figcaption { font-size: 8pt; line-height: 1.35; color: #44403C; }
+  .diagram-box svg { width: 100%; max-height: 3.60in; height: auto; display: block; margin: 2px auto; }
+  .diagram-box.svg-grid-2x2 svg { max-height: 4.10in; }
+  .exhibit img { width: 100%; max-width: 100%; max-height: 3.25in; height: auto; display: block; margin: 4px auto 6px; object-fit: contain; }
+  .exhibit.mode-wrap-half { float: right; width: 3.15in; margin: 3px 0 8px 14px; padding: 7px 9px; }
+  .exhibit.mode-wrap-half img { max-height: 3.70in; }
+  .exhibit.mode-full-detail, .exhibit.mode-full-wide, .exhibit.mode-full-ecg { clear: both; }
+  .diagram-box figcaption, .exhibit figcaption { font-size: 8.4pt; line-height: 1.36; color: #3F3A34; }
   .epi-strip {
+    clear: both;
     border-left: 3px solid #181B20;
     background: #F4F2ED;
     padding: 7px 10px;
@@ -203,6 +211,7 @@ BASE_CSS = """
     page-break-inside: avoid;
   }
   .card {
+    clear: both;
     border: 1.5px dashed #181B20;
     background: #FAF7F2;
     padding: 9px 12px;
@@ -280,19 +289,22 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
         c = by_slug[slug]
         st = stories[slug]
         ex_entry = (exhibits.get("stories") or {}).get(slug) or {}
-        diag_obj = bespoke_diagrams.get(ex_entry.get("diagramId") or slug)
+        diag_id = ex_entry.get("diagramId") or slug
+        diag_obj = bespoke_diagrams.get(diag_id)
         diag_html = ""
         if diag_obj and diag_obj.get("svg"):
+            opt_svg, svg_cls = optimize_svg_for_print(diag_id, diag_obj["svg"])
             diag_html = (
-                f'<figure class="diagram-box">'
+                f'<figure class="diagram-box {svg_cls}">'
                 f'<div class="kicker">{html_mod.escape(diag_obj.get("badge", "VECTOR MECHANISM BLUEPRINT"))}</div>'
                 f'<h4 style="margin:2px 0 5px;">{html_mod.escape(diag_obj.get("title", ""))}</h4>'
-                f'{diag_obj["svg"]}'
+                f'{opt_svg}'
                 f'<figcaption>{html_mod.escape(diag_obj.get("caption", ""))}</figcaption></figure>'
             )
 
         figs = ex_entry.get("clinicalFigures") or []
         figs_html = ""
+        fig_mode = ""
         if figs:
             fg = figs[0]
             tier = fg.get("tier", "primary")
@@ -300,9 +312,11 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
                 " [Illustrative CC BY reference case; not index patient]" if tier == "reference"
                 else (" [Verified hazard photograph; not index scene]" if tier == "hazard" else "")
             )
-            img_abs = (ROOT / fg["src"]).resolve().as_uri()
+            raw_img = (ROOT / fg["src"]).resolve()
+            fig_mode = classify_print_exhibit(fg, raw_img)["mode"]
+            img_abs = raw_img.as_uri()
             figs_html = (
-                f'<figure class="exhibit">'
+                f'<figure class="exhibit mode-{html_mod.escape(fig_mode)}">'
                 f'<div class="kicker">{html_mod.escape(fg.get("exhibitCode", "EXHIBIT"))} · PRE-CLEARED COMMERCIAL LICENSE: {html_mod.escape(fg.get("license", "CC BY"))}</div>'
                 f'<img src="{img_abs}" alt="" />'
                 f'<figcaption>{html_mod.escape(fg["caption"])}{html_mod.escape(t_note)} — <em>{html_mod.escape(fg["citation"])} ({html_mod.escape(fg["license"])})</em></figcaption></figure>'
@@ -326,13 +340,16 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
             if sec.get("kicker"):
                 sec_html.append(f'<div class="kicker" style="margin-top:10px;">{html_mod.escape(sec["kicker"])}</div>')
             sec_html.append(f'<h3>{html_mod.escape(sec["heading"])}</h3>')
+            if s_idx == 1 and figs_html and fig_mode == "wrap-half":
+                sec_html.append(figs_html)
+                placed_fig = True
             for para in sec.get("paragraphs", []):
                 sec_html.append(f'<p>{html_mod.escape(para)}</p>')
             if sec.get("bullets"):
                 sec_html.append("<ul>" + "".join(f"<li>{html_mod.escape(b)}</li>" for b in sec["bullets"]) + "</ul>")
             if s_idx == 0 and diag_html:
                 sec_html.append(diag_html)
-            if s_idx == 1 and figs_html:
+            if s_idx == 1 and figs_html and not placed_fig:
                 sec_html.append(figs_html)
                 placed_fig = True
         if figs_html and not placed_fig:
@@ -463,8 +480,8 @@ def build_uva_press_pdf(toc_html, samples_html):
 
 def build_aperio_pdf(toc_html, samples_html, kdp_editions=None):
     ed_list = (kdp_editions or {}).get("editions") or []
-    flagship_pp = next((e.get("pageCount") for e in ed_list if e.get("id") == "flagship"), 233)
-    series_pp = sum(e.get("pageCount", 0) for e in ed_list if e.get("id") != "flagship") or 1201
+    flagship_pp = next((e.get("pageCount") for e in ed_list if e.get("id") == "flagship"), 238)
+    series_pp = sum(e.get("pageCount", 0) for e in ed_list if e.get("id") != "flagship") or 1221
     html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{BASE_CSS}</style></head><body>
       <div class="cover-banner">
         <div class="kicker">UVA LIBRARY APERIO · OPEN-ACCESS ILLUSTRATED MONOGRAPH PROPOSAL</div>

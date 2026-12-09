@@ -24,11 +24,18 @@ import unicodedata
 from pathlib import Path
 from PIL import Image
 
+from print_layout_helpers import (
+    classify_print_exhibit,
+    optimize_svg_for_print,
+    prepare_print_exhibit_image,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BOOK_DIR = ROOT / "book"
 KDP_DIR = BOOK_DIR / "kdp"
 COVERS_DIR = ROOT / "assets" / "covers"
+PRINT_EXHIBIT_CACHE = Path("/tmp/ot_kdp_print_exhibits")
 
 CHROME_CANDIDATES = [
     shutil.which("google-chrome"),
@@ -216,11 +223,12 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
         grouped.append((p, numbered))
 
     # Compact, ultra-crisp 6" x 9" KDP Standard Color book typography
-    # Mirrored margins: :right (odd recto) has spine on LEFT (0.82in); :left (even verso) has spine on RIGHT (0.82in)
+    # Mirrored margins: :right (odd recto) has spine on LEFT (0.78in); :left (even verso) has spine on RIGHT (0.78in)
+    # Live column: 4.72" x 7.89" (well inside KDP's 0.50" gutter & 0.25"/0.375" outer margin specifications)
     css = f"""
       @page {{
         size: 6in 9in;
-        margin: 0.62in 0.54in 0.64in 0.82in;
+        margin: 0.55in 0.50in 0.56in 0.78in;
         @bottom-center {{
           content: counter(page);
           font-family: "Courier New", monospace;
@@ -229,21 +237,21 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
         }}
       }}
       @page :right {{
-        margin: 0.62in 0.54in 0.64in 0.82in;
+        margin: 0.55in 0.50in 0.56in 0.78in;
         @top-right {{
           content: "{ed['runningHeader']}";
           font-family: "Courier New", monospace;
-          font-size: 6.8pt;
+          font-size: 6.9pt;
           letter-spacing: 0.08em;
           color: #78716C;
         }}
       }}
       @page :left {{
-        margin: 0.62in 0.82in 0.64in 0.54in;
+        margin: 0.55in 0.78in 0.56in 0.50in;
         @top-left {{
           content: "HOW NOT TO DIE ON AN ORDINARY TUESDAY";
           font-family: "Courier New", monospace;
-          font-size: 6.8pt;
+          font-size: 6.9pt;
           letter-spacing: 0.08em;
           color: #78716C;
         }}
@@ -257,7 +265,7 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
       body {{
         font-family: Georgia, "Times New Roman", serif;
         font-size: 9.2pt;
-        line-height: 1.42;
+        line-height: 1.41;
         color: #141311;
         margin: 0;
         padding: 0;
@@ -319,75 +327,127 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
       .chapter {{
         page-break-before: always;
       }}
-      .ch-kicker {{ font-family: monospace; font-size: 7.4pt; font-weight: bold; letter-spacing: 0.09em; color: #B41C1C; text-transform: uppercase; }}
+      .chapter::after {{
+        content: "";
+        display: block;
+        clear: both;
+      }}
+      .ch-kicker {{ font-family: monospace; font-size: 7.5pt; font-weight: bold; letter-spacing: 0.08em; color: #B41C1C; text-transform: uppercase; }}
       .chapter h3 {{ font-size: 13.5pt; line-height: 1.14; margin: 3px 0 4px; color: #141311; }}
-      .ch-deck {{ font-style: italic; font-size: 8.8pt; color: #44403C; margin: 0 0 7px; line-height: 1.35; }}
+      .ch-deck {{ font-style: italic; font-size: 8.9pt; color: #44403C; margin: 0 0 7px; line-height: 1.35; }}
       .verdict-strip {{
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 6px;
+        gap: 7px;
         background: #FAF8F5;
         border: 1px solid #D6D1C7;
         border-left: 3px solid #B41C1C;
-        padding: 5px 8px;
+        padding: 6px 8px;
         margin: 0 0 8px;
-        font-size: 7.8pt;
-        line-height: 1.3;
+        font-size: 8.3pt;
+        line-height: 1.33;
       }}
-      .verdict-strip b {{ font-family: monospace; font-size: 6.8pt; text-transform: uppercase; display: block; color: #57534E; }}
+      .verdict-strip b {{ font-family: monospace; font-size: 7.3pt; text-transform: uppercase; display: block; color: #57534E; margin-bottom: 1px; }}
       .verdict-strip .act b {{ color: #B41C1C; }}
       .chapter h4 {{ font-size: 9.8pt; margin: 8px 0 3px; color: #181B20; page-break-after: avoid; }}
-      .sec-kicker {{ font-family: monospace; font-size: 6.8pt; font-weight: bold; letter-spacing: 0.08em; color: #78716C; text-transform: uppercase; margin-top: 7px; page-break-after: avoid; }}
+      .sec-kicker {{ font-family: monospace; font-size: 7.3pt; font-weight: bold; letter-spacing: 0.08em; color: #78716C; text-transform: uppercase; margin-top: 7px; page-break-after: avoid; }}
       .chapter p {{ margin: 0 0 5.5px; text-align: justify; hyphens: auto; }}
-      .chapter ul {{ margin: 3px 0 6px; padding-left: 15px; font-size: 8.6pt; }}
+      .chapter ul {{ margin: 3px 0 6px; padding-left: 15px; font-size: 8.7pt; }}
       .chapter li {{ margin-bottom: 2px; }}
       .diagram-box {{
+        clear: both;
         margin: 7px 0;
-        padding: 6px 8px;
+        padding: 6px 7px;
         border: 1px solid #D1CCC2;
         border-top: 2.5px solid #181B20;
         background: #FAF9F6;
         page-break-inside: avoid;
+        break-inside: avoid;
       }}
-      .diagram-box h5 {{ font-size: 8.4pt; margin: 2px 0 4px; }}
-      .diagram-box svg {{ width: 100%; max-height: 1.62in; height: auto; display: block; }}
-      .diagram-box figcaption {{ font-size: 7.1pt; line-height: 1.3; color: #44403C; margin-top: 3px; }}
+      .diagram-box h5 {{ font-size: 8.9pt; margin: 2px 0 4px; color: #141311; }}
+      .diagram-box svg {{ width: 100%; max-height: 3.25in; height: auto; display: block; margin: 2px auto; }}
+      .diagram-box.svg-grid-2x2 svg {{ max-height: 3.72in; }}
+      .diagram-box figcaption {{ font-size: 7.7pt; line-height: 1.32; color: #3F3A34; margin-top: 4px; }}
       .exhibit {{
         margin: 7px 0;
-        padding: 6px 8px;
+        padding: 6px 7px;
         border: 1px solid #D1CCC2;
         border-top: 2.5px solid #B41C1C;
         background: #FAF9F6;
         page-break-inside: avoid;
+        break-inside: avoid;
       }}
       .exhibit.tier-reference {{ border-top-color: #0F766E; }}
       .exhibit.tier-hazard {{ border-top-color: #B45309; }}
-      .exhibit img {{ max-width: 100%; max-height: 1.72in; width: auto; display: block; margin: 3px auto 4px; object-fit: contain; }}
-      .exhibit figcaption {{ font-size: 7.1pt; line-height: 1.28; color: #44403C; }}
+      .exhibit img {{ width: 100%; max-width: 100%; max-height: 2.95in; height: auto; display: block; margin: 3px auto 4px; object-fit: contain; }}
+      .exhibit.mode-wrap-half {{
+        float: right;
+        width: 2.36in;
+        margin: 2px 0 6px 11px;
+        padding: 5px 6px;
+      }}
+      .exhibit.mode-wrap-half img {{
+        width: 100%;
+        max-height: 3.28in;
+        margin: 2px auto 4px;
+      }}
+      .exhibit.mode-wrap-half.tier-hazard img {{
+        max-height: 2.85in;
+      }}
+      .exhibit.mode-full-ecg {{
+        clear: both;
+      }}
+      .exhibit.mode-full-ecg img {{
+        width: 100%;
+        max-height: 3.85in;
+      }}
+      .exhibit.mode-full-detail {{
+        clear: both;
+      }}
+      .exhibit.mode-full-detail img {{
+        width: 100%;
+        max-height: 3.05in;
+      }}
+      .exhibit.mode-full-wide {{
+        clear: both;
+      }}
+      .exhibit.mode-full-wide img {{
+        width: 100%;
+        max-height: 2.35in;
+      }}
+      .exhibit.mode-full-wide.tier-hazard img {{
+        max-height: 2.08in;
+      }}
+      .exhibit figcaption {{ font-size: 7.7pt; line-height: 1.31; color: #3F3A34; }}
       .epi-strip {{
+        clear: both;
         border-left: 2.5px solid #181B20;
         background: #F4F2ED;
-        padding: 5px 8px;
+        padding: 6px 8px;
         margin: 6px 0;
-        font-size: 7.4pt;
-        line-height: 1.34;
+        font-size: 8.1pt;
+        line-height: 1.35;
         page-break-inside: avoid;
+        break-inside: avoid;
       }}
       .card {{
+        clear: both;
         border: 1.5px dashed #181B20;
         background: #FAF7F2;
         padding: 7px 9px;
         margin: 7px 0 5px;
-        font-size: 7.8pt;
-        line-height: 1.32;
+        font-size: 8.4pt;
+        line-height: 1.34;
         page-break-inside: avoid;
+        break-inside: avoid;
       }}
-      .card ol {{ margin: 3px 0 0; padding-left: 15px; }}
-      .card li {{ margin-bottom: 1.5px; }}
+      .card ol {{ margin: 3px 0 0; padding-left: 16px; }}
+      .card li {{ margin-bottom: 2px; }}
       .src-foot {{
+        clear: both;
         font-family: monospace;
-        font-size: 6.7pt;
-        line-height: 1.3;
+        font-size: 7.3pt;
+        line-height: 1.32;
         color: #57534E;
         border-top: 0.5pt solid #D6D1C7;
         padding-top: 4px;
@@ -444,16 +504,18 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
             diag_obj = bespoke_diagrams.get(diag_id)
             diag_html = ""
             if diag_obj and diag_obj.get("svg"):
+                opt_svg, svg_cls = optimize_svg_for_print(diag_id, diag_obj["svg"])
                 diag_html = (
-                    f'<figure class="diagram-box">'
+                    f'<figure class="diagram-box {svg_cls}">'
                     f'<div class="ch-kicker">{html_mod.escape(diag_obj.get("badge", "FORENSIC INFOGRAPHIC"))}</div>'
                     f'<h5>{html_mod.escape(diag_obj.get("title", ""))}</h5>'
-                    f'{diag_obj["svg"]}'
+                    f'{opt_svg}'
                     f'<figcaption>{html_mod.escape(diag_obj.get("caption", ""))}</figcaption></figure>'
                 )
 
             figs = ex_entry.get("clinicalFigures") or []
             figs_html = ""
+            fig_mode = ""
             if figs:
                 fg = figs[0]  # Keep 1 primary/reference exhibit per chapter in 6x9 KDP to maintain crisp pagination <=550 pp
                 tier = fg.get("tier", "primary")
@@ -461,9 +523,13 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                     " [Illustrative CC BY reference case; not index patient]" if tier == "reference"
                     else (" [Verified hazard photo; not index scene]" if tier == "hazard" else "")
                 )
-                img_abs = (ROOT / fg["src"]).resolve().as_uri()
+                raw_img_path = (ROOT / fg["src"]).resolve()
+                ex_meta = classify_print_exhibit(fg, raw_img_path)
+                fig_mode = ex_meta["mode"]
+                print_img_path = prepare_print_exhibit_image(raw_img_path, ex_meta, PRINT_EXHIBIT_CACHE)
+                img_abs = print_img_path.as_uri()
                 figs_html = (
-                    f'<figure class="exhibit tier-{html_mod.escape(tier)}">'
+                    f'<figure class="exhibit tier-{html_mod.escape(tier)} mode-{html_mod.escape(fig_mode)}">'
                     f'<div class="ch-kicker">{html_mod.escape(fg.get("exhibitCode", "EXHIBIT"))} · {html_mod.escape(fg.get("license", "CC BY"))}</div>'
                     f'<img src="{img_abs}" alt="" />'
                     f'<figcaption>{html_mod.escape(fg["caption"])}{html_mod.escape(t_note)} — <em>{html_mod.escape(fg["citation"])} ({html_mod.escape(fg["license"])})</em></figcaption></figure>'
@@ -493,13 +559,17 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                 if sec.get("kicker"):
                     ch_parts.append(f'<div class="sec-kicker">{html_mod.escape(sec["kicker"])}</div>')
                 ch_parts.append(f'<h4>{html_mod.escape(sec["heading"])}</h4>')
+                # Float half-width portrait/square scans right after Section 2's heading so prose wraps beside the image!
+                if s_idx == 1 and figs_html and fig_mode == "wrap-half":
+                    ch_parts.append(figs_html)
+                    placed_fig = True
                 for para in sec.get("paragraphs", []):
                     ch_parts.append(f'<p>{html_mod.escape(para)}</p>')
                 if sec.get("bullets"):
                     ch_parts.append("<ul>" + "".join(f"<li>{html_mod.escape(b)}</li>" for b in sec["bullets"]) + "</ul>")
                 if s_idx == 0 and diag_html:
                     ch_parts.append(diag_html)
-                if s_idx == 1 and figs_html:
+                if s_idx == 1 and figs_html and not placed_fig:
                     ch_parts.append(figs_html)
                     placed_fig = True
             if figs_html and not placed_fig:
@@ -1112,6 +1182,7 @@ def main():
     # Sync printEditions summary into catalog.json so index.html, story.html & carrd/embed.js render it natively!
     catalog["meta"]["printEditions"] = out_editions
     (DATA_DIR / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False), encoding="utf-8")
+    shutil.rmtree(PRINT_EXHIBIT_CACHE, ignore_errors=True)
     print(f"Wrote {kdp_json_path} + updated catalog.meta.printEditions ({len(out_editions)} KDP editions)!")
 
 

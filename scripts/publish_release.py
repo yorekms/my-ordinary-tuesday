@@ -332,6 +332,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "scripts/build_epidemiology.py",
         REPO_ROOT / "scripts/build_kdp_editions.py",
         REPO_ROOT / "scripts/build_publisher_packets.py",
+        REPO_ROOT / "scripts/print_layout_helpers.py",
         REPO_ROOT / "scripts/set_kdp_links.py",
         REPO_ROOT / "scripts/validate_archive.py",
         REPO_ROOT / "scripts/fetch_new_episodes.py",

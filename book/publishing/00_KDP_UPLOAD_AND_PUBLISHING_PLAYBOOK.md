@@ -1,23 +1,23 @@
 # Publishing Playbook & 15-Minute Amazon KDP Full-Color Upload Guide
 
 This directory (`book/publishing/`) + `book/kdp/` contains everything needed to:
-1. **Self-publish & order $6.86–$10.54 Full-Color 6" × 9" Print Books on Amazon KDP today** (and turn on live "Buy on Amazon" buttons on the website in one command), **AND**
+1. **Self-publish & order $6.97–$10.69 Full-Color 6" × 9" Print Books on Amazon KDP today** (and turn on live "Buy on Amazon" buttons on the website in one command), **AND**
 2. **Pitch UVA Library *Aperio*, University of Virginia Press, and Johns Hopkins University Press** without any licensing or rights conflicts.
 
 ---
 
 ## 1. Exact KDP Full-Color Print Specs & Economics (Generated in `book/kdp/`)
 
-Every volume below has been typeset to **exact 6.0" × 9.0" trim** with mirrored spine gutters (`0.82"` inside / `0.54"` outside), commercial-cleared color clinical/hazard exhibits (`CC BY` / `CC0` / `Public Domain` only), infinite-DPI vector infographics, and a **300-DPI Wraparound Print Cover PDF** calculated to the exact page count (`Width = 12.5" + kdp_pages × 0.002252"`, `Height = 9.25"`, including a clear `2.05" × 1.22"` white barcode zone on the lower-right back cover).
+Every volume below has been typeset to **exact 6.0" × 9.0" trim** with mirrored spine gutters (`0.78"` inside / `0.50"` outside), commercial-cleared color clinical/hazard exhibits (`CC BY` / `CC0` / `Public Domain` only), infinite-DPI vector infographics, and a **300-DPI Wraparound Print Cover PDF** calculated to the exact page count (`Width = 12.5" + kdp_pages × 0.002252"`, `Height = 9.25"`, including a clear `2.05" × 1.22"` white barcode zone on the lower-right back cover).
 
 | Edition | Chapters | Pages (KDP Billed) | Spine Width | KDP **Standard Color** Print Cost | KDP **B&W** Print Cost | Suggested Retail | Your Amazon Royalty / Sale (60%) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Flagship Trade Edition** (*54 Essential Dispatches*) | 54 | 233 pp (234) | `0.527"` | **$6.97** | $3.81 | **$27.95** | **$9.80** |
-| **Vol. I:** *Workshop, Backyard & Kitchen* (Parts I–II) | 64 | 257 pp (258) | `0.581"` | **$7.58** | $4.10 | **$29.95** | **$10.39** |
-| **Vol. II:** *Medicine Cabinet & Trail* (Parts III–IV) | 82 | 340 pp (340) | `0.7657"` | **$9.67** | $5.08 | **$32.95** | **$10.10** |
-| **Vol. III:** *“The First Test Looked Normal”* (Part V) | 93 | 374 pp (374) | `0.8422"` | **$10.54** | $5.49 | **$34.95** | **$10.43** |
-| **Vol. IV:** *One Medicine: Four-Legged Roommates* (Part VI) | 56 | 230 pp (230) | `0.518"` | **$6.86** | $3.76 | **$27.95** | **$9.91** |
-| **Complete 295-Case 4-Volume Collector’s Set Total** | **295** | **1,201 pp** | — | **$34.65 total!** | **$18.43 total!** | $125.80 set | **$40.83 / set** |
+| **Flagship Trade Edition** (*54 Essential Dispatches*) | 54 | 238 pp (238) | `0.536"` | **$7.07** | $3.86 | **$27.95** | **$9.70** |
+| **Vol. I:** *Workshop, Backyard & Kitchen* (Parts I–II) | 64 | 260 pp (260) | `0.586"` | **$7.63** | $4.12 | **$29.95** | **$10.34** |
+| **Vol. II:** *Medicine Cabinet & Trail* (Parts III–IV) | 82 | 348 pp (348) | `0.784"` | **$9.87** | $5.18 | **$32.95** | **$9.90** |
+| **Vol. III:** *“The First Test Looked Normal”* (Part V) | 93 | 379 pp (380) | `0.856"` | **$10.69** | $5.56 | **$34.95** | **$10.28** |
+| **Vol. IV:** *One Medicine: Four-Legged Roommates* (Part VI) | 56 | 234 pp (234) | `0.527"` | **$6.97** | $3.81 | **$27.95** | **$9.80** |
+| **Complete 295-Case 4-Volume Collector’s Set Total** | **295** | **1,221 pp** | — | **$35.16 total!** | **$18.67 total!** | $125.80 set | **$40.32 / set** |
 
 ---
 
@@ -31,13 +31,13 @@ Every volume below has been typeset to **exact 6.0" × 9.0" trim** with mirrored
    - **Categories:** *Medical -> Emergency Medicine*, *Science -> Life Sciences -> Human Anatomy & Physiology*, *Health, Fitness & Dieting -> Safety & First Aid*.
 3. **Paperback Content (Tab 2 — CRITICAL SETTINGS):**
    - **Print ISBN:** Click **Assign me a free KDP ISBN** (zero cost; KDP automatically stamps the barcode inside the white box we reserved on the lower-right back cover!).
-   - **Print Options → Ink and paper type:** Select **Standard color interior with white paper** *(this is the $6.86–$10.54 secret—do NOT pick Premium Color unless you want glossy $25+ paper)*.
+   - **Print Options → Ink and paper type:** Select **Standard color interior with white paper** *(this is the $6.97–$10.69 secret—do NOT pick Premium Color unless you want glossy $25+ paper)*.
    - **Trim size:** Select **6 × 9 in (15.24 × 22.86 cm)**.
    - **Bleed settings:** Select **No Bleed (PDF only)** *(our interior figures and callout boxes stay strictly inside the mirrored margins)*.
    - **Paperback cover finish:** **Matte** *(looks like a museum/university press forensic manual and resists fingerprints)*.
    - **Manuscript:** Upload `book/kdp/KDP_<Edition>_Interior_6x9_Color.pdf`.
    - **Book Cover:** Select **Upload a cover you already have (PDF only)** → upload `book/kdp/KDP_<Edition>_Cover_Wrap_Color.pdf`.
-   - Click **Launch Previewer** → approve proof! *(Tip: Before clicking Publish, or right after, you can click **Order Proof / Author Copies** to ship copies to your house at the exact $6.86–$10.54 print cost!)*
+   - Click **Launch Previewer** → approve proof! *(Tip: Before clicking Publish, or right after, you can click **Order Proof / Author Copies** to ship copies to your house at the exact $6.97–$10.69 print cost!)*
 4. **Paperback Rights & Pricing (Tab 3):**
    - Territories: **All territories (worldwide rights)**.
    - Primary Marketplace: **Amazon.com** → enter the Suggested Retail Price above (`$27.95` – `$34.95`).
@@ -69,4 +69,4 @@ Every **Order Full-Color Print** button across GitHub Pages and Carrd will immed
 
 - **UVA Library *Aperio* (`01_UVA_Aperio_Open_Monograph_Pitch_and_Proposal.md`):** *100% compatible with KDP immediately!* *Aperio* uses non-exclusive open-access Creative Commons licensing (`CC BY`), meaning you can host the official UVA *Aperio* / Fulcrum Open Monograph with DataCite DOIs *and* sell your KDP color print volumes simultaneously.
 - **UVA Press (`02_UVA_Press_...`) & Johns Hopkins University Press (`03_Johns_Hopkins_Press_...`):** Traditional university presses acquire exclusive trade rights to the **single-volume 54-chapter curated book**.
-  - **Best strategy if pitching JHUP / UVA Press right now:** Put **Volumes I–IV (the 4-Volume Complete Archive)** live on Amazon KDP immediately so visitors can buy physical color books right away (and order personal copies of the Flagship 54-case book as un-published **KDP Proof Copies** for `$6.97`), OR publish all 5 on KDP with free KDP ISBNs—just note in any future JHUP/UVA Press conversation if the 54-case compendium is already in print, since trade editors prefer un-published single-volume compilations while an online research archive/podcast is seen as a **major audience platform asset**!
+  - **Best strategy if pitching JHUP / UVA Press right now:** Put **Volumes I–IV (the 4-Volume Complete Archive)** live on Amazon KDP immediately so visitors can buy physical color books right away (and order personal copies of the Flagship 54-case book as un-published **KDP Proof Copies** for `$7.07`), OR publish all 5 on KDP with free KDP ISBNs—just note in any future JHUP/UVA Press conversation if the 54-case compendium is already in print, since trade editors prefer un-published single-volume compilations while an online research archive/podcast is seen as a **major audience platform asset**!

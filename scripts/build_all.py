@@ -38,6 +38,11 @@ import re as re_mod
 import sys as sys_mod
 sys_mod.path.insert(0, str(ROOT / 'scripts'))
 import build_epidemiology as _build_epi
+from print_layout_helpers import (
+    classify_print_exhibit,
+    optimize_svg_for_print,
+    prepare_print_exhibit_image,
+)
 _build_epi.main()
 
 catalog = json.loads((DATA_DIR / 'catalog.json').read_text(encoding='utf-8'))
@@ -895,21 +900,33 @@ book_html_parts = [
   .toc-meta {{ font-family: monospace; font-size: 0.74rem; color: #70685D; margin-left: auto; white-space: nowrap; }}
   .part-page {{ border-top: 4px solid #141311; padding-top: 28px; margin-top: 56px; page-break-before: always; }}
   .part-roman {{ font-family: monospace; text-transform: uppercase; letter-spacing: 0.12em; color: #B41C1C; font-weight: bold; }}
-  .chapter {{ margin: 36px 0 48px; padding-bottom: 24px; border-bottom: 1px solid #CCC; page-break-inside: avoid; }}
-  .kicker {{ font-family: monospace; font-size: 11px; letter-spacing: 0.1em; color: #B41C1C; text-transform: uppercase; font-weight: bold; }}
-  .card {{ border: 2px dashed #141311; padding: 16px 20px; background: #FAF7F2; margin: 20px 0; page-break-inside: avoid; }}
-  .stub {{ background: #F7F4EE; border-left: 4px solid #70685D; padding: 12px 16px; margin: 14px 0; font-size: 0.95rem; }}
-  .diagram-box {{ margin: 18px 0; padding: 14px 16px; border: 1px solid #D1CCC2; border-top: 3px solid #181B20; background: #FAF9F6; page-break-inside: avoid; }}
-  .diagram-box h5 {{ font-size: 1.05rem; margin: 4px 0 10px; color: #141311; }}
-  .diagram-box svg {{ width: 100%; height: auto; display: block; margin: 0 auto 8px; }}
-  .diagram-box figcaption {{ font-size: 0.83rem; color: #433E37; line-height: 1.45; }}
-  .exhibit {{ margin: 18px 0; padding: 12px; border: 1px solid #D1CCC2; border-top: 3px solid #B41C1C; background: #FAF9F6; page-break-inside: avoid; }}
+  .chapter {{ margin: 36px 0 48px; padding-bottom: 24px; border-bottom: 1px solid #CCC; }}
+  .chapter::after {{ content: ""; display: block; clear: both; }}
+  .kicker {{ font-family: monospace; font-size: 11.5px; letter-spacing: 0.09em; color: #B41C1C; text-transform: uppercase; font-weight: bold; }}
+  .card {{ clear: both; border: 2px dashed #141311; padding: 16px 20px; background: #FAF7F2; margin: 20px 0; font-size: 0.96rem; line-height: 1.5; page-break-inside: avoid; break-inside: avoid; }}
+  .stub {{ clear: both; background: #F7F4EE; border-left: 4px solid #70685D; padding: 12px 16px; margin: 14px 0; font-size: 0.95rem; }}
+  .diagram-box {{ clear: both; margin: 18px 0; padding: 14px 16px; border: 1px solid #D1CCC2; border-top: 3px solid #181B20; background: #FAF9F6; page-break-inside: avoid; break-inside: avoid; }}
+  .diagram-box h5 {{ font-size: 1.06rem; margin: 4px 0 10px; color: #141311; }}
+  .diagram-box svg {{ width: 100%; max-height: 460px; height: auto; display: block; margin: 0 auto 8px; }}
+  .diagram-box.svg-grid-2x2 svg {{ max-height: 530px; }}
+  .diagram-box figcaption {{ font-size: 0.88rem; color: #3F3A34; line-height: 1.45; }}
+  .exhibit {{ margin: 16px 0; padding: 12px; border: 1px solid #D1CCC2; border-top: 3px solid #B41C1C; background: #FAF9F6; page-break-inside: avoid; break-inside: avoid; }}
   .exhibit.tier-reference {{ border-top-color: #0F766E; }}
   .exhibit.tier-hazard {{ border-top-color: #B45309; }}
-  .exhibit-note {{ font-family: monospace; font-size: 9.5px; color: #115E59; background: #F0FDFA; border: 1px solid #99F6E4; padding: 4px 7px; margin: 6px 0 8px; }}
+  .exhibit-note {{ font-family: monospace; font-size: 10.5px; color: #115E59; background: #F0FDFA; border: 1px solid #99F6E4; padding: 4px 8px; margin: 6px 0 8px; }}
   .exhibit.tier-hazard .exhibit-note {{ color: #92400E; background: #FFFBEB; border-color: #FDE68A; }}
-  .exhibit img {{ max-width: 100%; max-height: 360px; display: block; margin: 0 auto 8px; }}
-  .exhibit figcaption {{ font-size: 0.85rem; color: #433E37; line-height: 1.45; }}
+  .exhibit img {{ width: 100%; max-width: 100%; max-height: 460px; height: auto; display: block; margin: 0 auto 8px; object-fit: contain; }}
+  .exhibit.mode-wrap-half {{ float: right; width: 47%; max-width: 336px; margin: 4px 0 12px 18px; padding: 10px; }}
+  .exhibit.mode-wrap-half img {{ width: 100%; max-height: 460px; }}
+  .exhibit.mode-wrap-half.tier-hazard img {{ max-height: 390px; }}
+  .exhibit.mode-full-ecg {{ clear: both; }}
+  .exhibit.mode-full-ecg img {{ width: 100%; max-height: 580px; }}
+  .exhibit.mode-full-detail {{ clear: both; }}
+  .exhibit.mode-full-detail img {{ width: 100%; max-height: 500px; }}
+  .exhibit.mode-full-wide {{ clear: both; }}
+  .exhibit.mode-full-wide img {{ width: 100%; max-height: 380px; }}
+  .exhibit.mode-full-wide.tier-hazard img {{ max-height: 330px; }}
+  .exhibit figcaption {{ font-size: 0.88rem; color: #3F3A34; line-height: 1.45; }}
 </style></head><body>
 <div class="title-page">
   <div class="kicker">FORENSIC FIELD MANUAL · WORKING MANUSCRIPT</div>
@@ -934,36 +951,49 @@ for part, entries in book_structure:
             diag_html = ''
             if diag_obj and diag_obj.get('svg'):
                 embedded_svg_count += 1
+                opt_svg_p, svg_cls_p = optimize_svg_for_print(diag_id, diag_obj['svg'])
                 diag_html = (
-                    f'<figure class="diagram-box">'
+                    f'<figure class="diagram-box {svg_cls_p}">'
                     f'<div class="kicker">{html_mod.escape(diag_obj.get("badge", "FORENSIC INFOGRAPHIC"))}</div>'
                     f'<h5>{html_mod.escape(diag_obj.get("title", ""))}</h5>'
-                    f'{diag_obj["svg"]}'
+                    f'{opt_svg_p}'
                     f'<figcaption>{html_mod.escape(diag_obj.get("caption", ""))}</figcaption></figure>'
                 )
-            fig_blocks = []
-            for fig in ex_entry.get('clinicalFigures') or []:
+            wrap_fig_html = ''
+            tail_fig_blocks = []
+            for f_i, fig in enumerate(ex_entry.get('clinicalFigures') or []):
                 tier = fig.get('tier', 'primary')
+                raw_fp = (ROOT / fig['src']).resolve()
+                ex_m = classify_print_exhibit(fig, raw_fp)
+                f_mode = ex_m['mode'] if f_i == 0 else ('full-detail' if ex_m['is_scan'] else 'full-wide')
                 note_html = ''
                 if tier == 'reference':
                     note_html = '<div class="exhibit-note">ILLUSTRATIVE REFERENCE EXHIBIT — Verified CC BY diagnostic figure from a separate peer-reviewed publication showing the same mechanism (not the index patient).</div>'
                 elif tier == 'hazard':
                     note_html = '<div class="exhibit-note">VERIFIED HAZARD REFERENCE PHOTO — Commercial-cleared Public Domain / CC BY photograph of the organism or physical hazard (not the index scene).</div>'
-                fig_blocks.append(
-                    f'<figure class="exhibit tier-{html_mod.escape(tier)}"><div class="kicker">{html_mod.escape(fig.get("exhibitCode","EXHIBIT"))} · {html_mod.escape(fig.get("license","CC BY"))}</div>'
+                f_markup = (
+                    f'<figure class="exhibit tier-{html_mod.escape(tier)} mode-{html_mod.escape(f_mode)}"><div class="kicker">{html_mod.escape(fig.get("exhibitCode","EXHIBIT"))} · {html_mod.escape(fig.get("license","CC BY"))}</div>'
                     f'{note_html}'
                     f'<img src="../{html_mod.escape(fig["src"])}" alt="{html_mod.escape(fig["caption"])}" />'
-                    f'<figcaption>{html_mod.escape(fig["caption"])}<br /><span style="font-family:monospace;font-size:10px;color:#70685D">{html_mod.escape(fig["citation"])} ({html_mod.escape(fig["license"])})</span></figcaption></figure>'
+                    f'<figcaption>{html_mod.escape(fig["caption"])}<br /><span style="font-family:monospace;font-size:10.5px;color:#57534E">{html_mod.escape(fig["citation"])} ({html_mod.escape(fig["license"])})</span></figcaption></figure>'
                 )
-            figs_html = '\n'.join(fig_blocks)
+                if f_i == 0 and f_mode == 'wrap-half':
+                    wrap_fig_html = f_markup
+                else:
+                    tail_fig_blocks.append(f_markup)
+            figs_html = '\n'.join(tail_fig_blocks)
 
             book_md_lines.append(f"## Chapter {ch_num} (File № {st['fileNo']}) — {st['title']}\n\n" + '\n'.join(story_to_markdown(st, c).splitlines()[1:]))
             ch = [f'<article class="chapter" id="ch-{ch_num:03d}"><div class="kicker">CHAPTER {ch_num} · FILE № {html_mod.escape(st["fileNo"])} · {html_mod.escape(c["ep"])}</div><h3>{html_mod.escape(st["title"])}</h3><p><em>{html_mod.escape(st["deck"])}</em></p>']
             placed_figs = False
+            placed_wrap = False
             for s_idx, sec in enumerate(st['sections']):
                 if sec.get('kicker'):
                     ch.append(f'<div class="kicker" style="margin-top:18px">{html_mod.escape(sec["kicker"])}</div>')
                 ch.append(f'<h4 style="margin-top:18px">{html_mod.escape(sec["heading"])}</h4>')
+                if s_idx == 1 and wrap_fig_html:
+                    ch.append(wrap_fig_html)
+                    placed_wrap = True
                 for p in sec.get('paragraphs', []):
                     ch.append(f'<p>{html_mod.escape(p)}</p>')
                 if sec.get('bullets'):
@@ -973,6 +1003,8 @@ for part, entries in book_structure:
                 if s_idx == 1 and figs_html:
                     ch.append(figs_html)
                     placed_figs = True
+            if wrap_fig_html and not placed_wrap:
+                ch.append(wrap_fig_html)
             if figs_html and not placed_figs:
                 ch.append(figs_html)
             sm_p = epi_story_map.get(c['slug']) or {}
@@ -995,10 +1027,10 @@ for part, entries in book_structure:
                     cbits_p.append(f"Unintentional poisoning: {cm_p['poisoningDeathsPer100k']['value']}/100k")
                 co_line = f" · <strong>{html_mod.escape(co_p.get('name', 'Global'))}:</strong> {html_mod.escape(' · '.join(cbits_p))}" if cbits_p else ''
                 ch.append(
-                    f'<div style="border-left:3px solid #181B20;background:#F5F4F0;padding:10px 14px;margin:14px 0;font-size:0.86rem;line-height:1.5;page-break-inside:avoid;">'
+                    f'<div style="clear:both;border-left:3px solid #181B20;background:#F5F4F0;padding:10px 14px;margin:14px 0;font-size:0.90rem;line-height:1.5;page-break-inside:avoid;break-inside:avoid;">'
                     f'<div class="kicker" style="margin-bottom:3px;">POPULATION SCALE &amp; DEMOGRAPHIC CONTEXT · {html_mod.escape(dom_p["shortTitle"].upper())}</div>'
                     f'<strong>{html_mod.escape(dom_p["headlineNumber"] + " " + dom_p["headlineUnit"])}</strong> — {html_mod.escape(dom_p["demographicSkew"])}{co_line} '
-                    f'<span style="font-family:monospace;font-size:10px;color:#70685D;">[{html_mod.escape(dom_p["sourceCitation"])}]</span></div>'
+                    f'<span style="font-family:monospace;font-size:10.5px;color:#57534E;">[{html_mod.escape(dom_p["sourceCitation"])}]</span></div>'
                 )
             sub_p = f'<p style="margin:4px 0 8px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ''
             ch.append(f'<div class="card"><div class="kicker">✂ {html_mod.escape(st["survivalCard"]["headline"])}</div>{sub_p}<ol>' +
@@ -1140,9 +1172,24 @@ if BUILD_ARGS.pdf:
     if not chrome:
         raise RuntimeError('Headless Chrome/Chromium not found for --pdf rendering.')
     pdf_out = BOOK_DIR / 'Ordinary_Tuesday_Book_Draft.pdf'
-    cmd = [
-        chrome, '--headless=new', '--disable-gpu', '--no-sandbox', '--allow-file-access-from-files',
-        f'--print-to-pdf={pdf_out}', '--no-pdf-header-footer', f'file://{print_html_path}'
-    ]
-    subprocess.run(cmd, check=True)
+    tmp_ecg_cache = Path('/tmp/ot_book_print_exhibits')
+    pdf_html_str = print_html_path.read_text(encoding='utf-8')
+    for _sl, _ex in (exhibits.get('stories') or {}).items():
+        for _fg in (_ex.get('clinicalFigures') or []):
+            _raw = (ROOT / _fg['src']).resolve()
+            _meta = classify_print_exhibit(_fg, _raw)
+            if _meta['is_ecg']:
+                _enh = prepare_print_exhibit_image(_raw, _meta, tmp_ecg_cache)
+                pdf_html_str = pdf_html_str.replace(f'src="../{html_mod.escape(_fg["src"])}"', f'src="{_enh.as_uri()}"')
+    tmp_pdf_html = BOOK_DIR / '_tmp_Ordinary_Tuesday_Print_PDF.html'
+    tmp_pdf_html.write_text(pdf_html_str, encoding='utf-8')
+    try:
+        cmd = [
+            chrome, '--headless=new', '--disable-gpu', '--no-sandbox', '--allow-file-access-from-files',
+            f'--print-to-pdf={pdf_out}', '--no-pdf-header-footer', tmp_pdf_html.as_uri()
+        ]
+        subprocess.run(cmd, check=True)
+    finally:
+        tmp_pdf_html.unlink(missing_ok=True)
+        shutil.rmtree(tmp_ecg_cache, ignore_errors=True)
     print(f'[6/6] Rendered Illustrated Book PDF -> {pdf_out} ({pdf_out.stat().st_size / 1024 / 1024:.2f} MB)')

@@ -387,7 +387,7 @@
         '<line x1="56" y1="112" x2="424" y2="112" stroke="#B41C1C" stroke-width="1.2" stroke-dasharray="5 4"/>' +
         '<text x="420" y="106" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="700" fill="#B41C1C">RESPIRATORY ARREST ZONE</text>' +
         '<path d="M56 212 Q180 198 416 198" fill="none" stroke="#10B981" stroke-width="2.6"/>' +
-        '<text x="414" y="191" text-anchor="end" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#065F46">98.6°F Normal Skin (Steady)</text>' +
+        '<text x="414" y="216" text-anchor="end" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#065F46">98.6°F Normal Skin (Steady)</text>' +
         '<path d="M56 210 L118 202 Q156 196 184 82 Q204 72 224 98 Q276 138 416 154" fill="none" stroke="#B41C1C" stroke-width="3"/>' +
         '<circle cx="192" cy="80" r="5" fill="#B41C1C"/>' +
         '<text x="204" y="84" font-family="IBM Plex Mono,monospace" font-size="9.5" font-weight="700" fill="#B41C1C">41°C BATH SPIKE (9.4 ng/mL)</text>' +
