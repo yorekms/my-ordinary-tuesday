@@ -4,26 +4,26 @@ Every Title and Subtitle below is **70–85 characters combined** (well under Am
 
 ---
 
-## Live KDP Bookshelf Status (Updated 2026-12-09 — Print Figure & Box Readability Edition Built Locally)
+## Live KDP Bookshelf Status (Updated 2026-12-09 — Print Figure, Text-Wrap Gutter & Clinical Figure Upgrade Live on All 4 KDP Drafts)
 
 - **Amazon KDP Series Created:** `How Not to Die on an Ordinary Tuesday: Complete Forensic Archive` · **KDP Series ID:** `82PJSC2BHJY` (Ordered Series; Books #1–#3 attached; series review shown in Bookshelf)
-- **Dec 9 Print-Figure, Orphan-Free & Adaptive Buffer Upgrade (`book/kdp/KDP_*.pdf` — all `< 14 MB`):** Rebuilt all 5 interiors and 5 wraparound covers with closed-loop per-chapter adaptive figure sizing (expanding 170 chapter instances into unused trailing buffer at `+0` page cost and eliminating all near-blank orphan pages), half-page prose wrapping around portrait/square scans, 2× Lanczos `4:4:4` dark-trace ECG sharpening, 2×2 print-reflowed vector diagrams, and enlarged callout/caption fonts (`Flagship` `232 pp` [`10.2 MB`], `Vol. I` `257 pp` [`10.1 MB`], `Vol. II` `339 pp` [`13.7 MB`], `Vol. III` `368 pp` [`11.9 MB`], `Vol. IV` `228 pp` [`9.0 MB`]). Ready to re-upload onto Unpublished Drafts `TCY446A17WT`, `GHX9WPSCV40`, `R2364DSYHT0`, `REA1TGHD89R` whenever desired.
-- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Dec 7 Safety Update Currently on KDP; Dec 9 Adaptive Figure PDF Ready):**
+- **Dec 9 Print-Figure, Text-Wrap Gutter & Clinical Figure Upgrade (`book/kdp/KDP_*.pdf` — all `< 14 MB`, Live on KDP Drafts):** Rebuilt all 5 interiors and 5 wraparound covers with closed-loop per-chapter adaptive figure sizing (expanding 166 chapter instances into unused trailing buffer at `+0` page cost and eliminating all 32 near-blank orphan pages), generous `0.22"` horizontal text-wrap gutters on `.exhibit.mode-wrap-half` scans, peer-reviewed `CC BY 4.0` clinical veterinary toxicology data (`PMC13163057`, Voorhorst et al., 2026) replacing the generic stock cat photo on `dog-flea-drops-on-kitten`, clarified Wikimedia hazard captions, 2× Lanczos `4:4:4` dark-trace ECG sharpening, 2×2 print-reflowed vector diagrams, enlarged callout/caption fonts, and `0.358"`/`0.342"` inset running headers/folios. Re-uploaded, **Approved in KDP Print Previewer (`0` errors)**, and **Saved as `Draft`** across all 4 existing KDP titles (`TCY446A17WT`, `GHX9WPSCV40`, `R2364DSYHT0`, `REA1TGHD89R`).
+- **Book 1 — 54-Case Flagship Proof Edition (UNPUBLISHED DRAFT — Dec 9 Upgraded PDFs Uploaded & Print Previewer Approved):**
   - **KDP Title ID:** `TCY446A17WT` · **Assigned Free KDP ISBN:** `979-8-1484-4187-8` (`9798148441878`)
-  - **Status:** Dec 7 safety-updated Interior + Cover Wrap currently on KDP Draft (`233 pp`); new Dec 9 adaptive-figure PDFs built locally at **`232 pp`** (`$6.92` Standard Color print cost, `$27.95` list price, `$9.85` royalty). **Saved as Draft** (never published).
-  - **Prior Proof Copy Order (Dec 3/6):** `#113-6220792-9050620` (printed from earlier `228 pp` file; delivered Dec 8 and used for the Dec 9 figure/typography upgrade). **Do NOT click `Publish Your Paperback Book`** without explicit authorization.
-- **Book 2 — Volume I: The Workshop, Backyard & Kitchen (Series Book #1 — UNPUBLISHED DRAFT):**
+  - **Status:** Dec 9 upgraded Interior (`232 pp`, `10.2 MB`) + Cover Wrap (`0.5225"` spine) uploaded, **Print Previewer Approved (`232 pp`, `0` errors)**, exact KDP Standard Color print cost **`$6.92`**, `$27.95` list price (`$9.85` Amazon 60% royalty), **Saved as `Paperback: Draft`** (never published).
+  - **Prior Proof Copy Order:** `#113-6220792-9050620` (used for the Dec 9 figure, wrap-gutter, and `pg 206` clinical figure upgrade; ready to order a fresh proof copy from Bookshelf `Draft -> Request author copies / Order proof copies` whenever desired). **Do NOT click `Publish Your Paperback Book`** without explicit authorization.
+- **Book 2 — Volume I: The Workshop, Backyard & Kitchen (Series Book #1 — UNPUBLISHED DRAFT — Print Previewer Approved):**
   - **KDP Title ID:** `GHX9WPSCV40` · **Assigned Free KDP ISBN:** `979-8-1484-5075-7` (`9798148450757`) · **Series Book #:** `1`
-  - **Status:** Dec 7 file (`257 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`257 pp` (`258` KDP billed)** (`$7.58` Standard Color print cost, `$29.95` list price).
-- **Book 3 — Volume II: Medicine, Emergencies, Outdoors & Wild Venoms (Series Book #2 — UNPUBLISHED DRAFT):**
+  - **Status:** Dec 9 upgraded Interior (`257 pp`, `10.1 MB`) + Cover Wrap (`0.5810"` spine) uploaded, **Print Previewer Approved (`257 pp`, `0` errors)**, exact KDP Standard Color print cost **`$7.55`**, `$29.95` list price, **Saved as `Paperback: Draft`**.
+- **Book 3 — Volume II: Medicine Cabinet Roulette & The Trail (Series Book #2 — UNPUBLISHED DRAFT — Print Previewer Approved):**
   - **KDP Title ID:** `R2364DSYHT0` · **Assigned Free KDP ISBN:** `979-8-1493-2507-8` (`9798149325078`) · **Series Book #:** `2`
-  - **Status:** Dec 7 file (`340 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`339 pp` (`340` KDP billed)** (`$9.67` Standard Color print cost, `$32.95` list price).
-- **Book 4 — Volume III: ER Diagnostic Fakeouts, Silent Organ Traps & Clinical Forensics (Series Book #3 — UNPUBLISHED DRAFT):**
+  - **Status:** Dec 9 upgraded Interior (`339 pp`, `13.7 MB`) + Cover Wrap (`0.7657"` spine) uploaded, **Print Previewer Approved (`339 pp`, `0` errors)**, exact KDP Standard Color print cost **`$9.64`**, `$32.95` list price, **Saved as `Paperback: Draft`**.
+- **Book 4 — Volume III: “The First Test Looked Normal” (Series Book #3 — UNPUBLISHED DRAFT — Print Previewer Approved):**
   - **KDP Title ID:** `REA1TGHD89R` · **Assigned Free KDP ISBN:** `979-8-1493-6051-2` (`9798149360512`) · **Series Book #:** `3`
-  - **Status:** Dec 7 file (`374 pp`) currently saved as Draft on KDP; new Dec 9 adaptive-figure PDFs built locally at **`368 pp`** (`$10.38` Standard Color print cost, `$34.95` list price).
+  - **Status:** Dec 9 upgraded Interior (`368 pp`, `11.9 MB`) + Cover Wrap (`0.8287"` spine) uploaded, **Print Previewer Approved (`368 pp`, `0` errors)**, exact KDP Standard Color print cost **`$10.38`**, `$34.95` list price, **Saved as `Paperback: Draft`**.
 - **Book 5 — Volume IV (Pending Weekly KDP Creation Cap Reset):**
   - Amazon KDP enforces a standard platform-wide cap of **2 new Paperback titles per week**, resetting every **Sunday at 12:00 AM UTC (Saturday at 7:00 PM EST)**:
-    - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, **`228 pp`**, spine `0.514"`, `$6.81` print cost, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
+    - **Batch 3 (After Saturday, Dec 12 @ 7:00 PM EST):** Upload **Volume IV** (`KDP_Vol4_One_Medicine_Pets_*`, **`228 pp` [`9.0 MB`]**, spine `0.5135"`, `$6.81` print cost, `$27.95` draft list price, Book #4 in Series `82PJSC2BHJY`) as a Proof-ready Draft.
   - Once Amazon approves Volumes I–IV (typically 24–72 hours after clicking *Publish*), wire their live `https://www.amazon.com/dp/<ASIN>` URLs into the website bookstore with one command:
     ```bash
     ~/.ordinary-tuesday-venv/bin/python scripts/set_kdp_links.py --vol1 "https://www.amazon.com/dp/..."
