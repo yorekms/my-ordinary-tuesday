@@ -55,14 +55,14 @@ Both halves of Ep 2258 enforce one ruthless forensic rule: labels and mirrors li
 | **Structural Twin Pockets** | Vascular PDE5 (PDB 1UDT, 2.30 Å, Sung et al. 2003): Gln817 H-bonds 2.77/3.21 Å, Phe820/Leu804 clamp, IC50 ~3.5 nM; Retinal PDE6 (PDB 6MZB dark / 7JSN light): twin Gln773 (2.88/3.16 Å) + Phe776, looser M-loop, IC50 ~34–37 nM (~10:1 window); tadalafil PDE6 selectivity 700:1 but hits muscle PDE11A |
 | **Modeled Cyanopsia PK Math** | Rx 50 mg sildenafil (41% bioavail., 96% bound → fu 0.040): 474 nM total / 19.0 nM free → 84.4% PDE5 vs. 35.2% PDE6 (~3% mild blue tint); 2 honey packets (190 mg, 3.8×) + grapefruit CYP3A4 block (×1.35): 2,432 nM total / 97.3 nM free → 96.5% PDE5 & 73.5% PDE6 → 1.4× cGMP cubed (Hill n=3.0) = 2.74× S-cone current |
 | **One Medicine Genetic Parallel** | Recessive PDE6B loss-of-function in purebred Irish Setter dogs & rd1 mice mirrors human retinitis pigmentosa via chronic cGMP overload, open CNG channels, and Ca²⁺-mediated photoreceptor degeneration |
-| **Audit Boundary** | Ep 2258's 51-yr delivery driver (BP 82/48, neon blue headlights) is a teaching vignette anchored in FDA surveillance and modeled Hill-Langmuir PK; Ep 2258's companion half audits glabellar BoNT/A depression RCTs (Wollmer 2012, Finzi 2014, Bang 2004, PDB 1XTG) |
+| **Audit Boundary** | Documentary evidence rests on FDA Forensic Chemistry Center / EU RASFF LC-QTOF-MS surveillance, PDB 1UDT/6MZB/7JSN structures, and modeled Hill-Langmuir PK; companion audio Ep 2258 illustrates the highway-cyanopsia trap with a teaching vignette (51-yr driver) not presented as a named clinical case report |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **TAINTED SEXUAL SUPPLEMENTS:** **353 of 776 FDA-tainted products (45.5%)** — Sexual-enhancement products led FDA tainted-supplement alerts (2007–2016) with hidden sildenafil in 47.0% (166 of 353), and 67.9% of repeat-warned products swapped in new undeclared drugs.
+- **Primary Surveillance Source:** [Tucker et al., JAMA Netw Open (2018) · PMID 30646238](https://pubmed.ncbi.nlm.nih.gov/30646238/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 

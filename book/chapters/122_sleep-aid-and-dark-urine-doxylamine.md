@@ -52,17 +52,16 @@ Regulatory history also deserves clean boundaries. On August 9, 1999, the FDA fo
 | Field | Verified Record |
 | --- | --- |
 | **Real Case & Chemistry Anchors** | Syed et al. (2009): real doxylamine toxicity (with seizure) had Day-1 CK 153 U/L → Day-4 CK 9,432 U/L; Sperber et al. (1949), JACS 71:887–890 (free base C17H22N2O MW 270.37; racemic succinate 388.46); delivery architecture patents US 4,842,867 A (ALZA 1989) & US 9,375,404 B2 (Duchesnay 2016) |
-| **Composite Teaching Trajectory** | Ep 2029 explicitly fictional 46-yr teaching case: Day-1 delirium, 6-mm pupils, 610 mL urinary retention, HR 124, T 38.1°C, QRS 94 ms, AG 12, lactate 2.0, Cr 0.92, CK 180 → Day-2 lucid (HR 88, T 37.0°C) yet brown urine (3+ heme, 0–2 RBC/HPF), CK 6,800→22,800, Cr 1.45, K⁺ 5.3, PO₄ 4.9, Ca 8.3, AST 260/ALT 74 → Day-5 CK 4,200, Cr 1.02 |
 | **Structural & Analytical Proof** | Wang et al. (2024) PDB 8X63 (3.20 Å cryo-EM of mepyramine on H1-BRIL [HRH1 UniProt P35367]: Tyr431 2.91 Å, Trp428 3.64 Å — labeled comparator, NOT doxylamine pose); Videla et al. (2013) LC-MS/MS (150 µL plasma, doxylamine-d5, BEH C18, m/z 271.22→167.02, LOQ 1 ng/mL) resolves false-positive methadone UDS |
 | **Metabolism & Regulatory Scope** | CYP2D6/1A2/2C9 N-dealkylation; Thompson et al. (1996, n=48 men): phenobarbital raised antipyrine clearance 36→45 mL/h/kg (t½ 11→9 h) while doxylamine showed no induction; FDA 9 Aug 1999 FR notice: Bendectin's 9 Jun 1983 withdrawal was not for safety/effectiveness (pregnancy indication only) |
 | **Audit Boundary** | 46-yr bedside trajectory is explicitly framed as a fictional teaching composite grounded in Syed (2009) & cited literature; no invented doxylamine muscarinic Ki values, unproven mitochondrial mechanism, or unvalidated CYP2D6 dosing rules; Ep 2029 transcript omits inline PMIDs/DOIs |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **DELAYED DOXYLAMINE RHABDOMYOLYSIS:** **21% (35/169) developed delayed rhabdomyolysis** — Among 169 ED doxylamine-overdose patients arriving with normal initial creatine kinase (1998–2009), 21% still developed delayed rhabdomyolysis, predicted by ingested dose (p = 0.004) and tachycardia (p < 0.001).
+- **Primary Surveillance Source:** [Kim HJ et al., Am J Emerg Med (2011) · PMID 21159475](https://pubmed.ncbi.nlm.nih.gov/21159475/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

@@ -55,12 +55,12 @@ Every toxicology reflex reaches for hypertonic sodium bicarbonate—the classic 
 | **Gap Junctions, Bicarb & VA-ECMO** | Caillier patch-clamp/FRAP: 100 µM cut NaV1.5 only 7% (NS, n=4; hERG IC50 ~34 µM) while 10 µM cut connexin-43 gap-junction transfer 48%; Simpson et al. (2023, n=13): NaHCO₃ median QRS change −2 ms; 2025 AHA VA-ECMO Class 2a (LOE B-NR); Heise et al. (n=2): pulmonary hemorrhage & limb compartment syndrome/fasciotomies |
 | **Audit Boundary** | 31-yr Hour-2 (QRS 94 ms, lactate 1.4) → Hour-14 (QRS 152 ms, BP 74/56, MAP 62, LVEF 20–25%, lactate 7.6, AG 20, pH 7.23) → Day-4 LVEF 55% narrative is explicitly flagged as Ep 1493's fictionalized blueprint case anchored in the real cohorts above; PDB 8HFL is a static pose and does not measure in-vivo residence time |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **EXTENDED-RELEASE BUPROPION TOXICITY:** **10 of 29 U.S. youth psychotropic deaths (#1 drug)** — Across 356,548 pediatric psychotropic ingestions in U.S. poison centers (2009–2018), bupropion drove 25% moderate-to-major toxicity and 10 of all 29 deaths—surpassing SSRIs (7) and tricyclics (6).
+- **Primary Surveillance Source:** [Hunter K et al., Clin Toxicol (2022) · PMID 34196239](https://pubmed.ncbi.nlm.nih.gov/34196239/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

@@ -55,12 +55,11 @@ Even without trauma, instruments color reality. In a 2024 Veterinary World study
 | **Feline Imaging & Device Bias** | CT/US: right globe shortened (20 vs 23 mm) with occult posterior scleral rupture; left posterior lens luxation (139 vs 150–151 HU) & capsule rupture (phacoclastic uveitis). Ricci et al. (2024, PMC11422646, 45 outpatient cats): TonoVet mean 19.7 vs Kowa HA-2 mean 14.5 mmHg on identical healthy eyes |
 | **Audit Boundary** | Feline trauma mechanism unknown and no necropsy performed post-euthanasia; human case had no surgical iridotomy; transcript ASR '2022' verified against PMC8409355 as BCVA 20/22 OU; device reference ranges remain model- and species-specific |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **TOPIRAMATE ANGLE-CLOSURE GLAUCOMA:** **83 of 86 cases bilateral · 38% mistreated** — Among 115 FDA, WHO, and registry reports of topiramate ocular toxicity, 83 of 86 acute angle-closure cases struck both eyes, yet 38% (21 patients) received ineffective laser or surgical iridectomy.
+- **Primary Surveillance Source:** [Fraunfelder et al., Ophthalmology (2004) · PMID 14711721](https://pubmed.ncbi.nlm.nih.gov/14711721/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 
 ### Primary Sources & Companion Links
 

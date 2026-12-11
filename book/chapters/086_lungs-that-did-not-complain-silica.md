@@ -55,12 +55,12 @@ Historical data require equal discipline. A 2012 Chest cohort by Kramer and coll
 | **Serology & Therapy** | 18-mo CT worsening + GGO suggestive of alveolar proteinosis; ANA 1:640 centromere, anti-SSA, anti-Ro52 without overt CTD; nintedanib 150 mg BID paused at 1.5 yr (AST 36, ALT 153 U/L), restarted 100 mg daily Yr 3 |
 | **Cohort & Boundaries** | Kramer et al. (2012, Chest, 10.1378/chest.12-2254): 10/25 (40%) transplanted in highly selected Israeli referral cohort (not worker-wide risk); worker awaiting transplant assessment, no airborne exposure data |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ENGINEERED-STONE SILICOSIS:** **28.2% silicosis in 414 screened workers** — Among 544 screened benchtop workers (95% artificial stone), 28.2% (117/414) in secondary screening had silicosis (median age 42.1), yet 39.6% of simple HRCT cases had normal X-rays and only 14% had low FVC.
+- **Primary Surveillance Source:** [Hoy et al., Occup Environ Med (2023) · PMID 37328266](https://pubmed.ncbi.nlm.nih.gov/37328266/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -53,12 +53,12 @@ Here sits the darkest irony of the fairground booth: the FDA strongly warns agai
 | **Reference Value & RCT Context** | CDC BLRV lowered from 5 to 3.5 µg/dL (97.5th percentile NHANES ages 1–5 · DOI 10.15585/mmwr.mm7043a4; no safe level exists); Rogan et al. (2001, NEJM · DOI 10.1056/NEJM200105103441902, n=780, 12–33 mo, 20–44 µg/dL): succimer cut 6-mo lead by 4.5 µg/dL (95% CI 3.7–5.3) with no significant 36-mo cognitive gain |
 | **Audit Boundary** | No hemoglobin, MCV, ferritin, blood smear, enzyme assay, capillary-vs-venous method, chelation course, repeat lead value, developmental recovery, or fatality documented in the published report |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **NON-PAINT CONSUMER LEAD EXPOSURES:** **15%–38% of U.S. child lead probes tied to products** — Across four U.S. jurisdictions (2010–2021), 15%–38% of childhood elevated-blood-lead probes traced exposure to non-paint consumer products—spices, cookware, and remedies—often sourced internationally.
+- **Primary Surveillance Source:** [Porterfield K et al., Environ Health Perspect (2024) · PMID 39012763](https://pubmed.ncbi.nlm.nih.gov/39012763/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

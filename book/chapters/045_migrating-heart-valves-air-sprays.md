@@ -53,12 +53,12 @@ Even 'controlled' operating-room sprays obey the same brutal pressure math. In B
 | **Wall O₂ Into IV Hub** | Comment L et al. (2017), FSR (10.1080/20961790.2017.1329695 · PMC6197113): 68-yr M, ~2 L/min (~33 mL/s) wall O₂ via peripheral IV; <12 h PMCT RAI = 75/100, exogenous O₂ + scuba-level cardiac CO₂ off-gassing, zero H₂/H₂S/CH₄ |
 | **Companion Volume IX** | Yamada et al. (2025, 10.1007/s12024-024-00917-1): CCE 35 d post-PCI & fresh renal CCs 5 yr post-TEVAR (BUN 49.6, Cr 3.65); Natanti et al. (2021, 10.1007/s00414-021-02630-y): 2 fatal HCU M. chimaera cases with negative routine cultures & TEE |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **EARLY PROSTHETIC VALVE SEPSIS:** **49.3% CoNS · 52.6% heart-wall damage** — In Spain's national registry (1,305 prosthetic valve infections, 2008–2022), coagulase-negative staphylococci drove 49.3% of first-year cases—peaking at 52.1% in months 1–6—with 52.6% intracardiac complications.
+- **Primary Surveillance Source:** [Calderón-Parra et al., Open Heart (2025) · PMID 40571490](https://pubmed.ncbi.nlm.nih.gov/40571490/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

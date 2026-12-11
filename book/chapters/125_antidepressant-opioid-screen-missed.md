@@ -55,12 +55,12 @@ Science also marks what remains unseen: no experimental cryo-EM structure shows 
 | **Outbreak & Regulatory Status** | CDC NJ Neptune's Fix MMWR (Counts et al. 2024, PMC10843069): 20 encounters / 17 patients, 13 ICU, 7 intubated, synthetic cannabinoids detected; checked Nov 16, 2026: zero FDA-approved U.S. use; DEA proposed Schedule I rule Jul 8, 2026, final eCFR rule not found |
 | **Audit Boundary** | Ep 2115's 52-yr-old ER patient (RR 6, pH 7.23, PaCO2 64, AG 10, Cr 1.8→1.4) is explicitly flagged as a fictional teaching vignette, kept distinct from Dempsey's real 36-yr case; no experimental tianeptine–MOR cryo-EM pose exists (PDB 8EFQ maps DAMGO at Asp149 2.78 Å / His299 3.63 Å proximity only) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **UNREGULATED TIANEPTINE EXPOSURES:** **892 U.S. poison-center cases · +1,400% surge** — U.S. poison centers logged 892 single-substance tianeptine exposures in 2015–2023—a 1,400% rate surge—with 40.1% admitted, 22.9% needing ICU care, and a 74.6% drop after Alabama scheduled it.
+- **Primary Surveillance Source:** [Quadir M et al., J Med Toxicol (2025) · PMID 39724478](https://pubmed.ncbi.nlm.nih.gov/39724478/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 

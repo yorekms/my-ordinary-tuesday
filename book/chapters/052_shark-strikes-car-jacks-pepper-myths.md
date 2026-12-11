@@ -53,12 +53,12 @@ On land, canine attacks fool both rescuers and crime labs. Di Nunzio and colleag
 | **JPX/JPX6 Pepper-Jet Ballistics** | Weber B et al. (2023, PMC9902301): 45M neck shot at ~0.3 m (>0.1 J/mm² skin / 0.03 J/mm² eye). Hajdu S et al. (2026 [© 2025]), IJLM (PMC12957625): 53M (ethanol 2.5‰), groin JPX6 shot transecting BOTH walls of R internal iliac artery; orange stain mimicked iodine |
 | **Backblast & Aviation Series** | Jellinghaus K et al. (2020, PMC7578127): 22M PzF 3 backblast at 1.5 m thrown 8 m (13 cm evisceration) + Swiss gas-jet heart/lung tear. de Bakker HM et al. (2018, PMC5830469): 29 Dutch crash deaths (69% pelvic, 66% acetabular fx); Dahal S et al. (2022, PMC9930785) Makalu DVI |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **NONPOWDER AIR-GUN HEAD & NECK TRAUMA:** **55,060 U.S. ED visits (2005–2014) · 34.9% penetrating** — U.S. NEISS data estimated 55,060 ED visits for nonpowder air-, BB-, and pellet-gun head and neck injuries (2005–2014)—80.9% male, 37.9% in children aged 6–12, and 34.9% causing penetrating foreign-body wounds.
+- **Primary Surveillance Source:** [Dandu et al., Otolaryngol Head Neck Surg (2017) · PMID 28457218](https://pubmed.ncbi.nlm.nih.gov/28457218/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

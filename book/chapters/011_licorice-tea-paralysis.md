@@ -57,12 +57,12 @@ In the ICU, rescuing this patient required central-line potassium replacement, i
 | **Hospital Rescue** | IV magnesium for rhythm stabilization, central-line potassium replacement, and mineralocorticoid receptor blockade (spironolactone) |
 | **Microbiome Caveat** | Individual susceptibility varies sharply with gut flora hydrolysis capacity, age, and concurrent potassium-wasting diuretics |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **LICORICE-INDUCED HYPOKALEMIA:** **24.2% hypokalemia across 389 Kampo patients** — In a Japanese hospital cohort of 389 patients on licorice-containing herbal remedies, 94 (24.2%) developed hypokalemia at 34 days (range 1–1,600), with diuretics or steroids nearly tripling risk (HR 2.74).
+- **Primary Surveillance Source:** [Shimada et al., BMJ Open (2017) · PMID 28619768](https://pubmed.ncbi.nlm.nih.gov/28619768/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

@@ -58,12 +58,12 @@ Second, hand over the entire event, never just the last flattering number. Sayin
 | **2007 Protein Ratio Proof** | Fremont RD, Kallet RH, Matthay MA & Ware LB (2007), Chest (PMID 17413051 · PMC2783608) · 341 intubated edema patients (1982–2002; prospective fluid/plasma sampling; blinded retrospective review; NO anesthesia incidence denominator; 4/10 overlapped prior reports) → 10 severe ventilated POPE cases. Patient 2: 2.38 ÷ 5.53 g/dL = 0.43 (dimensionless hydrostatic ratio—NOT 43% blood loss or lung damage; unmeasured in 2026 teen) |
 | **Mortality & RCoA Rules** | Fremont cohort: 9/10 survived, 1/10 died after severe anoxic brain injury from the initial obstruction prompted withdrawal of life support. RCoA guidance (June 2026 leaflet 7th ed.; GPAS Ch. 2 2023–2025): structured full-event handover, clear discharge escalation contacts, accurate future anesthesia history—never false ‘allergy’ labels |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **POST-EXTUBATION PULMONARY EDEMA:** **0.019% incidence across 85,561 anesthetics** — Over 8.5 years of airway-instrumented general anesthesia, 16 definite immediate post-extubation NPPE cases occurred, driven independently by endotracheal intubation (AOR 10.87) and active smoking (AOR 7.66).
+- **Primary Surveillance Source:** [Tsai et al., Perioper Med (2018) · PMID 30534363](https://pubmed.ncbi.nlm.nih.gov/30534363/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

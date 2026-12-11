@@ -53,12 +53,12 @@ First-minute physics follows December 2023 JOIN first-aid guidance and 2025 Resu
 | **ICU Course & Altered Recovery** | Day 3 fever & VAP (ETT grew S. aureus & Klebsiella, susceptible to linezolid/amikacin); weaned off ventilator Day 5; discharged Day 21 with no speech, recognizing mother, walking only with support; 6 weeks post-discharge began speaking & tiptoe walking (upper-motor-neuron hypertonia, not documented full baseline recovery) |
 | **Audit Boundary & Statistics** | Exact hammock geometry/force and compression interval unknown; Davies, Lang & Watts (1997–2007 Canadian review) 41/109 (37.6%) is strictly a chart-selection fraction, NOT a hammock incidence or survival rate |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **PEDIATRIC NEAR-HANGING BRAIN INJURY:** **24.0% cerebral edema in 1,929 U.S. kids** — Across 1,929 pediatric near-hanging cases at 47 U.S. children's hospitals (2015–2023), cerebral edema struck 24.0% and drove death (especially age <=12), whereas neck-spine (2.1%) and vessel (0.9%) injuries were rare.
+- **Primary Surveillance Source:** [Gorski et al., Am J Emerg Med (2024) · PMID 37924732](https://pubmed.ncbi.nlm.nih.gov/37924732/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

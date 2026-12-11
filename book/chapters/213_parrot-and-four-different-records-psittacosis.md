@@ -58,12 +58,12 @@ Solving a zoonotic puzzle also demands linking human medicine to veterinary and 
 | **2018 Poultry Outbreak** | Shaw KA, Szablewski CM et al. (2019), Emerg Infect Dis (PMID 31625859 · PMC6810211) · VA (50 clinical / 5 confirmed) + GA (30 clinical / 8 confirmed) = 80 clinical cases, 13 PCR-confirmed (16.25%), 29 hospitalized (36.25%), 3 ICU, 0 deaths |
 | **Clean-Swab Boundary** | 67 unconfirmed plant workers ≠ 67 proven false negatives (16.25% ≠ PCR sensitivity); 108/108 environmental swabs (62 VA, 46 GA) were negative AFTER plant shutdown & deep cleaning—later negatives never erase prior exposure |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **ZOONOTIC PSITTACOSIS PNEUMONIA:** **1.03% of community-acquired pneumonias** — In a meta-analysis of 57 pneumonia etiology studies (>=100 patients each), Chlamydia psittaci caused 1.03% (range 0–6.7%) of community-acquired pneumonias, most treated empirically without testing.
+- **Primary Surveillance Source:** [Hogerwerf et al., Epidemiol Infect (2017) · PMID 28946931](https://pubmed.ncbi.nlm.nih.gov/28946931/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

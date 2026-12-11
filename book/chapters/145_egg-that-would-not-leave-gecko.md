@@ -58,12 +58,12 @@ Nor does one rescue guarantee forever. Case 1 gained 5 grams within a month and 
 | **GnRH Implant Audit** | Čermáková et al. (2019), Vet Med (DOI 10.17221/167/2018-VETMED): 14 healthy geckos (10 implant vs 4 placebo), Season 1 3.8 vs 3.75 clutches, Season 2 4.7 vs 4.7 (diff 0.00); pseudoreplication (28 seasons ≠ 28 animals), no p-values/CIs; Case 3 relapsed at 6 mo with calcified shell remnant |
 | **Follow-Up Boundaries** | Case 1 gained 5 g at 1 mo & laid 6 infertile eggs normally at 1 yr; Case 2 well at 2 yr; Case 3 post-ovariosalpingectomy unremarkable at 3 mo (unequal follow-up ≠ lifelong cure) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **PET REPTILE DYSTOCIA & EGG STASIS:** **11.11% of 646 reptile cases · 85.11% recovered** — Across 646 pet reptiles at an Italian exotic center (2020–2023), reproductive disorders comprised 11.11% of cases—including 19.15% pre-ovulatory and 14.89% post-ovulatory egg stasis—with 85.11% positive outcomes.
+- **Primary Surveillance Source:** [Vetere et al., Animals (Basel) (2026) · PMID 42791788](https://pubmed.ncbi.nlm.nih.gov/42791788/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

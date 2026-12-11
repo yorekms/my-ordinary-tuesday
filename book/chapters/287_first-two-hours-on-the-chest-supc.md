@@ -54,12 +54,12 @@ If a newborn ever goes limp, pale, or apneic on a chest, lift them flat immediat
 | **Urinary PGE2 Arousal-Blunting Biomarker** | Underlying etiology found in only 20/149 (13.4%: 7 cardiac incl. SCN5A, 3 GBS, PHOX2B); serial urine assays (115 samples: 10 SUPC vs 14 controls) showed elevated PGE2 metabolites in the first 48 h (p < 0.05), blunting brainstem hypoxia/CO2 drive |
 | **AAP Safe Skin-to-Skin & 2025 AHA/AAP Rules** | 30–45 deg maternal incline, visible nose/mouth in sniffing head turn, ward lights on, no phones, RAPP checks, immediate supine bare-bassinet handoff on drowsiness, and <=60-s PPV (30–60/min; 3:1 compressions if HR <60) + <=6-h hypothermia evaluation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Sweden — World Bank Open Data):** Pop. 10.6M (2025) · Life expectancy 84.06 yrs · Age >=65: 20.91% · Rural: 10.92% · Unintentional poisoning: 0.15 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **NEWBORN POSTNATAL COLLAPSE:** **616 U.S. newborn deaths · 1.5 per 100,000 births** — Across 41,125,233 U.S. CDC linked births (2003–2013), 616 healthy >=35-week newborns (5-min Apgar >=7) died of week-1 SUPC—11% on day 1 and nearly three-quarters on days 3–6.
+- **Primary Surveillance Source:** [Anderson et al., MCN Am J Matern Child Nurs (2021) · PMID 33587345](https://pubmed.ncbi.nlm.nih.gov/33587345/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

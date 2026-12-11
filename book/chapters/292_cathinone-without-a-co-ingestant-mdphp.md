@@ -54,12 +54,12 @@ Second, fix the upstream toxicology pipeline before evidence hits the sink. Unwe
 | **100% Cathinone Agitation & Ketamine Filter** | Excluding 3/20 (15.0%) EMS-administered ketamine hits left 17/67 (25.4%) street ketamine alongside 50/67 (74.6%) cocaine and 3/67 (4.5%) NPS—100% synthetic cathinones (including MDPHP 16 ng/mL); psychomotor agitation struck 3/3 (100%) cathinone cases vs. 25/64 (39.1%) other positives (RR = 2.56, p = 0.037) |
 | **ACMT/ACEP & EUDA Sympathomimetic Rules** | ACMT/ACEP Severe Agitation Guidance, EUDA Synthetic Cathinones Profile & America’s Poison Centers: strict prohibition of prone physical restraint and beta-blockers, hospital-titrated benzodiazepines, rapid active cooling, early electrolyte/CK monitoring, and -20 °C admission blood/urine biobanking |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **MDPHP SYNTHETIC CATHINONE SURGE:** **47 Italian intoxications in 2023 · 2 deaths** — With synthetic cathinones ranking as the second most prevalent NPS class in 2024, Italy's Early Warning System tracked rising MDPHP seizures (2021–2024), peaking at 47 intoxications in 2023 and 2 deaths.
+- **Primary Surveillance Source:** [La Maida et al., J Anal Toxicol (2025) · PMID 40088058](https://pubmed.ncbi.nlm.nih.gov/40088058/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

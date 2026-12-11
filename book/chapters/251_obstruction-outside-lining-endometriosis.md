@@ -54,12 +54,12 @@ Translate that ledger into NIDDK, NHS, and NICE survival strategy. In an acute c
 | **2021 Surgical Urology Cohort** | Yang K et al. (2021), BMC Women’s Health (PMID 34001081 · PMC8130255) · 16-yr review (May 2004–May 2020): 42 records − 2 missing pathology = 40 surgically treated ureteral endometriosis patients. 40/40 hydronephrosis; 19/40 (47.5%, rounded to 48%) asymptomatic (selected urology surgical cohort ONLY—NOT general population risk); only 6/40 had known prior endometriosis on chart (34 lacked label, not proven negative) |
 | **Absolute GFR & Cohort Limits** | 24/40 (60%) had preoperative dynamic renal scans: mean affected-side GFR 23.4 mL/min vs. contralateral 54.9 mL/min (absolute volume rates—cannot substitute for or pool with 95%/5% relative split percentages). Follow-up available for 28/40 (70%; 2 too recent, 10 uncontactable); non-randomized surgery (ureterolysis vs. ureteroneocystostomy) prevents universal comparative efficacy claims; milder pelvic cases stayed in gynecology |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **URETERAL ENDOMETRIOSIS:** **Only 9.9% had ureteral symptoms (1,337 cases)** — Across 1,337 ureteral endometriosis cases in 22 studies (2008–2020), just 9.9% had ureteral obstructive symptoms; lesions skewed left-sided (55% vs. 28.9% right, 8.7% bilateral), with 21% needing reimplantation.
+- **Primary Surveillance Source:** [Cunha et al., J Minim Invasive Gynecol (2021) · PMID 33253957](https://pubmed.ncbi.nlm.nih.gov/33253957/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

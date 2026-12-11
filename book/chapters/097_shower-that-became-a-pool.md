@@ -55,12 +55,12 @@ Upstream safety does not mean stripping adults of dignity or turning young child
 | **Ontario Epidemiology** | Bain et al. (2018) abstract (2014–2016): 25 seizure-history drownings = 1.5/10,000 epilepsy person-years (95% CI 0.98–2.23; scaled 15/100,000, CI 9.8–22.3); 44% (11/25) unwitnessed bathtubs; included well-controlled epilepsy |
 | **First Aid & Home Safety** | CDC (May 2024): seizure in water = immediate 911 (no 5-min wait, no home clearance); Epilepsy Foundation/NHS: showers remain safer baseline, verify drainage, outward/pocket doors & outside unlock, dignified adult check-ins |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **EPILEPSY BATHROOM DROWNING:** **72.3% of 47 epilepsy drownings in tubs** — Auditing 1,346 seizure-related deaths across three U.S. medical examiner offices found 47 definite or possible drownings—72.3% in bathtubs—yet classic drowning signs appeared in just 58.3% of definite cases.
+- **Primary Surveillance Source:** [Cihan et al., Epilepsia (2018) · PMID 30146719](https://pubmed.ncbi.nlm.nih.gov/30146719/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

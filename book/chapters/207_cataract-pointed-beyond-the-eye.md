@@ -58,12 +58,12 @@ After confirmation—guided by NCBI GeneReviews (revised November 14, 2024) and 
 | **Control Comparison** | 12/286 older pediatric lab controls (4.2%, tested for other severe indications like intellectual disability/leukodystrophy) had elevated cholestanol; age-adjusted p = 0.014 vs 17.2% cataract share (statistical difference, NOT causal proof) |
 | **U.S. Screening Denominators** | Freedman SF et al. (2019 JAMA Ophthalmol interim): 3 confirmed CTX / 170 enrolled (1.76%) vs 3 / 16 biochemically selected (18.75%); 2023 final analysis: 4 / 426 completers (~0.9%)—overlapping cohort, NEVER add 3 + 4 = 7 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **CEREBROTENDINOUS XANTHOMATOSIS:** **1 in 44,407 to 233,597 genetic prevalence** — Population gnomAD modeling of pathogenic CYP27A1 alleles estimates CTX prevalence at 1 in 44,407–93,084 in Asians and 1 in 70,795–233,597 in Europeans, Americans, and Africans—far above clinically diagnosed counts.
+- **Primary Surveillance Source:** [Pramparo et al., Orphanet J Rare Dis (2023) · PMID 36650582](https://pubmed.ncbi.nlm.nih.gov/36650582/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

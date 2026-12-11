@@ -53,12 +53,12 @@ His routine hospital urine amphetamine screen came back stone-cold negative; onl
 | **Tertiary Alcohol 2m2b** | Dokter M et al. (2026), IJLM (10.1007/s00414-026-03900-3 · PMC13658532): 26M, routine ethanol <0.2 g/L, custom HS-GC-FID 2m2b 245 mg/L blood & 225 mg/L urine, 800 mL full bladder (+ meth/venlafaxine) |
 | **2C-B Day-5 Herniation** | Spoelder AS et al. (2019), J Forensic Sci (10.1111/1556-4029.14214 · PMC6900031): 18M, GCS 3, HR 180, T 39.6 °C, CK 37,278 IU/L, troponin 3.2 µg/L, false-negative amphetamine screen, LC-MS/MS 2C-B, Day-5 midline shift |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **METHAMPHETAMINE MESENTERIC ISCHEMIA:** **60% mortality (6/10) in meth-linked NOMI series** — In a Northern California center cohort of 10 methamphetamine users with severe nonocclusive mesenteric ischemia (2015–2017), half suffered patchy pan-bowel necrosis and 6 died—3 within one week.
+- **Primary Surveillance Source:** [Anderson JE et al., J Trauma Acute Care Surg (2018) · PMID 29462085](https://pubmed.ncbi.nlm.nih.gov/29462085/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

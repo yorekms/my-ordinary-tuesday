@@ -57,12 +57,12 @@ Long-term safety hinges on turning one diagnosis into durable family continuity.
 | **Baghdad Donor Cohort** | Al-Musawi et al. (2012), BMC Blood Disord (PMID 22452742 · PMC3323424) · 109/1,810 (6.0%) healthy male blood donors deficient; 101 DNA-tested (8 failed): 75 Med (74.3% of 101; 4.14% of 1,810), 5 Chatham, 2 A-, 0 Aures, 19 uncharacterized; only 1 recalled favism (selection bias) |
 | **Modern Framework** | Luzzatto et al. (2024), Bull World Health Organ (PMID 39070600 · PMC11276151) updated WHO variant classification; CPIC (2022/2023) guides variant-specific medication safety over outdated blanket drug bans |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **FAVA-BEAN G6PD HEMOLYSIS:** **51.6% of 236 pediatric G6PD crises · Hb 4.8 g/dL** — In a 3-year cohort of 236 children hospitalized for G6PD hemolytic crises, fava beans triggered 51.6% of episodes, hitting younger children with steeper anemia (4.8 vs. 6.7 g/dL; P<0.001) than non-fava causes.
+- **Primary Surveillance Source:** [Prashanth et al., Pediatr Blood Cancer (2025) · PMID 39956941](https://pubmed.ncbi.nlm.nih.gov/39956941/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

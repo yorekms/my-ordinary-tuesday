@@ -58,12 +58,12 @@ Modern UK guidance verified in November 2026 leaves zero ambiguity about timing.
 | **1998 MRI Benchmark** | Antunez et al. (1998), AJR (PMID 9763009, abstract appraisal): n=15 acute Wernicke’s vs 15 chronic alcohol vs 15 controls; thalamic 7/15 (46.67%, printed 46%), periaqueductal 6/15 (40%) -> logical union 7–13 (not 13); sensitivity 53%, specificity 93% |
 | **5-Month Outcome** | Treated with admission vitamins + high-dose IV thiamine -> rehab w/ rolling walker -> 5 mo: walking unaided, nystagmus resolved, persistent short-term memory impairment (no formal Korsakoff label) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **POST-BARIATRIC WERNICKE SYNDROME:** **49% incomplete recovery across 84 cases** — In a systematic review of 84 post-bariatric Wernicke cases, 94% presented within 6 months of surgery, 18% followed IV glucose without thiamine, and 49% were left with lasting memory or gait deficits.
+- **Primary Surveillance Source:** [Aasheim, Ann Surg (2008) · PMID 18948797](https://pubmed.ncbi.nlm.nih.gov/18948797/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

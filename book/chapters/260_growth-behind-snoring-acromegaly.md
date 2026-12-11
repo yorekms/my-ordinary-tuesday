@@ -60,12 +60,12 @@ That is why NIH-NIDDK and NHS guidance reject both diagnostic delay and post-tre
 | **Nationwide Italian Mortality Cohort (2024)** | Arosio M et al. (2024), J Endocrinol Invest (PMID 38214852 · PMC11142937) · 811 patients diagnosed 1980–2002 across 11 centers with ≥95% life-status ascertainment (database closed Dec 2014; mean follow-up 15.7 yr). Overall: 153 observed vs. 90 expected deaths (SMR 1.7). Controlled subgroup at last IGF-1 visit (Table 2): 88 observed vs. 66 expected (88/66 ≈ 1.33, reported SMR 1.3) |
 | **Statistical & Clinical Surveillance Boundaries** | SMR 1.7 is a historical aggregate count ratio—NOT 70% mortality or a personal forecast for modern care (era confounding, last-visit IGF-1 snapshots, missing interim biochemistry, non-randomized therapies). NIDDK & NHS guidance mandate individualized whole-body monitoring: BP, glucose, cardiac structure, sleep, bowel polyps, and all pituitary axes |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **GH-SECRETING PITUITARY ADENOMA:** **4.5–5 yr median delay · 2.8–13.7 per 100,000** — Global population studies place acromegaly prevalence at 2.8–13.7 per 100,000 (0.2–1.1 new cases/100,000/yr), with a 4.5–5-year median diagnostic delay leaving most tumors already macroadenomas.
+- **Primary Surveillance Source:** [Lavrentaki et al., Pituitary (2017) · PMID 27743174](https://pubmed.ncbi.nlm.nih.gov/27743174/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

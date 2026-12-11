@@ -57,12 +57,12 @@ EPA residential guidance runs dead opposite to every energetic weekend-renovatio
 | **Causal Boundary** | All mesothelioma IHC markers (BAP1, calretinin, CK5/6, WT1, D2-40, HBME-1) negative (degradation caveat); asbestos explicitly excluded as COD given decompensated heart failure & no terminal dyspnea |
 | **Historical Cohort** | Richard Doll (1955) Rochdale cohort: 113 male textile workers (≥20 yrs exposed), 11 observed vs 0.8 expected lung-cancer deaths (observed/expected ratio 13.75—distinct from SEM LOD ratio) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **OCCUPATIONAL ASBESTOS LUNG CANCER:** **190,000 global deaths in 2021 (9.4% share)** — GBD 2021 data linked occupational asbestos to 190,000 lung cancer deaths worldwide in 2021 (9.4% of all lung cancer deaths, up from 130,000 in 1990), with mortality falling only ~25 years after total bans.
+- **Primary Surveillance Source:** [Huang et al., Environ Health (2025) · PMID 41168773](https://pubmed.ncbi.nlm.nih.gov/41168773/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -651,7 +651,7 @@
       {
         "heading": "Pulse 75, Pain Zero—And a Pinprick Inside the Cardiac Box",
         "paragraphs": [
-          "If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. In a 2026 case report in Cureus, Tombul and colleagues documented a healthy 39-year-old male furniture worker who arrived at the emergency department within 30 minutes of an accidental pneumatic nail-gun strike to the chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)",
+          "If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. Writing in Cureus in 2026, Tombul and colleagues described a previously healthy 39-year-old furniture craftsman who reached emergency triage roughly half an hour after a pneumatic nail gun misfired into his anterior chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)",
           "His intake chart looked like a practical joke. He felt completely fine—zero pain, zero breathlessness. His blood pressure sat at a textbook 120/70 mmHg, his heart rate hummed along at a zen 75 beats per minute, and his room-air oxygen saturation read 96%. Externally, all anyone saw was a tiny punctate red mark slightly left of midline over his lower breastbone.",
           "Trauma surgeons did not care how relaxed his pulse looked because of where that dot sat: squarely inside the \"cardiac box\"—the prime real estate bounded by the sternal notch at the throat, the xiphoid tip at the base of the breastbone, and the midclavicular lines down both sides. Finding a puncture inside the cardiac box with normal blood pressure is like spotting a bullet hole in an airliner fuselage while cabin pressure still reads normal. It does not certify safety; it only means decompression hasn't begun this minute."
         ]
@@ -3411,7 +3411,7 @@
         "heading": "Ice-Water Physics, Warm Cores, and Why You Never Trust a Single Number",
         "paragraphs": [
           "Zoom out to an organized race system and the thermodynamics look extraordinary. In a 2024 Journal of Athletic Training study of the ~11.3-kilometer Falmouth Road Race, Stearns and colleagues analyzed 180 new exertional heat stroke cases from 2012–2019 (added to 274 prior cases for 454 combined historically—never double-count them). EHS made up 180 of 419 heat-tent visits (43.0% of tent caseload, NOT a 43% race risk), and 180 out of 180 (100%) survived via rapid on-site cold-water immersion (an observational outcome, not a randomized trial; age n=167, cooling time n=59).",
-          "At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember \"you are not dead until you are warm and dead.\" On hot roads, never wait for dry skin or a thermometer before cooling a confused or seizing runner—and NEVER pour drinks into an altered victim's mouth, turning water straight into lung aspiration."
+          "At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember \"you are not dead until you are warm and dead.\" On hot roads, the 2025 Society of Critical Care Medicine (SCCM) Heat Stroke Guidelines strongly endorse rapid active cooling (cold-water immersion first, or rotating ice-water-soaked towels—which cooled runners at 0.12 °C/min in a 2024 field cohort—when no tub is on hand) and explicitly recommend against antipyretics like acetaminophen or ibuprofen; apply \"cool first, transport second\" for exertional heatstroke at supervised venues, never wait for dry skin, and NEVER pour drinks into an altered victim’s mouth."
         ]
       },
       {
@@ -3453,7 +3453,7 @@
       "steps": [
         {
           "action": "HEAT COLLAPSE + CONFUSION: CALL 911 & COOL FIRST",
-          "detail": "Move to shade, strip outer gear, and start immediate cold-water immersion, ice packs, or soaked cold towels—NEVER wait for dry skin or a thermometer reading."
+          "detail": "Move to shade, strip outer gear, and start immediate cold-water immersion (or continuously rotated ice-water-soaked towels if no tub is available)—NEVER give antipyretics (2025 SCCM Guidelines) or wait for dry skin."
         },
         {
           "action": "NEVER FORCE DRINKS IN HEAT STROKE",
@@ -3895,7 +3895,7 @@
         "heading": "Constipation on Tuesday, Hemoperitoneum on Friday",
         "paragraphs": [
           "Humans adore a plastic test strip that hands down a clean yes-or-no verdict. A single control line feels like an iron vault door slamming shut on an entire branch of medicine. Unfortunately, a chemical immunoassay does not read your anatomy; it only measures whether a specific molecule cleared its preset cutoff inside one cup of urine at one fleeting minute.",
-          "In a 2016 report in Case Reports in Emergency Medicine, Sheele, Bernstein, and Counselman documented a 35-year-old woman who walked into an emergency department with a chief complaint that barely whispers gynecology: rectal discomfort. She also had two days of diffuse abdominal pain radiating into her lower back, pain with intercourse (dyspareunia), painful bowel movements (dyschezia), and nausea without vomiting—plus zero urinary symptoms, zero discharge, and zero vaginal bleeding. Her last menstrual period was roughly four weeks earlier (human recall, not precision dating). Her physical exams were unremarkable, her vitals were documented as stable, her hemoglobin sat at a healthy 13.2 g/dL, and pelvic ultrasound showed an empty uterus with no gestational sac. Her urine pregnancy test was only weakly positive, and her serum beta-hCG came back at a whisper-low 23 mIU/mL. Given the flat surface data, clinicians rationally diagnosed pregnancy and constipation and discharged her with a referral for repeat blood draws and imaging.",
+          "In a 2016 report in Case Reports in Emergency Medicine, Sheele, Bernstein, and Counselman documented a 35-year-old woman who walked into an emergency department with a chief complaint that barely whispers gynecology: rectal discomfort. She also had two days of diffuse abdominal pain radiating into her lower back, pain with intercourse (dyspareunia), painful bowel movements (dyschezia), and nausea without vomiting—plus zero urinary symptoms, zero discharge, and zero vaginal bleeding. Her last menstrual period was roughly four weeks earlier (human recall, not precision dating). Her physical exams were unremarkable, her vitals were documented as stable, her hemoglobin sat at a healthy 13.2 g/dL, and pelvic ultrasound showed an empty uterus with no gestational sac. A point-of-care urine pregnancy screen produced only a faint positive line, paired with a deceptively tiny quantitative serum beta-hCG of 23 mIU/mL. Given the flat surface data, clinicians rationally diagnosed pregnancy and constipation and discharged her with a referral for repeat blood draws and imaging.",
           "Biology ignored the appointment calendar. Three days later she returned with worsening abdominal pain, escalating nausea, and new painful urination—yet still zero vaginal bleeding, no shoulder-tip pain, and no fainting. Her vitals were still labeled \"stable\" (exact HR and BP were not printed). And on paper, the lab printout looked almost celebratory: her repeat urine pregnancy test had flipped completely negative, and her serum beta-hCG had plunged more than half, from 23 down to 10 mIU/mL."
         ]
       },
@@ -4462,7 +4462,7 @@
         },
         {
           "action": "SKIP HOME REMEDIES COMPLETELY",
-          "detail": "Do NOT induce vomiting, give home fluids, or administer human diuretics. Early professional decontamination and IV fluid diuresis are the core rescue tools."
+          "detail": "Do NOT induce vomiting, give home fluids, or give human diuretics. Early vet decontamination and individualized IV fluid therapy—monitoring urine output and electrolytes to prevent fluid overload (2024 IRIS/AAHA guidelines)—are the core rescue tools."
         },
         {
           "action": "BAN TRUE LILIES FROM CAT HOMES",
@@ -4651,7 +4651,7 @@
       {
         "heading": "The Fat-Tissue Boomerang and the 12-Hour Relapse",
         "paragraphs": [
-          "Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain, IV Ringer’s lactate, and a warm-water mild-detergent wash to strip unabsorbed liquid off his coat.",
+          "Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain (veterinary neurology guidance stresses IV benzodiazepines—never oral diazepam in cats, which carries an idiosyncratic hepatic failure risk), IV Ringer’s lactate, and a warm-water mild-detergent wash once tremors were controlled to strip unabsorbed liquid off his coat.",
           "The huge spasms eased, leaving stubborn twitching around his ears and lips—then roughly an hour later, severe tremors roared right back. Diazepam merely muffles the alarm while permethrin keeps leaning on the doorbell. Clinicians pivoted to intravenous lipid emulsion (ILE), a sterile milky fat solution originally invented for IV nutrition and repurposed as a toxicological “lipid sink” or shuttle: creating a circulating fat compartment inside the veins that pulls lipophilic permethrin away from nerve tissue. A bolus plus continuous infusion quieted the severe tremors rapidly.",
           "Then permethrin played its dirtiest trick. Roughly 12 hours later (one table in the paper lists 10 hours post-treatment—real ICU charting rarely runs like a Swiss watch), diffuse tremors returned. Because permethrin loves fat, it had stashed itself inside the kitten’s own adipose tissue; once his body cleared the first IV lipid infusion, toxin leached right back out of body fat into his brain. Lacking a quantitative triglyceride test, clinicians eyeballed a spun serum tube for gross milky lipemia, confirmed the blood had cleared enough, and administered a second full ILE course. This time the storm broke for good, and the kitten went home 40 hours after admission. A 2015 randomized controlled trial by Peacock and colleagues (34 permethrin-poisoned cats: 20 randomized to ILE—a 58.8% trial allocation ratio, NOT a cure rate—versus 14 on saline) confirmed that ILE helps cats drop to lower neurological severity stages significantly earlier, without guaranteeing every single survival or shorter stays."
         ]
@@ -10552,7 +10552,7 @@
         "heading": "Firing the Kidney's Cortisol Bouncer",
         "paragraphs": [
           "Her ER chemistry read like a metabolic crime scene: potassium had sunk to 1.7 mEq/L (numerically identical to 1.7 mmol/L—yet strictly a serum concentration, never a bucket-math formula for swallowing home supplements), CK sat at 4,449 IU/L, and an arterial blood gas revealed severe metabolic alkalosis (pH 7.54, pCO₂ 51.8 mmHg, pO₂ 62.2 mmHg, HCO₃⁻ 43.9 mmol/L). Remarkably, initial kidney tests looked spotless (creatinine 0.57 mg/dL, BUN 7.0 mg/dL), and an initial echocardiogram showed visually normal left ventricular function. The engine block looked intact; its potassium-driven spark plugs had simply shorted out.",
-          "The endocrine panel exposed the con job. Both plasma renin activity (<0.2 ng/mL/h) and plasma aldosterone (<4.0 pg/mL) were slammed below assay detection limits (not mathematical zero, just deeply suppressed), while a spot urine potassium measured 9.9 mEq/L (a single concentration snapshot, not 24-hour excretion). How can kidneys dump potassium as if flooded with aldosterone when the body has shut aldosterone off? Enter licorice's active compound, glycyrrhizin, which gut bacteria convert into glycyrrhetinic acid. Normally, circulating cortisol—which fits the kidney's mineralocorticoid receptor just like aldosterone—is neutralized at the door by a molecular security guard called 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2), which disarms cortisol into inert cortisone. Glycyrrhetinic acid knocks that guard unconscious. Everyday cortisol storms the receptor, commanding the kidneys to hoard sodium and flush potassium—true physiological mimicry called pseudoaldosteronism. Even in healthy volunteers in a 2001 Iceland-and-Sweden study (reviewed from its abstract alone, without a published participant count or safe threshold), licorice pushed systolic blood pressure up by 3.1 to 14.4 mmHg."
+          "The endocrine panel exposed the con job. Her endocrine workup pinned down the mimicry: laboratory assays registered suppressed plasma renin activity below 0.2 ng/mL/h alongside plasma aldosterone under 4.0 pg/mL (below detection cutoffs rather than literal zero), while a single spot urine sample showed 9.9 mEq/L potassium (a snapshot concentration, not a 24-hour total). Why would kidneys waste potassium as though drenched in aldosterone when the adrenal glands had silenced it? Licorice root carries glycyrrhizin, which intestinal microbes hydrolyze into active glycyrrhetinic acid. Normally, circulating cortisol—which fits the kidney's mineralocorticoid receptor just like aldosterone—is neutralized at the door by a molecular security guard called 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2), which disarms cortisol into inert cortisone. Glycyrrhetinic acid knocks that guard unconscious. Everyday cortisol storms the receptor, commanding the kidneys to hoard sodium and flush potassium—true physiological mimicry called pseudoaldosteronism. Even in healthy volunteers in a 2001 Iceland-and-Sweden study (reviewed from its abstract alone, without a published participant count or safe threshold), licorice pushed systolic blood pressure up by 3.1 to 14.4 mmHg."
         ]
       },
       {
@@ -12796,7 +12796,7 @@
       {
         "heading": "Position Is Not History",
         "paragraphs": [
-          "An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. After hours of observation, an abdominal X-ray spotted a coin lithium battery resting in the fundus of her stomach, prompting transfer to a pediatric referral center.",
+          "An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. Following several hours of bedside monitoring, plain abdominal radiography finally revealed a metallic lithium coin cell seated inside the gastric fundus, triggering immediate transfer to a specialized pediatric center.",
           "Six hours later, she erupted with massive hematemesis—vomiting catastrophic volumes of blood—and plunged into hypovolemic shock, far too unstable for a CT scanner. Urgent endoscopy stared straight into an opaque ocean of fresh blood and clots. Roughly eight hours from onset, surgeons opened her abdomen and stomach via emergency laparotomy and gastrotomy, retrieved the coin battery from the upper stomach, and sutured a visible gastric burn. By every ordinary rule of mechanical troubleshooting, the villain sat in a steel tray. Yet hemorrhage and shock refused to stop. Packed with a Sengstaken-Blakemore balloon tamponade tube, massive transfusions, and high-dose vasopressors, she was transferred a second time to a tertiary center where three distinct tools finally answered three separate questions: the first X-ray had mapped only metal density and location; repeat endoscopy read the inner tunnel surface, tracing the gusher to the mid-esophagus and plugging it temporarily with a dilation balloon; and angiography mapped vascular integrity, watching contrast dye extravasate straight from her descending aorta into her esophagus."
         ]
       },
@@ -14373,7 +14373,7 @@
         "heading": "Why a 'Weak' Acid Is the Hardware Aisle's Sneakiest Assassin",
         "paragraphs": [
           "Calling hydrofluoric acid a 'weak acid' is chemistry's deadliest euphemism. Strong acids like sulfuric or hydrochloric carry negative pKa values: on wet skin they dump all their protons immediately, char surface proteins, and accidentally build a coagulated barrier that slows deeper penetration. Hydrofluoric acid—hiding in quartz-wafer etchants and heavy-duty garage rust removers—has a pKa of 3.17. On slightly acidic skin it refuses to dissociate, staying zipped up as tiny, neutral, fat-soluble HF molecules that glide straight through intact stratum corneum like a Trojan horse without raising a single blister. The ambush triggers inside deep tissue at pH 7.4, where body chemistry violently forces a 17,000-to-1 split into free fluoride ions (F⁻) right beside nerves and blood vessels.",
-          "In Ep 2047's toxicology vignette (Case B), a 32-year-old semiconductor technician arrives 45 minutes after a pinhole nitrile-glove tear exposes three right fingertip pads—barely 1.5% of his body surface area—to 50% aqueous HF. His fingers look merely pale, without blisters or charring. Yet he screams in 10-out-of-10 throbbing agony untouched by IV fentanyl, feels perioral numbness, and curls into rigid carpopedal spasms. Moments later his ECG monitor blares: a QTc stretched to 548 milliseconds firing polymorphic ventricular salvos on the brink of ventricular fibrillation."
+          "To trace the clinical cascade step by step, Ep 2047 walks through an illustrative teaching vignette (Case B—not a single published patient record): a 32-year-old semiconductor technician arrives 45 minutes after a pinhole nitrile-glove tear exposes three right fingertip pads—barely 1.5% of his body surface area—to 50% aqueous HF. His fingers look merely pale, without blisters or charring. Yet he screams in 10-out-of-10 throbbing agony untouched by IV fentanyl, feels perioral numbness, and curls into rigid carpopedal spasms. Moments later his ECG monitor blares: a QTc stretched to 548 milliseconds firing polymorphic ventricular salvos on the brink of ventricular fibrillation."
         ]
       },
       {
@@ -14386,7 +14386,7 @@
       {
         "heading": "Decoy Calcium, Zero Pain, and the Salt That Kills Hands",
         "paragraphs": [
-          "Opioids fail HF burns because they calm brain receptors while calcium-starved fingertip nerves keep firing locally. Only decoy calcium fixes the source—and 0/10 pain is the true endpoint proving every free F⁻ ion is neutralized into inert CaF₂. Rescue starts with copious water lavage and 2.5% calcium gluconate gel inside a loose surgical glove (bedside recipe: 3.5 g calcium gluconate powder or 35 mL 10% solution mixed into 100–115 g sterile water-soluble lubricant). Never inject bulky fluid subcutaneously into rigid fingertip pads, which triggers digital compartment syndrome and necrosis; refractory digital burns use slow intra-arterial calcium gluconate (10 mL of 10% in 40 mL D5W over 4 hours via radial or brachial artery) across the hand's own capillaries.",
+          "Opioids fail HF burns because they calm brain receptors while calcium-starved fingertip nerves keep firing locally. Only decoy calcium fixes the source—and 0/10 pain is the true endpoint proving every free F⁻ ion is neutralized into inert CaF₂. Rescue starts with copious water lavage and 2.5% calcium gluconate gel sealed inside a loose nitrile or surgical glove (when commercial gel is unavailable, clinicians compound an equivalent ~2.5% topical gel by blending calcium gluconate powder or 10% IV solution into sterile water-soluble surgical jelly). Never inject bulky fluid subcutaneously into rigid fingertip pads, which triggers digital compartment syndrome and necrosis; refractory digital burns use slow intra-arterial calcium gluconate (10 mL of 10% in 40 mL D5W over 4 hours via radial or brachial artery) across the hand's own capillaries.",
           "Systemically, Case B received 30 mL (3.0 g / 13.95 mEq) of 10% IV calcium gluconate over 10 minutes, 2.0 g IV magnesium sulfate, and insulin/dextrose plus isotonic sodium bicarbonate—dropping potassium to 4.4 mmol/L while alkalinizing urine to pH 7.5–8.0 to ion-trap F⁻. One ironclad rule saves limbs: NEVER inject calcium chloride (CaCl₂) subcutaneously or intra-arterially—its triple osmolality shreds vessel walls into gangrene, restricting CaCl₂ strictly to central lines during arrest. Within 25 minutes, Case B's ionized calcium reached 1.18 mmol/L and QTc fell to 426 ms; by hour 3 pain hit 0/10, and he went home at 48 hours with all five fingers intact."
         ]
       },
@@ -14403,12 +14403,8 @@
     ],
     "ledger": [
       {
-        "label": "Emergency HF Vignette (Case B)",
-        "value": "32-yr semiconductor tech, nitrile pinhole → 50% HF on 3 fingertip pads (~1.5% BSA), pale unblistered skin, 10/10 fentanyl-refractory pain, perioral tingling, carpopedal spasms; QTc 548 ms, iCa²⁺ 0.68 mmol/L, Mg²⁺ 1.1 mg/dL, K⁺ 5.9 mmol/L → IV Ca-gluconate 3 g + MgSO₄ 2 g + insulin/dextrose/bicarb (urine pH 7.5–8.0) + radial-artery Ca-gluconate (10 mL 10% in 40 mL D5W / 4 h) → 25 min iCa²⁺ 1.18, QTc 426 ms; 3 h pain 0/10; home 48 h intact"
-      },
-      {
-        "label": "Gray-Top Tube Vignette (Case A)",
-        "value": "61-yr CMML patient (WBC 96,000/µL, ~28 mg/dL/h room-temp glycolysis): 2.5 h SST = 34 mg/dL (104 − 70), 90 min NaF gray-top = 61 mg/dL (step-9 enolase lag), bedside fingerstick & chilled citrate-NaF-EDTA (Terumo US Patent 4,780,419, pH 5.3–5.9 freezing step-1 hexokinase) = 104 mg/dL"
+        "label": "Fluoride Precipitation & Tube Chemistry",
+        "value": "Free F⁻ binds Ca²⁺ into insoluble CaF₂ (Ksp = 3.9 × 10⁻¹¹) and depletes Mg²⁺, driving QTc prolongation and polymorphic VT even from <2% BSA high-concentration HF burns; NaF gray-top tubes inhibit step-9 enolase (slow glycolysis lag), whereas chilled citrate-NaF-EDTA tubes (Terumo US Patent 4,780,419, pH 5.3–5.9) block step-1 hexokinase immediately"
       },
       {
         "label": "1.36-Å Enolase Lock",
@@ -14420,7 +14416,7 @@
       },
       {
         "label": "Audit Boundary",
-        "value": "Cases A & B are structured clinical teaching vignettes from Ep 2047 anchored to verified PDB 2AKZ crystallography and US patents (not named single journal case reports); Ep 2047 ASR slip '2.68' at 19:47 audited against confirmed 0.68 mmol/L iCa²⁺ at 53:40"
+        "value": "Cases A (CMML glycolysis) and B (32-yr HF fingertip burn) in prose are explicitly illustrative clinical teaching vignettes from Ep 2047 anchored to verified PDB 2AKZ crystallography and US patents—not named single journal case reports; Ep 2047 ASR slip '2.68' at 19:47 audited against 0.68 mmol/L iCa²⁺ at 53:40"
       }
     ],
     "survivalCard": {
@@ -14495,7 +14491,7 @@
       {
         "heading": "Two Machines, One Blood Draw, and a 24-Millimole Lie",
         "paragraphs": [
-          "At 2:18 a.m. in Ep 2053's resuscitation vignette, a 44-year-old heavy-equipment diesel mechanic found depressed in his garage 10 hours earlier rolls in hovering at the airway cliff: Glasgow Coma Scale 9, afebrile at 36.6°C, blood pressure a deceptively steady 136/82 mmHg (heart rate 112), and lungs heaving in deep Kussmaul breaths at 34 per minute to blow off acid. Five minutes after simultaneous draws, the bedside arterial blood-gas (ABG) cartridge prints a nightmare: pH 7.03, pCO₂ 19 mmHg, bicarbonate 5 mEq/L (Winter's formula predicts 13.5–17.5 mmHg), and whole-blood lactate 26.4 mmol/L—a figure that usually sends teams chasing dead bowel or terminal septic shock. Twenty-two minutes later, the core lab reports plasma lactate from that exact same blood draw: 2.2 mmol/L.",
+          "To illustrate how two calibrated hospital analyzers can disagree by more than 20 mmol/L on the same blood draw, Ep 2053 opens with an illustrative bedside teaching vignette (not a single published patient record): at 2:18 a.m., a 44-year-old heavy-equipment diesel mechanic found depressed in his garage 10 hours earlier rolls in hovering at the airway cliff: Glasgow Coma Scale 9, afebrile at 36.6°C, blood pressure a deceptively steady 136/82 mmHg (heart rate 112), and lungs heaving in deep Kussmaul breaths at 34 per minute to blow off acid. Five minutes after simultaneous draws, the bedside arterial blood-gas (ABG) cartridge prints a nightmare: pH 7.03, pCO₂ 19 mmHg, bicarbonate 5 mEq/L (Winter's formula predicts 13.5–17.5 mmHg), and whole-blood lactate 26.4 mmol/L—a figure that usually sends teams chasing dead bowel or terminal septic shock. Twenty-two minutes later, the core lab reports plasma lactate from that exact same blood draw: 2.2 mmol/L.",
           "Neither machine broke; both obeyed molecular geometry. Bedside ABG cartridges use an amperometric electrode coated with bacterial L-lactate oxidase (LOX), whose permissive active pocket oxidizes lactate into hydrogen peroxide at +0.7 V—and gets completely fooled by glycolate (MW 75.04 Da), ethylene glycol antifreeze's primary acid metabolite, which mirrors L-lactate (MW 89.07 Da) except missing one bulky C2 methyl group. Central core analyzers instead rely on strict mammalian L-lactate dehydrogenase (LDH, reading 340 nm NADH absorbance), whose tight hydrophobic pocket demands that methyl group and ignores glycolate entirely. Subtract the two—26.4 minus 2.2—and a +24.2 mmol/L lactate gap catches ethylene glycol in 22 minutes, beating forensic chromatography by 14 hours."
         ]
       },
@@ -14526,12 +14522,8 @@
     ],
     "ledger": [
       {
-        "label": "Resuscitation Vignette & Lactate Gap",
-        "value": "44-yr diesel mechanic (~10 h post-ingestion), GCS 9, Kussmaul 34/min, BP 136/82, HR 112, temp 36.6°C; ABG pH 7.03, pCO₂ 19, HCO₃⁻ 5; bedside LOX ABG lactate 26.4 mmol/L vs core-lab LDH plasma lactate 2.2 mmol/L → +24.2 mmol/L lactate gap in 22 min"
-      },
-      {
-        "label": "Gaps vs. 14-Hour Forensic GC-FID",
-        "value": "Freezing-point osmolality 329 vs calc 298 → +31 mOsm/kg osmolal gap (~192 mg/dL est.), AG 31 mEq/L, Cr 1.9 mg/dL, iCa²⁺ 0.89 mmol/L; 14-h external GC-FID confirmed 198 mg/dL ethylene glycol & 21.8 mmol/L glycolate; post-6-h HD lactate gap +0.3, osmolal gap +2, pH 7.39, GCS 15"
+        "label": "Lactate-Gap & EXTRIP Mechanics",
+        "value": "Glycolic acid (1 missing CH₃ group vs. lactate) cross-reacts on bedside lactate-oxidase (LOX) blood-gas analyzers while core-lab lactate dehydrogenase (LDH) assays read true lactate—producing a rapid diagnostic lactate gap hours before GC-FID confirmation; EXTRIP hemodialysis triggers include pH <7.15, glycolate >8–12 mmol/L, or AKI"
       },
       {
         "label": "META Trial & Orphan Drug Record",
@@ -14543,7 +14535,7 @@
       },
       {
         "label": "Audit Boundary",
-        "value": "44-yr mechanic case is Ep 2053's structured bedside teaching case anchored to META 1999, EXTRIP dialysis thresholds (pH <7.15, glycolate >8–12 mmol/L, AKI), and verified PDB 1DEH/3E4E coordinates; note 1DEH uses 4-iodopyrazole as a heavy-atom structural isostere for 4-methylpyrazole"
+        "value": "The 44-year-old mechanic timeline in prose is an illustrative bedside teaching vignette from Ep 2053 anchored to META 1999 (PMID 10080812), EXTRIP dialysis thresholds, and verified PDB 1DEH/3E4E coordinates (not a named single patient case report); PDB 1DEH uses 4-iodopyrazole as a structural isostere for 4-methylpyrazole"
       }
     ],
     "survivalCard": {
@@ -14606,32 +14598,33 @@
     "fileNo": "117",
     "partId": "kitchen",
     "partLabel": "Part II · The Kitchen & Dining Table",
-    "title": "The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back",
-    "deck": "How a centrifuge tossed 99.1% of a patient's lead into the biohazard bin—and why a charming low-fired ceramic pitcher filled with pH 2.4 citrus quietly wired heavy metal straight into bone.",
-    "byline": "Compiled from Ep 2041 · Clinical Toxicology & 2.50-Å Structural Ledger",
+    "title": "The Glaze in the Pitcher, the Serum-Tube Blind Spot, and the Skeleton That Pays It Back",
+    "deck": "How traditional glazed ceramic ware poisoned a New York City family of five up to 53 µg/dL, why spinning serum discards >99% of blood lead, and why bone stores demand clinician-guided follow-up after chelation.",
+    "byline": "Compiled from CDC MMWR (2022), PDB 1QNV, NEJM TLC Trial & Ep 2041",
     "readTime": "5 min read",
     "toeTag": {
-      "cause": "Chronic dietary inorganic lead (Pb²⁺) poisoning from acidic citrus stored in low-fired lead-glazed earthenware",
+      "cause": "Chronic dietary inorganic lead (Pb²⁺) exposure linked to traditional glazed ceramic ware (CDC MMWR 2022 household investigation)",
       "mechanism": "Pb²⁺ (1.19 Å) displaces Zn²⁺ in erythrocyte ALAD using a relativistic 6s² hemidirected lone pair (halting heme synthesis and spiking neurotoxic δ-ALA), blocks P5N1 (causing basophilic stippling), substitutes for Ca²⁺ in bone hydroxyapatite, and disrupts developing pediatric NMDA synaptic pruning",
       "manner": "Accidental (Domestic Kitchenware Poisoning)",
       "avoidability": "100%",
-      "falseReassurance": "“My urgent-care blood lead came back 0.6 µg/dL—basically zero—and after 19 days of oral chelation it dropped to 19.2, so I'm completely cleared.”"
+      "falseReassurance": "“It’s traditional family cookware we’ve used for years—and a clear serum screen or a single end-of-chelation blood draw means the lead is gone.”"
     },
-    "looksLike": "A charming handcrafted lemon-water pitcher—and a reassuring 0.6 µg/dL urgent-care heavy-metal screen",
-    "actuallyIs": "pH 2.4 citrus leaching 42 mg/L lead into breakfast, hiding 99.1% inside red cells (68.4 µg/dL whole blood) and packing bone reservoirs",
+    "looksLike": "Traditional glazed earthenware used daily for cooking, storing meals, and making coffee—plus a routine toddler screen of just 7 µg/dL",
+    "actuallyIs": "Imported lead-glazed ceramic ware reading 15.7 mg Pb/cm² by XRF linked to a family of five with blood lead 5–53 µg/dL (co-exposures unexcluded), hiding >99% inside red blood cells and bone",
     "sections": [
       {
-        "heading": "How an Urgent-Care Centrifuge Tossed 99.1% of the Crime Scene",
+        "heading": "Five Elevated Blood Draws, 15.7 mg/cm² of Glaze—and the Serum-Tube Blind Spot",
         "paragraphs": [
-          "Imagine dropping to your knees with two weeks of wrenching abdominal 'painter's colic,' severe constipation, aching joints, and a suddenly paralyzed right wrist—only for urgent care to call back declaring your lead screen a squeaky-clean 0.6 µg/dL (adult background reference <3.5 µg/dL). Yet in Ep 2041's vignette of a 44-year-old stained-glass restorer and amateur ceramicist, his own mouth and microscope exposed the blunder: a blue-black Burtonian line of lead sulfide tattooed his lower gums (salivary lead meeting plaque bacterial H₂S), and pale red cells carried coarse purple basophilic stippling—clumped ribosomal RNA piling up after lead kicked magnesium out of the cleanup enzyme P5N1.",
-          "How did a lab miss lead tattooed onto a man's gums? By spinning a serum tube and dumping the red blood cells into the biohazard bin. In humans, 99.1% of circulating Pb²⁺ hides inside red cells bound to the heme enzyme ALAD (~0.06 pM affinity); testing clear serum scoops a swimming pool's surface and pronounces it fish-free. Proper whole-blood ICP-MS in a royal-blue K₂EDTA tube revealed 68.4 µg/dL (well past OSHA's 50 µg/dL removal cliff)—meaning at his 34% hematocrit, packed red cells held 199.4 µg/dL! Better twist: his studio tested clean. The culprit sat in his kitchen—an imported, low-fired, lead-glazed earthenware pitcher storing fresh pH 2.4 lemon water every morning for four months, leaching 42 mg/L of bioavailable lead straight into breakfast. Two clocks sealed the timeline: urinary δ-ALA (the GABA-mimicking acute neurotoxin driving gut spasms and radial wrist drop) hit 48.2 mg/g creatinine (ref <4.5), while fluorescent erythrocyte zinc protoporphyrin (ZPP—locked inside red cells for 120 days) blared at 185 µg/dL (ref <35)."
+          "In September 2017, routine pediatric screening in New York City flagged a three-year-old child with a blood lead level of 7 µg/dL—below the local health department’s 10 µg/dL home-inspection threshold at the time. A year later the child tested at 5 µg/dL, and the family declined an offered home inspection. As Hore, Alex-Oni, Bardhi, and Sedlar documented in the CDC’s Morbidity and Mortality Weekly Report (June 2022; MMWR 71(22):743–744, PMID 35653305), it took three more years before whole-household testing exposed the real footprint: in November 2020, retesting the child (5 µg/dL) alongside two adult siblings revealed levels of 17 and 53 µg/dL, followed swiftly by elevated whole-blood results in the mother (16 µg/dL) and father (37 µg/dL)—a family of five poisoned in the same kitchen.",
+          "Risk-assessment interviews traced everyday cooking, meal storage, and coffee brewing to traditional glazed ceramic ware purchased in Mexico. Screened with a handheld Viken Detection X-ray fluorescence (XRF) analyzer, the glazed interior measured 15.7 mg of lead per cm²—a massive surface reservoir capable of leaching lead into hot or acidic foods and beverages such as coffee, citrus juice, tomatoes, and vinegar. Documentary boundary matters here: occupational exposures were ruled out for the adults, yet because the family declined an in-home inspection and did not submit Mexican spice samples (and the father performed home renovations), New York City DOHMH explicitly could not rule out contributing exposures from other household lead sources. Even so, once the family retired the glazed ceramic ware from food and drink use, every member’s blood lead dropped—falling to 2–21 µg/dL within 3–4 months and to 1–6 µg/dL after 14–16 months.",
+          "That real-world household cluster pairs with one of clinical toxicology’s nastiest laboratory traps: ordering the wrong tube. In humans, more than 99% of circulating Pb²⁺ resides inside red blood cells tightly bound to the heme-synthesis enzyme ALAD (~0.06 pM affinity), where lead also displaces magnesium from pyrimidine 5′-nucleotidase (P5N1) and leaves coarse purple basophilic stippling on peripheral smears. Spinning a serum or plasma specimen dumps the red cells holding nearly the entire toxin load into the biohazard bin—producing deceptively tiny readings while poisoning progresses unchecked. Valid diagnosis always requires a whole-blood royal-blue-top K₂EDTA specimen analyzed by ICP-MS (often paired with erythrocyte zinc protoporphyrin, ZPP, as a 120-day exposure clock)."
         ]
       },
       {
         "heading": "Einstein's Umbrella Inside an Enzyme—and the Skeleton That Pays It Back",
         "paragraphs": [
-          "Zoom to 2.50 Å inside ALAD (PDB 1QNV, Erskine & Cooper 2000, PMID 10739915; yeast Cys133/135/143 modeling human Cys122/124/132). Though Pb²⁺ (1.19 Å) is 60% larger than native Zn²⁺ (0.74 Å), lead outcompetes zinc 20-to-50-fold by clamping all three cysteine sulfurs onto one hemisphere (2.74, 2.82, and 2.84 Å). Driven by relativistic physics in lead's 82-proton nucleus, its unshared 6s² lone pair pops open across the empty hemisphere like an impenetrable electronic umbrella—physically blocking the second δ-ALA molecule from docking and halting heme synthesis.",
-          "Modern chelation escaped brutal mid-century trade-offs—peanut-oil BAL injections capable of dragging neutral lead into the brain, and IV CaNa₂EDTA wasting 10–20× urinary zinc while risking cerebral edema—via Ernst Friedheim's 1953 carboxylate-leashed drug (US Patent 2,659,723) and Joseph Graziano's trials (US Patent 4,289,787; FDA oral succimer / Chemet approval Jan 30, 1991). Charged carboxylates confine succimer to extracellular water (Vd 0.2–0.3 L/kg), barring brain entry and slashing mineral loss below one-tenth of EDTA. After 19 days of oral succimer, blood lead fell from 68.4 to 19.2 µg/dL and colic vanished. Fourteen days later (day 33), with zero ongoing exposure, his blood lead snapped back to 41.8 µg/dL! Under Rabinowitz's three-compartment model, blood holds barely 2% of chronic adult lead while 90–95% impersonates calcium (1.00 Å) inside trabecular (half-life 1–2 yr) and cortical bone (10–30 yr). Empty the blood and the skeleton exponentially refills it (44.0 minus 24.8 times e to the −1.96 = 40.5 µg/dL predicted vs 41.8 observed)—demanding a 14–21 day wait before retesting and a second 19-day cycle before blood lead settled to 18.4 (month 3) and 11.2 µg/dL (month 6), ZPP normalized to 28, hemoglobin rose from 11.1 to 14.6 g/dL, and wrist strength returned to 5/5."
+          "Zoom to 2.50 Å inside ALAD (PDB 1QNV, Erskine & Cooper 2000, PMID 10739915; yeast Cys133/135/143 modeling conserved human Cys122/124/132). Though Pb²⁺ (1.19 Å) is 60% larger than native Zn²⁺ (0.74 Å), lead outcompetes zinc 20-to-50-fold by clamping all three cysteine sulfurs onto one hemisphere (2.74, 2.82, and 2.84 Å). Driven by relativistic physics in lead’s 82-proton nucleus, its unshared 6s² lone pair pops open across the empty hemisphere like an impenetrable electronic umbrella—physically blocking the second δ-ALA molecule from docking, halting heme synthesis, and piling up neurotoxic δ-ALA.",
+          "Modern chelation escaped brutal mid-century trade-offs—peanut-oil BAL injections capable of dragging neutral lead into the brain, and IV CaNa₂EDTA wasting 10–20× urinary zinc while risking cerebral edema—via Ernst Friedheim’s 1953 carboxylate-leashed chelator (US Patent 2,659,723) and Joseph Graziano’s clinical development (US Patent 4,289,787; FDA oral succimer / Chemet approval Jan 30, 1991). Charged carboxylates confine succimer to extracellular water (Vd 0.2–0.3 L/kg), barring brain entry and slashing trace-mineral loss below one-tenth of EDTA. Yet emptying the bloodstream never empties the patient: under Rabinowitz’s three-compartment model, blood holds barely 2% of chronic adult body lead while 90–95% impersonates calcium (1.00 Å) inside trabecular (half-life 1–2 yr) and cortical bone (10–30 yr). Once chelation stops, skeletal stores redistribute lead back into blood—which is why FDA’s Chemet prescribing information calls for assessing pediatric blood lead after the 19-day course and every week until stable (with at least two weeks off between repeat courses unless levels warrant earlier treatment), and why adults and children alike must follow their treating clinician’s exact schedule for repeat blood lead testing rather than assuming one end-of-course draw means cure."
         ]
       },
       {
@@ -14645,25 +14638,29 @@
         "kicker": "RED FLAGS · KITCHENWARE & LAB TRAPS TO RETIRE",
         "heading": "Four Ways Lead Hides in Plain Sight",
         "bullets": [
-          "Never store or serve acidic liquids or foods—lemon water, vinegar dressings, tomato sauce, wine, or hot coffee—in antique, handmade, souvenir, or imported low-fired glazed earthenware not certified food-safe and lead-free.",
-          "Never trust a 'normal' spun serum or plasma lead screen: 99.1% of circulating lead resides inside red blood cells, so valid testing requires a royal-blue-top K₂EDTA whole-blood specimen analyzed by ICP-MS.",
-          "Unexplained severe abdominal colic, constipation, anemia with coarse basophilic stippling, gum-line pigmentation (Burtonian line), or focal wrist drop warrant immediate whole-blood lead and ZPP testing.",
-          "Never declare chelation finished on the last day of pills: chronic bone reservoirs (90–95% of body lead) trigger predictable 14–21 day blood rebound—and in children, no chelator replaces eliminating the source first."
+          "Never cook, brew coffee, or store acidic foods and drinks—citrus water, vinegar dressings, tomato sauce, or wine—in traditional, antique, souvenir, or imported glazed earthenware not certified food-safe and lead-free.",
+          "Never trust a 'normal' spun serum or plasma lead screen: more than 99% of circulating lead resides inside red blood cells, so valid testing requires a royal-blue-top K₂EDTA whole-blood specimen analyzed by ICP-MS.",
+          "When one household member records an elevated blood lead level, test the entire household—and audit cookware, spices, paint, dust, and renovations together rather than stopping at the first plausible culprit.",
+          "Never declare chelation finished on the final day of pills: chronic bone reservoirs (90–95% of body lead) cause predictable post-treatment blood lead rebound, so follow the treating clinician’s schedule for repeat blood lead testing—and for children, eliminate the source first because no chelator reverses lost synaptic wiring."
         ]
       }
     ],
     "ledger": [
       {
-        "label": "Domestic Exposure & Specimen Trap",
-        "value": "44-yr stained-glass restorer/ceramicist, 4 mo pH 2.4 lemon water in imported low-fired lead-glazed pitcher leaching 42 mg/L; spun serum lead 0.6 µg/dL (false reassurance) vs royal-blue K₂EDTA whole-blood ICP-MS 68.4 µg/dL (99.1% in RBCs = 199.4 µg/dL at Hct 34%); Burtonian line, coarse basophilic stippling, urinary δ-ALA 48.2 mg/g Cr (<4.5), ZPP 185 µg/dL (<35)"
+        "label": "CDC Household Investigation",
+        "value": "Hore P, Alex-Oni K, Bardhi N & Sedlar S (2022), CDC MMWR 71(22):743–744 (DOI 10.15585/mmwr.mm7122a3 · PMID 35653305) · NYC family of five with elevated BLLs 5–53 µg/dL in Nov 2020 (3-yr child 7→5, adult siblings 17 & 53, mother 16, father 37 µg/dL); Mexican traditional glazed ceramic ware measured 15.7 mg Pb/cm² by XRF (Viken Detection); after stopping ceramic ware, BLLs fell to 2–21 µg/dL (3–4 mo) and 1–6 µg/dL (14–16 mo)"
+      },
+      {
+        "label": "Specimen & Cellular Trap",
+        "value": ">99% of circulating blood Pb²⁺ binds erythrocyte ALAD inside RBCs (~0.06 pM affinity) and inhibits P5N1 (coarse basophilic stippling); spinning serum/plasma discards RBC-bound lead, mandating royal-blue K₂EDTA whole-blood ICP-MS (with optional ZPP 120-day exposure clock)"
       },
       {
         "label": "2.50-Å ALAD Lone-Pair Structure",
         "value": "Erskine PT, Cooper JB et al. (2000), Acta Crystallogr D (PMID 10739915 · PDB 1QNV, 2.50 Å) · Yeast Cys133/135/143 (2.74/2.82/2.84 Å; Ser179 3.38 Å) modeling human Cys122/124/132; Pb²⁺ (1.19 Å) outcompetes Zn²⁺ (0.74 Å) 20–50× with relativistic 6s² hemidirected lone pair sterically blocking second δ-ALA substrate"
       },
       {
-        "label": "Succimer & Bone-Rebound Kinetics",
-        "value": "Friedheim US Patent 2,659,723 (1953) & Graziano US Patent 4,289,787 → FDA Chemet Jan 30, 1991 (Vd 0.2–0.3 L/kg, no BBB entry, <1/10th EDTA zinc loss); 19-d course 68.4→19.2 µg/dL → day-33 skeletal rebound 41.8 vs Rabinowitz model prediction 40.5 µg/dL (90–95% lead in bone) → cycle 2: 18.4 (mo 3), 11.2 (mo 6), ZPP 28, Hb 11.1→14.6, wrist 5/5"
+        "label": "Succimer & Post-Chelation Monitoring",
+        "value": "Friedheim US Patent 2,659,723 (1953) & Graziano US Patent 4,289,787 → FDA Chemet (Jan 30, 1991; 19-d course; Vd 0.2–0.3 L/kg, no BBB entry, <1/10th EDTA zinc loss); FDA pediatric label assesses BLL after the 19-d course and weekly until stable (≥2 wk off between courses unless levels warrant earlier treatment); Rabinowitz 3-compartment model places 90–95% of chronic adult lead in bone"
       },
       {
         "label": "Landmark Pediatric TLC Trial",
@@ -14671,7 +14668,7 @@
       },
       {
         "label": "Audit Boundary",
-        "value": "44-yr restorer vignette is Ep 2041's structured teaching case anchored to PDB 1QNV, Rabinowitz 3-compartment kinetics, FDA Chemet history, and TLC 2001; note PDB 1QNV is yeast ALAD modeling conserved human active-site cysteines"
+        "value": "Documentary index case is NYC DOHMH / CDC MMWR 2022 (PMID 35653305), which explicitly could not exclude co-existing household lead sources (paint, dust, renovations, or untested Mexican spices) because the family declined an in-home inspection and spice sampling; companion audio Ep 2041 illustrates the same serum-tube and bone-rebound physics using a teaching vignette; PDB 1QNV is yeast ALAD modeling conserved human cysteines"
       }
     ],
     "survivalCard": {
@@ -14687,16 +14684,21 @@
           "detail": "If lead poisoning is suspected, confirm the order specifies whole-blood ICP-MS in a K₂EDTA tube—never let a spun serum or plasma heavy-metal test dismiss abdominal colic, anemia, or wrist weakness."
         },
         {
-          "action": "AUDIT BOTH KITCHEN AND WORKSPACE SOURCES",
-          "detail": "Pair whole-blood lead with erythrocyte ZPP (120-day clock) and health-department environmental testing—everyday kitchenware can poison you even while a high-risk workshop tests completely clean."
+          "action": "TEST THE WHOLE HOUSEHOLD & AUDIT ALL SOURCES",
+          "detail": "When one child or adult tests elevated, ask clinicians to screen everyone sharing the kitchen—and welcome health-department inspections covering cookware, imported spices, paint, dust, and home renovations."
         },
         {
-          "action": "WAIT 14–21 DAYS POST-CHELATION & PROTECT KIDS AT SOURCE",
-          "detail": "After oral succimer therapy, schedule the mandatory 14–21 day skeletal rebound recheck; for children, eliminate peeling paint, dust, pipes, and glazed dishware immediately—no pill reverses lost synaptic wiring."
+          "action": "FOLLOW YOUR CLINICIAN'S POST-CHELATION RETEST SCHEDULE",
+          "detail": "Because bone stores release lead back into blood after therapy stops, follow the treating clinician’s schedule for repeat blood lead testing after chelation—and for children, eliminate lead sources immediately since no pill reverses lost synaptic wiring."
         }
       ]
     },
     "sources": [
+      {
+        "type": "Primary CDC Report",
+        "label": "Hore P, Alex-Oni K, Bardhi N & Sedlar S (2022) — Notes from the Field: Lead Poisoning in a Family of Five Resulting from Use of Traditional Glazed Ceramic Ware — New York City, 2017–2022 (CDC MMWR 71(22):743–744 · PMID 35653305)",
+        "url": "https://doi.org/10.15585/mmwr.mm7122a3"
+      },
       {
         "type": "Landmark Clinical Trial",
         "label": "Rogan WJ, Dietrich KN et al., TLC Trial Group (2001) — Effect of Chelation Therapy With Succimer on Neuropsychological Development in Children Exposed to Lead (NEJM · n=780 · PMID 11346806)",
@@ -15276,10 +15278,6 @@
       {
         "label": "Real Case & Chemistry Anchors",
         "value": "Syed et al. (2009): real doxylamine toxicity (with seizure) had Day-1 CK 153 U/L → Day-4 CK 9,432 U/L; Sperber et al. (1949), JACS 71:887–890 (free base C17H22N2O MW 270.37; racemic succinate 388.46); delivery architecture patents US 4,842,867 A (ALZA 1989) & US 9,375,404 B2 (Duchesnay 2016)"
-      },
-      {
-        "label": "Composite Teaching Trajectory",
-        "value": "Ep 2029 explicitly fictional 46-yr teaching case: Day-1 delirium, 6-mm pupils, 610 mL urinary retention, HR 124, T 38.1°C, QRS 94 ms, AG 12, lactate 2.0, Cr 0.92, CK 180 → Day-2 lucid (HR 88, T 37.0°C) yet brown urine (3+ heme, 0–2 RBC/HPF), CK 6,800→22,800, Cr 1.45, K⁺ 5.3, PO₄ 4.9, Ca 8.3, AST 260/ALT 74 → Day-5 CK 4,200, Cr 1.02"
       },
       {
         "label": "Structural & Analytical Proof",
@@ -15932,7 +15930,7 @@
       },
       {
         "label": "Audit Boundary",
-        "value": "Ep 2258's 51-yr delivery driver (BP 82/48, neon blue headlights) is a teaching vignette anchored in FDA surveillance and modeled Hill-Langmuir PK; Ep 2258's companion half audits glabellar BoNT/A depression RCTs (Wollmer 2012, Finzi 2014, Bang 2004, PDB 1XTG)"
+        "value": "Documentary evidence rests on FDA Forensic Chemistry Center / EU RASFF LC-QTOF-MS surveillance, PDB 1UDT/6MZB/7JSN structures, and modeled Hill-Langmuir PK; companion audio Ep 2258 illustrates the highway-cyanopsia trap with a teaching vignette (51-yr driver) not presented as a named clinical case report"
       }
     ],
     "survivalCard": {
@@ -16788,8 +16786,8 @@
       {
         "heading": "Why Standard Code Reflexes Kill—and What Lurks After Return of Pulse",
         "paragraphs": [
-          "Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), strictly capped at 12 mL/kg (840 mL)—because exceeding that ceiling churns fat into ‘butter’ that clogs VA-ECMO oxygenators if bypass is needed. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.",
-          "Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours."
+          "Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), capped around 10–12 mL/kg total across published society guidance (840 mL max at 12 mL/kg for 70 kg)—exceeding cumulative lipid ceilings risks clogging VA-ECMO circuits and causing iatrogenic hyperviscosity syndrome (reported in 2026), and non-Intralipid lipid emulsions should not be substituted interchangeably without equivalence data. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.",
+          "Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours—and even more vigilantly after sustained-release or liposomal local-anesthetic blocks, which 2026 reviews warn can trigger delayed or bimodal recurrence after initial stabilization."
         ]
       },
       {
@@ -16805,8 +16803,8 @@
     ],
     "ledger": [
       {
-        "label": "Representative Teaching Case",
-        "value": "Explicitly hypothetical 44-yr, 70-kg rock climber (30 mL 0.5% racemic bupivacaine = 150 mg): negative aspiration misses up to 2% of low-pressure veins → 45 s numb lips/copper taste/tinnitus (1.5–2.0 µg/mL) → +20 s seizure → +30 s 220-ms wide-QRS PEA/asystole"
+        "label": "ASRA & 2025 AHA LAST Protocol",
+        "value": "Rosenblatt et al. (2006, PMID 16810018), Weinberg et al. (1998), 2025 AHA Part 10 (Cao et al., Circulation) & Nendumba et al. (2025, Ann Intensive Care): 20% Intralipid 1.5 mL/kg bolus + 0.25 mL/kg/min infusion (10–12 mL/kg cumulative cap; avoid non-Intralipid swaps & hyperviscosity overdose), epinephrine ≤1 µg/kg, midazolam for seizures (never propofol/vasopressin/lidocaine)"
       },
       {
         "label": "Fast-In / Slow-Out Biophysics",
@@ -16839,11 +16837,11 @@
         },
         {
           "action": "FOR CLINICIANS: TRIGGER ASRA LAST, NOT STANDARD ACLS",
-          "detail": "Stop injecting, secure 100% oxygen, stop seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + infusion (max 12 mL/kg), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine."
+          "detail": "Stop injecting, secure 100% oxygen, halt seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + 0.25 mL/kg/min infusion (observing 10–12 mL/kg max ceilings to avoid hyperviscosity and avoiding unvalidated lipid swaps), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine."
         },
         {
           "action": "MONITOR PAST THE MIRACLE AND WARN THE LAB",
-          "detail": "Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound, and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood."
+          "detail": "Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound (especially after liposomal/sustained-release blocks), and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood."
         }
       ]
     },
@@ -16902,7 +16900,7 @@
       {
         "heading": "The Colorblind Bouncer on Your Fingertip",
         "paragraphs": [
-          "Standard bedside pulse oximeters are marvelous cost-saving machines with a lethal optical blind spot: they shine only two wavelengths—660-nanometer red and 940-nanometer near-infrared—and treat carbon-monoxide-poisoned carboxyhemoglobin almost identically to oxygen-rich blood. In Ep 2064’s clinical case, paramedics pulled a 49-year-old custom furniture upholsterer apneic and comatose (Glasgow Coma Scale 4) from a closed basement space-heater fire smoldering polyurethane foam, nylon, and polyacrylonitrile fabric. He had zero major skin burns, black airway soot, blood pressure crashing to 74/40 mmHg, and a failing heart rate slipping from 128 to 58 bpm—yet the glowing clip on his finger happily flashed 99%.",
+          "Standard bedside pulse oximeters are marvelous cost-saving machines with a lethal optical blind spot: they shine only two wavelengths—660-nanometer red and 940-nanometer near-infrared—and treat carbon-monoxide-poisoned carboxyhemoglobin almost identically to oxygen-rich blood. To walk through the exact two-wavelength oximetry and hydroxocobalamin stoichiometry, Ep 2064 opens with an illustrative smoke-inhalation teaching vignette (not an indexed single-patient journal report): paramedics pulled a 49-year-old custom furniture upholsterer apneic and comatose (Glasgow Coma Scale 4) from a closed basement space-heater fire smoldering polyurethane foam, nylon, and polyacrylonitrile fabric. He had zero major skin burns, black airway soot, blood pressure crashing to 74/40 mmHg, and a failing heart rate slipping from 128 to 58 bpm—yet the glowing clip on his finger happily flashed 99%.",
           "Multi-wavelength co-oximetry unmasked the math: true oxyhemoglobin sat at 76.2% while carboxyhemoglobin hogged 22.5%. The two-wavelength clip simply added 76.2 + 22.5 = 98.7% and rounded up to 99%. Worse, blood drawn from both his radial artery and his femoral vein (confirmed venous by a 9 mmHg transducer wave) filled both syringes bright cherry red. Despite 392 mmHg of dissolved arterial oxygen on 100% FiO₂, his central venous saturation hit 91% (normal 65–75%), collapsing his body’s oxygen extraction gap from a healthy 25–30% down to 8%. Arterial pH plummeted to 7.05, bicarbonate to 7.5 mEq/L, and lactate to 16.4 mmol/L. Never wait for spy-novel ‘bitter almonds’—40 to 60% of humans genetically lack the olfactory receptor to smell hydrogen cyanide. By Frédéric Baud’s landmark 1991 NEJM study of Paris house fires, plasma lactate ≥10 mmol/L without major thermal burns predicts toxic blood cyanide ≥40 µmol/L with 87% sensitivity and 94% specificity. Days later, forensic GC-MS confirmed a lethal 68 µmol/L (1.77 mg/L)."
         ]
       },
@@ -16933,8 +16931,8 @@
     ],
     "ledger": [
       {
-        "label": "Trauma-Bay Paradox",
-        "value": "49-yr upholsterer pulled from smoldering polyurethane/nylon/polyacrylonitrile basement fire: GCS 4, BP 74/40, HR 128→58, no major skin burns, finger SpO₂ 99% yet true O₂Hb 76.2% + COHb 22.5% (76.2+22.5=98.7%); arterial PaO₂ 392, pH 7.05, HCO₃⁻ 7.5, lactate 16.4 mmol/L; femoral venous (9 mmHg) cherry-red ScvO₂ 91% → 8% O₂ extraction gap; GC-MS CN⁻ 68 µmol/L (1.77 mg/L)"
+        "label": "Smoke-Inhalation Optical & Assay Traps",
+        "value": "Standard two-wavelength pulse oximeters (660 nm / 940 nm) cannot distinguish COHb from O₂Hb, falsely reporting normal SpO₂ during smoke inhalation; cyanide blocks mitochondrial Complex IV causing arterialized venous blood (high ScvO₂, narrow A–V O₂ extraction) and severe lactic acidosis; 500–550 nm hydroxocobalamin dye interferes with colorimetric creatinine/bilirubin assays and hemodialysis optical blood-leak detectors"
       },
       {
         "label": "Baud’s Lactate Rule",
@@ -16950,7 +16948,7 @@
       },
       {
         "label": "Audit Boundary",
-        "value": "Transcript synthesizes the upholsterer & coworker ICU clinical dataset alongside Baud (1991) and PDB 7VUW (bovine heart, 100% conserved human subunit I catalytic site) without citing a standalone case-report PMID for the index upholsterer vignette"
+        "value": "The 49-year-old upholsterer and coworker narrative in prose is an illustrative teaching vignette from Ep 2064 synthesized around verified Baud (1991) NEJM thresholds, FDA NDA 022041 hydroxocobalamin stoichiometry, and PDB 7VUW (bovine heart, 100% conserved human subunit I catalytic site)—not a standalone indexed journal case report"
       }
     ],
     "survivalCard": {
@@ -27088,7 +27086,7 @@
         "heading": "Green Plaques, Phantom Ratios, and a Shadow-Puppet Wire",
         "paragraphs": [
           "Cases 2 and 3 scrambled every tidy assumption about time and tissue. Case 2—a 6-month-old, 555-gram male Triton cockatoo presenting 5 days post-ingestion with reduced appetite—showed proventricular lining stained green and coated in white-to-green plaques. Because birds lack mammalian neutrophil myeloperoxidase, acute heterophilic inflammation plus avian biliverdin bile pigment turns inflammatory exudate green—proving severe local irritation without proving specific bacterial or fungal infection absent biopsy or culture. Worse, because avian tracheas consist of complete, non-expanding cartilaginous rings, endotracheal-tube pressure necrosis left him with tracheitis and a persistent one-week post-op cough. Meanwhile Case 3—a 4-month-old, 750-gram female macaw arriving just 1 day post-ingestion—was lethargic with continuous green biliverdin vomiting from acute blockage, yet her proventricular mucosa looked completely normal (just like Case 1 at 7 days!), proving spotless mucosa never rules out lethal obstruction.",
-          "Three statistical traps lurk inside this 2023 paper. First, Session 1 took 30 minutes versus 5 minutes on Session 2—yet dividing 30 by 5 never proves ventral positioning is ‘six times safer’: Day 1 wrestled a floppy, view-blocking silicone tube during an aborted code across 3 birds and 4 procedures (not 4 independent patients), while Day 2 grabbed an unobstructed rigid steel hub. Second, Table 1’s SpO₂ values of 93–98% and 98–99% were intubated, oxygen-supplemented surgical readings—never living-room room-air safety thresholds on an Amazon pulse oximeter. Third, Figure 1’s positioning labels contradict the text and Table 1, reminding critical readers to trust clinical tables over layout typos (while noting uniform long-term mucosal follow-up was unprinted).",
+          "Three statistical traps lurk inside this 2023 paper. First, Session 1 took 30 minutes versus 5 minutes on Session 2—yet dividing 30 by 5 never proves ventral positioning is ‘six times safer’: Day 1 wrestled a floppy, view-blocking silicone tube during an aborted code across 3 birds and 4 procedures (not 4 independent patients), while Day 2 grabbed an unobstructed rigid steel hub. Second, Table 1’s SpO₂ values of 93–98% and 98–99% were intubated, oxygen-supplemented surgical readings—never living-room ambient-air safety thresholds on an Amazon pulse oximeter. Third, Figure 1’s positioning labels contradict the text and Table 1, reminding critical readers to trust clinical tables over layout typos (while noting uniform long-term mucosal follow-up was unprinted).",
           "For pre-endoscopy contrast, M. Champour and N. Ojrati (Veterinární medicína, 2014) reported a 7-month-old common myna in Iran with 2 days of severe vomiting, anorexia, lethargy, and lost vocalization after swallowing wire. Two-dimensional X-rays cast a single dense ‘shadow puppet’; after blind oral retrieval failed, surgical ventriculotomy revealed that thick wire tangled inside a dense mesh of fine wires. Post-op radiographs looked normal and 3-month owner follow-up stayed uneventful—yet the authors leaped off an evidentiary cliff by claiming mechanical recovery ruled out heavy-metal toxicosis without ever running serum lead or zinc tests, despite stomach acid leaching toxic ions from galvanized wire straight into blood."
         ]
       },
@@ -34084,7 +34082,7 @@
       {
         "heading": "The Rope Around the Waist—and the Second Trap Waiting Inside a Certified Harness",
         "paragraphs": [
-          "Gravity offers two completely different ways to lose an argument with a rope, and confusing mechanical shear with autonomic physiology gets people hurt at both ends. In Awaneesh Katiyar and colleagues’ December 2019 Trauma Case Reports account from India, a 28-year-old man clearing cliffside brush tied a rope around his abdomen and anchored the other end to a parked vehicle without telling the driver. When the unaware driver sped off, dragging him violently upward in reverse suspension trauma, his elastic skin stayed completely intact—showing only a patterned rope abrasion below the navel across both flanks—yet ultrasound and contrast CT revealed free abdominal air and fluid. Beneath unbroken skin, laparotomy exposed complete muscular flank-wall transection, multiple complete small-bowel transections, and colon seromuscular tears with nonviable mucosa (sparing aorta, vena cava, ureters, and spine), requiring layered repair, bowel anastomoses, protective ileostomy, skin grafting, and 2-month ileostomy reversal. That blunt-blade physics is why U.S. OSHA (29 CFR 1926.502(d)) banned waist body belts in fall arrest effective January 1, 1998.",
+          "Gravity offers two completely different ways to lose an argument with a rope, and confusing mechanical shear with autonomic physiology gets people hurt at both ends. In Awaneesh Katiyar and colleagues’ December 2019 Trauma Case Reports account from India, a 28-year-old man clearing cliffside brush tied a rope around his abdomen and anchored the other end to a parked vehicle without telling the driver. When the unaware driver sped off, dragging him violently upward in reverse suspension trauma, his elastic skin stayed completely intact—showing only a patterned rope abrasion below the navel across both flanks—yet ultrasound and contrast CT revealed free abdominal air and fluid. Beneath unbroken skin, laparotomy exposed complete muscular flank-wall transection, multiple complete small-bowel transections, and colon seromuscular tears with nonviable mucosa (sparing aorta, vena cava, ureters, and spine), requiring layered repair, bowel anastomoses, protective ileostomy, skin grafting, and 2-month ileostomy reversal. That concentrated visceral-shear hazard is the exact engineering reason U.S. federal fall-protection rules (OSHA 29 CFR 1926.502(d)) outlawed single waist belts for fall arrest starting in 1998.",
           "Yet retiring the waist belt uncovered a quieter hazard: suspension syndrome. Even when a fitted sit harness spreads force cleanly across pelvis and thighs without scratching an organ, hanging motionless upright can trigger sudden syncope and death. In Bolzano, Italy, Simon Rauch and colleagues ran a randomized crossover trial (European Journal of Applied Physiology, 2019; NCT02726776) enrolling 20 healthy ASA class 1 male climbers (mean age 31.1 years, range 21–46) across 40 indoor sit-harness hangs 50 centimeters off the floor for up to 60 minutes—once rested, once after 10 minutes of moderate climbing—with legs held still for ultrasound. Twelve of 40 hangs (30.0%) ended early in sudden pre-syncope at 44.7 ± 13.3 minutes, striking unpredictably between 13.4 and 59.7 minutes (rounded to 59 in Discussion; 7/12 post-climbing, 5/12 rested)."
         ]
       },

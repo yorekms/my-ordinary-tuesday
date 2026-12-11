@@ -54,12 +54,12 @@ Long-term continuity demands carrying your own context across fragmented clinics
 | **Thinning Math & Swelling** | OD RNFL change: 79 − 67 = 12 µm (12 ÷ 79 ≈ 15.2% physical thickness reduction—NOT 15.2% vision loss or neuron count). Swelling hypothesis (early axonal edema masking atrophy as “fake normal”) + recovery of metabolically stunned fibers explains partial functional gain amid structural thinning |
 | **2019 Subclinical Cohort** | Jin KW, Lee JY, Rhiu S & Choi DG (2019), PLoS One 14(4):e0215297 (PMID 30995284 · PMC6469811) · 114 − 15 (no baseline) − 13 (no follow-up) − 2 (unable to test) = 84 patients (168 clustered eyes; pre-existing eye disease excluded; 24-plate color test). Subclinical shifts in 22/168 eyes (13.1%) / 14/84 people (16.7%); ZERO clinical neuropathy; 21/84 (25%) 1-mo post-stop follow-up (evidence availability, NOT recovery probability) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **ETHAMBUTOL OPTIC NEUROPATHY:** **2.8% incidence across 206,157 users** — In 206,157 South Korean ethambutol initiators (2015–2021), 2.8% developed optic neuropathy and 0.7% optic atrophy, yet only 12.0%–13.1% got baseline screening and 2021 follow-up fell to 7.9%.
+- **Primary Surveillance Source:** [Kim et al., Front Pharmacol (2024) · PMID 39474613](https://pubmed.ncbi.nlm.nih.gov/39474613/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

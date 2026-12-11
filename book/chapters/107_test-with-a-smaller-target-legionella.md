@@ -53,12 +53,12 @@ Equally instructive is what Kenagy's small study failed to prove: it did not dem
 | **Case-Control Benchmark** | Kenagy et al. (2017), Emerg Infect Dis 23:1148–1154 (DOI 10.3201/eid2307.161429 · PMC5512494; full text read): 31 hospitalized L. longbeachae cases vs. 172 Canterbury controls; Table 3 purchased compost/potting mix: 26/31 cases vs. 84/172 controls → crude OR (26×88)/(5×84) = 2,288/420 ≈ 5.45; reported adjusted OR 6.2 (95% CI 2.2–17.3); small study did not demonstrate mask/glove benefit |
 | **Audit Boundary** | Exact timing between 9 L/min SpO₂ and room-air ABG unreported (no FiO₂ inferred); no environmental potting-mix isolate proved source bag; patient precautions unknown (zero blame); primary PDF & XML agree on CC BY-NC 4.0 (noncommercial scope noted) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **LEGIONELLA URINARY ANTIGEN BLIND SPOT:** **74% pooled UAT sensitivity (99.1% specific)** — A meta-analysis of 30 studies (40 assays, 28 restricted to serogroup 1) found Legionella urinary antigen tests had 99.1% specificity but only 74% pooled sensitivity—leaving over one-quarter of infections missed.
+- **Primary Surveillance Source:** [Shimada et al., Chest (2009) · PMID 19318671](https://pubmed.ncbi.nlm.nih.gov/19318671/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

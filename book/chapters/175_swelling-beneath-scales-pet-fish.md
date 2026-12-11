@@ -56,12 +56,12 @@ Just as critical is what keepers must never do. Never net, squeeze, or stick a n
 | **Evidence Boundaries** | WHO mammalian diffuse vs classical comparison is descriptive only (unvalidated in koi); c-KIT/PLAP antibody panels discussed only in literature review (NOT performed here); cytology did not alter this fatal outcome |
 | **Pathology Archive (2016)** | Ott Knüsel et al. (2016, Dis Aquat Organ, PMID 27225205): 117 selected koi tumors (2008–2012, referral bias—NOT pond prevalence); 90 reproductive (73 sex-cord stromal); 3 pure germ-cell (2 seminomas, 1 unidentified gonad; 1 mixed kept separate) → 3/117 = 2.56% (printed 2.5%), 2/117 = 1.71%, 3/90 = 3.33%; zero metastases ≠ benign |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **KOI & ORNAMENTAL FISH NEOPLASIA:** **Koi #1 at 18.5% of 455 fish tumors** — Across 455 confirmed fish tumors in the U.S.–England ESCRA registry, koi led all species at 18.5% (mean age 99.45 months), yet only 2.9% (13/455) received any treatment.
+- **Primary Surveillance Source:** [Ferraro et al., Animals (Basel) (2024) · PMID 38338107](https://pubmed.ncbi.nlm.nih.gov/38338107/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

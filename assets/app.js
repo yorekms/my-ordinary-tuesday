@@ -1875,20 +1875,35 @@
         if (cm.pctRural) demBits.push('Rural: ' + cm.pctRural.value + '%');
         if (cm.poisoningDeathsPer100k) demBits.push('Unintentional poisoning: ' + cm.poisoningDeathsPer100k.value + ' / 100k');
         if (cm.physiciansPer1k) demBits.push('Physicians: ' + cm.physiciansPer1k.value + ' / 1k');
+        const hasChEpi = !!(sm.hazardLabel && sm.headlineStat && sm.summary);
+        const primaryCite = hasChEpi ? (sm.sourceCitation || dom.sourceCitation) : dom.sourceCitation;
+        const primaryUrl = hasChEpi ? (sm.sourceUrl || dom.sourceUrl) : dom.sourceUrl;
         return (
           '<section class="ot-story-epi-box">' +
-            '<div class="ot-epi-kicker">📊 POPULATION SCALE &amp; DEMOGRAPHIC REALITY CHECK · OPEN-SOURCE EPIDEMIOLOGY</div>' +
-            '<h3 style="font-family:var(--font-serif);font-size:1.25rem;margin:2px 0 6px;">' + esc(dom.icon + ' ' + dom.title) + '</h3>' +
+            '<div class="ot-epi-kicker">📊 POPULATION SCALE &amp; DEMOGRAPHIC REALITY CHECK · ' + esc(hasChEpi ? sm.hazardLabel : dom.shortTitle.toUpperCase()) + '</div>' +
+            '<h3 style="font-family:var(--font-serif);font-size:1.25rem;margin:2px 0 6px;">' + esc(dom.icon + ' ' + (hasChEpi ? sm.headlineStat : dom.title)) + '</h3>' +
             '<div class="ot-story-epi-grid">' +
-              '<div class="ot-story-epi-cell">' +
-                '<strong>Open-Source Surveillance Benchmark</strong>' +
-                '<div class="big-stat">' + esc(dom.headlineNumber) + '</div>' +
-                '<p><strong>' + esc(dom.headlineUnit) + '</strong> — ' + esc(dom.secondaryStat) + '</p>' +
-              '</div>' +
-              '<div class="ot-story-epi-cell">' +
-                '<strong>Demographic Risk Skew</strong>' +
-                '<p style="margin-top:0;">' + esc(dom.demographicSkew) + '</p>' +
-              '</div>' +
+              (hasChEpi ? (
+                '<div class="ot-story-epi-cell">' +
+                  '<strong>Hazard-Specific Surveillance (' + esc(sm.hazardLabel) + ')</strong>' +
+                  '<div class="big-stat" style="font-size:1.18rem;line-height:1.25;">' + esc(sm.headlineStat) + '</div>' +
+                  '<p>' + esc(sm.summary) + '</p>' +
+                '</div>' +
+                '<div class="ot-story-epi-cell">' +
+                  '<strong>Broader Domain Baseline · ' + esc(dom.shortTitle) + '</strong>' +
+                  '<p style="margin-top:0;"><strong>' + esc(dom.headlineNumber + ' ' + dom.headlineUnit) + '</strong> — ' + esc(dom.secondaryStat) + '</p>' +
+                '</div>'
+              ) : (
+                '<div class="ot-story-epi-cell">' +
+                  '<strong>Open-Source Surveillance Benchmark</strong>' +
+                  '<div class="big-stat">' + esc(dom.headlineNumber) + '</div>' +
+                  '<p><strong>' + esc(dom.headlineUnit) + '</strong> — ' + esc(dom.secondaryStat) + '</p>' +
+                '</div>' +
+                '<div class="ot-story-epi-cell">' +
+                  '<strong>Demographic Risk Skew</strong>' +
+                  '<p style="margin-top:0;">' + esc(dom.demographicSkew) + '</p>' +
+                '</div>'
+              )) +
               (co ? (
                 '<div class="ot-story-epi-cell">' +
                   '<strong>' + (co.iso3 === 'WLD' ? 'Global Demographic Baseline (World Bank)' : 'Case Country Demographics · ' + esc(co.flag + ' ' + co.name)) + '</strong>' +
@@ -1897,9 +1912,9 @@
               ) : '') +
             '</div>' +
             '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);padding-top:6px;border-top:1px dashed var(--rule);">' +
-              '<span>Source: ' + esc(dom.sourceCitation) + '</span>' +
+              '<span>Source: ' + esc(primaryCite) + '</span>' +
               '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
-                '<a href="' + esc(dom.sourceUrl) + '" target="_blank" rel="noopener" style="color:var(--crimson);font-weight:700;text-decoration:none;">Verify Primary Data ↗</a>' +
+                '<a href="' + esc(primaryUrl) + '" target="_blank" rel="noopener" style="color:var(--crimson);font-weight:700;text-decoration:none;">Verify Primary Data ↗</a>' +
                 '<a href="index.html?epi=' + encodeURIComponent(dom.id) + '" style="color:var(--ink);font-weight:700;text-decoration:none;">Browse All ' + (dom.archiveCases || '') + ' Domain Cases →</a>' +
               '</div>' +
             '</div>' +

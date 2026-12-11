@@ -53,12 +53,12 @@ First-trimester pregnancy hides even better behind triage stereotypes. In a 2021
 | **Concealed Abruption Rupture** | Jaiswani AK et al. (2021), EJFS (10.1186/s41935-021-00236-4): 2 term maternal deaths in rural referral transit (zero oxytocics); Case 1 (26F prior LSCS, 1.5 L blood); Case 2 (28F unscarred Couvelaire uterus, ZERO vaginal bleeding, 125 cm girth) |
 | **15-Year-Old 11-Wk Pregnancy PE** | Pina F et al. (2021), IJLM (10.1007/s00414-021-02710-z · PMC8484293): 15F mislabeled 'anxiety attacks,' 55 min ALS, VA-ECMO, CO 1.3 L/min, lactate 11.8 mmol/L, DIC; unrecognized 11-wk pregnancy, proximal PE + EPS syncytiotrophoblastic lung emboli |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **OCCULT PEDIATRIC AIRWAY FOREIGN BODIES:** **35% classic-triad sensitivity across 5,606 kids** — A meta-analysis of 5,606 pediatric airway bronchoscopies across 15 studies found the classic choking triad was 90% specific but only 35% sensitive, with no single finding exceeding 50% on both PPV and NPV.
+- **Primary Surveillance Source:** [Zoizner-Agar G et al., Int J Pediatr Otorhinolaryngol (2020) · PMID 33068947](https://pubmed.ncbi.nlm.nih.gov/33068947/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 

@@ -57,12 +57,12 @@ Had investigators trusted the low carbon monoxide alone, they might have chased 
 | **Organophosphate Off-Gas** | Ep 904 ledger: 42-yr male PEA arrest with cholinergic crisis, petroleum vomit odor, urine total DAP 200,000 nmol/L (Suicide); unzipped body-bag solvent vapors sickened morgue staff 12–24 h |
 | **Audit Boundary** | Takei et al. (2024) reports qualitative HS-SPME-GC-MS TICs only and omits exact age, PMCT, histology, and manner; H₂S, outdoor HCN, and organophosphate cases are drawn directly from Ep 904 verbatim transcript without external DOI extrapolation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **HOUSEHOLD-MIXED H2S GAS POISONING:** **208 deaths in 220 cases (Mar–Jun 2008)** — During Japan's 2008 homemade H2S surge (March 27–June 15), mixing bath additive and toilet detergent killed 208 of 220 exposed people (94.5%), with secondary deaths in relatives and injuries in paramedics.
+- **Primary Surveillance Source:** [Morii et al., J Occup Med Toxicol (2010) · PMID 20920221](https://pubmed.ncbi.nlm.nih.gov/20920221/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 

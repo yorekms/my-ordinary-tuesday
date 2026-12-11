@@ -53,12 +53,12 @@ Today, surviving TTP runs on two distinct tracks: recognizing acute emergencies 
 | **Historical RCT Benchmark** | Rock et al. (1991), NEJM 325:393–397 (PMID 2062330; abstract scope): 102 randomized TTP patients (51 exchange vs. 51 infusion); Day-9 first-cycle platelet response 24/51 (47.1%) vs. 13/51 (25.5%) — diff 11/51 (21.6 pct pts), relative ratio 24/13 ≈ 1.85× |
 | **Audit Boundary** | Discussion prints '34 days after rituximab' vs. Day 31→57 = 26 days (discrepancy preserved without reconciliation); doses/volumes/tapering excluded; multi-drug course isolates no single causal agent; PDF & XML agree on CC BY 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **IMMUNE TTP MORTALITY & RECURRENCE:** **7.4% 6-month mortality across 390 episodes** — Across 15 U.S. comprehensive centers (2017–2021), 280 immune TTP patients (187 women, 93 men) logged 390 acute or relapsing episodes, with 3.7% 30-day and 7.4% 6-month mortality despite modern plasma exchange.
+- **Primary Surveillance Source:** [Jacobs et al., J Clin Apher (2025) · PMID 40145682](https://pubmed.ncbi.nlm.nih.gov/40145682/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

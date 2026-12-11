@@ -57,12 +57,12 @@ The second trap kicks in when you actually DO feel a sharp prick in your throat 
 | **Surgical Finding** | Diagnostic laparoscopy: wire emerging through small bowel ~50 cm from ligament of Treitz inside 5-cm indurated zone + localized abscess; resected, discharged Day 3 |
 | **Population Context** | CDC MMWR (2012): 6 Providence cases after grilled meat; Baugh et al. (2016): 43 NEISS sampled cases → est. 1,698 US ED visits (95% CI 1,468–1,927) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **GRILL-BRUSH WIRE INGESTION:** **3,739 est. U.S. cases (2015–2023) vs. 1,632 prior** — Updated NEISS surveillance captured 85 raw cases representing 3,739 estimated U.S. grill-brush wire injuries in 2015–2023—more than doubling the 1,632 cases estimated in 2006–2014 (p = 0.01) despite warnings.
+- **Primary Surveillance Source:** [Coppola et al., Int J Pediatr Otorhinolaryngol (2026) · PMID 41825094](https://pubmed.ncbi.nlm.nih.gov/41825094/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 

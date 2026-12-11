@@ -57,12 +57,12 @@ Emergency clinicians and a medical toxicologist gave him intravenous methylene b
 | **Antidote Response** | IV methylene blue → symptoms improved in 15 min; MetHb fell 27.4% → 0.9% (96.7% relative drop), oxyhemoglobin 94.5%; discharged at 4 h |
 | **Evidence Context** | Moore et al. (2004): 132/198 FDA benzocaine AE cases methemoglobinemia (2 deaths; pharmacovigilance, not incidence); Hersh et al. (2013): 0 cases in 120-min trial |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **TOPICAL BENZOCAINE METHEMOGLOBINEMIA:** **242 published episodes · 91.8% saturation gap** — Across 242 local-anesthetic methemoglobinemia episodes, 91.8% showed SpO2 <=90% despite PaO2 >=70 mmHg, adult coma began at 29.1% MetHb, and mucosal benzocaine rebounded up to 18 hours post-antidote.
+- **Primary Surveillance Source:** [Guay J, Anesth Analg (2009) · PMID 19224791](https://pubmed.ncbi.nlm.nih.gov/19224791/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

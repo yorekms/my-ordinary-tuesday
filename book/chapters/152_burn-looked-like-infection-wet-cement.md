@@ -56,12 +56,12 @@ If exposure strikes, protect rescuers from barehanded contact, brush dry powder 
 | **Dublin Audit & Drift** | Alam et al. (2007), J Burns Wounds (PMID 18091981 · PMC2064966, 1996–2005): 46/2,118 burn admissions (2.17%); 38 surgical, 4 conservative, 4 unknown (82.6% all / 90.5% known vs prose “all but four”); 33 work, 6 DIY, 7 unknown (71.7% / 84.6% vs abstract “87% / 13%”) |
 | **Guidance Override** | Despite a stray mention of weak/muriatic acid neutralization in Zahoor’s text, official NHS chemical-burn guidance strictly forbids acids, solvents, or creams due to exothermic thermal injury |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+- **WET CEMENT ALKALINE BURNS:** **95% male · 1-day to 5-week treatment delays** — Across 52,219 U.S. National Burn Repository admissions (44 cement burns, 0.08%; mean 6% TBSA, 8-day stay) and 109 literature cases, working-age men predominated with 1.5–4 hour exposures and 2–7 week healing.
+- **Primary Surveillance Source:** [Chung et al., J Burn Care Res (2007) · PMID 17925652](https://pubmed.ncbi.nlm.nih.gov/17925652/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

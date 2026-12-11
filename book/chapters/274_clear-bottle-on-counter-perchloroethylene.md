@@ -54,12 +54,12 @@ Whether PCE arrives by dead-end water main or a reused mineral-water bottle, pre
 | **Exposure Odds & Co-Located Vapor Effects** | 0-latency ever/never OR = (449x645)/(471x648) = 0.95 (~1.0); >90th percentile OR = (56x645)/(471x64) = 1.20 (AOR 1.3; smoothing RDD>35 AORs 1.3–2.0; 75/88 = 85% water validation, rho 0.65 vs. 0.54). Schreiber (2002) found visual-contrast-sensitivity deficits in 17 apartment residents above dry cleaners (mean 778 ug/m3) |
 | **ATSDR & ILO/WHO Emergency Rules** | ATSDR Tetrachloroethylene MMG (CAS 127-18-4) & ILO/WHO ICSC 0076: never induce vomiting, never administer milk/oils/fats/alcohol, position laterally for airway protection, ventilate heavy vapors (5.7x air), monitor ECG for catecholamine arrhythmias, and keep solvents strictly in original labeled containers |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **DECANTED CHEMICAL CONTAINER POISONING:** **45,512 U.S. cases (2007–2017) · 23 deaths** — U.S. poison centers logged 45,512 unintentional exposures to chemicals stored in secondary or unlabeled containers (median age 30; cleaners 38.2%, hydrocarbons 5.0%), sending 9,369 (20.6%) to EDs and killing 23.
+- **Primary Surveillance Source:** [Carpenter et al., Clin Toxicol (2021) · PMID 33078985](https://pubmed.ncbi.nlm.nih.gov/33078985/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

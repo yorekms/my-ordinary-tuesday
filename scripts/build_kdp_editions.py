@@ -327,12 +327,39 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
       .part-divider {{
         page-break-before: always;
         page-break-after: always;
-        padding-top: 2.1in;
+        padding-top: 0.78in;
         text-align: left;
         border-top: 4px solid #181B20;
       }}
       .part-divider .pr {{ font-family: monospace; font-size: 9pt; font-weight: bold; letter-spacing: 0.14em; color: #B41C1C; text-transform: uppercase; }}
       .part-divider h2 {{ font-size: 19pt; line-height: 1.1; margin: 6px 0 8px; }}
+      .part-epi-panel {{
+        margin-top: 18px;
+        border: 1px solid #D6D1C7;
+        border-left: 3.5px solid #181B20;
+        background: #F6F5F0;
+        padding: 10px 12px;
+        font-size: 8.2pt;
+        line-height: 1.38;
+        color: #27272A;
+      }}
+      .part-epi-panel .pep-kicker {{
+        font-family: monospace;
+        font-size: 7.4pt;
+        font-weight: bold;
+        letter-spacing: 0.1em;
+        color: #B41C1C;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+      }}
+      .part-epi-row {{
+        padding: 5px 0;
+        border-top: 0.5pt dashed #D1CCC2;
+      }}
+      .part-epi-row:first-of-type {{ border-top: none; padding-top: 2px; }}
+      .part-epi-row strong {{ color: #141311; }}
+      .part-epi-row .pep-stat {{ color: #B41C1C; font-weight: bold; }}
+      .part-epi-row em {{ color: #57534E; font-size: 7.4pt; }}
       .chapter {{
         page-break-before: always;
       }}
@@ -522,11 +549,46 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
     toc_lines.append("</section>")
     parts_html.append("\n".join(toc_lines))
 
-    # Chapters
+    # Chapters (with broad Part-level Population Scale shown ONCE on each Part divider, and unique hazard-specific boxes inside each chapter!)
+    seen_part_domains = set()
     for p, numbered in grouped:
+        # Summarize the top broad epidemiological domains present in this Part (at most once per book)
+        part_dom_counts = {}
+        for _, c_item in numbered:
+            d_id = (epi_map.get(c_item["slug"]) or {}).get("domainId", "")
+            if d_id and d_id in epi_domains:
+                part_dom_counts[d_id] = part_dom_counts.get(d_id, 0) + 1
+        ordered_part_doms = [
+            d_id for d_id, _ in sorted(part_dom_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+            if d_id not in seen_part_domains
+        ]
+        # Prefer domains with >=2 cases (or top 2 if Flagship has 9 cases spread thin), max 3 rows so Part divider always fits cleanly on 1 page
+        chosen_doms = [d for d in ordered_part_doms if part_dom_counts[d] >= 2][:3]
+        if not chosen_doms:
+            chosen_doms = ordered_part_doms[:2]
+        for d_id in chosen_doms:
+            seen_part_domains.add(d_id)
+        part_epi_html = ""
+        if chosen_doms:
+            rows_html = []
+            for d_id in chosen_doms:
+                d_obj = epi_domains[d_id]
+                rows_html.append(
+                    f'<div class="part-epi-row">'
+                    f'<strong>{html_mod.escape(d_obj["title"])}:</strong> '
+                    f'<span class="pep-stat">{html_mod.escape(d_obj["headlineNumber"] + " " + d_obj["headlineUnit"])}</span> — '
+                    f'{html_mod.escape(d_obj["demographicSkew"])} '
+                    f'<em>[{html_mod.escape(d_obj["sourceCitation"])}]</em></div>'
+                )
+            part_epi_html = (
+                f'<div class="part-epi-panel">'
+                f'<div class="pep-kicker">PART POPULATION SCALE · OPEN-SOURCE SURVEILLANCE BASELINE</div>'
+                f'{"".join(rows_html)}</div>'
+            )
         parts_html.append(
             f'<section class="part-divider"><div class="pr">{html_mod.escape(p["roman"])} · {html_mod.escape(p["stamp"])}</div>'
-            f'<h2>{html_mod.escape(p["title"])}</h2><p style="font-size:10pt;font-style:italic;color:#44403C;">{html_mod.escape(p["tagline"])}</p></section>'
+            f'<h2>{html_mod.escape(p["title"])}</h2><p style="font-size:10pt;font-style:italic;color:#44403C;">{html_mod.escape(p["tagline"])}</p>'
+            f'{part_epi_html}</section>'
         )
         for ch_n, c in numbered:
             st = stories[c["slug"]]
@@ -587,10 +649,16 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
             dom = epi_domains.get(sm.get("domainId", ""))
             co = epi_countries.get(sm.get("countryIso3", ""), epi_countries.get("WLD", {}))
             epi_html = ""
-            if dom:
-                co_tag = f" · Setting: {html_mod.escape(co.get('short', 'Global'))}" if co and co.get("iso3") != "WLD" else ""
+            co_tag = f" · Setting: {html_mod.escape(co.get('short', 'Global'))}" if co and co.get("iso3") != "WLD" else ""
+            if sm.get("hazardLabel") and sm.get("headlineStat") and sm.get("summary"):
                 epi_html = (
-                    f'<div class="epi-strip"><strong>📊 POPULATION SCALE ({html_mod.escape(dom["shortTitle"].upper())}{co_tag}):</strong> '
+                    f'<div class="epi-strip"><strong>POPULATION SCALE ({html_mod.escape(sm["hazardLabel"].upper())}{co_tag}):</strong> '
+                    f'{html_mod.escape(sm["headlineStat"])} — {html_mod.escape(sm["summary"])} '
+                    f'<em>[{html_mod.escape(sm.get("sourceCitation", ""))}]</em></div>'
+                )
+            elif dom:
+                epi_html = (
+                    f'<div class="epi-strip"><strong>POPULATION SCALE ({html_mod.escape(dom["shortTitle"].upper())}{co_tag}):</strong> '
                     f'{html_mod.escape(dom["headlineNumber"] + " " + dom["headlineUnit"])} — {html_mod.escape(dom["demographicSkew"])} '
                     f'<em>[{html_mod.escape(dom["sourceCitation"])}]</em></div>'
                 )
@@ -630,7 +698,13 @@ def render_kdp_interior_html(ed, parts_meta, cases_list, stories, exhibits, besp
                 f'<li><strong>{html_mod.escape(s["action"])}:</strong> {html_mod.escape(s["detail"])}</li>'
                 for s in st["survivalCard"]["steps"]
             )
-            srcs_short = " · ".join(html_mod.escape(s["label"][:88]) for s in (st.get("sources") or [])[:2])
+            def _clean_src_label(lbl, max_len=92):
+                lbl = (lbl or "").strip()
+                if len(lbl) <= max_len:
+                    return lbl
+                cut = lbl[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-—–(")
+                return cut + "…"
+            srcs_short = " · ".join(html_mod.escape(_clean_src_label(s["label"])) for s in (st.get("sources") or [])[:2])
             sub_html = f'<p style="margin:2px 0 4px;"><em>{html_mod.escape(st["survivalCard"]["subhead"])}</em></p>' if st["survivalCard"].get("subhead") else ""
             sc_head = (st["survivalCard"].get("headline") or "").strip()
             sc_kicker = sc_head if sc_head.upper().startswith("FIRST 60 SECONDS") else f"FIRST 60 SECONDS — {sc_head}"

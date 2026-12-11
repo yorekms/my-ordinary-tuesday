@@ -56,12 +56,12 @@ Preparation starts before the trailhead: study local regional wildlife, map exac
 | **2014 Vaccine Cohort** | Leonard MJ, Bresee C & Cruikshank A (2014), Vet Med (Auckl) (PMID 32670855 · PMC7337165) · 136 Southern California records screened → 82 moderate-to-severe antivenom-treated dogs (14 vaccinated, 68 unvaccinated): 77 discharged, 0 euthanized, 5 died (0/14 vacc vs 5/68 unvacc). Unvaccinated morbidity adjusted OR 2.73 (95% CI 0.66–11.37; p = 0.1673—wide uncertainty, NOT causal proof) |
 | **Study Biases & CSU Rules** | Leonard 2014 biases: circular morbidity score (included antivenom vials & ICU days), exclusion of mild/untreated/field-death cases, unconfirmed California species (≠ FL timber rattlesnake), unknown vaccine timing. CSU Veterinary Health System (June 2026): prompt ER call-ahead, zero DIY tourniquets/cuts/ice/shocks, pre-mapped trail dead zones, vaccine never clears a new bite |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE CROTALID PIT VIPER BITES:** **3.9% fatal in 282 antivenom-treated dogs** — Among 282 Arizona dogs given antivenom for pit viper envenomation (2014–2018), 96.1% survived to discharge, while lower body weight, older age, thoracic strikes, and infusion reactions raised mortality.
+- **Primary Surveillance Source:** [Carotenuto et al., J Am Vet Med Assoc (2021) · PMID 34388014](https://pubmed.ncbi.nlm.nih.gov/34388014/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

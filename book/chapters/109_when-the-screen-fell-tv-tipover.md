@@ -53,12 +53,12 @@ If a heavy appliance ever does topple onto a child, switch instantly from hardwa
 | **U.S. Surveillance Benchmark** | Gottesman et al. (2009), Clin Pediatr (PMID 19414446; abstract scope): NEISS 1990–2007 (18 inclusive calendar yrs) estimated 264,200 pediatric furniture tip-over ED injuries (~14,677.8 ≈ 14,700/yr); TVs most common item; head/neck trauma prominent in young children |
 | **Audit Boundary** | Screen sizes, furniture types, climbing details, individual GCS, and long-term survivor testing unavailable; inconsistent age-table row totals excluded; neither study randomized anchoring; PDF p.307 states CC BY-NC (unversioned) vs. XML CC BY-NC 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **PEDIATRIC TV TIP-OVER HEAD TRAUMA:** **159,785 U.S. pediatric head/neck visits** — U.S. NEISS data (2000–2018) estimated 159,785 pediatric TV-related head and neck ED visits (mean age 4.11 yr, 61.3% boys); national cases peaked at 12,004 in 2009 before declining 72.1% by 2018.
+- **Primary Surveillance Source:** [Oleck et al., J Craniofac Surg (2021) · PMID 33606438](https://pubmed.ncbi.nlm.nih.gov/33606438/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

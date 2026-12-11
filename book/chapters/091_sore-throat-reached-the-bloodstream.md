@@ -55,12 +55,12 @@ Survival isn't about memorizing Scandinavian decimals; it is about respecting th
 | **Outcome & Variance** | ~1-month IV then oral antibiotics → full recovery & complete CT abscess resolution without surgical drainage (detailed course prevails over Discussion shorthand saying 'IV alone') |
 | **Epidemiology Bounds** | 2008 Danish survey (1998–2001, ~15.99M person-yrs): 58 head/neck Lemierre variants (37 throat, 21 other) = 3.6/million/yr (95% CI 2.8–4.7); angioma & sexual history non-causal; no baseline Cr/ABG or Lemierre vaccine |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **LEMIERRE SEPTIC THROMBOPHLEBITIS:** **82% septic emboli · 4.0% fatal (712 cases)** — In a global individual-patient analysis of 712 Lemierre syndrome cases (2000–2017; median age 21), 84% had head-or-neck vein clots, 82% had septic emboli, 4.0% died, and 10.4% had lasting sequelae.
+- **Primary Surveillance Source:** [Valerio et al., J Intern Med (2021) · PMID 32445216](https://pubmed.ncbi.nlm.nih.gov/32445216/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

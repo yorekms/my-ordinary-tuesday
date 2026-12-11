@@ -57,12 +57,12 @@ Even when forensic teams suspect monkshood, postmortem redistribution turns raw 
 | **Forensic PMR & Stability** | Invisible on routine tox panels; illustrative PMR spread 3.2 ng/mL femoral blood vs. 88 ng/mL heart blood vs. >1,000 ng/mL stomach; ester bond spontaneously hydrolyzes if warm/alkaline → requires cold pH-stabilized storage & targeted LC-MS/MS for benzoylaconine in bile/urine |
 | **Audit Boundary** | Verbatim audio transcript cites no inline DOIs/PMIDs and contains ASR proper-noun distortion in the herbal-soup couple's name (preserved without guessing unverified names); internal md header ID ('Ep C113' vs. catalog 'Ep C136') logged transparently |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **MONKSHOOD ACONITINE ARRHYTHMIAS:** **15% fatal in 65 arrhythmia cases · shocks 5/30** — Across 65 published aconite poisonings with ventricular dysrhythmias (1966–2016), 15% (10/65) died and direct cardioversion succeeded in only 5 of 30 attempts versus 6/7 with flecainide and 4/6 on cardiopulmonary bypass.
+- **Primary Surveillance Source:** [Coulson et al., Clin Toxicol (2017) · PMID 28421842](https://pubmed.ncbi.nlm.nih.gov/28421842/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

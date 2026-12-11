@@ -58,12 +58,12 @@ CDC prevention guidance (dated August 28, 2024; verified November 21, 2026) keep
 | **Separate 1995 Case** | CDC (1996) investigation of 1995 Washington 2-yr F (altered gait, absent reflexes, drooling, tachypnea) → tick near hairline by ear removed → improved within 7 h, discharged next day (timing not transferable to 2023 case) |
 | **50-Year Surveillance** | Dworkin et al. (1999), Clin Infect Dis (PMID 10585792, abstract) · 33 Washington State cases (1946–1996), 2 deaths (2/33 = 6.06%; 1 case = 3.03 pp swing); 28/33 with hospitalization data (54% hospitalized; 5 missing) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **TICK PARALYSIS MISDIAGNOSED AS GBS:** **6.0% fatal across 50 U.S. cases (1946–2006)** — A 60-year U.S. meta-analysis of 50 tick paralysis cases (1946–2006) found 6.0% fatality and rising Guillain-Barré misdiagnosis during 1992–2006 (P = 0.005), triggering unneeded IVIG and plasmapheresis.
+- **Primary Surveillance Source:** [Diaz, J Med Toxicol (2010) · PMID 20186584](https://pubmed.ncbi.nlm.nih.gov/20186584/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 

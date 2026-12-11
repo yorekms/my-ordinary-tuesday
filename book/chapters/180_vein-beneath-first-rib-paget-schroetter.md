@@ -58,12 +58,12 @@ Symptomatic Paget-Schroetter syndrome strikes only an estimated 1 to 2 per 100,0
 | **Mechanical Rescue** | Catheter-directed thrombolysis (local tPA) → therapeutic subcutaneous enoxaparin → specialist thoracic outlet decompression with first rib resection → improved to prior functional status (uncontrolled single outcome, not universal mandate) |
 | **Registry Denominator** | Joffe et al. (2004), Circulation (PMID 15353493, abstract) · 592 UEDVT (324 catheter = 54.73%; 268 non-catheter = 45.27%) vs 4,796 leg DVT = 5,388 registry patients (10.99% arm); adjusted catheter OR 7.3 (95% CI 5.8–9.2)—inapplicable without catheter; Paget-Schroetter ~1–2/100,000/yr |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **PAGET-SCHROETTER EFFORT THROMBOSIS:** **46% stayed symptomatic on blood thinners alone** — Across 60 studies (2,653 Paget-Schroetter patients, 1990–2021), anticoagulation alone left 46% with persistent symptoms, versus 96% symptom-free after catheter thrombolysis plus first-rib resection (OR 13.89).
+- **Primary Surveillance Source:** [Hoexum et al., Eur J Vasc Endovasc Surg (2023) · PMID 37678659](https://pubmed.ncbi.nlm.nih.gov/37678659/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

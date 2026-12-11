@@ -57,12 +57,12 @@ Surviving Hospital Act One never clears Act Two. Clinical signs always outrank p
 | **Day 24–25 Addison’s** | ALT down to 85 IU/L, glucose 43 mg/dL, Na⁺ 131 mmol/L, K⁺ 5.1 (prose, Na:K 25.7) vs 5.6 mmol/L (Table 3); ACTH stim flatlined at 0.4 → 0.4 µg/dL; stored Day 1 citrated plasma showed aldosterone 42 pmol/L, baseline cortisol 2.0 µg/dL (cause unproven, no histopathology); stable on therapy Day 106 |
 | **Referral Cohort Note** | 2021 Northern California specialty-hospital abstract (2006–2019): 13/59 confirmed alpha-amanitin dogs survived to discharge = 22.0% (Cohen et al. intro printed 26%); severe referral cohort, not universal yard risk |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE WILD MUSHROOM POISONING:** **421 dog exposures · 33% hospitalized (2011–2022)** — Across 421 mycologist-identified canine mushroom calls to Norway's poison center (2011–2022), 45% were non-toxic and 98.6% survived, yet 33% required hospitalization with deaths tied to Amanita and Cortinarius.
+- **Primary Surveillance Source:** [Seljetun & Kragstad, Vet Rec Open (2023) · PMID 37057032](https://pubmed.ncbi.nlm.nih.gov/37057032/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -56,12 +56,12 @@ That leaves real-world prevention anchored to PDSA (diet guidance updated Oct 20
 | **Population Ocular Context** | Williams & Sullivan (2010), Vet Ophthalmol (PMID 20840091) · Abstract survey of 1,000 guinea pigs: 45% ocular abnormalities, 17% (~170) cataracts, 21% subclinical lens changes (not a diabetes prevalence rate) |
 | **Epistemological Boundaries** | Type 1 autoimmune cause suspected (no pancreatic biopsy or unethical withdrawal test); negative ketone strips have species-calibration blind spots; zero proof blaming a specific food/owner |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **PET GUINEA PIG OCCULT MORBIDITY:** **51,622 UK guinea pigs · 4.03-yr median death age** — In a UK VetCompass study of 51,622 primary-care guinea pigs (2019), ocular corneal ulceration ranked third among disorders (4.99%), while nonspecific anorexia (13.87%) and collapse (9.81%) led 757 recorded deaths.
+- **Primary Surveillance Source:** [O'Neill et al., PLoS One (2024) · PMID 38536813](https://pubmed.ncbi.nlm.nih.gov/38536813/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

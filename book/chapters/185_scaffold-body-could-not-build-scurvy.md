@@ -58,12 +58,12 @@ Today’s clinical lessons belong in NHS limping, scurvy, and NHS Autism Central
 | **1747 Naval Benchmark** | James Lind (1753), HMS Salisbury (1747) · 12 scorbutic sailors in 6 pairs; citrus pair (2/12 = 16.7%; 1 sailor = 50 pp swing) improved most yet retained residual signs/nursing role; unrandomized, unblinded, sickest cases placed elsewhere—no ‘100% cure rate’ |
 | **Mechanism & Scope** | Ascorbic acid cofactor failure (prolyl hydroxylase collagen cross-linking) distinct from thiamine/beriberi ATP failure; zero evidence that vitamin C treats autism—treats secondary structural deficiency only |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **MODERN PEDIATRIC SCURVY:** **Incidence jumped 8.2 to 26.7 per 100,000** — Across 19,413,465 U.S. pediatric inpatients (2016–2020), scurvy more than tripled from 8.2 to 26.7 per 100,000; 64.2% had autism and patients were significantly more likely to be obese.
+- **Primary Surveillance Source:** [Reikersdorfer et al., JAAOS Glob Res Rev (2024) · PMID 39018570](https://pubmed.ncbi.nlm.nih.gov/39018570/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

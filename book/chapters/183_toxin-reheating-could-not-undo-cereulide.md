@@ -58,12 +58,12 @@ Unlike generic leftover pasta reminders, the Austrian chalet proves the cold cha
 | **Outcome & Boundaries** | All 5 survived; 4 colleagues discharged in 2–3 d without ICU; cook 5 d ICU + 3 d ward (8 d total) with IV fluids, ammonia therapy & N-acetylcysteine (no causal single-drug proof) |
 | **1993 Virginia Outbreak** | CDC MMWR (1994, pp. 177–178 · PMID 8121375) · 91 exposed (82 children, 9 staff), 80 histories; lunch 14/67 (~21%) vs 0/13; chicken fried rice 14/48 (~29%) vs 0/16 definite non-eaters (3 uncertain preserved); 0 unexposed cases = undefined RR, not ‘infinite risk’ |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **BACILLUS CEREUS STARCH OUTBREAKS:** **419 outbreaks · 7,892 cases · 5 deaths (2010–20)** — China's national surveillance logged 419 Bacillus cereus outbreaks from 2010 to 2020 causing 7,892 illnesses, 2,786 hospitalizations, and 5 deaths, peaking May–September from improperly stored rice and fried-rice dishes.
+- **Primary Surveillance Source:** [Duan et al., China CDC Wkly (2023) · PMID 37663900](https://pubmed.ncbi.nlm.nih.gov/37663900/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

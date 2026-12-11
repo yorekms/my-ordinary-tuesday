@@ -55,12 +55,12 @@ Two weeks later he was found dead in bed surrounded by 20 empty 'Exotic Whip' cy
 | **Nitrous Clot Proof** | Plenzig et al. (2026), Int J Legal Med · 1 fatal accidental abuse (early-20s M, BMI 41.5, smoker): prior ED HR 120 bpm, B₁₂ 120 pg/mL, Hb 10.5 g/dL; fatal DVT/PE with N₂O 0.06 mL/L bronchial & 0.04 mL/L inside femoral clot |
 | **Audit Boundaries** | Organ weights/PMCT not reported across all 4 cases; Kohara consent claim contradicts Day-111 GCS E3V1M4 coma; Plenzig homocysteine/MMA never assayed & abstract says 'cartridges' vs. 'Exotic Whip' cylinders |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **OTC DIPHENHYDRAMINE SELF-POISONING:** **+35.8% U.S. youth DPH overdoses (2019–2022)** — U.S. poison-center surveillance (ages 10–19) ranked diphenhydramine among the top five self-poisoning agents, with cases surging 24.2% in 2021 and 35.8% in 2022 over 2019 baselines.
+- **Primary Surveillance Source:** [Farah R et al., CDC MMWR (2023) · PMID 37079475](https://pubmed.ncbi.nlm.nih.gov/37079475/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

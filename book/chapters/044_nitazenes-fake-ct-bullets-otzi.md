@@ -53,12 +53,12 @@ In a companion series (Amadasi et al., 2025b), a 12-year-old girl’s irregular,
 | **Ötzi 3D Rigging** | Villa C et al. (2025), IJLM (10.1007/s00414-025-03510-5 · PMC12354122): lowering frozen left arm aligned 5–6 cm subclavian arrow track; 61% dehydration correction (1,574 vs. 626 cm³ brain) revised clot from 64 cm³ raw to ~110 mL |
 | **Companion Audits** | Vol VI/VIII: Kaliszan 2021 (0.5 cm probe holes, intact dura); Amadasi 2025a (1-mo unchanged Mongolian spots); Amadasi 2025b (12-yr bathroom CO syncope); Kaye & Rhodes 2026 (Stub #675 erratum, 12/17 Ti–Sb debunked); Zschiesche 2026 ('MDPHP' = >98% ADB-BUTINACA; 4.38 µg misprinted 'mg') |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **NITAZENE SYNTHETIC OPIOID DEATHS:** **36 Norwegian deaths · 1 to 21/yr (2021–24)** — National Norwegian autopsies logged nitazene fatalities leaping from 1/year (2021–2022) to 21 in 2024—94.4% male, median age 29, >90% polydrug, and half co-exposing users to designer benzodiazepines.
+- **Primary Surveillance Source:** [Vevelstad et al., Forensic Sci Int (2026) · PMID 41477999](https://pubmed.ncbi.nlm.nih.gov/41477999/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

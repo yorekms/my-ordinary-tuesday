@@ -53,12 +53,12 @@ In a 2023 International Journal of Legal Medicine report, Alunni and colleagues 
 | **Silent Brain AVM & 8-mm Papilloma** | Zain Elabedin O et al. (2025), EJFS (10.1186/s41935-025-00472-y): 60M silent L parietal AVM (1,500 g brain) mimicking balcony assault. Zaara M et al. (2021), EJFS (10.1186/s41935-021-00249-z): 61M 0.8×1 cm 4th-ventricle papilloma (1,550 g brain) after 1 mo unimaged headaches |
 | **Remyelinated CPM & AMA Hypothermia** | Haynes HR et al. (2018 [© 2017]), FSMP (10.1007/s12024-017-9933-y · PMC5830465): 47M normonatremic alcoholic with remyelinated 25 mm pontine CPM cavity dying 72 h post-AMA of paradoxical-undressing hypothermia + Wischnewski spots |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **MISSED LETHAL DIAGNOSES AT AUTOPSY:** **19.3% major misses across 6,305 autopsies** — A 42-study meta-analysis of 6,305 adult ICU autopsies found major missed diagnoses in 19.3% of deaths and therapy- or survival-altering Class I diagnostic errors in 6.5%—a miss rate unchanged over time.
+- **Primary Surveillance Source:** [Marcoen et al., Intensive Care Med (2024) · PMID 39287650](https://pubmed.ncbi.nlm.nih.gov/39287650/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

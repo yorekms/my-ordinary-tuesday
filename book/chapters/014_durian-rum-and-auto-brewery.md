@@ -57,12 +57,12 @@ Both stories carry the same humbling reminder: your kitchen counter and your gut
 | **Microbial & Kinetic Cliff** | Saccharomyces/Candida & HiAlc Klebsiella pneumoniae fermentation overwhelms portal liver ~8 g/hr clearance capacity; confirmed via locked 24-h glucose challenge |
 | **Clinical Takeaway** | Both syndromes mimic social misconduct (overdrinking / closet drinking) when the actual mechanism sits inside mitochondrial and microbial enzymology |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **AUTO-BREWERY GUT FERMENTATION:** **20 confirmed patients in 17 global reports** — A PROSPERO-registered systematic review identified just 20 gut fermentation syndrome patients across 17 case reports worldwide, mainly driven by Saccharomyces, Candida, or Klebsiella after prior antibiotics.
+- **Primary Surveillance Source:** [Bayoumy et al., United European Gastroenterol J (2021) · PMID 33887125](https://pubmed.ncbi.nlm.nih.gov/33887125/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

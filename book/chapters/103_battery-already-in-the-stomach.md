@@ -12,7 +12,7 @@
 
 ### Position Is Not History
 
-An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. After hours of observation, an abdominal X-ray spotted a coin lithium battery resting in the fundus of her stomach, prompting transfer to a pediatric referral center.
+An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. Following several hours of bedside monitoring, plain abdominal radiography finally revealed a metallic lithium coin cell seated inside the gastric fundus, triggering immediate transfer to a specialized pediatric center.
 
 Six hours later, she erupted with massive hematemesis—vomiting catastrophic volumes of blood—and plunged into hypovolemic shock, far too unstable for a CT scanner. Urgent endoscopy stared straight into an opaque ocean of fresh blood and clots. Roughly eight hours from onset, surgeons opened her abdomen and stomach via emergency laparotomy and gastrotomy, retrieved the coin battery from the upper stomach, and sutured a visible gastric burn. By every ordinary rule of mechanical troubleshooting, the villain sat in a steel tray. Yet hemorrhage and shock refused to stop. Packed with a Sengstaken-Blakemore balloon tamponade tube, massive transfusions, and high-dose vasopressors, she was transferred a second time to a tertiary center where three distinct tools finally answered three separate questions: the first X-ray had mapped only metal density and location; repeat endoscopy read the inner tunnel surface, tracing the gusher to the mid-esophagus and plugging it temporarily with a dilation balloon; and angiography mapped vascular integrity, watching contrast dye extravasate straight from her descending aorta into her esophagus.
 
@@ -53,12 +53,12 @@ Nor does new federal legislation like Reese's Law retroactively screw shut the f
 | **Historical Survival Context** | Spiers et al. (2012), ANZ J Surg (PMID 22510136) · Prior documented survival of aortoesophageal fistula following button battery ingestion |
 | **Audit Boundary** | Exact ingestion time and source gadget unknown in 2018 case; never multiply all-age 8,648 total by under-6 61.8% share (subgroup denominator absent in abstract); N=1 rescue with simultaneous therapies is not a comparative survival guarantee |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **BUTTON-BATTERY AORTOESOPHAGEAL FISTULA:** **82% fatality in 51 pediatric vascular injuries** — Among 361 severe pediatric button-battery cases (NCPC registry and PubMed), 19% (69) died and 14% (51) suffered vascular injury—75% aortoesophageal fistulae, of which 82% were unsurvivable.
+- **Primary Surveillance Source:** [Akinkugbe O et al., Pediatrics (2022) · PMID 36032017](https://pubmed.ncbi.nlm.nih.gov/36032017/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -54,12 +54,12 @@ Healthy family dogs need zero stigma—just two disciplined habits anchored in U
 | **Host Myth-Busting & Outcome Rates** | Only 7/73 (9.6%) were immunocompromised (splenectomy 2/73 = 2.7%, both survived) -> 66/73 (90.4%) non-immunocompromised! Exposure: bitten 50.7%, non-bite contact 20.5%, unknown 28.8% (4/5 = 80% rare non-ABC serovars had bites). 25/70 (35.7%) needed HDU/ICU, 30-d mortality 4.1%, amputations 8.2% |
 | **U.S. CDC Capnocytophaga Guidance (2025)** | CDC About Capnocytophaga & HCP Clinical Overview (Aug 26, 2025): immediate soap-and-water irrigation, broken-skin barriers, urgent triage disclosure for any systemic/GI/purpuric symptoms 1–14 d post-contact, pre-antibiotic smear/cultures, and standing rapid-care plans for asplenic (30–60× mortality risk) or hepatic patients |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **IMMUNOCOMPETENT CAPNOCYTOPHAGA:** **29.7% fatal (55.7% if septic) in 128 healthy hosts** — Across 128 immunocompetent C. canimorsus cases (2002–2019; 74.2% male, median age 58), 47.7% arrived septic, incubation <=3 days raised sepsis odds 7.98×, and early wound cleansing cut death odds (OR 0.05).
+- **Primary Surveillance Source:** [Mader et al., Infect Dis (Lond) (2020) · PMID 31709860](https://pubmed.ncbi.nlm.nih.gov/31709860/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 

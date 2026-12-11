@@ -55,12 +55,12 @@ The monitor stayed disturbingly polite: 25.4%—more than one in four truly hype
 | **ECG Sensitivity & Delay** | 25.4% had completely normal ECGs; blinded detection sensitivity 35.8% (cardiologist) and 28.4% (emergency physician); mean triage-to-treatment delay 63.8 minutes |
 | **Audit Boundary** | Exact individual potassium-lowering drugs or mortality outcomes in the Raffee cohort and specific chemotherapy agents in the Mansoor CLL discharge course are not itemized in the transcript; preserved without extrapolation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **LEUKOCYTOSIS PSEUDOHYPERKALEMIA:** **41.2% of CLL high-potassium alerts were false** — In a 2008–2018 chronic lymphocytic leukemia cohort (119 hyperkalemia episodes), 41.2% were pseudohyperkalemia—charted in just 8.1%—yet 34.7% received potassium-lowering therapy, causing hypokalemia in 6 patients.
+- **Primary Surveillance Source:** [Bnaya et al., Int J Hematol (2021) · PMID 33782816](https://pubmed.ncbi.nlm.nih.gov/33782816/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 

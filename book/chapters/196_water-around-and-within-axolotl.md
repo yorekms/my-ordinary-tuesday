@@ -57,12 +57,12 @@ Finally, stop trusting crystal-clear water or a single panic-day test strip. A o
 | **Multimodal Rescue & Gap** | Simultaneous drainage + oral enrofloxacin + 15–20°C cooling + larger tank + lighting + high-pH water buffering + varied diet; improved Wks 1 & 3, no fluid return Wk 2; follow-up text says 6 mo vs abstract 1 yr (discrepancy preserved) |
 | **7-Year Japanese Cohort** | Takami & Une (2017), J Vet Med Sci (PMID 28529268 · PMC5487785) · Jan 2008–Oct 2014 single-hospital review: 97 sick pet axolotls, 116 disease entries, 32 hydrocoelom (27.6% of clinic disease entries — hospital-biased, not general annual risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **AQUATIC AMPHIBIAN RENAL FAILURE:** **73.7% of adult deaths tied to renal disease** — In a 22-year, 3-institution review of 62 fully aquatic amphibian deaths (1997–2019), renal disease was the top adult lesion and death contributor (73.7%, 28/38), followed by skin disease (42.1%).
+- **Primary Surveillance Source:** [Kane et al., J Zoo Wildl Med (2021) · PMID 34687506](https://pubmed.ncbi.nlm.nih.gov/34687506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

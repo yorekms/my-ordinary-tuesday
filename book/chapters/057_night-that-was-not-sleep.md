@@ -57,12 +57,12 @@ Meanwhile, every folk “sober-up” cure deserves immediate retirement. Black c
 | **Case 3 (19-yr Man)** | Abnormal state 10 p.m. post-party, failed hospital resuscitation, reported 'poor sleep' ×2 d; 18-day PMI; unfluoridated central blood 3.78 mg/mL (378 mg/dL); lung/gastric/cerebral edema & hemorrhage |
 | **Method & Mean Caveats** | Headspace GC (tert-butanol IS); NO femoral blood, vitreous humor, fluoride, or EtG/EtS reported; Heatley & Crane (1990, PMID 2348761) 175 fatal cases mean 355 mg/100 mL ≠ survival cutoff |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **ACUTE ETHANOL POISONING MORTALITY:** **2,221 U.S. deaths/yr (6/day) · 75.7% aged 35–64** — CDC vital-statistics surveillance (2010–2012) logged 2,221 annual U.S. alcohol poisoning deaths (8.8 per million; 6 per day), with 76.4% among men and 75.7% in adults aged 35–64.
+- **Primary Surveillance Source:** [Kanny D et al., CDC MMWR (2015) · PMID 25577989](https://pubmed.ncbi.nlm.nih.gov/25577989/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 

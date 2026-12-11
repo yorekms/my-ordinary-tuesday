@@ -58,12 +58,12 @@ Once a horse recovers, drop blame and examine the whole habitat with qualified v
 | **2008 Swedish Control Proof** | Kendall et al. (2008), Acta Vet Scand (PMID 18554381 · PMC2467425) · 30 asymptomatic GI-healthy control horses vs 37 archived clinical sand-impaction cases (1 ungradable excluded): 20/30 (66.7%, printed 66%; clinic sample, NOT national prevalence) healthy controls showed visible sand |
 | **Overlap & Projection Limits** | Kendall medians: sand-positive controls 83 × 9 mm vs clinical cases 265 × 90 mm—YET one healthy control had high-grade rounded sand; older 0–4 scale ≠ 2026 12-point rubric; 2D beam-distance magnification distorts size; Table 1 preserves 28 control site counts under n = 20 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **EQUINE SAND ENTEROPATHY & COLIC:** **90% survival · 7 of 9 surgicals had co-lesions** — Across 3 referral hospitals (62 mature horses medically managed for sand enteropathy, 2000–2010), 90% survived, but 7 of 9 requiring laparotomy harbored concurrent GI lesions linked to nonsurvival.
+- **Primary Surveillance Source:** [Hart et al., Equine Vet J (2013) · PMID 23205506](https://pubmed.ncbi.nlm.nih.gov/23205506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 

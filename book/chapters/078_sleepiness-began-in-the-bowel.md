@@ -53,12 +53,12 @@ If that feels like an unfair outlier, the broader numbers are worse. In Blanch a
 | **Resolution & Cohort** | RLQ target sign on US → failed hydrostatic enema → laparotomy reduction, viable bowel, no resection, no lead point → BP 90/40 (50th pct), nicardipine stopped; Blanch et al. (2007, PMID 17305660): only 46% of 141 cases had ≥3 of 4 classic features (median confirmation 19 h) |
 | **Audit Boundary** | Text states water-soluble contrast enema vs. table labeling barium enema; exact numeric CBC/lactate/ammonia, discharge clock, neurohormone assays, and long-term recurrence not reported; PDF license CC BY-NC-ND 3.0 vs. XML CC BY-NC 3.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **INFANT ILEOCOLIC INTUSSUSCEPTION:** **74 per 100,000 infants <1 yr (44,454 cases)** — Across 82 global studies capturing 44,454 pediatric intussusception events, infant incidence averaged 74 per 100,000 and peaked at 5–7 months, with surgical rates spanning 13%–29% in high-resource regions.
+- **Primary Surveillance Source:** [Jiang et al., PLoS One (2013) · PMID 23894308](https://pubmed.ncbi.nlm.nih.gov/23894308/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

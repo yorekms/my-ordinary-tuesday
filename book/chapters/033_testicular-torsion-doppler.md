@@ -55,12 +55,12 @@ Second, never read three days of prior tenderness as proof that torsion carries 
 | **Surgical Finding & Gaps** | 720° twist (2 full turns); detorsion showed adequate color & no visible ischemia → bilateral orchiopexy; triage vitals, labs, door-to-OR time, discharge day, & long-term atrophy/fertility data not reported |
 | **Multicenter Context** | Kalfa et al. (2004, PMID 15371792): absent flow 31/44 vs. cord twist 44/44; Kalfa et al. (2007, PMID 17162068; 919 acute scrotums, 11 centers): absent flow 158/208 (missed 50/208 = ~24%) vs. cord twist 199/208 (~96%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **TESTICULAR TORSION SALVAGE CLOCK:** **97.2% salvage <=6 h vs. 7.4% past 48 h** — Across 30 studies (2,116 torsion patients; 1,283 in 6-hour bins), surgical salvage fell from 97.2% within 6 hours to 79.3% at 7–12 hours and 42.5% at 19–24 hours—yet 18.1% survived beyond 24 hours.
+- **Primary Surveillance Source:** [Mellick et al., Pediatr Emerg Care (2019) · PMID 28953100](https://pubmed.ncbi.nlm.nih.gov/28953100/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

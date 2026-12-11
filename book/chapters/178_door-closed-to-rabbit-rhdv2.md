@@ -58,12 +58,12 @@ Because RHDV2 shrugs off freezing and heat and survives for months in organic ma
 | **Molecular Confirmation** | Liver IHC (mAb 1G5) positive but cross-reacts with classical RHDV & RHDV2; reference RT-qPCR in Spain confirmed GI.2 (RHDV2) in all 4 rabbits; transmission fomite never proven (clinic visit & park grass unconfirmed) |
 | **French Emergence Math** | Le Gall-Reculé et al. (2013), Vet Res 44 (PMID 24011218 · PMC3848706) · Natural wild-outbreak share of RHDV2: 25/34 (73.5%, rep. 74%, May–Dec 2010) → 29/40 (72.5%, rep. 73%, Jan–Jun 2011) → 41/43 (95.3%, rep. 95%, Jul–Dec 2011; denominator = recorded outbreaks, not individual risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **RHDV2 SUDDEN PET-RABBIT DEATH:** **62% RHD-positive · 42% grossly normal** — In a UK outbreak audit of 300 sudden pet-rabbit deaths, RHD hepatocellular necrosis explained 62% (185/300), yet 42% (78/185) of fatal cases showed zero gross abnormalities at necropsy.
+- **Primary Surveillance Source:** [Harcourt-Brown et al., J Small Anim Pract (2020) · PMID 32383506](https://pubmed.ncbi.nlm.nih.gov/32383506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

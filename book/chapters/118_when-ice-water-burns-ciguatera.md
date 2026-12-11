@@ -57,12 +57,12 @@ Surviving the acute night, however, does not evict the tenant. Because ciguatoxi
 | **Scombroid Contrast & Treatment** | Broken 22°C cooler × 4 h → 50–500 mg histamine/100 g + cadaverine/putrescine DAO blockade (normally clears ~95%) → HR 128 bpm in 20 min, IV diphenhydramine + famotidine; ciguatera treated with fluids, atropine, early IV mannitol & ≥6-mo dietary trigger ban |
 | **Audit Boundary** | Verbatim audio transcript contains no inline journal citations, DOIs, PMIDs, or patient ages for the archived honeymoon/food-truck cases; internal header ID discrepancy ('Ep C121' vs. catalog 'Ep C122') preserved transparently |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **CARIBBEAN REEF-FISH CIGUATERA:** **5.6 per 100,000 adjusted incidence in Florida** — Combining 291 Florida reports (2000–2011) with 5,352 surveyed fishers revealed an underreporting-adjusted ciguatera rate of 5.6 per 100,000, driven by Bahamas and Florida Keys barracuda catches (Hispanic RR 3.4).
+- **Primary Surveillance Source:** [Radke et al., Am J Trop Med Hyg (2015) · PMID 26123957](https://pubmed.ncbi.nlm.nih.gov/26123957/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

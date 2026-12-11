@@ -53,12 +53,12 @@ Medicine has known this pill can bite for over four decades: a 1981 Swedish Adve
 | **Population Benchmarks** | 1981 Swedish ADR review (1966–1976): 447 pulmonary reports (no exposed denominator); Santos et al. (2016): 13,421 nitrofurantoin patients ≥65 yr, chronic vs. acute adjusted RR 1.53 (95% CI 1.04–2.24); no systemic steroids used during index admission |
 | **Audit Boundary** | Exact ER blood pressure, unlisted BAL macrophage fraction, and exact home oxygen discontinuation date not reported; residual subtle reticulations remained on 9-mo CT |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **CHRONIC NITROFURANTOIN LUNG DISEASE:** **94% women · median 23 months on UTI prophylaxis** — In a Mayo Clinic cohort of 18 chronic nitrofurantoin-induced lung disease cases (1997–2002), 94% were women (median age 72) developing dyspnea after a median 23 months (range 10–144) of UTI prophylaxis.
+- **Primary Surveillance Source:** [Mendez JL et al., Mayo Clin Proc (2005) · PMID 16212142](https://pubmed.ncbi.nlm.nih.gov/16212142/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

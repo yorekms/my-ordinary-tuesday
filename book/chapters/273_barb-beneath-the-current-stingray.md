@@ -54,12 +54,12 @@ So survival splits cleanly across two windows. In the first 60 minutes, exit the
 | **Natural History & Indication Confounding** | Pain-free in 163/313 (52.1%) at wk 1; resolved/improved in 261/279 (93.5%) at mo 1 (5.4% unchanged). 245/313 (78.3%) needed no doctor, 259/313 (82.7%) took no antibiotics, 2 foreign bodies removed, 0 admissions (ambulance transfers excluded; Table 4 antibiotic-pain link P<.001 reflects indication bias) |
 | **StatPearls (2026) & CDC Yellow Book Rules** | Charnigo et al., StatPearls Stingray Sting (updated Sept 14, 2026) & CDC Yellow Book: 30–90 min soak at 43–45°C, clean water/saline irrigation, tetanus update, non-removal of proximal/trunk/joint barbs, and targeted Aeromonas (freshwater) or Vibrio (saltwater) therapy for high-risk hosts or evolving cellulitis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **AMAZON FRESHWATER STINGRAY STINGS:** **6.3% annual rate (n = 300) · 63.2% ulcerated** — Among 300 Amazon riverine adults surveyed in Pará, Brazil, 6.3% (19) suffered a freshwater stingray sting in 12 months—68.4% while fishing, 73.7% in September–November, and 63.2% developing ulcers.
+- **Primary Surveillance Source:** [Abati et al., Rev Soc Bras Med Trop (2017) · PMID 28700056](https://pubmed.ncbi.nlm.nih.gov/28700056/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 

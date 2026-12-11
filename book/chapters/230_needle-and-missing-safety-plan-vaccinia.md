@@ -58,12 +58,12 @@ Upstream safety requires an individualized pre-work occupational assessment matc
 | **Serology & OD Math** | Day 12 antibodies negative (sequence relative to VIGIV infusion unrecorded); Days 25 & 32 IgG+ likely reflected passive donor VIGIV infusion. ELISA IgM optical density fell 0.096 (Day 25, positive) → 0.02 (Day 57), which falls inside the assay’s 0.00–0.04 equivocal range—NOT categorically negative |
 | **2008 CDC Series** | CDC (2008), MMWR 57(15):401–404 (PMID 18418346) · 5 voluntary consultation reports (2005–2007; missing denominator forbids incidence/efficacy rates): 4 lab-supported infections + Case 4 exposure with no early clinical infection. 3 unvaccinated, 2 older/unsuccessful. Care delays: 0, 3, 6, 8, 11 days → median 6 days, mean 5.6 days (28 ÷ 5; descriptive failure only, NEVER safe wait guidance) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **LAB-ACQUIRED VACCINIA INFECTIONS:** **#3 global lab-acquired pathogen (13 of 309 LAIs)** — A 2000–2021 global review of 309 laboratory-acquired infections across 51 pathogens (2.6% fatal overall) ranked vaccinia virus third worldwide at 13 cases (4.2%), trailing only two Salmonella serotypes.
+- **Primary Surveillance Source:** [Blacksell et al., Lancet Microbe (2024) · PMID 38101440](https://pubmed.ncbi.nlm.nih.gov/38101440/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -58,12 +58,12 @@ Just as crucial is resisting comforting human instincts that violate vascular ph
 | **False Mirage & Necropsy** | Diuretics lowered RR 68->42 & LA 18.1->16.3 mm while legs stayed pulseless; died early Day 2; necropsy confirmed saddle clot, pulmonary edema, large unseen LA thrombus, diffuse interstitial edema & wavy fibers without necrosis/fibrosis -> TMT-like acute injury |
 | **UK 250-Cat Denominators** | Borgeat et al. (2014), J Vet Intern Med (PMID 24237457 · PMC4895537): 166/62,856 attending cats = 0.264% (2.64/1,000); median age 12 yr; 153/250 euthanized at triage; 97 treated -> 68 alive Day 1 (70.1% treated / 27.2% all), 30 Day 7 (44.1% / 12%), 6 at 1 yr (20% / 2.4%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **FELINE AORTIC THROMBOEMBOLISM:** **Only 15% had prior heart disease (75-cat RCT)** — In the multicenter FAT CAT trial of 75 cats surviving cardiogenic thromboembolism, 76% were male and just 15% (11/75) had prior known heart disease; clopidogrel delayed median recurrence to 443 vs. 192 days on aspirin.
+- **Primary Surveillance Source:** [Hogan et al., J Vet Cardiol (2015) · PMID 26776588](https://pubmed.ncbi.nlm.nih.gov/26776588/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

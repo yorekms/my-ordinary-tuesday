@@ -57,12 +57,12 @@ Prevention starts by treating ingredient lists like a detective novel. Xylitol h
 | **Hour-15 Coagulopathy** | Woke bright & walking at Hour 14 → IV/ECG-pad ecchymoses at Hour 15; PT >120 s (norm ~7–9), aPTT >140 s (norm ~10–13), platelets 37 × 10⁹/L (clumped); bumpy recovery (48 h 14.3/19.6 s → Day 3 18.5/23.2 s); normalized at recheck noted '24 days later' |
 | **Cohort & Guidelines** | 2015 university cohort: 192 xylitol dogs, 30/192 (15.6%) hypoglycemic under hospital care, 192/192 survived to discharge, 34 lost to 28-day follow-up; Mandell et al. (2026) RECOVER guidelines advise against routine home emesis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE XYLITOL HEPATOTOXICITY:** **49.5% hepatopathy across 95 dogs (2018–2022)** — Across 95 xylitol-exposed dogs at two veterinary hospitals (2018–2022), 49.5% developed hepatopathy regardless of estimated dose, with pre-arrival signs raising risk 1.95-fold alongside presenting hypokalemia.
+- **Primary Surveillance Source:** [Lovell et al., J Vet Emerg Crit Care (2025) · PMID 41056358](https://pubmed.ncbi.nlm.nih.gov/41056358/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

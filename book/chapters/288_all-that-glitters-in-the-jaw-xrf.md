@@ -54,12 +54,12 @@ In unidentified-remains and disaster-victim reconciliation under INTERPOL DVI st
 | **Clinical MRI & Intraoral Corrosion Hazards** | 47.36 g/kg (4.74%) ferromagnetic Ni+Fe inside ‘gold-looking’ Cu-Al bronze bridges causes severe head/neck MRI susceptibility artifacts and potential RF heating; intraoral galvanic corrosion leaches allergenic Ni and Cu ions |
 | **FDA MR Safety & INTERPOL DVI Standards** | Screen fixed foreign dental bridges before MRI (remove partial dentures pre-Zone IV, provide squeeze-ball + MARS); maintain personal dental-alloy records; confirm unidentified dental alloys via non-destructive XRF before DVI exclusion |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **FORENSIC DENTAL IDENTIFICATION:** **32% of mass-disaster victims ID'd by teeth alone** — A meta-analysis of 32 mass-disaster studies found comparative dental analysis alone identified 32% of victims, with success 3× higher in closed than open disasters and highest in Europe and North America.
+- **Primary Surveillance Source:** [Merdietio Boedi et al., Forensic Sci Med Pathol (2025) · PMID 39158821](https://pubmed.ncbi.nlm.nih.gov/39158821/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

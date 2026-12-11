@@ -53,12 +53,12 @@ Second, protect cranial anatomy at both the recovery scene and the autopsy table
 | **100% Sensitivity & Specificity at 0.96 mm RMS** | Across 50 matches + 50 mismatches x 4 protocols (400 runs), matches averaged 0.18 mm RMS in all 4 groups (SD 0.07–0.08 mm) vs. 2.26–2.76 mm for mismatches (12.6x–15.3x higher); 200/200 matches (<0.96 mm) and 200/200 mismatches (>0.96 mm) separated with 0/400 overlaps, led by sinus breadth (R^2 = 54.5%–61.3%, p < 0.001) |
 | **INTERPOL DVI 2023 & HIPAA DICOM Access Rules** | INTERPOL Disaster Victim Identification Guide (2023), NIST OSAC Radiographic ID Standards & HHS HIPAA 45 CFR 164.524 (paired with LGPD/GDPR): raw uncompressed DICOM retrieval, recovery-site soil sifting for loose anterior teeth, pre-craniotomy sinus X-rays, and high-vault saw cuts above the glabella |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **FRONTAL SINUS BIOMETRIC ID:** **3.5% bilateral agenesis across 19,453 exams** — Across 19,453 exams in 47 studies across 22 countries, bilateral frontal sinus agenesis occurred in just 3.5% (670 cases; unilateral 2.7% right, 2.4% left), consistent across 2D X-ray and 3D CT.
+- **Primary Surveillance Source:** [Silva et al., J Forensic Leg Med (2026) · PMID 41690010](https://pubmed.ncbi.nlm.nih.gov/41690010/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 

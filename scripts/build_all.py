@@ -672,11 +672,14 @@ def story_to_markdown(st, cat_case):
     sm = epi_story_map.get(st['slug']) or {}
     dom_obj = epi_domains_by_id.get(sm.get('domainId', ''))
     co_obj = epi_countries_by_iso.get(sm.get('countryIso3', ''), epi_countries_by_iso.get('WLD', {}))
-    if dom_obj:
-        lines.append("### Population Scale & Open-Source Demographic Context")
+    if sm.get('hazardLabel') and sm.get('headlineStat') and sm.get('summary'):
+        lines.append("### Population Scale & Hazard Surveillance Context")
         lines.append("")
-        lines.append(f"- **Hazard Domain ({dom_obj['title']}):** **{dom_obj['headlineNumber']} {dom_obj['headlineUnit']}** — {dom_obj['secondaryStat']}")
-        lines.append(f"- **Demographic Risk Skew:** {dom_obj['demographicSkew']}")
+        lines.append(f"- **{sm['hazardLabel']}:** **{sm['headlineStat']}** — {sm['summary']}")
+        if sm.get('sourceCitation') and sm.get('sourceUrl'):
+            lines.append(f"- **Primary Surveillance Source:** [{sm['sourceCitation']}]({sm['sourceUrl']})")
+        if dom_obj:
+            lines.append(f"- **Broader Hazard Domain ({dom_obj['title']}):** {dom_obj['headlineNumber']} {dom_obj['headlineUnit']} ([{dom_obj['sourceCitation']}]({dom_obj['sourceUrl']}))")
         if co_obj and co_obj.get('metrics'):
             cm = co_obj['metrics']
             cbits = []
@@ -694,6 +697,12 @@ def story_to_markdown(st, cat_case):
                 cbits.append(f"Unintentional poisoning: {cm['poisoningDeathsPer100k']['value']} / 100k")
             if cbits:
                 lines.append(f"- **Country Demographic Context ({co_obj['name']} — World Bank Open Data):** {' · '.join(cbits)}")
+        lines.append("")
+    elif dom_obj:
+        lines.append("### Population Scale & Open-Source Demographic Context")
+        lines.append("")
+        lines.append(f"- **Hazard Domain ({dom_obj['title']}):** **{dom_obj['headlineNumber']} {dom_obj['headlineUnit']}** — {dom_obj['secondaryStat']}")
+        lines.append(f"- **Demographic Risk Skew:** {dom_obj['demographicSkew']}")
         lines.append(f"- **Epidemiology Source:** [{dom_obj['sourceCitation']}]({dom_obj['sourceUrl']})")
         lines.append("")
     lines.append("### Primary Sources & Companion Links")
@@ -900,6 +909,9 @@ book_html_parts = [
   .toc-meta {{ font-family: monospace; font-size: 0.74rem; color: #70685D; margin-left: auto; white-space: nowrap; }}
   .part-page {{ border-top: 4px solid #141311; padding-top: 28px; margin-top: 56px; page-break-before: always; }}
   .part-roman {{ font-family: monospace; text-transform: uppercase; letter-spacing: 0.12em; color: #B41C1C; font-weight: bold; }}
+  .part-epi-panel {{ margin-top: 18px; border: 1px solid #D6D1C7; border-left: 4px solid #181B20; background: #F5F4F0; padding: 12px 16px; font-size: 0.90rem; line-height: 1.5; }}
+  .part-epi-row {{ padding: 6px 0; border-top: 1px dashed #D6D1C7; }}
+  .part-epi-row:first-of-type {{ border-top: none; padding-top: 2px; }}
   .chapter {{ margin: 36px 0 48px; padding-bottom: 24px; border-bottom: 1px solid #CCC; }}
   .chapter::after {{ content: ""; display: block; clear: both; }}
   .kicker {{ font-family: monospace; font-size: 11.5px; letter-spacing: 0.09em; color: #B41C1C; text-transform: uppercase; font-weight: bold; }}
@@ -938,10 +950,34 @@ book_html_parts = [
 ]
 
 embedded_svg_count = 0
+seen_print_part_doms = set()
 for part, entries in book_structure:
     book_md_lines.append(f"# {part['roman']}: {part['title']}")
     book_md_lines.append(f"*{part['tagline']}*\n")
-    book_html_parts.append(f'<div class="part-page"><div class="part-roman">{html_mod.escape(part["roman"])}</div><h2>{html_mod.escape(part["title"])}</h2><p><em>{html_mod.escape(part["tagline"])}</em></p></div>')
+    pdom_cnts = {}
+    for ch_n_e, c_e in entries:
+        if ch_n_e is not None:
+            d_id = (epi_story_map.get(c_e['slug']) or {}).get('domainId', '')
+            if d_id and d_id in epi_domains_by_id:
+                pdom_cnts[d_id] = pdom_cnts.get(d_id, 0) + 1
+    p_chosen = [d for d, _ in sorted(pdom_cnts.items(), key=lambda kv: (-kv[1], kv[0])) if d not in seen_print_part_doms and pdom_cnts[d] >= 2][:3]
+    if not p_chosen:
+        p_chosen = [d for d, _ in sorted(pdom_cnts.items(), key=lambda kv: (-kv[1], kv[0])) if d not in seen_print_part_doms][:2]
+    for d in p_chosen:
+        seen_print_part_doms.add(d)
+    part_epi_html = ''
+    if p_chosen:
+        prows = []
+        for d_id in p_chosen:
+            d_obj = epi_domains_by_id[d_id]
+            prows.append(
+                f'<div class="part-epi-row"><strong>{html_mod.escape(d_obj["title"])}:</strong> '
+                f'<strong style="color:#B41C1C;">{html_mod.escape(d_obj["headlineNumber"] + " " + d_obj["headlineUnit"])}</strong> — '
+                f'{html_mod.escape(d_obj["demographicSkew"])} '
+                f'<span style="font-family:monospace;font-size:10.5px;color:#57534E;">[{html_mod.escape(d_obj["sourceCitation"])}]</span></div>'
+            )
+        part_epi_html = f'<div class="part-epi-panel"><div class="kicker" style="margin-bottom:6px;">PART POPULATION SCALE · OPEN-SOURCE SURVEILLANCE BASELINE</div>{"".join(prows)}</div>'
+    book_html_parts.append(f'<div class="part-page"><div class="part-roman">{html_mod.escape(part["roman"])}</div><h2>{html_mod.escape(part["title"])}</h2><p><em>{html_mod.escape(part["tagline"])}</em></p>{part_epi_html}</div>')
     for ch_num, c in entries:
         if ch_num is not None:
             st = stories[c['slug']]
@@ -1010,7 +1046,15 @@ for part, entries in book_structure:
             sm_p = epi_story_map.get(c['slug']) or {}
             dom_p = epi_domains_by_id.get(sm_p.get('domainId', ''))
             co_p = epi_countries_by_iso.get(sm_p.get('countryIso3', ''), epi_countries_by_iso.get('WLD', {}))
-            if dom_p:
+            if sm_p.get('hazardLabel') and sm_p.get('headlineStat') and sm_p.get('summary'):
+                co_tag_p = f" · Setting: {html_mod.escape(co_p.get('short', 'Global'))}" if co_p and co_p.get('iso3') != 'WLD' else ''
+                ch.append(
+                    f'<div style="clear:both;border-left:3px solid #181B20;background:#F5F4F0;padding:10px 14px;margin:14px 0;font-size:0.90rem;line-height:1.5;page-break-inside:avoid;break-inside:avoid;">'
+                    f'<div class="kicker" style="margin-bottom:3px;">POPULATION SCALE · {html_mod.escape(sm_p["hazardLabel"].upper())}{co_tag_p}</div>'
+                    f'<strong>{html_mod.escape(sm_p["headlineStat"])}</strong> — {html_mod.escape(sm_p["summary"])} '
+                    f'<span style="font-family:monospace;font-size:10.5px;color:#57534E;">[{html_mod.escape(sm_p.get("sourceCitation", ""))}]</span></div>'
+                )
+            elif dom_p:
                 cm_p = (co_p or {}).get('metrics') or {}
                 cbits_p = []
                 if cm_p.get('population'):
@@ -1154,7 +1198,7 @@ Built directly from peer-reviewed autopsy, toxicology, and emergency-medicine ca
 - **Companion Carrd Portal:** https://my-ordinary-tuesday.carrd.co/
 - **Free Illustrated Book PDF ({live_count} Chapters):** [Download Latest Illustrated Edition](https://github.com/yorekms/my-ordinary-tuesday/releases/download/latest-book/Ordinary_Tuesday_Book_Draft_Latest.pdf)
 - **Current Corpus ({catalog['meta']['updated']}):** **{live_count} Full Live Chapters** across 6 Everyday Danger Zones (through `Ep {max_ep_num}`), illustrated with **{len(stock_rows)} 100%-commercial-cleared clinical & hazard exhibits** across **{ex_ch_count} chapters** (`CC BY 4.0`, `CC BY 3.0`, `CC BY 2.0`, `CC0 1.0`, and `Public Domain` only—zero `NC`/`ND`/`SA` files) + **{embedded_svg_count} original infinite-DPI vector forensic diagrams**.
-- **Open-Source Epidemiology & Country Demographics (`By the Numbers`):** Every chapter is mapped across **{epi_domains_n} verified epidemiological domains** (WHO, America's Poison Centers NPDS, GBD *The Lancet*, *NEJM*, *BMJ Quality & Safety*, *Pediatrics*, CARES, ASPCA APCC) and **{named_countries_n} country demographic profiles** via the World Bank Open Data API (`data/epidemiology.json`).
+- **Open-Source Epidemiology & Country Demographics (`By the Numbers`):** Every chapter carries its own **unique, non-repeating PubMed/agency-verified hazard surveillance benchmark** (`data/chapter_epidemiology.json`), anchored to **{epi_domains_n} Part-level epidemiological domains** (WHO, America's Poison Centers NPDS, GBD *The Lancet*, *NEJM*, *BMJ Quality & Safety*, *Pediatrics*, CARES, ASPCA APCC) and **{named_countries_n} country demographic profiles** via the World Bank Open Data API (`data/epidemiology.json`).
 - **Single Source of Truth:** `data/catalog.json` + `data/stories.json` + `data/exhibits.json` + `data/epidemiology.json`
 - **One-Command Build & Publish Pipeline:**
   - `python3 scripts/build_all.py --pdf` — Regenerates `data/epidemiology.json`, `data/search_index.json`, `data/bundle.js` (offline `file://` fallback), Carrd embeds (`< 16,384` CRLF verified) + 2-line `carrd/embed.js`, `book/chapters/*.md`, `book/MASTER_LINEUP.md`, `book/Ordinary_Tuesday_Print.html`, `assets/exhibits/IMAGE_STOCK_MANIFEST.csv`, and `book/Ordinary_Tuesday_Book_Draft.pdf`.

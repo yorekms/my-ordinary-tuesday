@@ -57,12 +57,12 @@ If lightning drops someone nearby, junk the cartoon myth that their body stays e
 | **Clinical Course & Boundary** | Supportive IV fluids, analgesia & cardiac monitoring → improvement within 12 h, full recovery within 1 week; NO cardiac arrest, NO CPR, and NO death occurred in this patient |
 | **Epidemiology Context** | Cooper (1980, PMID 7362103): 66 selected serious cases linking arrest to death; Jensenius NWS (2006–2013): 261 US deaths (30 fishing, 14 farming/ranching, 8 golf; raw counts without exposure denominators) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **RURAL LIGHTNING STRIKE EXPOSURE:** **8.73× higher rural risk · 19.89 injuries/100,000** — In a 2003 Bangladesh survey of 819,429 residents, lightning hit rural areas at 8.73 times the urban rate (3.66 deaths per million annually), with 60.1% male victims and 43% struck between noon and 6 p.m.
+- **Primary Surveillance Source:** [Biswas et al., F1000Research (2016) · PMID 28184286](https://pubmed.ncbi.nlm.nih.gov/28184286/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

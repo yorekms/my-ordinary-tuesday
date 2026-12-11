@@ -56,12 +56,12 @@ When escalating after earlier care, share exact onset times and what persisted w
 | **Confirmation & Recovery** | Foley catheter + positive bladder methylene blue dye in abdominal fluid confirmed leak. Observed output: 1,510 mL over 19 hr (do NOT silently extrapolate to 24 hr). Day 26: serum Cr 0.65 mg/dL, ascites Cr 0.60 mg/dL. Later cystogram & repeat dye negative after prolonged decompression (healed wall; exact follow-up duration unstated) |
 | **2011 Transplant Cohort** | Hall IE et al. (2011), Am J Nephrol 33(5):407–413 (PMID 21494031 · PMC3100377) · 91 deceased-donor transplant recipients (33 DGF [36.3%], 34 SGF, 24 IGF; blinded Day 1–2 URINE cystatin C = proximal tubule marker, NOT blood/bladder-rupture assay). 6-hr urine cystatin C/Cr AUC 0.74 (95% CI 0.62–0.86; ranking metric only, vulnerable to non-steady-state denominator distortion) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPONTANEOUS BLADDER RUPTURE:** **64% initially misdiagnosed · 15% fatal (351 cases)** — Across 351 spontaneous bladder ruptures in 278 reports, 89% were intraperitoneal (42% confirmed at open surgery), led by pelvic radiation (13%) and alcohol (11%), with 15% overall mortality.
+- **Primary Surveillance Source:** [Reddy et al., BJU Int (2023) · PMID 36683400](https://pubmed.ncbi.nlm.nih.gov/36683400/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

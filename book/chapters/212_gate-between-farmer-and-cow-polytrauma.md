@@ -58,12 +58,12 @@ Upstream prevention belongs on Britain’s Health and Safety Executive (HSE) liv
 | **Repairs & Gaps** | Left chest tube, mandibular ORIF, continuous IV lidocaine, surgical plating of left ribs 5, 6 & 7 (rib 7 plated twice = 3 rib numbers, 4 plate sites); liver & spleen managed non-operatively in ICU; discharged via rehab to home (LOS, rehab length & return-to-work unprinted) |
 | **CDC Surveillance (2009)** | CDC MMWR (2009; PMID 19644440) · 21 occupational cattle deaths in IA, KS, MO, NE (2003–2008; road crashes excluded). 2003–2007 KS/MO/NE: CFOI caught 15 (4+7+4) vs press 10 (2+6+2) = 66.7% captured, 33.3% (5/15) missed (Iowa multi-source caught 7/7); ascertainment gap ≠ fatality rate; no exposure denominators for age risk |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **OCCUPATIONAL CATTLE TRAUMA:** **2,659 Wisconsin cow injuries (2017–2023)** — In Wisconsin hospital discharge data (2017–2023), 2,659 cow-related cases made up 13.1% of farm injuries (#2 occupational cause), striking head, face, or neck (22.1%), chest (15.2%), and brain (5.1%).
+- **Primary Surveillance Source:** [Modji et al., Am J Ind Med (2025) · PMID 40696541](https://pubmed.ncbi.nlm.nih.gov/40696541/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

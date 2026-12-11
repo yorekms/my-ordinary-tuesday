@@ -54,12 +54,12 @@ Upstream, the U.S. FDA’s 2023 class-wide prescription-stimulant Boxed Warning 
 | **Consumption-Time Slope & Metabolite Partition** | In 30 Mainz/Bonn inpatients (40.0% 24-h binge; 80.0% nasal among known routes), (R)/(S) = 0.861 + 0.021 x hours (R^2 = 0.728, 6-h upper 95% CI = 1.09); minor metabolites across N = 425 partitioned cleanly into 179 neither (42.1%), 109 both (25.6%), 70 4-OH-AM only (16.5%), and 67 (1R,2S)-norephedrine only (15.8%) |
 | **FDA 2023 Boxed Warning & 988 Safety Rules** | U.S. FDA Prescription Stimulant Boxed Warning Update (2023), SAMHSA 988 Lethal Means Safety, & America’s Poison Centers: lock Schedule II prodrugs and co-prescribed SNRIs, banish indoor/balcony fuel cans, monitor hours-delayed sympathomimetic/serotonergic toxicity, and preserve -20 °C fluoride femoral blood + urine |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **LISDEXAMFETAMINE EXPOSURES:** **7,113 U.S. poison-center calls (2007–2012)** — In U.S. poison-center data (2007–2012), 21.2% of 7,113 lisdexamfetamine calls had serious outcomes (agitation 19.8%, tachycardia 19.2%), and 28.4% of teen/adult amphetamine cases were suicide attempts.
+- **Primary Surveillance Source:** [Kaland & Klein-Schwartz, Clin Toxicol (2015) · PMID 25832473](https://pubmed.ncbi.nlm.nih.gov/25832473/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 

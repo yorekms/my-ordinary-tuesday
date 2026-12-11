@@ -53,12 +53,12 @@ Do not assume federal paperwork fixed the craft closet, either. The CPSC safety 
 | **Counter-Cohort Audit** | Mehmetoglu (2018) retrospective series: 21 children, mean age 7.2 yr (range 2–15) → 3/21 (14.3%) mild symptoms, 0/21 (0%) surgery (wider older-child gut lumen; cannot extrapolate to toddlers) |
 | **Audit & Regulatory Scope** | Dry bead brand, initial size, swallow count & exact time unreported; 1→3 cm = 27× volume is illustrative sphere geometry only; CPSC rule (eff. Mar 12, 2026) covers only post-date toys—not old stock or floral/garden beads |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **PEDIATRIC WATER-BEAD INGESTIONS:** **8,159 U.S. ED visits (2007–2022) · +130.9%** — U.S. NEISS data estimated 8,159 pediatric water-bead ED visits (2007–2022), jumping 130.9% from 2021 to 2022; children <5 made up 55.0% of cases and 89.5% of all hospital admissions—100% from ingestions.
+- **Primary Surveillance Source:** [Joynes et al., Am J Emerg Med (2024) · PMID 39096713](https://pubmed.ncbi.nlm.nih.gov/39096713/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 

@@ -55,12 +55,12 @@ One final trap lurked in the software: the electronic medical record initially f
 | **Experimental Proof** | 2006 lab study (5 healthy non-lithium volunteers): control mean 0.16 mmol/L vs. Li-heparin tube 1.05 mmol/L (+0.89 diff; Results 0.16 vs. Discussion 'non-detectable' preserved; NOT a correction factor) |
 | **Care & Boundaries** | IV fluids + K⁺, beta-blocker/sedatives held, Li⁺ not restarted acutely, hemodialysis avoided, discharged to inpatient psychiatric care; pill counts/motives, 'unremarkable' lab numbers & post-transfer course not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **PRE-ANALYTICAL SPECIMEN TUBE ERRORS:** **68.2% of stat lab errors are pre-analytical** — In a prospective audit of 40,490 hospital stat lab analyses, 68.2% of confirmed errors arose before testing began—driving unnecessary workups in 19% of affected patients and improper therapy in 6.4%.
+- **Primary Surveillance Source:** [Plebani & Carraro, Clin Chem (1997) · PMID 9267312](https://pubmed.ncbi.nlm.nih.gov/9267312/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

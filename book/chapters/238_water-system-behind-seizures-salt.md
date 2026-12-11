@@ -58,12 +58,12 @@ Once deprivation is discovered or head-pressing and seizures appear, pivot insta
 | **2012 Companion IHC** | Boos GS, Watanabe TTN, Almeida PR, et al. (2012), Pesq Vet Bras 32(4):329–332 (DOI 10.1590/S0100-736X2012000400009) · 70 deaths across 2 farms (1,500 pigs, salted whey; 3 necropsies, DO NOT pool with Brum). Found Alzheimer type II astrocytes (metabolic shape descriptor, NOT dementia): weak/absent GFAP + strong S100 (slide staining controls only, NOT live farm controls) |
 | **Modern Triage Standards** | Defra Pig Welfare Code (England, Oct 2023; contemporary planning blueprint, NOT retrospective Brazilian law): verified water access, contingencies, daily logs. Merck Veterinary Manual (May 2022 / updated Sept 2024): avoid uncontrolled free water after hypernatremia; vet-controlled slow rehydration prevents fatal osmotic cerebral edema |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **VETERINARY SEVERE HYPERNATREMIA:** **20.6%–28.1% fatal vs. 4.4%–4.5% baseline** — In a 60-month cohort of 16,691 dogs and 4,211 cats, hypernatremia occurred in 5.7%–8.0% but drove 20.6% canine and 28.1% feline case fatality—rising linearly with serum sodium severity (P < 0.0001).
+- **Primary Surveillance Source:** [Ueda et al., J Vet Intern Med (2015) · PMID 25996661](https://pubmed.ncbi.nlm.nih.gov/25996661/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -54,12 +54,12 @@ Copenhagen’s chronic lung comorbidities and Yangzhou’s acid plume converge o
 | **Bayesian Math & Modality Context** | LUS Method 2 (B-lines and/or bilateral effusion): sens 80% (53/66), spec 84% (147/174; 27 false positives), PLR 5.18 -> pre-test odds 0.3793 x 5.18 = 1.965 post-test odds = 66.3% post-test probability (1/3 positive scans non-AHF in cohort with 52.5% COPD); same-day CXR (n=238) reached sens 68%, spec 91%, PLR 7.91, PPV 75% (conditional OR 2.07 vs. M1, 1.51 vs. M2). Proves B-lines measure physical lung density, NOT cardiac vs. toxic cause |
 | **ATSDR, MedlinePlus & OSHA Controls** | ATSDR Nitrogen Oxides MMG, NIH MedlinePlus (reviewed Jan 8, 2025) & US OSHA Nitric Acid (#627): immediate safe fresh-air egress (SCBA only in hot zones), water flush for liquid skin spills, 24–48 h medical observation across the 3–30 h latent window, acid-resistant enclosure/LEV, metal/organic segregation, fit-tested NIOSH gas/vapor or supplied-air respirators, and clinical follow-up for RADS or bronchiolitis obliterans |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
-- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+- **NITROGEN OXIDE INHALATION EDEMA:** **20% fatal · 5.0 cases per 100,000 workers/yr** — New York State surveillance of 20 acute nitrogen-oxide inhalation cases (silo filler's disease, mean age 31.5 yrs; 80% Sept–Oct) found 20% mortality (4/20), with only 1 victim using recommended ventilation.
+- **Primary Surveillance Source:** [Zwemer et al., Am Rev Respir Dis (1992) · PMID 1519842](https://pubmed.ncbi.nlm.nih.gov/1519842/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 

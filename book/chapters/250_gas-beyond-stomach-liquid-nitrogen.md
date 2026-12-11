@@ -54,12 +54,11 @@ That uncertainty drives two blunt survival paths grounded in National Capital Po
 | **Teen Imaging & Anatomy Precision** | Abdominal X-ray and CT showed massive pneumoperitoneum without pinpointing the tear; surgery repaired a 4 cm defect at the angularis incisura on the lesser curvature (specific landmark, not a contradiction with adult’s broad anterior aspect). Post-op Figure 4 is a contrast upper GI series checking for leaks, NOT an endoscopy. Neither report provides expansion ratios, Laplace math, injury-volume recipes, or a Leidenfrost vapor guarantee |
 | **Guidance & Regulatory Reality** | National Capital Poison Center advises avoiding point-of-sale liquid nitrogen novelties entirely (U.S. Poison Control: 1-800-222-1222; never delay EMS). 2018 FDA reference document on the 2017 Model Food Code covers immediate-consumption preparation, training, handling, and warnings—NOT a universal federal ban or automatically enforced local law. Unknown global serving denominator prevents incidence math or safe dose limits |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **LIQUID NITROGEN GI BAROTRAUMA:** **0.8% GI perforation even in 707 vented cases** — While consumer novelty servings lack a global denominator, a meta-analysis of 707 patients across 14 studies of vented medical liquid-nitrogen GI cryotherapy still saw 0.8% perforation and 4% strictures.
+- **Primary Surveillance Source:** [Chandan et al., Endosc Int Open (2022) · PMID 36397870](https://pubmed.ncbi.nlm.nih.gov/36397870/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
 
 ### Primary Sources & Companion Links
 

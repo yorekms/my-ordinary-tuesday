@@ -58,12 +58,12 @@ When wiring fails, spotless nostrils never promise a safe swallow. AAEP guidance
 | **Healed-Surface Paradox** | Eichentopf A, Snyder A, Recknagel S, Uhlig A, Waltl V & Schusser GF (2013), Ir Vet J (PMID 23845027 · PMC3710512) · 20-yr pony mare: dysphagia, regurgitation, no choke; focal left-pouch plaque beside pharyngeal branch of vagus (swollen locally, atrophied distally); biopsy histology proved fungal hyphae (no species cultured) |
 | **Fatal Functional Split** | Eichentopf pony’s pouch mucosa healed to completely normal appearance yet nerve stayed abnormal and swallowing never recovered; euthanized 3 weeks post-discharge with severe respiratory distress & pneumonia (no complete necropsy performed). Guidance: ACVS, AAEP (May 2025), MSD Vet Manual (July 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **EQUINE GUTTURAL POUCH MYCOSIS:** **50% fatal (14/28) · dysphagia p = 0.008** — In a retrospective cohort of 28 horses with guttural pouch mycosis, half (14/28) died or were euthanized—with dysphagia from pharyngeal nerve injury the top predictor of non-survival (p = 0.008).
+- **Primary Surveillance Source:** [Dobesova et al., Vet Rec (2012) · PMID 23118043](https://pubmed.ncbi.nlm.nih.gov/23118043/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

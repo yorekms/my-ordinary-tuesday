@@ -58,12 +58,12 @@ On sick days, housekeeping is over. If cough, fever, or breathlessness arrives�
 | **1980 Domestic Survey** | Burge et al. (1980), Appl Environ Microbiol (PMID 7377779 · PMC291430) · 145 samples from 110 devices (table counts 58+53 / 57+53); thermophilic bacteria 72% furnace vs 43% console (29 pp gap, ratio 1.674 water ecology only); air rarely matched evaporative tanks |
 | **Evidentiary Caveats** | Provocation proved device-associated causation, not purified single-antigen M. gordonae isolation; T. asahii antibody reflected sensitization only; long-term post-discharge follow-up duration unstated |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ULTRASONIC HUMIDIFIER LUNG:** **88.9% CT ground-glass · 37.3% BAL lymphocytes** — In a 2012–2018 series of 18 ultrasonic humidifier lung patients (mean age 67.3 yrs), 50.0% showed mosaic CT attenuation while WBC and CRP ran higher and BAL lymphocytes far lower than summer-type HP (37.3% vs 69.0%).
+- **Primary Surveillance Source:** [Sakamoto et al., Respir Med (2020) · PMID 33096316](https://pubmed.ncbi.nlm.nih.gov/33096316/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -55,12 +55,12 @@ Blast physics offer the same invisible lesson. After an extension-cord welding s
 | **Hyperacute <12-h PE** | Thivaharan Y et al. (2023), EJFS (10.1186/s41935-023-00327-4 · PMC9869291): 41-yr M driver, chest hit + R femur fracture; SpO₂ 97%, clear CXR/ECG/TTE & negative leg DVT duplex; Troponin I 1.7 ng/mL, D-dimer 3.40 mg/L -> CTPA proved L posterior segmental PE <12 h (survived) |
 | **Audit Caveats** | Bell 2017 PMCT-only (internal autopsy/tox not reported); Zerbo Table 2 prints Death number: 1 beside Pilot + Referee & Ethics says 'systematic review'; Thivaharan omits CK ('creatinine kinase' 1826) & CRP (122) units and anticoagulation details |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **BARIATRIC CRASH-RESTRAINT MORTALITY:** **52% higher crash death odds across 214,306 occupants** — Across 214,306 U.S. trauma-registry crash occupants (2007–2010), morbid obesity (BMI >=40; 4.8%) raised adjusted death odds 1.52-fold—persisting with seatbelts alone (OR 1.48) or seatbelts plus airbags (OR 1.49).
+- **Primary Surveillance Source:** [Joseph et al., Obes Res Clin Pract (2017) · PMID 26996285](https://pubmed.ncbi.nlm.nih.gov/26996285/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

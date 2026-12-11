@@ -55,12 +55,12 @@ Finally, even a flawless biopsy only certifies its exact postal address and dept
 | **Dual-Site GI Discordance** | Caulfield S, Priestnall SL, Kathrani A (2021), Animals (PMID 34679959 · PMC8532859): 74 dogs with paired duodenal & ileal endoscopic biopsies → 20/74 discordant (4 normal duodenum/inflamed ileum; 7 normal ileum/inflamed duodenum) |
 | **Audit Boundary** | 1998 human cellular status is permanently unknowable (no biopsies taken); canine Helicobacter species/causation unproved (no PCR, culture, or repeat scope—commensal bystander vs pathogen unresolved, and drug vs diet effects bundled together) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ENDOSCOPICALLY SILENT EOE:** **17% had a normal-looking esophagus (4,678 EoE)** — A meta-analysis of 100 studies (4,678 eosinophilic esophagitis patients) found endoscopy looked completely normal in 17% (7% prospectively), with individual visual signs carrying just 15%–48% sensitivity.
+- **Primary Surveillance Source:** [Kim et al., Clin Gastroenterol Hepatol (2012) · PMID 22610003](https://pubmed.ncbi.nlm.nih.gov/22610003/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

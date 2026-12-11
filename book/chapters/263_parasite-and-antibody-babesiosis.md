@@ -54,12 +54,12 @@ That split defines the Tale of Two Clocks: erratic organism detection versus mon
 | **Overlapping Therapy & 3-Wk Milestone** | Concurrent atovaquone + azithromycin, prednisone, and blood transfusion (overlap precludes crowning any single agent). Marked recovery over 6-day admission; at 3-wk follow-up, Babesia PCR negative and zero smear parasites, YET DAT stayed strongly positive for IgG (finite 3-wk milestone—autoimmune relapse remains possible) |
 | **2014 Longitudinal Donor Cohort** | Leiby DA et al. (2014), Transfusion (PMID 24673297 · PMC4772885 · doi: 10.1111/trf.12622) · 2000–2006 blood donors: 115 eligible seropositive → 84 enrolled; 18/84 (~21.4%) showed active parasitemia (selected seropositive cohort—NOT community prevalence or PCR sensitivity). 30/181 specimens positive (~16.6% of specimens, NOT separate people). Red Cross vs. CDC parallel PCR agreed on 521/533 tests (~97.7% reproducibility, NOT omniscient accuracy below detection limits) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **POST-BABESIOSIS AUTOIMMUNE HEMOLYSIS:** **6 of 86 cohort cases · 2–4 wks post-clearance** — In a 7.5-year cohort of 86 babesiosis patients (18 asplenic), 6 developed IgG-positive warm autoimmune hemolysis 2 to 4 weeks after diagnosis despite clearing parasites, and 4 of 6 needed immunosuppression.
+- **Primary Surveillance Source:** [Woolley et al., N Engl J Med (2017) · PMID 28273010](https://pubmed.ncbi.nlm.nih.gov/28273010/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

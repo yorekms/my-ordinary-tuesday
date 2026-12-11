@@ -53,12 +53,12 @@ Real prevention starts at the trash lid. Treat discarded bones as an accessible 
 | **Retrospective Cohort Risk** | Bongard et al. (2019, J Vet Emerg Crit Care · PMC9169412, n=114 dogs in Minnesota): severe esophagitis 17/32 (53.1%) at >24 h vs. 13/70 (18.6%) at ≤24 h (34.6 percentage-point gap, ~2.86× ratio; NOT a safe 24-h grace period); endoscopy succeeded in 104/109 |
 | **Audit Boundary** | Bone width, mass, esophageal diameter, and mucosal contact pressure unpublished; Cornell lower-GI bowel-suture recovery timelines do not transfer directly to esophageal gastrotomy retrieval |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE ESOPHAGEAL BONE IMPACTION:** **349 canine cases · 77.4% bones · 4.6% fatal** — In an Australian review of 349 canine esophageal foreign bodies (2001–2017), bones caused 77.4% of obstructions, 5.9% suffered retrieval complications (14 perforations), 2.6% strictured, and 4.6% died.
+- **Primary Surveillance Source:** [Wyatt & Barron, Aust Vet J (2019) · PMID 30919444](https://pubmed.ncbi.nlm.nih.gov/30919444/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

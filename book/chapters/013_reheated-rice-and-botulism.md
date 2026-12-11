@@ -55,12 +55,12 @@ Put cooked rice and pasta in shallow containers inside the refrigerator promptly
 | **Synaptic Mechanism** | Botulinum protease cleaves SNARE vesicle-fusion proteins at neuromuscular junctions → descending cranial-nerve & respiratory flaccid paralysis |
 | **Prevention Anchor** | Refrigerate cooked starches within 2 h (rapid cooling); use calibrated USDA pressure canning (≥240°F / 116°C) for all low-acid home-canned foods |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **FOODBORNE BOTULISM OUTBREAKS:** **197 outbreaks (1920–2014) · 34% ventilated** — A global systematic review of 197 foodborne botulism outbreaks found a median 1-day onset, 70% point-source exposures, and a mean 34% of patients per cluster needing mechanical ventilation, led by toxin type A.
+- **Primary Surveillance Source:** [Fleck-Derderian et al., Clin Infect Dis (2017) · PMID 29293934](https://pubmed.ncbi.nlm.nih.gov/29293934/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

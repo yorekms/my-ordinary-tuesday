@@ -5,3 +5,4 @@ book/kdp/*.pdf
 book/publishing/packets/*.pdf
 *.zip
 .DS_Store
+.licenses/

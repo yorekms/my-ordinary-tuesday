@@ -58,12 +58,12 @@ For parents, Cambridge University Hospitals and NIDDK guidance clears dangerous 
 | **Recovery & Follow-Up** | PICU ventilation/pressors; extubated POD 1, ward POD 4, NG tube out POD 10, discharged POD 12; 2-mo normal bowel/school/sports; abstract cites 5-mo vs body text 10-mo follow-up (no documented 10-mo exam) |
 | **Historical Cohort** | Samuel et al. (2000), Aust N Z J Surg (PMID 10779056, abstract only) · 7 consecutive children in 6 yr: 7/7 constipation, 6/7 distension, 6/7 bloody mucoid discharge (minimum overlap 5), 0/7 deaths; blood culture organisms in 2024 case unreported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **CECAL & COLONIC VOLVULUS:** **63,749 U.S. volvulus admissions · 6.64% cecal mortality** — Among 3.35 million U.S. bowel-obstruction admissions (2002–2010), volvulus caused 63,749 emergencies; cecal rates rose 5.53% yearly with 6.64% mortality, 89% surgical resection, and gangrene predicting death.
+- **Primary Surveillance Source:** [Halabi et al., Ann Surg (2014) · PMID 23511842](https://pubmed.ncbi.nlm.nih.gov/23511842/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

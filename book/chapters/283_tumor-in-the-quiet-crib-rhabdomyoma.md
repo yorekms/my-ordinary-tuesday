@@ -54,12 +54,12 @@ Second, eliminate sleep hazards under AAP 2022 rules by placing infants supine i
 | **Liveborn Epilepsy & Regression Divergence** | After 77.5% (62/80) pregnancy termination (87.5% TSC+ vs 62.5% TSC-), among 18/80 liveborns (6 TSC+, 12 TSC-): TSC+ neonates had 450 g lower median birth weight (3,050 vs 3,500 g, P = 0.025), 0% (0/6) spontaneous tumor regression vs 50.0% (6/12) in TSC-, and 100% (6/6) postnatal epilepsy vs 0% (0/12) in TSC- (P < 0.001) |
 | **AHA 2025 BLS, AAP 2022 Sleep, & TSC Consensus** | 2025 AHA Infant BLS (two-thumb encircling hands or heel of one hand at 100–120/min, ~4 cm deep, eliminating two-finger compressions), AAP 2022 Safe Sleep (Pediatrics e2022057990: firm flat crib, stop swaddling at rolling ~3–4 mo), & 2021 International TSC Consensus (proactive neonatal EEG + familial cascade testing) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **INFANT CARDIAC RHABDOMYOMA:** **12% fetal demise · 8% neonatal death (400 cases)** — In a review of 400 fetuses with cardiac rhabdomyoma across 61 studies (354 meta-analyzed), 13% had prenatal arrhythmias, 16% outflow obstruction, 60% tuberous sclerosis, and 9% needed postnatal heart surgery.
+- **Primary Surveillance Source:** [Mustafa et al., Prenat Diagn (2024) · PMID 39164800](https://pubmed.ncbi.nlm.nih.gov/39164800/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

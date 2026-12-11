@@ -59,12 +59,12 @@ If the barrier fails and a hand is physically trapped, call emergency services i
 | **Historical Context & Typo Audit** | Borschel et al. (2003), J Trauma (PMID 12855892) · 9 children, 14 treadmill injuries (1.56/child), 2/9 (22.2%) needed operations; Zhang text misprinted 9/46 as 9.6% instead of 19.6% |
 | **Verified Prevention Authorities** | ACCC, NSW Government, UK HSE & NHS (verified Nov 20, 2026): locked-door or second-adult active separation, unplug + remove key when idle, zero DIY retrofits, zero ice/butter, urgent clinical burn review |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PEDIATRIC TREADMILL FRICTION BURNS:** **Only 50.8% regained full hand function (n=63)** — In a 10-year children's hospital cohort (63 treadmill burns, mean age 3.3 yrs), presentation averaged 16.6 days post-injury, 21 patients required 28 operations, and only 55.6% recovered full range of motion.
+- **Primary Surveillance Source:** [Marchalik et al., Plast Reconstr Surg Glob Open (2018) · PMID 30656122](https://pubmed.ncbi.nlm.nih.gov/30656122/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -58,12 +58,12 @@ Upstream prevention targets invisible aerosols rather than visible bites. Under 
 | **1993 Outbreak Series** | Duchin JS et al. (1994, N Engl J Med, PMID 8121458, abstract only): first 17 confirmed Four Corners cases (severe early-outbreak selection bias—NOT modern personal odds); 15/17 (88.2%, printed 88%) acute pulmonary edema; 13/17 (76.5%, printed 76%) died (keep denominator 17) |
 | **Public Health Guardrails** | CDC clinician brief (May 8, 2026): treat suspected HPS urgently before reference confirmation; CDC environmental guidance (May 13, 2024): seal entry points, remove food/shelter, never dry-sweep droppings/nests, use qualified pros (no DIY hazmat recipes); Andes virus note: strain spread varies geographically |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **HANTAVIRUS PULMONARY SYNDROME:** **719 U.S. cases (1993–2018) · 35.4% fatal** — Across 719 U.S. HPS cases in 39 states (97% of national reports), 35.4% died across all ages, with median time from symptom onset to death just 5 days in adults, 4 days in teens, and 2 days in children <=12.
+- **Primary Surveillance Source:** [Thorp et al., Pediatrics (2023) · PMID 36855865](https://pubmed.ncbi.nlm.nih.gov/36855865/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
 
 ### Primary Sources & Companion Links
 

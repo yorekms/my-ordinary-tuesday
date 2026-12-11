@@ -53,12 +53,12 @@ One piece of 1994 history belongs straight in the shredder: the original report 
 | **Regional Context** | Wisconsin hospital review (1984–1993): 25/27 (92.6%) hospitalized hyponatremic infant seizure cases attributed to dietary water intoxication (classification fraction, not population risk); 3 separate FDA cases kept distinct |
 | **Audit Boundaries** | No exact pH for Patient 1, no vasopressin levels in either Wisconsin infant (unlike 3/8 babies in David et al. 1981), no long-term developmental follow-up; 1994 'hot weather' water caveat explicitly overridden by current AAP guidance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **INFANT ORAL WATER INTOXICATION:** **34 infants at one U.S. center (24 in 3 years)** — A 15-year St. Louis Children's Hospital series (1975–1990) logged 34 infant water-intoxication admissions—24 in the final 3 years—with 31 of 34 in low-income households substituting water when formula ran out.
+- **Primary Surveillance Source:** [Keating JP et al., Am J Dis Child (1991) · PMID 1877579](https://pubmed.ncbi.nlm.nih.gov/1877579/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

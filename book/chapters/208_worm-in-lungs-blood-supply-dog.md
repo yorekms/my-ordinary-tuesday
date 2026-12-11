@@ -58,12 +58,12 @@ Upstream, ask your veterinarian directly whether your licensed preventative actu
 | **Necropsy Trio (Cases 2–4)** | 8-yr Caucasian shepherd, 1.5-yr poodle, 5-mo mixed puppy: dark-red liver-like lung consolidation & hemorrhage; adult A. vasorum in pulmonary arteries (Cases 2 & 4) + dual D. immitis in right ventricle (Case 2); Case 3 lacked reported PCR/gross artery exam (selected deaths ≠ population mortality) |
 | **Serial Recovery (2004)** | Brennan SF et al. (2004), Ir Vet J (PMID 21851655 · PMC3113816) · Case 3 (23-mo Jack Russell): cough, syncope, HR 192 bpm, RR 88/min; serial echoes proved right-heart shrinkage after treatment, though syncope lagged initially & 1 negative Baermann never guarantees lifelong clearance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE LUNGWORM PULMONARY HYPERTENSION:** **92.9% discharged · TR resolved in 32.1%** — In a teaching-hospital cohort of 28 dogs with Angiostrongylus vasorum and pulmonary hypertension (2007–2023), 92.9% survived to discharge, yet tricuspid pressure gradients normalized in only 32.1% (9/28).
+- **Primary Surveillance Source:** [Turner et al., J Small Anim Pract (2025) · PMID 40579840](https://pubmed.ncbi.nlm.nih.gov/40579840/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

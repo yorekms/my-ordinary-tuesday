@@ -53,12 +53,12 @@ Clinicians stopped dapagliflozin and rescued her with supervised IV fluids and I
 | **Insulin & 8-Day Tail** | Preserved insulin 14.7 µIU/mL & C-peptide 3.75 ng/mL (ref ≤2.5) → treated with IV fluids + IV glucose (no insulin); pH 7.418 next day, urine ketones cleared Day 4, 3+ glucosuria (>500 mg/dL) persisted 8 days post-stop; discharged walking Day 19 |
 | **Trial & Audit Context** | DAPA-HF (2019, n=4,744): 16.3% vs. 21.2% composite event rate (HR 0.74); Munro (1973): 37/211 episodes in mostly T1DM (<300 mg/dL cutoff, not modern rate); daily urine volume not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **SGLT2-INHIBITOR EUGLYCEMIC KETOACIDOSIS:** **10,195 FDA FAERS cases · ROR 16.69 for euDKA** — FDA pharmacovigilance logged 10,195 SGLT2-inhibitor ketoacidosis reports (1,680 euglycemic; ROR 16.69 vs other glucose-lowering drugs), with 31-day median onset and 75.6% requiring hospitalization.
+- **Primary Surveillance Source:** [He Z et al., Acta Diabetol (2023) · PMID 36576563](https://pubmed.ncbi.nlm.nih.gov/36576563/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

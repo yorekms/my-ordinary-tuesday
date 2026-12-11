@@ -58,12 +58,12 @@ Second comes secondary prevention across the family blueprint. Under NIDDK guida
 | **Transplant Timeline** | Transferred to liver transplant center at 51 hours; underwent emergency liver transplant 4 days after initial admission; reported alive and well as of June 2024 (bounded follow-up) |
 | **Diagnostic Cohort (2008)** | Korman et al. (2008, Hepatology, PMID 18798336 · PMC4881751, full manuscript): 16 ALF Wilson vs 124 non-Wilson ALF (ALP in 120) + 17 stable Wilson + 29 chronic liver; ALP/bili <4 caught 15/16 (93.75% / 94% sensitivity; 1 outlier 7.76); no independent validation; sensitivity ≠ outpatient PPV |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **FULMINANT WILSON DISEASE:** **1 in 7,026 genetic vs. 1 in 30,000 diagnosed** — Sequencing ATP7B in 1,000 UK controls predicted biallelic Wilson disease in 1 in 7,026 people versus 1 in 30,000 clinically diagnosed (P=0.00093), exposing widespread underdiagnosis of a treatable disorder.
+- **Primary Surveillance Source:** [Coffey et al., Brain (2013) · PMID 23518715](https://pubmed.ncbi.nlm.nih.gov/23518715/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

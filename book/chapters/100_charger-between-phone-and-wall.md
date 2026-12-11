@@ -55,12 +55,12 @@ Until every bargain-bin charger contains real galvanic isolation, geography is y
 | **Policy Benchmark** | Rodgers & Garland (2012), Inj Prev (PMID 22589363) · US 1980–2007 multivariable Poisson model of 1987/1991 hair-dryer immersion plugs: 96.6% fatality reduction (95% CI 90.8%–98.8%; remaining index 3.4/100; counterfactual ~280 deaths prevented) |
 | **Audit Boundary** | No scene forensic physician (airway water level unknown); no live ECG proving VF; older German apartment wiring lacked modern fault breaker yet met grandfathered local era rules; hair-dryer risk not linearly interchangeable with phones |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **WET-ENVIRONMENT AC ELECTROCUTION:** **19% lacked skin burns—100% in water** — In a German forensic series of 37 electrocution autopsies (mostly low-voltage AC), all 7 victims lacking external burn marks (19%) died in wet environments—6 in bathtubs—while verified defects caused 5 deaths.
+- **Primary Surveillance Source:** [Karger et al., Forensic Sci Int (2002) · PMID 12062943](https://pubmed.ncbi.nlm.nih.gov/12062943/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 

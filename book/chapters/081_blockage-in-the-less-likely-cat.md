@@ -53,12 +53,12 @@ The 2025 iCatCare consensus guidelines (Taylor et al., PMC11816079), PDSA, and C
 | **Guidelines & 2003 Cohort** | 2025 iCatCare guidelines (Taylor et al., PMC11816079); 2003 male-cat cohort (DOI 10.1111/j.1534-6935.2003.00100.x): 223 cats (1997–1999), severe hyperkalemia 24/199 (12.1%), known survival 205/219 (93.6%) |
 | **Audit Boundary** | Numerical pH, HCO₃⁻, lactate, and ECG tracings unreported; 3-wk recheck well (Cr 1.4, BUN 27, clear US) then lost to follow-up (no lifelong cure proof); authors critiqued own initial dual antimicrobial regimen |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **FELINE STRUVITE UROLITHIASIS:** **3,940 feline stones · struvite rose to 54.5%** — Across 3,940 feline urinary stones analyzed at UC Davis (2005–2018), struvite uroliths climbed from 41.8% to 54.5% of submissions while calcium oxalate fell from 50.1% to 37.7%, with urate third at 9.2%.
+- **Primary Surveillance Source:** [Kopecny et al., J Vet Intern Med (2021) · PMID 33955071](https://pubmed.ncbi.nlm.nih.gov/33955071/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

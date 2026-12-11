@@ -54,12 +54,12 @@ Years earlier in primary care, measure both arms with properly sized cuffs at ba
 | **8.45-Year Outcomes & Stent Restenosis** | Drug-only (n=70) vs combination revascularization + drugs (n=30; 19 PTA/stent, 11 bypass): CV events 40.0% vs 16.7% (RR = 2.40, p = 0.0355) and all-cause death 47.1% vs 13.3% (adjusted Cox HR = 3.45, 95% CI 1.198–9.941, p = 0.0218; non-randomized age/pulse selection noted), with 4/19 (21.1%) 5-year stent restenosis at median 45 mo |
 | **ACC/AHA, ESC 2024, & BTS Pleural Standards** | ACC/AHA 2022 Aortic & BP Guidelines, ESC 2024 PAAD Guidelines, & BTS Pleural Guideline: check bilateral brachial BPs and titrate to the higher-reading arm, evaluate >=10–15 mmHg inter-arm systolic gaps, extend acute hemothorax CTA through supra-aortic trunks, and pair resuscitation with covered-stent/surgical repair |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **OCCULT SUBCLAVIAN STENOSIS:** **1.9% general · 7.1% clinical adults (N = 4,223)** — Across 4,223 adults in four cohorts, subclavian stenosis (>=15 mmHg inter-arm BP gap) affected 1.9% of free-living and 7.1% of clinical subjects, linked to smoking (OR 2.61), systolic BP, and PAD (OR 5.11).
+- **Primary Surveillance Source:** [Shadman et al., J Am Coll Cardiol (2004) · PMID 15358030](https://pubmed.ncbi.nlm.nih.gov/15358030/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

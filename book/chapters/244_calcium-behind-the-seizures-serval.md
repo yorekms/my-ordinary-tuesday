@@ -54,12 +54,12 @@ Upstream prevention lives in Merck zoo carnivore nutrition standards (reviewed S
 | **Four Raw-Fed Puppies** | Nowak L, van Loon S, Hagen-Plantinga E & Bergknut N (2024), Animals 14(12):1783 (PMID 38929402 · PMC11200917) · 4 selected large-breed puppies on unsupplemented boneless raw meat with pain, paresis & washed-out bones—yet 4/4 (100% of selected hospital series, NOT sensitivity/population risk) had NORMAL total Ca: 2.4, 2.5, 2.98, 2.4 mmol/L |
 | **Canine Lesions & Limits** | Dog B pelvic folding fracture (inherited bone disorder not fully excluded); Dog D old unhealed rib fracture; 1 necropsy confirmed severe resorption & visibly hypertrophied parathyroids. PTH & ionized Ca measured in only 1/4 puppies; 2 euthanized, 2 improved on analgesia + balanced commercial diet (unequal follow-up; never pool with servals) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **UNBALANCED DIET CALCIUM DEFICIENCY:** **73% of 106 home pet diets calcium-deficient** — A nutritional audit of 106 published home-prepared pet diets found 100% missed at least one FEDIAF guideline, with calcium deficient in 73.2% of dog recipes and 73% of cat recipes.
+- **Primary Surveillance Source:** [Pedrinelli et al., J Nutr Sci (2017) · PMID 29152237](https://pubmed.ncbi.nlm.nih.gov/29152237/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

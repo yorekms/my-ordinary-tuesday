@@ -56,12 +56,12 @@ Current Merck Veterinary Manual guidance puts owners back in the role they actua
 | **Micro-Volume ALT Math** | Tiny blood volumes limited per-test counts: ALT n = 39, AST n = 38, WBC n = 33. Table 3 ALT reference interval: 24.9–189.4 U/L (width 164.5 U/L). Prose mentions 95% CI while qualified tables specify 90% boundary confidence limits (follow qualified tables). Strictly healthy young-adult spread—NOT patient’s ALT or safe iron diet math |
 | **Diet & Care Boundaries** | Commercial diet in Nojiri case was NEVER chemically analyzed (unknown iron mg, lifetime dose, treat ratio, or genetics)—forbids keeper blame, brand indictment, or diet guarantees. Merck Vet Manual: daily observation, urgent vs. emergency triage, zero forum DIY supplements or iron elimination, pre-established exotic vet & professional nutritional review |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **EXOTIC HEPATIC IRON STORAGE DISEASE:** **64.0% iron deposits · 2/103 overt disease** — Across 103 zoo and wild birds necropsied over a decade (13 orders, 52 genera), 64.0% (66/103) held hepatic iron deposits regardless of captivity, yet only 2/103 progressed to clinical iron storage disease.
+- **Primary Surveillance Source:** [de Oliveira et al., J Zoo Wildl Med (2022) · PMID 35758588](https://pubmed.ncbi.nlm.nih.gov/35758588/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

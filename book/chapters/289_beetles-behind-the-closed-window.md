@@ -54,12 +54,12 @@ If an unattended indoor death is discovered, first responders must never crack w
 | **Indoor Blowfly & Mummified Beetle Ecology** | Across n = 279 identified cases (55 taxa): Lucilia sericata led (53.8%), Calliphora vicina hit 39.8% (~70% indoor, active down to 1 °C), and Dermestidae hit 6.1% (17/279: D. lardarius 10, D. haemorrhoidalis 7)—100% on mummified bodies at PMI >=3 months |
 | **EAFE, WHO & NIA Prevention Standards** | Hard municipal welfare-entry triggers on uncollected certified mail/zero utility flow + hallway carrion-insect spillover; opt-in daily check-ins for solo residents; untouched window/heater logging + >80 °C maggot blanching / -20 °C beetle freezing into 96% ethanol |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **UNATTENDED SOLITARY INDOOR DEATHS:** **6× surge: 1.6% to 9.6% of autopsies (2000–2023)** — South Australian forensic records show decomposed solitary home deaths (age >=60) rose from 1.6% (27/1,673) in 2000–2004 to 9.6% (67/696) in 2019–2023 (78% male), with mean discovery delay doubling from 10.7 to 21 days.
+- **Primary Surveillance Source:** [Byard, J Forensic Leg Med (2025) · PMID 39689400](https://pubmed.ncbi.nlm.nih.gov/39689400/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Poland — World Bank Open Data):** Pop. 36.4M (2025) · Life expectancy 78.41 yrs · Age >=65: 20.75% · Rural: 39.91% · Unintentional poisoning: 1.22 / 100k
 
 ### Primary Sources & Companion Links
 

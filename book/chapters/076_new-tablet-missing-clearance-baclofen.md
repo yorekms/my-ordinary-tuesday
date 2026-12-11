@@ -53,12 +53,12 @@ That leaves two iron rules for families navigating kidney disease. First, never 
 | **PK & Cohort Evidence** | Vlavonou et al. (2014): similar Cmax across renal tiers, massive AUC & half-life surge; Chauvin et al. (2020) Ontario dialysis cohort: 26/360 (7.2%, ~1 in 14) new baclofen users hospitalized for encephalopathy in 30 d vs. <6/6,109 non-users (suppressed cell) |
 | **Audit Boundary** | Internal text discrepancy (2 doses within 24 h vs. 24-h gap) preserved; exact doses, dialysis settings & numeric vitals omitted per source limits; single CVVHD recovery does not prove modality superiority or a universal 48-h clock |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **RENAL BACLOFEN NEUROTOXICITY IN CKD:** **19.8× encephalopathy risk in CKD (>=20 mg/day)** — In 15,942 older non-dialysis CKD patients starting baclofen, >=20 mg/day led to 30-day encephalopathy admission in 1.11% (RR 19.8 vs 284,263 nonusers), with risk difference hitting 2.90% at eGFR <30.
+- **Primary Surveillance Source:** [Muanda FT et al., JAMA (2019) · PMID 31705755](https://pubmed.ncbi.nlm.nih.gov/31705755/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

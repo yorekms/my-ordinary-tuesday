@@ -56,12 +56,12 @@ Before any future surgery or dental appointment, bring specialist documentation 
 | **Danish Cohort** | Opstrup MS et al. (2014), Allergy (PMID 24957973) · 343 perioperative-allergy referrals (2004–2012) → 228 completed full 4-test panel (115 / 33.5% excluded for incomplete panels) |
 | **Multi-Test Threshold** | 22/228 (9.65%, reported 9.6%) confirmed chlorhexidine allergy via reaction + ≥2 positive tests (referral fraction, NOT general surgery risk); 32 had ≥1 positive test (10 single-positives NOT labeled allergic); leave-one-test-out math cut circular bias |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **CHLORHEXIDINE SURGICAL ANAPHYLAXIS:** **#3 surgical trigger (18/199) · 1 in 10,000 overall** — Across 266 Grade 3–5 UK perioperative anaphylaxis cases in NAP6 (~1 in 10,000 anesthetics; 40 cardiac arrests, 10 deaths), chlorhexidine ranked third among 199 culprits (18 cases) with characteristically delayed onset.
+- **Primary Surveillance Source:** [Harper et al., Br J Anaesth (2018) · PMID 29935567](https://pubmed.ncbi.nlm.nih.gov/29935567/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

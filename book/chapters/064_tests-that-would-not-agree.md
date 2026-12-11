@@ -57,12 +57,12 @@ Real life leaves zero time for that philosophical luxury. When an aortic emergen
 | **Living-Assay Benchmark** | Park et al. (2019, Clin Infect Dis · PMC6326891): 7 syphilis assays across 959 living participants (262 current, 294 prior treated, 403 uninfected) — living clinical denominators cannot be converted into a single postmortem false-negative probability |
 | **Audit Boundary** | No living blood-pressure trace, microfocal wall thickness, or aneurysm growth rate available; cause of death structurally certain (ruptured thoracic aneurysm), biological root etiology formally unconfirmed |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **RUPTURED THORACIC AORTIC ANEURYSM:** **97%–100% fatal · only 41% reach ER alive** — Population-wide Stockholm registries (1980 and 1989; 158 ruptured thoracic aneurysms, 5 per 100,000) found just 41% of patients arrived alive at an emergency hospital, with 97%–100% overall mortality.
+- **Primary Surveillance Source:** [Johansson et al., J Vasc Surg (1995) · PMID 7776479](https://pubmed.ncbi.nlm.nih.gov/7776479/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

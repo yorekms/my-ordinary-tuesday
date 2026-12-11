@@ -57,12 +57,12 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 | **Allergy Workup** | Day-after eosinophils normal (0.10 × 10⁹/L), normal chest CT/PFTs; total IgE 480 IU/mL (ref 0–100), wheat sIgE 1.47 kUA/L (cutoff >0.35, Grade 2); SPT wheat 4 mm, unstandardized wet gluten 6 mm, wormwood 16 mm |
 | **Audit & Cohort Context** | Omega-5 gliadin sIgE, acute tryptase, gut permeability & provocation challenge not performed; Kennard et al. (2018) 132 UK adults: 80% exercise cofactor, 11% no identifiable cofactor, sIgE did not predict severity |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **OMEGA-5-GLIADIN WHEAT ANAPHYLAXIS:** **Only 26 of 67 cases looked like classic FDEIA** — In a 67-adult audit of omega-5-gliadin allergy (2007–2013), 16/67 showed no obvious food link and 10/67 mimicked idiopathic anaphylaxis, while O5G-specific IgE achieved 91% sensitivity and 92% specificity.
+- **Primary Surveillance Source:** [Le et al., Intern Med J (2016) · PMID 27059930](https://pubmed.ncbi.nlm.nih.gov/27059930/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 

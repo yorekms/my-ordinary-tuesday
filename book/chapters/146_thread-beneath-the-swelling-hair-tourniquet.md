@@ -58,12 +58,12 @@ Equally clear is what stays locked in the drawer. Never aim scissors, needles, r
 | **Cohort Denominators** | Aslantürk et al. (2019), Acta Orthop Traumatol Turc (PMID 31104884 · PMC6738272, 2012–2018): 16 children, 24 digits (1.5/child); 22/24 toes (91.7%), 2 fingers in 1 bilateral child -> 15/16 kids (93.75%) toe-involved; 14/16 (87.5%) ≤6 mo |
 | **Statistical & Ethical Limit** | 16/16 favorable outcomes is a small non-random snapshot (1 patient = 6.25 percentage points); postpartum telogen effluvium explains environmental risk, not proven fiber origin or fault |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **INFANT HAIR-THREAD TOURNIQUET:** **68% occur in winter · 0% in summer (41 infants)** — In an infant hair-tourniquet cohort (41 cases <=1 year; median age 4 months), 68% struck during winter months versus zero in summer, with 97.5% constricting toes (21.9% multiple) and only one involving a finger.
+- **Primary Surveillance Source:** [Martonovich et al., Pediatr Dermatol (2023) · PMID 36178258](https://pubmed.ncbi.nlm.nih.gov/36178258/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

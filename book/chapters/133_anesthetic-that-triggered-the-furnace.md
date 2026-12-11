@@ -53,12 +53,12 @@ Then comes the family’s genetic trap. MH is autosomal dominant—a 50% shot fo
 | **1-Ångström Structural Lock** | Kim, Hendrickson, Marks, Clarke et al. (2026, Nat Commun, PMID 42838934): PDB 9ZLH (2.14 Å rabbit RyR1 RY12—97% identical to human—with ADP + dantrolene 3.37 Å π-stack; Arg1020/His993/Trp996/Thr928/Ser925); PDB 9ZLF = ATP complex (2.71 Å); full-channel PDB 9CGP (Iyer et al. 2025, PMID 39708816) |
 | **Audit Boundary** | Index rower case is an explicitly disclosed composite model; episode title cites PDB 9ZLF while transcript traces 2.14-Å ADP coordinates in 9ZLH (both from the same 2026 Kim/Clarke paper); DNA panels detect only 60–75% of proven MHS families (CHCT sensitivity ~97%, specificity 78–85%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **MALIGNANT HYPERTHERMIA ANTIDOTE DELAY:** **100% complication rate at 50-min delay** — Across 310 anesthetic-triggered malignant hyperthermia cases in U.S. and Canadian registries, morbidity ran 20%–37% (1%–10% fatal; 15 U.S. deaths), rising every 10 minutes of delay to 100% by 50 minutes.
+- **Primary Surveillance Source:** [Larach et al., Anesthesiology (2019) · PMID 30550426](https://pubmed.ncbi.nlm.nih.gov/30550426/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

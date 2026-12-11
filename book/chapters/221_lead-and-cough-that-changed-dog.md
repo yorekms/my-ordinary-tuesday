@@ -56,12 +56,12 @@ Between emergencies, follow-up must look past the microchip. Institutional proto
 | **25-Year Dog Cohort** | Noszczyk-Nowak A et al. (2019), J Vet Res (PMID 30989145 · PMC6458549) · 31 dogs (1992–2017; 22 complete AV block): complications in 11/31 dogs (35.5%) across 15 events (patients ≠ events!); 3 echogenic lead cuffs (probable clots, not proven histologically) |
 | **Care Boundaries** | Cornell (Mar 2025): dyspnea/cyanosis/collapse = immediate ER oxygen without paperwork delay. LMU Munich: routine pacing follow-up (institutional, not rigid universal calendar). Authors’ UPC screening & prophylactic anticoagulant ideas = single-case proposals, NOT proven guidelines |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE PACEMAKER-LEAD THROMBOSIS:** **10.4% incidence · survival cut to 677 days** — Across 7 centers (260 transvenous pacemaker dogs with echo follow-up), lead thrombosis struck 10.4% (55.6% incidental, 83.3% proteinuric at diagnosis), cutting survival from 1,105 to 677 days.
+- **Primary Surveillance Source:** [McGrath et al., J Vet Cardiol (2023) · PMID 37541127](https://pubmed.ncbi.nlm.nih.gov/37541127/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

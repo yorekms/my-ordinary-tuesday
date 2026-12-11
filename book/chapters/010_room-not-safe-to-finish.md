@@ -57,12 +57,12 @@ Even worse is the DIY chemistry instinct—pouring vinegar, baking soda, or a th
 | **Clinical Support** | Rapid dyspnea within minutes; point-of-care lung ultrasound + noninvasive positive-pressure ventilation (NIPPV) rescue & observation |
 | **Population Signal** | Chang et al. (2020), CDC MMWR (PMC7188411): ~20.4% jump in US National Poison Data System cleaner/disinfectant calls over 37,822 baseline |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+- **HOUSEHOLD CHLORINE & CHLORAMINE GAS:** **85,104 U.S. poison calls (2015–2022) · 26 deaths** — U.S. poison-center calls for chlorine and chloramine gas climbed 61% from 8,385 in 2015 to 13,503 in 2022, with 84.9% occurring at home and causing 1,030 ward stays, 619 ICU admissions, and 26 deaths.
+- **Primary Surveillance Source:** [Atalla et al., Clin Toxicol (2024) · PMID 39263698](https://pubmed.ncbi.nlm.nih.gov/39263698/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -54,12 +54,12 @@ At home, caregivers of any infant recovering from sepsis or duplex-kidney urosep
 | **Echo Sensitivity & Duration Gap** | Echocardiography was positive in 27/32 (84.4%) overall and 16/17 (94.1%) of Gram-positive bacterial IE; median antibiotic duration was 47.0 days (IQR 34.8–55.5 d)—3.36x longer than 14-day sepsis monotherapy (with 18.8% still recurring) |
 | **ESC 2023, NICE NG195/NG51 & 2025 BLS Rules** | Mandatory inpatient TTE (+ 5–7 d repeat if suspicion persists) and 4–6 wk bactericidal therapy in neonatal Enterococcus bacteremia; NICE NG51 afebrile shock triage; bedside POCUS before blind fluid boluses; 2025 AHA/AAP 2-thumb infant CPR (~4 cm depth) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **PEDIATRIC INFECTIVE ENDOCARDITIS:** **3,840 U.S. pediatric cases · 0.43 per 100,000** — In U.S. Nationwide Inpatient Sample data (2000–2010), 15.4% of pediatric endocarditis patients were <=1 year old, only 53.5% had underlying cardiac disease, 30.2% were culture-negative, and 2.8% died.
+- **Primary Surveillance Source:** [Gupta et al., Congenit Heart Dis (2017) · PMID 27885814](https://pubmed.ncbi.nlm.nih.gov/27885814/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 

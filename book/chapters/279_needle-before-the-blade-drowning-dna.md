@@ -54,12 +54,12 @@ Second, once an unresponsive drowning victim reaches firm ground, override the H
 | **Toxicology Gap, Alcohol, & Putrefactive Ethanol** | Toxicology commissioned in 79/158 (50.0%): 41.8% alcohol-only, 20.3% analgesics/psychotropics-only, 11.4% both (53.2% any alcohol; 31.6% any medication), 3.8% illicit, and 22.8% (18/79) negative (14/56 = 25.0% of tested men)—with 7/18 (38.9%) negatives showing endogenous putrefactive ethanol |
 | **2024 AHA/AAP & WHO Drowning Standards** | AHA/AAP 2024 Resuscitation Following Drowning Update (Circulation), WHO Global Status Report on Drowning Prevention 2024, & RLSS UK Water Safety Code: Reach-Throw-Don't-Go, 60–90 s Float to Live, oxygenation-first CPR with rescue breaths + compressions, zero abdominal thrusts, & 4–8 h hospital oximetry observation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **PMCT DROWNING DIAGNOSTIC LIMITS:** **32%–70% sinus-fluid specificity (11 CT studies)** — Across 11 autopsy-confirmed PMCT case-control studies (1995–2025), paranasal sinus fluid showed just 32%–70% specificity and stomach fluid layering 47%, versus 68%–91% specificity for lung CT metrics.
+- **Primary Surveillance Source:** [Grosso et al., Int J Legal Med (2026) · PMID 43123174](https://pubmed.ncbi.nlm.nih.gov/43123174/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 

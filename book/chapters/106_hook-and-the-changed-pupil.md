@@ -53,12 +53,12 @@ Prevention starts long before anything snaps, because ordinary prescription eyeg
 | **Historical Clinical Series** | Aldave et al. (2001), Ophthalmology 108:788–792 (PMID 11297499; abstract scope): 67 Wills Eye Hospital bungee-trauma patients (5 yrs, 1990s) — hyphema 42/67 (62.69%), commotio retinae 30/55 (54.55%; distinct denominator preserved), any surgery 21/67 (31.34%), plus open-globe injuries; overlapping categories, no user denominator |
 | **Audit Boundary** | Load, stance, bystanders, eyewear, and release mechanics unreported; rust was described, not mechanically proved causal; medication doses/schedules intentionally omitted; PDF copyright panel states CC BY 4.0 vs. XML CC BY 3.0 (discrepancy preserved) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ELASTIC-CORD BLUNT OCULAR TRAUMA:** **100% hyphema & 38% lens dislocation** — In a 10-year registry of 398 hospitalized eye contusions, elastic cords caused 5.8% (23 cases) yet inflicted 100% hyphema, 92% angle recession, 38% lens dislocation (vs. 13%), and 17% iridodialysis with worse vision.
+- **Primary Surveillance Source:** [Viestenz & Küchle, Clin Exp Ophthalmol (2002) · PMID 12121366](https://pubmed.ncbi.nlm.nih.gov/12121366/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

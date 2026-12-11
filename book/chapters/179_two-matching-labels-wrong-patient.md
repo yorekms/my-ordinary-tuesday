@@ -58,12 +58,12 @@ That retrospective, non-random association is impressive at sample draw, yet tec
 | **WBIT Scanning Math** | Kaufman et al. (2019), Transfusion (PMID 30549289, abstract) · Sample-collection WBIT: 16 manual sites (>1.6M samples) = 1 in 3,046 (~32.83/100k) vs 4 electronic-scan sites (>0.5M samples) = 1 in 14,606 (~6.85/100k); manual rate ~4.80× higher (~79% lower with scanning; retrospective/non-random) |
 | **System Follow-Through** | Post-incident grand meeting ‘encouraged’ closed-loop electronic wristband-to-bag scanning with zero measured post-intervention error reduction data reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ABO-INCOMPATIBLE RBC TRANSFUSION:** **80 FDA-reported U.S. deaths (2000–2019)** — Over 20 years of FDA reporting, fatal ABO-incompatible RBC rates dropped from 1 per 2 million to 1 per 7.14 million units, yet wrong-patient administration and sample errors still claim ~2 U.S. lives yearly.
+- **Primary Surveillance Source:** [Storch et al., Transfusion (2020) · PMID 33064880](https://pubmed.ncbi.nlm.nih.gov/33064880/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

@@ -58,12 +58,12 @@ If a snag happens at work or during weekend DIY, NHS finger-injury guidance sets
 | **Landmark Series (1981)** | Urbaniak JR, Evans JP & Bright DS (1981, J Hand Surg Am, PMID 7204914, abstract only): 9 successfully revascularized of 24 acute ring avulsions reviewed (9/24 = 3/8 = 37.5%)—attempted-surgery denominator missing (NOT modern salvage odds); established Urbaniak Classes I–III |
 | **Prevention & First Aid** | UK HSE (Nov 2024 / May 2026): jewelry removal + machine guarding, maintenance, training, reporting & emergency plans; NHS (Nov 2025): emergency care for blue/numb/angled digit or visible bone; zero self-driving, DIY ring pulling, ice/heat, or home pulse-ox clearance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **CIRCUMFERENTIAL RING AVULSION:** **79.5% replant survival across 127 degloved digits** — In a systematic review of 127 replanted ring-avulsion digits, survival jumped from 51.9% with 1 repaired vein to 87% with 2 or more (P < 0.001), while secondary surgeries reduced mean active motion from 221° to 152°.
+- **Primary Surveillance Source:** [Bonastre Juliá et al., Ann Plast Surg (2020) · PMID 33170583](https://pubmed.ncbi.nlm.nih.gov/33170583/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

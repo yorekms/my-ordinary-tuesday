@@ -57,12 +57,12 @@ Second is the empathy trap. See a friend slumped over a steering wheel and every
 | **Cardiac Trajectory** | Bilateral chest-X-ray congestion; CK 97 → 286 IU/L (Day 2); echo EF 35% (basal hyperkinesis, apical akinesis/dyskinesis) → Day 3 EF 60% (+25 percentage points), V2–V6 T-wave inversions, non-obstructive angiography; discharged Day 4 |
 | **Audit Boundaries** | Ambient cabin CO₂ %, dry-ice mass, drive duration, catecholamines, cardiac MRI & long-term follow-up not reported; non-standard printed units for lactate/troponin T/CK-MB intentionally omitted; coworker anecdotes unconfirmed by testing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ENCLOSED-SPACE CO2 INTOXICATION:** **44% hospitalized in 25-patient CO2 surge** — In a 25-patient enclosed-space CO2 mass exposure, 44% needed hospitalization, 27% of chest X-rays showed pneumonitis (9% edema), and ECGs caught ST shifts (13.3%), AFib, and MI—with zero deaths after rapid evacuation.
+- **Primary Surveillance Source:** [Halpern et al., Ann Emerg Med (2004) · PMID 14747808](https://pubmed.ncbi.nlm.nih.gov/14747808/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

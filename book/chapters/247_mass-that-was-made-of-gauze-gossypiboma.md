@@ -54,12 +54,12 @@ The institutional ending belongs inside the operating room, guided by 2025 Agenc
 | **The 80.6% Conditional Trap** | Counts performed in 247/319 → declared “correct” in 199/247 (80.6%—strictly conditional on retention + recorded count, NOT overall failure rate or test sensitivity). Explicit no-count: 28/319; unclassified remainder: 44/319 (319 − 247 − 28; missing paperwork ≠ proof no count occurred) |
 | **Swiss Cheese & Adjunct Tech** | 1,430 contributing factors across 318 sufficiently described events (layered causes, NOT 1,430 patients). Adjunct detection tech mentioned in only 9/319 reports (detected in 8/9—too tiny/uncontrolled for counterfactual prevention claims); AHRQ 2025 separates manual inventory counts from adjunct presence evidence & requires tracked retrieval for planned packing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **RETAINED SURGICAL SPONGES:** **8.8× higher risk after emergency surgery** — In a case-control audit of 54 patients with 61 retained surgical items (69% sponges) vs. 235 controls, emergency operations raised risk 8.8-fold, unplanned changes 4.1-fold, and 69% required reoperation.
+- **Primary Surveillance Source:** [Gawande et al., N Engl J Med (2003) · PMID 12529464](https://pubmed.ncbi.nlm.nih.gov/12529464/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

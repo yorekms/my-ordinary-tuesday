@@ -58,12 +58,12 @@ Out in the garage, Canadian Centre for Occupational Health and Safety (CCOHS) gu
 | **Durability & Necrosis** | 3/8 patients re-occluded (37.5% descriptive cohort fraction—NOT universal failure forecast or hand-level rate); group VAS pain 7 → 1.3 (−5.7 pts, NO non-surgical control); 2 patients needed limited fingertip amputations/debridements |
 | **Printed Contradictions** | Şahin Abstract/Discussion cite 3 revisions vs Results describing 2 re-operations + 1 asymptomatic non-operated occlusion; late recurrence dated 19 mo in Results vs 16 mo in Discussion—separating patency, recurrence, symptoms & function |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HYPOTHENAR HAMMER ULNAR ANEURYSM:** **aOR 17.04 from daily palm hammering (71 cases)** — In a multicenter study of 71 hypothenar hammer syndrome cases vs 105 matched controls, daily palm hammering (aOR 17.04), daily palm pressure (aOR 4.96), and daily vibrating tools (aOR 3.41) sharply raised risk.
+- **Primary Surveillance Source:** [Scharnbacher et al., Am J Ind Med (2013) · PMID 24038322](https://pubmed.ncbi.nlm.nih.gov/24038322/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

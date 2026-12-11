@@ -54,12 +54,12 @@ Two biological guardrails explain that 32-fold mercy: accidental foragers wander
 | **Intent Gap & Table Discrepancies** | Food confusions were 8.39x more frequent than Marseille’s 262 intentional plant self-poisonings (2,197/262) yet ~32x less severe (0.50% vs. 16%), reflecting wider species spread (331 vs. 43 species; Nerium oleander 13.1% [289] vs. 71%) and bitter-taste self-limitation unless masked by cooking. Transparent audit: Table 2 sums 289 + 1,898 = 2,187 (10 short of 2,197, though subgroup %s match 1,908); Table 1 species rows sum to 2,226 while severe column sums cleanly to 11 |
 | **Botanical Mimics & Culinary Trap** | USDA ARS Poisonous Plant Research Lab (Conium maculatum) & Ucar 2026: all plant parts carry coniine/gamma-coniceine (including hollow-stem whistles); mimics Chenopodium album (lamb’s quarters) and Apiaceae herbs/roots (parsley, wild parsnip, wild carrot, anise); juvenile rosettes may lack 2–3 m purple-spotted hollow stems, and sautéing/boiling fails to neutralize alkaloids |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **POISON HEMLOCK & TOXIC PLANT CALLS:** **15% of child & 2.3% of adult German PCC calls** — From 2011 to 2020, plant exposures drove 15% of pediatric and 2.3% of adult inquiries at Germany's Erfurt poison center—outnumbering mushrooms (1.5%)—with hemlock among 12 domestic plants causing severe toxicity.
+- **Primary Surveillance Source:** [Wendt et al., Dtsch Arztebl Int (2022) · PMID 35140011](https://pubmed.ncbi.nlm.nih.gov/35140011/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

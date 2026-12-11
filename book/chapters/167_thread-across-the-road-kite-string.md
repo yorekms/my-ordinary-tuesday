@@ -58,12 +58,12 @@ If contact still happens, NHS cuts-and-grazes guidance (reviewed April 2026) def
 | **Denominator Discipline** | Singh 23/26 (88.5%) male reflects selected hospital paperwork, not population sex risk; 24 non-fatal records lack long-term functional follow-up; proposed U-bars/helmet guards remain untested |
 | **Standing Guidance** | Beijing Municipal Health Commission (29 Apr 2021): open flat sites away from roads/wires, no DIY overhead retrieval; NHS Cuts & Grazes (reviewed 2 Apr 2026): no probing, string removal, or tight neck wraps |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **ABRASIVE KITE-STRING (MANJHA) TRAUMA:** **9.5% fatal in 42 children · bystanders hurt worse** — Across 42 children treated for manjha kite-string trauma (2017–2022), mortality hit 9.5%, and passively involved bystanders suffered worse injury severity (mean Pediatric Trauma Score 5.58 vs. 8.02 overall).
+- **Primary Surveillance Source:** [Tiwari et al., Indian Pediatr (2023) · PMID 37950475](https://pubmed.ncbi.nlm.nih.gov/37950475/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

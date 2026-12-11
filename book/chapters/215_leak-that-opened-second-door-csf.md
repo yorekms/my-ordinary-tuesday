@@ -58,12 +58,12 @@ When brain alarms fire, NHS meningitis guidance (reviewed June 12, 2026) brooks 
 | **Missing Boundaries** | Short-term report: no post-repair CSF counts, vision/hearing checks, or multi-year cure data; NO LP opening pressure recorded & NO idiopathic intracranial hypertension diagnosis made despite obesity/IIH background discussion |
 | **Assay Series Math** | Warnecke A et al. (2004), Arch Otolaryngol Head Neck Surg (PMID 15492165) · 205 beta-2 transferrin assays in 182 patients (17 with 1 repeat + 3 with 2 repeats = 23 extra): 35 positive (17.1%), 169 negative, 1 unassessable (specialist referral pool, NOT general runny-nose risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **CSF RHINORRHEA MENINGITIS RISK:** **19% meningitis risk across 111 CSF-leak patients** — In a 12-year prospective cohort of 111 confirmed CSF rhinorrhea patients totaling 190 active leak-years, 19% developed meningitis (57 episodes; 0.3 per leak-year), clustering in year one yet persisting until sealed.
+- **Primary Surveillance Source:** [Daudia et al., Ann Otol Rhinol Laryngol (2007) · PMID 18217509](https://pubmed.ncbi.nlm.nih.gov/18217509/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

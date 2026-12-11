@@ -53,12 +53,12 @@ Second, whenever an adolescent or adult reports unexplained breathlessness, nois
 | **91.7% Upfront FNA Miss Rate (Seipel 2022)** | Seipel AH, Mechahougui H, Mach N, Triponez F, Faquin WC, De Vito C (2022), Head Neck Pathol 16(2):581–586 (PMID 34312795 · PMC9187785 · doi: 10.1007/s12105-021-01365-x) · Across N = 16 thyroid EES/ALES/CEFTE cases (ages 9–67, mean 34.6 y; 3/16 aged 9, 15, 19; 85.7% >= 4.0 cm), FNA alone recognized ALES in 1/12 (8.3%) vs. 11/12 (91.7%) missed (50.0% misread as follicular/carcinoma; p40/p63+ in 8/9 = 88.9%) |
 | **83.3% Disease-Free Survival & AHA/WHO/NCCN Rules** | Despite 7/9 (77.8%) vascular invasion in Seipel et al. (2022), 10/12 (83.3%) treated patients survived disease-free (sole death = 1/12 FNA lymphoma misdiagnosis without EWSR1 check); AHA CPR/ECC & WHO/NCCN guidelines mandate rescue-breath PEA CPR, subglottic micro-tube/surgical airway readiness, flow-volume loops/laryngoscopy above the clavicles, and core-biopsy EWSR1 FISH |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **OCCULT PRIMARY TRACHEAL TUMORS:** **0.9 per million/yr · 40% emergency presentation** — In England's registry of 874 tracheal cancers (1996–2011), 40% arrived as emergencies, 86% went to units seeing <1 case/yr, and just 6.9% got curative resection (60.8% vs. 19.5% 10-yr palliation-free survival).
+- **Primary Surveillance Source:** [Nouraei et al., Laryngoscope (2014) · PMID 23868448](https://pubmed.ncbi.nlm.nih.gov/23868448/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

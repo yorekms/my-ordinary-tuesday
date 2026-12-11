@@ -58,12 +58,12 @@ Long-term, knowledge replaces panic with planning. The CDC Yellow Book tags sick
 | **Colorado Series (2014)** | Goodman J, Hassell K, Irwin D, Witkowski EH & Nuss R (2014), High Alt Med Biol (PMID 25361178 · PMC4273194): 25 referred splenic infarcts (1986–2006; 10 prospective with chromatography/ESI-MS, 15 retrospective); 16/25 (64%) unaware of SCT (9/25 = 36% aware); 25/25 male (referral selection, NOT female immunity or global risk) |
 | **Pathology Proof** | 5/25 Colorado patients underwent splenectomy; excised spleens confirmed hemorrhage, infarction, and widespread sinusoidal sickling with ZERO overt major-vessel intravascular thrombosis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **SICKLE-TRAIT SPLENIC INFARCTION:** **85 global cases (1970–2020) · 39% below 3,000 m** — A 50-year systematic review of 85 sickle cell trait splenic infarctions across 54 studies (ages 7–65; 12% female) found 39% of altitude-linked cases occurred below 3,000 m and 88% with recorded HbS exceeded 35%.
+- **Primary Surveillance Source:** [Jefferson et al., EJHaem (2021) · PMID 34870278](https://pubmed.ncbi.nlm.nih.gov/34870278/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

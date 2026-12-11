@@ -58,12 +58,12 @@ Yet the mirror-image mistake is just as foolish: flushing necessary iron pills o
 | **Divergent Airway Trajectories & The ‘3-Hour Clock’ Myth** | Caterino Cases 2 & 4: 40F scarred into bronchus intermedius stenosis within 1 month (relieved via bronchoscopy); 55F developed circumferential granuloma and recurrent stenosis (stabilized at 1 year with minor scar diaphragm). Case 3 (70M): pill removed ~3 hr post-aspiration -> mucosal pigmentation without severe stenosis (single descriptive case, NOT a guaranteed 3-hr safe window) |
 | **Series Statistics & Regulatory Warnings** | Caterino series: 3/4 (75%) developed major stenosis (selection-biased case series, NOT population risk); 2/3 (66.7%) severe stenosis cases restored via bronchoscopy avoiding resection (descriptive pathway, NOT efficacy rate). Ferrous sulfate SmPC (Section 4.4) explicitly warns of bronchial injury and stenosis; dysphagia affects any age and requires professional multidisciplinary planning |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **IRON PILL ASPIRATION SYNDROME:** **Suspected pre-biopsy in just 1 of 11 cases** — In a 2013–2023 pathology series of 11 ferrous-sulfate aspiration patients (mean age 70; range 44–82), only 2 recalled inhaling a pill and clinicians suspected iron injury before biopsy in just 1 case.
+- **Primary Surveillance Source:** [Xing et al., Mod Pathol (2023) · PMID 37769995](https://pubmed.ncbi.nlm.nih.gov/37769995/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
 
 ### Primary Sources & Companion Links
 

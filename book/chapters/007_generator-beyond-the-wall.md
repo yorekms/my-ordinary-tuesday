@@ -57,12 +57,12 @@ When CDC and local investigators audited the freeze, 109 of 124 symptomatic CO p
 | **NC 2002 Ice-Storm Audit** | CDC MMWR (2004; PMID 15017373, Mecklenburg County): 109/124 symptomatic CO patients had 'no reported functioning alarm' under ordinance permitting plug-in-only alarms & electric-home exemptions; county amended ordinance to require battery backups |
 | **Audit Boundaries** | Florida 10-hospital data omits mild unhospitalized cases; NC 'no reported functioning alarm' cannot separate missing alarms vs. dead batteries vs. grid-killed plug-ins; survivorship bias omits families safely alerted before ER care; CO half-life drops 4–5 h (air) → 40–80 min (100% O₂) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **PORTABLE GENERATOR CO POISONING:** **>800 U.S. deaths (1999–2012) · ~4,000/yr** — Portable generators caused >800 U.S. CO deaths (1999–2012) and ~4,000 estimated poisonings/yr; in 264 hyperbaric-treated patients across 33 states, 50% lost consciousness and 36 had cardiac ischemia.
+- **Primary Surveillance Source:** [Hampson & Dunn, J Emerg Med (2015) · PMID 26032763](https://pubmed.ncbi.nlm.nih.gov/26032763/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 

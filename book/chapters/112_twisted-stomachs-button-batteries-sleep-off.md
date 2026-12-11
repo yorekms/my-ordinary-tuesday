@@ -53,12 +53,12 @@ Even constipation turns biomechanical when volume overwhelms the container. Fore
 | **Fatal Constipation & Iatrogenesis** | 66-yr woman with 7.6 kg (~17 lb) feces → diaphragmatic splinting & respiratory failure; 17-yr-old with 4.6 kg rectosigmoid feces → pelvic-vein compression & fatal PE; iatrogenic traps: anti-diarrheals for paradoxical overflow diarrhea, magnesium laxatives in CKD (hypermagnesemia), hypotonic enemas in Hirschsprung disease (water intoxication) |
 | **Audit Boundary** | Compiled strictly from Ep 906 verbatim multi-case forensic debate transcript (3,782 words); individual source-paper DOIs, PMIDs, patient vitals beyond cited figures, and full autopsy organ weights are not embedded in Ep_906.md and are not invented |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **PEDIATRIC BUTTON BATTERY INGESTION:** **70,322 U.S. pediatric battery ED visits** — National NEISS surveillance (2010–2019) recorded an estimated 70,322 U.S. pediatric battery ED visits—90.0% ingestions and 84.7% button batteries—peaking at 24.5 per 100,000 annually in children aged <=5 years.
+- **Primary Surveillance Source:** [Chandler et al., Pediatrics (2022) · PMID 36032018](https://pubmed.ncbi.nlm.nih.gov/36032018/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 

@@ -24,9 +24,9 @@ How do you pry a crowbar out of an atomic lock? By accident. Managing a young pa
 
 ### Why Standard Code Reflexes Kill—and What Lurks After Return of Pulse
 
-Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), strictly capped at 12 mL/kg (840 mL)—because exceeding that ceiling churns fat into ‘butter’ that clogs VA-ECMO oxygenators if bypass is needed. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.
+Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), capped around 10–12 mL/kg total across published society guidance (840 mL max at 12 mL/kg for 70 kg)—exceeding cumulative lipid ceilings risks clogging VA-ECMO circuits and causing iatrogenic hyperviscosity syndrome (reported in 2026), and non-Intralipid lipid emulsions should not be substituted interchangeably without equivalence data. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.
 
-Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours.
+Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours—and even more vigilantly after sustained-release or liposomal local-anesthetic blocks, which 2026 reviews warn can trigger delayed or bimodal recurrence after initial stabilization.
 
 ### RED FLAGS · SHOUT AT THE FIRST COPPER TASTE — Four LAST Warnings That Flip Standard Emergency Rules Upside Down
 
@@ -40,25 +40,25 @@ Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain.
 
 1. **SPEAK OUT LOUD AT THE VERY FIRST STRANGE SENSATION:** Tell your anesthesia provider immediately if you notice numb lips, metallic copper taste, ringing ears, visual shimmer, or sudden anxiety during or after a numbing injection—do not 'tough it out.'
 2. **BEFORE ELECTIVE BLOCKS, CONFIRM SAFETY HABITS:** Patients can ask whether ultrasound guidance, incremental dosing, safer S-enantiomer anesthetics (like ropivacaine), and bedside 20% Intralipid are standard in the block bay.
-3. **FOR CLINICIANS: TRIGGER ASRA LAST, NOT STANDARD ACLS:** Stop injecting, secure 100% oxygen, stop seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + infusion (max 12 mL/kg), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine.
-4. **MONITOR PAST THE MIRACLE AND WARN THE LAB:** Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound, and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood.
+3. **FOR CLINICIANS: TRIGGER ASRA LAST, NOT STANDARD ACLS:** Stop injecting, secure 100% oxygen, halt seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + 0.25 mL/kg/min infusion (observing 10–12 mL/kg max ceilings to avoid hyperviscosity and avoiding unvalidated lipid swaps), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine.
+4. **MONITOR PAST THE MIRACLE AND WARN THE LAB:** Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound (especially after liposomal/sustained-release blocks), and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood.
 
 ### Autopsy & Clinical Proof Ledger
 
 | Field | Verified Record |
 | --- | --- |
-| **Representative Teaching Case** | Explicitly hypothetical 44-yr, 70-kg rock climber (30 mL 0.5% racemic bupivacaine = 150 mg): negative aspiration misses up to 2% of low-pressure veins → 45 s numb lips/copper taste/tinnitus (1.5–2.0 µg/mL) → +20 s seizure → +30 s 220-ms wide-QRS PEA/asystole |
+| **ASRA & 2025 AHA LAST Protocol** | Rosenblatt et al. (2006, PMID 16810018), Weinberg et al. (1998), 2025 AHA Part 10 (Cao et al., Circulation) & Nendumba et al. (2025, Ann Intensive Care): 20% Intralipid 1.5 mL/kg bolus + 0.25 mL/kg/min infusion (10–12 mL/kg cumulative cap; avoid non-Intralipid swaps & hyperviscosity overdose), epinephrine ≤1 µg/kg, midazolam for seizures (never propofol/vasopressin/lidocaine) |
 | **Fast-In / Slow-Out Biophysics** | Clarkson & Hondeghem (1985, Anesthesiology, PMID 2580463): lidocaine tau 0.15 s (clears 0.45-s diastole; CC:CNS ~7:1) vs bupivacaine log P 3.41, tau 1.5–2.0 s (ratcheting NaV1.5 block; CC:CNS ~2:1) + CACT inhibition + acidosis ion trapping (pKa 8.1); Albright (1979, PMID 484889) spurred 0.75% OB ban |
 | **ASRA 20% Lipid Code Math** | Weinberg (1998, PMID 9579517; 2003 dogs; US Pat 7,261,903) & Rosenblatt (2006, PMID 16810015): lean-weight 1.5 mL/kg bolus (105 mL/70 kg) + 0.25 mL/kg/min (1,050 mL/h), strict 12 mL/kg max (840 mL; ECMO creaming risk); epi ≤1 µg/kg; 0 vasopressin/lidocaine/propofol; ≥12–24 h ICU monitoring vs 15–30 min lipid t½ |
 | **Atomic Pore Block** | Wu, Huang, Yan et al. (2023, Nat Commun, PMID 37270609 · PMC10239435 · PDB 8I5B, 2.70 Å human NaV1.7): butyl C08 2.56 Å to Leu1760 (DIV-S6), N03 3.47 Å to Leu968 (DII-S6), O01 2.94 Å to Ile1457 & C17 3.20 Å to Gly1454 pinning DIII–DIV IFM latch |
 | **Audit Boundary** | Climber timeline and post-ICU numbers (direct Na⁺ 139 vs fake 124, lactate 6.8→1.3, lipase 38) are an explicitly disclosed teaching model; PDB 8I5B resolves peripheral NaV1.7 rather than cardiac NaV1.5, bridged via conserved S6/IFM fenestration residues |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **LOCAL ANESTHETIC SYSTEMIC TOXICITY:** **0.27 LAST events per 1,000 nerve blocks** — Registry surveillance across 251,325 peripheral nerve blocks found 0.27 LAST events per 1,000 blocks (0.03%), presenting most often with seizures (61%) and proving fatal in 4.3% of 47 recent published cases.
+- **Primary Surveillance Source:** [Gitman & Barrington, Reg Anesth Pain Med (2018) · PMID 29303925](https://pubmed.ncbi.nlm.nih.gov/29303925/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

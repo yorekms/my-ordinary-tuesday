@@ -55,12 +55,12 @@ Prevention starts by destroying the Instagram laundry-room aesthetic: decanting 
 | **Endoscopy & Follow-Up** | IV fluids (no ventilator); next-day 'acidosis resolved' (no repeat numbers) + endoscopy Zargar Grade 1 mild proximal erythema; 4-wk upper GI series normal, oral intake still below baseline; missed subsequent follow-up |
 | **Surveillance & Audit Limits** | CDC MMWR (May 17–Jun 17, 2012; age ≤5 known outcomes): 364/454 (80.2%) packet vs. 261/414 (63.0%) non-packet minor/moderate/major outcomes (+17.1 pp; call surveillance, not population incidence); zero pod ingredients assayed in Case 3 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+- **PEDIATRIC LAUNDRY DETERGENT PODS:** **114,826 U.S. poison-center exposures (2014–2022)** — U.S. poison centers logged 114,826 liquid laundry-packet exposures in 2014–2022, 86.8% in children under 6 (427.4 per million in 2022), though pediatric admissions dropped 68.6% from 2014 to 2018.
+- **Primary Surveillance Source:** [Zhang AM et al., Clin Toxicol (2023) · PMID 38112310](https://pubmed.ncbi.nlm.nih.gov/38112310/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

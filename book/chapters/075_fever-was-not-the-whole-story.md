@@ -53,12 +53,12 @@ Current NHS guidance (reviewed March 2026) and AANS standards (April 2024, check
 | **Diagnostic Delay Cohort** | Davis et al. (2004), J Emerg Med (PMID 15028325) · 63 SEA cases vs. 126 spine-pain controls: classic triad present in only 7.9% at triage (~13% peak ED temp); 47/63 (74.6%) experienced diagnostic delays |
 | **Audit Boundary** | Internal paper timeline discrepancies (12 d + 1 wk vs. Fig 2 '2 wks' vs. Abstract '14 d') preserved unreconciled; uterine-myoma-to-Batson-plexus path unproven; authors' speculative >65 GBS vaccine idea is NOT personal medical guidance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **SPINAL EPIDURAL ABSCESS FAILURE:** **29.3% failed medical therapy (489 SEA cases)** — Across 12 cohorts totaling 489 medically treated spinal epidural abscess patients, pooled nonoperative failure reached 29.3%—and 35.1% in intended-treatment analyses—requiring surgical crossover.
+- **Primary Surveillance Source:** [Stratton et al., J Neurosurg Spine (2017) · PMID 27636865](https://pubmed.ncbi.nlm.nih.gov/27636865/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

@@ -57,12 +57,12 @@ Ignore survivalist forums promising DIY fixes. For grapes or raisins (Cornell, A
 | **Pediatric GDV Case** | 2025 IJVS report (DOI 10.47278/journal.ijvs/2025.136): 2-month-old, 6.4 kg crossbreed puppy; clockwise GDV ('Popeye arm' X-ray), NO retching/collapse, pink gums, CRT 1–2 s, T 38.1°C, lactate unavailable; viable tissue, gastropexy, Day 2 owner-requested discharge |
 | **GDV Lactate Benchmark** | Zacher et al. (2010), JAVMA (PMID 20392189): 64 GDV dogs — initial lactate ≤9.0 mmol/L: 36/40 (90%) survived; >9.0 mmol/L: 13/24 (54.2%) still survived (not an automatic futility cutoff) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE GRAPE & RAISIN NEPHROTOXICITY:** **6.7% AKI across 120 tested dogs (2005–2014)** — Across 139 grape- or raisin-exposed dogs at three university hospitals, 88% were decontaminated, 6.7% (8/120 tested) developed acute kidney injury (4.5% early vs. 9% late), two required CRRT, and 138 survived.
+- **Primary Surveillance Source:** [Reich et al., J Vet Emerg Crit Care (2020) · PMID 31714003](https://pubmed.ncbi.nlm.nih.gov/31714003/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

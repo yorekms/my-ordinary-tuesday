@@ -57,12 +57,12 @@ The autopsy ledger strips away any lingering romanticism about backyard lightnin
 | **Case 2 Key Findings** | Autopsy: hand-to-hand trans-torso electrical burns, high-voltage 'crocodile skin' blistering; preexisting IHD/CABG |
 | **Audit Boundary** | Exact numeric ages, organ weights, and histology not reported; 35 literature deaths & 8 Herb et al. cases kept distinct from primary count |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **FRACTAL WOOD-BURNING ELECTROCUTION:** **20 deaths in 25 tracked cases (2016–2020)** — Across 25 fractal wood-burning incidents tracked from July 2016 to January 2020, 20 victims (80%) died—92% male, ages 17 to 60s—and 3 of the 5 survivors suffered cardiac arrest.
+- **Primary Surveillance Source:** [Campbell et al., J Burn Care Res (2020) · PMID 32353877](https://pubmed.ncbi.nlm.nih.gov/32353877/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

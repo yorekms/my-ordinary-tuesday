@@ -57,12 +57,12 @@ Two statistical guardrails keep perspective sharp. First, an odds ratio of 3.84 
 | **Treatment & Timeline** | 0.08% PHMB ophthalmic monotherapy → stable 48 h, cysts still visible at 1 mo, 20/50 at 4 mo (text) vs. 3 mo (structured summary); 7 mo: 20/25 (decimal 0.8), mild residual haze, no transplant |
 | **Epidemiology & Discrepancy** | Carnt et al. (2023), Ophthalmology (DOI 10.1016/j.ophtha.2022.08.002): 83 cases vs. 122 controls; reusable vs. daily crude OR 3.71; adjusted OR 3.84 (95% CI 1.75–8.43) in Table 1/final abstract vs. 3.49 in earlier accepted abstract |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **ACANTHAMOEBA CONTACT-LENS KERATITIS:** **7× higher rate in reusable vs. daily soft lenses** — In a 2015 UK national survey of 124 Acanthamoeba keratitis cases, 87% wore contact lenses (50.65 vs. 7.24 per million for reusable vs. daily disposables) and 20.2% were initially misdiagnosed as herpes keratitis.
+- **Primary Surveillance Source:** [Jasim et al., Cornea (2024) · PMID 38097200](https://pubmed.ncbi.nlm.nih.gov/38097200/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 

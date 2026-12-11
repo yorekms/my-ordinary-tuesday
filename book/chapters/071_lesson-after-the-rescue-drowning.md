@@ -55,12 +55,12 @@ Nor should miracle machinery breed complacency. In Fiedler’s separate ten-year
 | **Local PICU Cohort** | 40 pediatric drowning admissions over 10 yrs (kept distinct from featured case): 3/40 deaths (7.5%); 3/30 deaths (10.0%) among CPR subgroup (retrospective local sample, not individual survival odds) |
 | **Audit Boundary** | Transcript walkthrough specifies veno-arterial ECMO (episode header cites VV-ECMO); CK printed with ambiguous comma ('1,298 U/L') left uninterpreted; 3-month follow-up (IQ 87, depression, lower QoL) lacks pre-event baseline neurocognitive testing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **PEDIATRIC DROWNING BYSTANDER CPR:** **38% higher 30-day death risk without rescue breaths** — Among 740 pediatric drowning arrests in Japan's registry (2012–2023), compression-only CPR (58.4%) carried 1.38-fold higher 30-day mortality and worse neurological outcomes than rescue-breathing CPR.
+- **Primary Surveillance Source:** [Obara et al., Resuscitation (2026) · PMID 41819340](https://pubmed.ncbi.nlm.nih.gov/41819340/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
 
 ### Primary Sources & Companion Links
 

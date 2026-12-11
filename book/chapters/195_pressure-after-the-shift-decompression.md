@@ -57,12 +57,12 @@ Second, walking out of a hospital feeling normal does not equal occupational cle
 | **Heart & Treatment** | Echocardiogram found patent foramen ovale (modality, shunt grade & bubble transit unspecified); 2 emergent hyperbaric sessions -> symptom resolution & discharge; advised to avoid pressurized tank pending specialist review (no long-term clearance/recurrence data) |
 | **Autopsy PFO Baseline** | Hagen et al. (1984), Mayo Clin Proc (PMID 6694427, indexed abstract only) · 263/965 normal autopsy hearts patent (27.3%; 702 sealed; ~1 in 3.7 ratio) — anatomical prevalence only, NOT occupational illness odds |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **NEUROLOGICAL DECOMPRESSION SICKNESS:** **Right-to-left shunt in 62.6% of neuro DCS (OR 3.83)** — A meta-analysis of 1,830 divers (954 neurological DCS, 876 controls) found right-to-left shunts in 62.6% vs 27.3% (OR 3.83), climbing to OR 4.96 for cerebral DCS and OR 4.98 for high-grade shunts.
+- **Primary Surveillance Source:** [Peppas et al., Healthcare (Basel) (2023) · PMID 37239692](https://pubmed.ncbi.nlm.nih.gov/37239692/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

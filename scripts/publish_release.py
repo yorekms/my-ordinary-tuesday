@@ -331,6 +331,7 @@ def sync_google_drive(cat, ex, pdf_path, zip_path, chapters_zip, images_zip, com
         REPO_ROOT / "data/stories.json",
         REPO_ROOT / "data/exhibits.json",
         REPO_ROOT / "data/epidemiology.json",
+        REPO_ROOT / "data/chapter_epidemiology.json",
         REPO_ROOT / "data/kdp_editions.json",
         REPO_ROOT / "data/search_index.json",
         REPO_ROOT / "data/bundle.js",

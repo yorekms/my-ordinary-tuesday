@@ -12,7 +12,7 @@
 
 ### Pulse 75, Pain Zero—And a Pinprick Inside the Cardiac Box
 
-If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. In a 2026 case report in Cureus, Tombul and colleagues documented a healthy 39-year-old male furniture worker who arrived at the emergency department within 30 minutes of an accidental pneumatic nail-gun strike to the chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)
+If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. Writing in Cureus in 2026, Tombul and colleagues described a previously healthy 39-year-old furniture craftsman who reached emergency triage roughly half an hour after a pneumatic nail gun misfired into his anterior chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)
 
 His intake chart looked like a practical joke. He felt completely fine—zero pain, zero breathlessness. His blood pressure sat at a textbook 120/70 mmHg, his heart rate hummed along at a zen 75 beats per minute, and his room-air oxygen saturation read 96%. Externally, all anyone saw was a tiny punctate red mark slightly left of midline over his lower breastbone.
 
@@ -57,12 +57,12 @@ Prevention starts before air hoses ever hiss. In a landmark 2006 cohort study of
 | **Extraction & Outcome** | Within 4 h: limited substernal incision under local anesthesia + sedation with intraoperative fluoroscopy extracted 2-cm, 23-gauge nail cleanly; post-op echo normal; discharged post-op Day 1 |
 | **Context & Audit Limits** | Exact shop task, trigger type, compressor PSI & long-term follow-up not reported; Lipscomb et al. (2006, 772 US apprentice carpenters, PMID 16758488): contact-trip vs. sequential trigger adjusted RR 2.0 (95% CI 1.2–3.3; separate population) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PNEUMATIC NAIL-GUN INJURIES:** **~37,000 U.S. ED visits/yr (40% consumers)** — U.S. NEISS and NEISS-Work surveillance (2001–2005) recorded ~37,000 annual nail-gun ED visits—including 14,800 (40%) among DIY consumers, roughly triple the 4,200 consumer visits seen in 1991.
+- **Primary Surveillance Source:** [CDC / NIOSH, MMWR (2007) · PMID 17431377](https://pubmed.ncbi.nlm.nih.gov/17431377/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

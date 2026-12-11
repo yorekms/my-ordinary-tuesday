@@ -53,12 +53,12 @@ Nor are all tube-and-valve hazards instant. In MacDonald, Langlois, and Byard (2
 | **Lung Valve Hemoptysis** | MacDonald E, Langlois NEI, Byard RW (2025), FSMP (10.1007/s12024-025-01009-4 · PMC12799741): 80-yr M with LUL EBVs on apixaban, ~1 tbsp hemoptysis, normal Hb/CXR -> same-day discharge & death; benign perivalvular granulation bleed (no cancer recurrence), IHD + cor pulmonale |
 | **Audit Note** | Ep 912 also contrasts rapid breaches against multi-year M. chimaera HCU latency (Natanti et al. 2021, 10.1007/s00414-021-02630-y); Wittschieber prosecutor closed criminal inquiry citing lack of formal safety guidelines |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **MISPLACED LUNG FEEDING TUBES:** **62 FDA lung misplacements · 10 fatal** — FDA MAUDE reports (2019–2021) logged 62 intrapulmonary feeding-tube placements even with electromagnetic guidance—causing 35 pneumothoraces, 11 lung feedings, and 10 deaths; X-rays caught 23 of 28 reviewed.
+- **Primary Surveillance Source:** [Metheny et al., Am J Crit Care (2023) · PMID 36854913](https://pubmed.ncbi.nlm.nih.gov/36854913/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

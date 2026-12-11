@@ -53,12 +53,12 @@ Worst of all are the well-meaning chores and barn panics that boomerang. Per Nat
 | **Pasture Ecology & Taxonomy** | Valberg et al. (2013), Equine Vet J (PMID 23167695; abstract scope): 12 North American cases, 11 affected pastures vs. 23 control farms; Acer negundo (box elder) seeds on 100% affected & 61% healthy control pastures; distinguish Acer pseudoplatanus (sycamore maple) & Acer negundo from Platanus occidentalis |
 | **Audit Boundary** | Exact seed ingestion time/dose unknown; parent MCPG undetected in diluted dried blood spots (does not exclude involvement); 40 L/day IV fluids + multimodal ICU drugs prevent isolating any single therapy; plant tests are single-day snapshots |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **EQUINE ATYPICAL MYOPATHY OUTBREAKS:** **354 confirmed European cases · 26% survived** — European Atypical Myopathy Alert Group surveillance (2006–2009) confirmed 354 grazing-equid cases out of 600 reports, peaking in autumn on tree-lined pastures (>6 h/day turnout) with only 26% survival.
+- **Primary Surveillance Source:** [van Galen et al., Equine Vet J (2012) · PMID 22448904](https://pubmed.ncbi.nlm.nih.gov/22448904/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

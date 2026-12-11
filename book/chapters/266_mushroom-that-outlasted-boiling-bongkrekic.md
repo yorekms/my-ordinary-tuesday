@@ -54,12 +54,12 @@ Paired with Hong Kong Centre for Food Safety Issue 213, two rules govern surviva
 | **11-Year Surveillance Math (Zhang 2023)** | Zhang H et al. (2023), PLOS ONE 18(1):e0279957 (PMID 36630445 · PMC9833544 · doi: 10.1371/journal.pone.0279957) · China CNFDOSS 2010–2020: 19 outbreaks (15/19 = 79.0% home; 95% May–Oct, July peak), 146 illnesses, 139 hospitalized (95.2%), 43 deaths (29.5% vs 301/667 = 45.1% in 1985–1994). Vehicles: homemade fermented corn 33/65 (50.8%), wet rice noodles 7/21 (33.3%), Auricularia 3/5 (60%, small N=5), vs one 52-case Tremella dinner with 0 deaths (outside 0-death clusters: 43/94 = 45.7%) |
 | **Symptom N=134 & HK CFS Prevention** | Excluding 12 missing charts gives N=134 in Table 2 (misreferenced as Table 3 in prose): vomiting 117/134 (87.3%), nausea 64.2%, vertigo 60.4%, weakness 49.3%, unconsciousness 29.1%; grave/fatal blood median 335 µg/L (70–879) vs 8.8 µg/L mild. HK CFS Issue 213 (rev. Jun 21, 2024): bacterial growth 30–37°C, toxin synthesis 22–30°C, heat-stable & unmasked by preservatives (sodium dehydroacetate); refrigerate overnight soaks & discard questionable batches |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **BONGKREKIC ACID MITOCHONDRIAL TOXIN:** **60% Indonesia · 32% Mozambique · 26.5% China CFR** — Reported bongkrekic acid case-fatality rates average 60% in Indonesia, 32% in Mozambique, and 26.5% in China—where a single October 2020 fermented corn-flour cluster killed all 9 diners (100% fatality).
+- **Primary Surveillance Source:** [Yuan et al., China CDC Wkly (2020) · PMID 34594817](https://pubmed.ncbi.nlm.nih.gov/34594817/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 

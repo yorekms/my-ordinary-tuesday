@@ -44,6 +44,25 @@ def main():
     assert set(slugs) == set(stories.keys()), "catalog.json vs stories.json slug mismatch"
     assert set(slugs).issubset(set(exhibits["stories"].keys())), "Missing slugs in exhibits.json"
     assert set(slugs) == set(epi["storyMap"].keys()), "Missing slugs in epidemiology.json"
+    ch_epi = json.loads((ROOT / "data/chapter_epidemiology.json").read_text(encoding="utf-8"))
+    assert set(slugs) == set(ch_epi.keys()), "Missing slugs in chapter_epidemiology.json"
+    seen_labels, seen_headlines, seen_summaries, seen_pmids = set(), set(), set(), set()
+    for sl in slugs:
+        row = epi["storyMap"][sl]
+        hl = (row.get("hazardLabel") or "").strip().upper()
+        hs = (row.get("headlineStat") or "").strip().lower()
+        su = (row.get("summary") or "").strip().lower()
+        assert hl and hs and su and row.get("sourceCitation") and row.get("sourceUrl", "").startswith("https://"), f"Incomplete chapter epi box on {sl}"
+        assert hl not in seen_labels, f"Duplicate hazardLabel on {sl}: {hl}"
+        assert hs not in seen_headlines, f"Duplicate headlineStat on {sl}: {hs}"
+        assert su not in seen_summaries, f"Duplicate summary on {sl}"
+        seen_labels.add(hl)
+        seen_headlines.add(hs)
+        seen_summaries.add(su)
+        pmid = (row.get("pmid") or "").strip()
+        if pmid:
+            assert pmid not in seen_pmids, f"Duplicate PMID across chapters on {sl}: {pmid}"
+            seen_pmids.add(pmid)
     assert set(slugs) == set(sidx["previews"].keys()), "Missing preview slugs in search_index.json"
     assert set(slugs) == set(sidx["search"].keys()), "Missing search slugs in search_index.json"
 

@@ -54,12 +54,12 @@ Second, at aquatic death scenes and labs (NIJ 2024 Guide & Pittner’s 2022 mult
 | **2022 Multicenter Cold-Chain Protocol (PMC9576658)** | Pittner S et al. (2022), Int J Legal Med 136(6):1913–1923 (PMID 35710956 · PMC9576658) · Mid-depth vastus lateralis (avoiding trauma/atrophy/burns/freezing), <1 mm subdivision in 1 mL RIPA + protease inhibitor per 100 mg without formalin; 20 °C storage altered 31/320 (9.69%) bands (22.50% at 24 h) vs 3.44% at 4 °C -> freeze at -20 °C/dry ice |
 | **CDC/ACOG Strangulation & NIJ 2024 Scene Rules** | CDC/ACOG Intimate Partner Violence Guidance & U.S. NIJ Death Investigation Guide 2024 (NCJ 308955): urgent airway/CTA imaging and crisis safety planning after non-fatal strangulation regardless of external bruising; undisturbed aquatic temperature, rigor/lividity, and hairline petechiae logging before recovery |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **MUSCLE-PROTEIN PMI VALIDATION:** **17 muscle-protein PMI studies (2014–2024 review)** — A 10-year PubMed review screened 287 protein-degradation records and found just 17 skeletal-muscle PMI studies (2014–2024), concluding single markers remain vulnerable to climate, host, and species shifts.
+- **Primary Surveillance Source:** [Kori et al., Int J Legal Med (2026) · PMID 41483101](https://pubmed.ncbi.nlm.nih.gov/41483101/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

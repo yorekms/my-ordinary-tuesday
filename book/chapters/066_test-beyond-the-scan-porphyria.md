@@ -53,12 +53,12 @@ Modern care even extends upstream: in the 2020 industry-funded ENVISION trial (9
 | **Rescue & Evidence Context** | 3-day IV hematin + IV dextrose resolved pain/ileus (sustained at 2-week follow-up); Wang et al. (2023 AGA update · PMC10335308) recommends random urine ALA/PBG/creatinine + genetic confirmation; 2020 ENVISION trial (n=94, 89 AIP): givosiran 3.2 vs. 12.5 annualized attacks (74.4% relative reduction; NOT used in this patient) |
 | **Audit Boundary** | No genetic HMBS sequencing, enzyme activity, or motor paralysis/seizures reported; prose prints 'mg/g' for PBG/ALA while Table 2 specifies per-gram creatinine; hypothesized triggers cannot be individually proven as sole cause |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACUTE HEPATIC PORPHYRIA DELAY:** **9.6-year delay · 62 visits to diagnosis** — In Brazil's REBRAPPO registry (148 acute hepatic porphyria patients), diagnosis took a mean 9.6 years and 62.04 medical visits—with 52% first presenting with abdominal pain and 25% enduring >=4 attacks/year.
+- **Primary Surveillance Source:** [Souza et al., Orphanet J Rare Dis (2023) · PMID 36890577](https://pubmed.ncbi.nlm.nih.gov/36890577/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

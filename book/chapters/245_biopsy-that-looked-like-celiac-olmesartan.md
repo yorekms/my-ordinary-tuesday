@@ -56,12 +56,12 @@ Second, when unexplained intestinal injury persists after the acute fluid crisis
 | **2012 Mayo Discovery** | Rubio-Tapia A et al. (2012), Mayo Clin Proc 87(8):732–738 (PMID 22728033 · PMC3538487) · 24 records reviewed, 2 excluded → 22 selected cases (15 total + 7 partial villous atrophy = 22; overlapping collagen/lymphocytes not separate groups; 14/22 hospitalized for dehydration—referred subset, NOT general-user risk). Improvement after stopping was an INCLUSION RULE, so 22/22 is selection criteria, NOT 100% population efficacy |
 | **Follow-Up & Limits** | 18/22 had follow-up biopsies (weeks to >1 yr): 17/18 histologic recovery, 1 clinically improved with focal atrophy, 4/22 never re-biopsied; no control group; exact cellular pathway unresolved; no class-wide ARB claim. Current FDA DailyMed olmesartan labeling (updated Oct 23, 2026) flags spruelike enteropathy & clinician-guided alternative therapy |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **OLMESARTAN SPRUELIKE ENTEROPATHY:** **10.65× risk after 2 years · 218 events** — Across 4,546,680 French patients (2007–2012), olmesartan carried no excess malabsorption hospitalization under 1 year (RR 0.76) but surged to 10.65× beyond 2 years and 4.39× for celiac-coded admissions.
+- **Primary Surveillance Source:** [Basson et al., Gut (2016) · PMID 26250345](https://pubmed.ncbi.nlm.nih.gov/26250345/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

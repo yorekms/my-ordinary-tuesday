@@ -58,12 +58,12 @@ Once a variant is confirmed, the real challenge turns logistical. Simply repeati
 | **ADAG Math Laundering** | Nathan DM et al. (2008), Diabetes Care 31(8):1473–1478 (PMID 18540046 · PMC2742903 · DOI 10.2337/dc08-0545) · 661 screened → 507 analyzed (268 T1D, 159 T2D, 80 non-diabetic; ~2,700 day-weighted readings/person), explicitly excluding hemoglobinopathies & anemia. Formula eAG = 28.7 × A1c − 46.7: 10.0% → 240.3 mg/dL (Table 2: 240, range 193–282) vs. 5.4% → 108.28 mg/dL (132.02 mg/dL phantom gap) |
 | **Standards & Portability** | NIDDK (reviewed Mar & Oct 2020): investigate discordant A1c before treating. NGSP table (updated Oct 2026) centers on common HbS/C/E/D—general NGSP certification does NOT guarantee immunity to rare Hemoglobin Wayne; hospital analyzer upgrades require re-checking method compatibility |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **HEMOGLOBIN VARIANT A1C ERRORS:** **52.9%–83.3% CE-HPLC failure across 102 carriers** — Across 102 carriers of 16 sequenced hemoglobin variants, two cation-exchange HPLC analyzers gave unacceptable HbA1c errors in 52.9% and 83.3% of samples versus 3.9% on immunoassay.
+- **Primary Surveillance Source:** [Yang et al., Scand J Clin Lab Invest (2023) · PMID 36534489](https://pubmed.ncbi.nlm.nih.gov/36534489/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

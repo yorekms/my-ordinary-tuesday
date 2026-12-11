@@ -58,12 +58,12 @@ Back on the factory floor, prevention starts upstream with qualified source cont
 | **2025 Cohort Math** | Jouanjan et al. (2025), Chest (PMID 40609857 · PMC12831088) · 2002–2022: 1,234 BeLPTs across 431 people (~2.86/person—NOT 1,234 workers). Among 210 granulomatous patients: 87 (41.4%) CBD, 106 (50.5%) sarcoidosis, 17 (8.1%) inconclusive |
 | **Overlap & Bias Fences** | 2026’s 6 cases came from 2025’s 87 CBD patients (NOT independent replication); 41.4% is a specialist referral cohort (NOT workforce prevalence); repeated-BeLPT classification & re-testing negatives create verification bias (no independently validated accuracy) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **CHRONIC BERYLLIUM DISEASE:** **21,854 workers screened · 1.20% sensitized (BeLPT)** — Among 21,854 U.S. DOE workers screened (1998–2020), 262 (1.20%) were beryllium-sensitized, and accepted CBD claims among 177 interviewed sensitized workers climbed from 8.4% (<5 yrs) to 33.3% (>25 yrs).
+- **Primary Surveillance Source:** [Cloeren et al., Am J Ind Med (2022) · PMID 35833586](https://pubmed.ncbi.nlm.nih.gov/35833586/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 

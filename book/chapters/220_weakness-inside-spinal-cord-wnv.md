@@ -58,12 +58,12 @@ Upstream, 2026 CDC and EPA guidance is blunt: no licensed human WNV vaccine or p
 | **2003 Colorado Cohort** | Sejvar JJ et al. (2005), Emerg Infect Dis (PMID 16022775 · PMC3371783) · Active surveillance (3 counties, 8 hospitals): 32 WNV paralysis cases = 27 polio-like (84.4%; EMG anterior horn in 14/27), 4 GBS-like (12.5%; demyelinating EMG in 3/4), 1 long thoracic palsy |
 | **Respiratory Stakes** | 12/32 paralyzed patients (37.5%; abstract rounds 38%, prose prints 39%) needed mechanical ventilation; 3 died after ventilator withdrawal; 4-mo recovery varied widely. 84.4%/12.5% are paralyzed-group shares—NOT general bite paralysis odds (<1% neuroinvasive) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **WEST NILE NEUROINVASIVE DISEASE:** **1,300 U.S. cases & 130 deaths/yr (2014–2023)** — U.S. surveillance averaged 1,300 neuroinvasive West Nile cases and 130 deaths yearly (2014–2023); ~10% mortality doubles to 20% at age >=70, while >50% of hospitalized survivors face lasting sequelae.
+- **Primary Surveillance Source:** [Gould et al., JAMA (2025) · PMID 40622703](https://pubmed.ncbi.nlm.nih.gov/40622703/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

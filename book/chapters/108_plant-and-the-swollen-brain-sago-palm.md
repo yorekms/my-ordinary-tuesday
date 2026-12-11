@@ -53,12 +53,12 @@ Because neither report defines a safe nibble, a harmless seed count, or a forgiv
 | **Historical Cohort** | Ferguson et al. (2011), J Vet Intern Med 25:831–837 (PMID 21777288; abstract scope): 34 client-owned Louisiana dogs (2003–2010) with cycad toxicosis; 17/34 (50%) died or were euthanized as a direct consequence (combined selected-cohort endpoint, not population risk) |
 | **Audit Boundary** | Presumptive diagnosis (no seed toxin assay or brain histology); no comprehensive follow-up liver-function panel performed; late phone follow-up prints 8 mo (case) vs. 9 mo (Discussion) — unreconciled; human PRES analogy unconfirmed; PDF & XML agree on CC BY 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE CYCAD PALM TOXICOSIS:** **130 dogs · 12.3% fatal · charcoal cut odds 82%** — In 130 dogs with confirmed cycad ingestion, 82.3% developed signs and 12.3% died or were euthanized; high ALT and thrombocytopenia predicted death, whereas activated charcoal reduced mortality odds by 82%.
+- **Primary Surveillance Source:** [Lake et al., Aust Vet J (2020) · PMID 32839978](https://pubmed.ncbi.nlm.nih.gov/32839978/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

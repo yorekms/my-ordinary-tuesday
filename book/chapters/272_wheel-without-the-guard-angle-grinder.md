@@ -54,12 +54,12 @@ Below the neck, M. G. Curran and colleagues’ 2021 Trauma Case Reports series f
 | **Non-Dominant Arm & Cost Skew** | 2/2 (100%) upper-limb cuts struck the non-dominant stabilizing arm; 2/3 (66.7%) cut muscle/tendon and 2/3 fractured bone; guard status unrecorded in 5/6 combined charts (barring guard-prevalence extrapolation). Hospital costs totaled 143,447–149,674 EUR (6,332 + 6,982 + 130,133–136,360 EUR; 90.7%–91.1% from Pt 3’s secondary blast) |
 | **HSE HSG17, OPSS & OSHA Standards** | UK HSE HSG17 (Safety in the Use of Abrasive Wheels), UK OPSS Alerts PSA2/PSA5 (banning toothed wood-saw & chainsaw discs), and US OSHA 29 CFR 1910.215: locked guard, disc RPM >= spindle RPM, 3-yr resinoid expiry check, zero side-grinding on cut-off discs, clamped work, spark/fuel clearance, and ANSI Z87+ / EN 166 B visor over goggles |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PORTABLE ANGLE GRINDER TRAUMA:** **82 of 742 acute hand ED visits (11.1%) in 1 yr** — In a prospective 1-year ED cohort (2016–2017), angle grinders caused 82 of 742 acute hand and forearm injuries—only 8 were occupational, 44% occurred in retirees, cases peaked 3–6 p.m., and mean severity hit MHISS 74.
+- **Primary Surveillance Source:** [Sozbilen et al., Hand Surg Rehabil (2018) · PMID 30078626](https://pubmed.ncbi.nlm.nih.gov/30078626/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -53,12 +53,12 @@ Imagine an 82-year-old non-diabetic man accidentally swallowing his spouse's sin
 | **Dextrose Paradox & Octreotide** | Single D50W bolus ('Lazarus effect') spikes glucose → GLUT2/ATP drives explosive rebound insulin surge across locked SUR1; octreotide (1983 Sandoz 8-aa somatostatin analog, t½ ~90 min vs. native ~2 min) binds SSTR2/SSTR5 → Gi opens GIRK K+ channels & closes CaV1.2, suppressing insulin up to 12 h/dose |
 | **Audit Boundary** | Ep C129's 'Margaret' (78-yr MALA) and 'Arthur' (82-yr mistaken 10-mg glyburide, glucose 19→14 mg/dL) are explicitly framed as illustrative composite teaching scenarios, not named hospital case charts; source transcript header prints 'Ep C128' while catalog/filename index it as Ep C129 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **METFORMIN LACTIC ACIDOSIS:** **36.2% mortality across 170 MALA cases** — Across 44 studies of metformin-associated lactic acidosis (median age 68.5, pH 7.02, lactate 14.45 mmol/L), 36.2% died, yet neither lactate (AUC 0.59) nor pH (AUC 0.43) predicted survival.
+- **Primary Surveillance Source:** [Blumenberg et al., J Med Toxicol (2020) · PMID 31907741](https://pubmed.ncbi.nlm.nih.gov/31907741/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

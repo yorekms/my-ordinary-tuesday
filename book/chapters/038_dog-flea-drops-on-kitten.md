@@ -20,7 +20,7 @@ Because permethrin cannot be sugar-tagged by the feline liver, the fat-soluble m
 
 ### The Fat-Tissue Boomerang and the 12-Hour Relapse
 
-Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain, IV Ringer’s lactate, and a warm-water mild-detergent wash to strip unabsorbed liquid off his coat.
+Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain (veterinary neurology guidance stresses IV benzodiazepines—never oral diazepam in cats, which carries an idiosyncratic hepatic failure risk), IV Ringer’s lactate, and a warm-water mild-detergent wash once tremors were controlled to strip unabsorbed liquid off his coat.
 
 The huge spasms eased, leaving stubborn twitching around his ears and lips—then roughly an hour later, severe tremors roared right back. Diazepam merely muffles the alarm while permethrin keeps leaning on the doorbell. Clinicians pivoted to intravenous lipid emulsion (ILE), a sterile milky fat solution originally invented for IV nutrition and repurposed as a toxicological “lipid sink” or shuttle: creating a circulating fat compartment inside the veins that pulls lipophilic permethrin away from nerve tissue. A bolus plus continuous infusion quieted the severe tremors rapidly.
 
@@ -57,12 +57,12 @@ Two subtler household traps finish the dossier. Australian guidance (APVMA) flag
 | **Two-Round ILE Course** | O₂, IV diazepam, mild-detergent wash, Ringer’s lactate → relapse at ~1 h → ILE bolus/CRI stopped tremors → adipose-redistribution relapse at ~12 h (table notes 10 h) → visual serum lipemia check → 2nd ILE → discharged at 40 h |
 | **RCT Evidence Context** | Peacock et al. (2015), JVECC (PMID 26088727): multicenter RCT of 34 cats (20 ILE [58.8% allocation, not success rate] vs 14 saline) — ILE reached lower clinical stages earlier |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE PERMETHRIN SPOT-ON IN CATS:** **750 feline cases · 166 deaths (2-yr survey)** — An Australian survey of 255 veterinary practices logged 750 feline permethrin spot-on poisonings and 166 deaths over two years, with 81% of clinics treating cases—mostly from supermarket dog products.
+- **Primary Surveillance Source:** [Malik et al., J Feline Med Surg (2010) · PMID 20123482](https://pubmed.ncbi.nlm.nih.gov/20123482/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

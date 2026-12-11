@@ -57,12 +57,12 @@ After stone removal, redefine success from “cured” to actively managing an u
 | **Gross Necropsy Findings** | Markedly distended bladder with fluid, sludge & 8 cm solid deposit (regrowth vs de novo unresolved); dark-green biliverdin-stained liver + stone on right lobe; renal cortex clogged with fine white urate sand; fibrous-encapsulated chalky gouty tophi in knees & jaw |
 | **20-Year Japanese Survey** | Takami et al. (2021), J Vet Med Sci (PMID 33473048 · PMC8025420) · 3 hospitals (1998–2019): 101 tortoises with urolithiasis (42 African spurred), 86 operated, 66/66 analyzed stones ammonium acid urate; 23/86 (26.7%) clinically normal return-visit coverage (NOT cure/survival rate; 3 perioperative deaths; no healthy controls) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CHELONIAN URATE UROLITHIASIS:** **5.1 per 100 pet chelonians · 100% urate** — In a U.S. teaching-hospital series (1987–2012), urolithiasis struck 5.1 per 100 examined pet chelonians (40 cases, 100% urate), yet only 5/40 had urogenital exam signs and 4/17 died post-surgery.
+- **Primary Surveillance Source:** [Keller et al., J Am Vet Med Assoc (2015) · PMID 26331424](https://pubmed.ncbi.nlm.nih.gov/26331424/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

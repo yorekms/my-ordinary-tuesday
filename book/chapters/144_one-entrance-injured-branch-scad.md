@@ -56,12 +56,12 @@ Never drive yourself or let a panicked relative speed you to the ER; an unstable
 | **North American Cohort Denominators** | Saw et al. (2019), Eur Heart J (PMID 30698711 · PMC6462308) · 22 centers, 750 core-lab acute SCAD patients (ages 24–89; 254 without conventional risk factors); 1,002 lesions (603/1,002 = 60.18% Type 2); FMD: 233/750 (31.07%) vs 233/411 screened (56.69%; 339 = 45.2% incompletely screened) |
 | **Verified Clinical Guidance** | UK NHS (reviewed Mar 31, 2026) & AHA SCAD Scientific Statement (reviewed Dec 11, 2024): immediate EMS for spreading/tight chest pain, zero self-driving, individualized SCAD management, FMD screening discussion |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPONTANEOUS CORONARY DISSECTION:** **88% female · 48.5% NSTEMI (1,801 SCAD cases)** — A systematic review of 1,801 SCAD patients (mean age 49.1 years; 88% women) found low rates of diabetes (3.9%) and smoking (17.8%), 48.5% presenting as NSTEMI, 65.2% treated conservatively, and recurrence up to 31%.
+- **Primary Surveillance Source:** [Petrović et al., Front Cardiovasc Med (2024) · PMID 38298759](https://pubmed.ncbi.nlm.nih.gov/38298759/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

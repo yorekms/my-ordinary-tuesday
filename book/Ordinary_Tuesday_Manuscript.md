@@ -59,7 +59,7 @@
 - **Chapter 47** — The Toothpick That Walked Out of Her Stomach and Into Her Liver *(File № 082 · Ep 2309)*
 - **Chapter 48** — 120 Over 70, 98% Oxygen, and a Hole in the Chest *(File № 090 · Ep 2318)*
 - **Chapter 49** — The Heart Attack Made of Banana *(File № 098 · Ep 2607)*
-- **Chapter 50** — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back *(File № 117 · Ep 2041)*
+- **Chapter 50** — The Glaze in the Pitcher, the Serum-Tube Blind Spot, and the Skeleton That Pays It Back *(File № 117 · Ep 2041)*
 - **Chapter 51** — The Fresh Reef Fish That Made Ice Water Burn Like Fire *(File № 118 · Ep C122)*
 - **Chapter 52** — The Artisanal Honey That Drops Your Heart to 38 Beats a Minute *(File № 119 · Ep 2323)*
 - **Chapter 53** — The Herbal Root Soup That Locks Your Heart's Floodgates Open *(File № 120 · Ep C136)*
@@ -385,12 +385,12 @@ The autopsy ledger strips away any lingering romanticism about backyard lightnin
 | **Case 2 Key Findings** | Autopsy: hand-to-hand trans-torso electrical burns, high-voltage 'crocodile skin' blistering; preexisting IHD/CABG |
 | **Audit Boundary** | Exact numeric ages, organ weights, and histology not reported; 35 literature deaths & 8 Herb et al. cases kept distinct from primary count |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **FRACTAL WOOD-BURNING ELECTROCUTION:** **20 deaths in 25 tracked cases (2016–2020)** — Across 25 fractal wood-burning incidents tracked from July 2016 to January 2020, 20 victims (80%) died—92% male, ages 17 to 60s—and 3 of the 5 survivors suffered cardiac arrest.
+- **Primary Surveillance Source:** [Campbell et al., J Burn Care Res (2020) · PMID 32353877](https://pubmed.ncbi.nlm.nih.gov/32353877/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -458,12 +458,11 @@ The far deadlier misreading happens in real life when someone survives a tire bl
 | **Case 2 Autopsy** | 24-yr male repair worker (179 cm), hurled several meters at ~4:00 p.m.: right ear bleeding, left petrous skull-base fracture, intact hyoid/thyroid, hemorrhagic lungs R 1,060 g / L 1,046 g, left subdural hematoma, tox negative |
 | **Audit Boundary** | Internal text contradiction: Abstract & Case Reports place hyoid fracture in Case 1 (intact in Case 2), whereas Discussion line 193 erroneously assigns it to Case 2; PMCT, histology & Case 2 EMS interval not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HEAVY TRUCK TIRE BLAST TRAUMA:** **19% mortality across 763 published cases** — A pooled literature review of 763 large-tire blast patients—mostly young male mechanics injured during inflation—found 48% head/face trauma, ~25% multi-trauma, and 19% overall mortality.
+- **Primary Surveillance Source:** [Hefny et al., Injury (2009) · PMID 19054510](https://pubmed.ncbi.nlm.nih.gov/19054510/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 
 ### Primary Sources & Companion Links
 
@@ -530,12 +529,12 @@ Whenever someone dies alone with severe neck compression, investigators must rig
 | **Bed Autopsy & Micro-CT** | Pale rectangular lividity-sparing band across anterior neck/clavicles/wrists; Skyscan 1275 micro-CT (15.7 µm voxel) proved zero hyoid/laryngeal microfractures; ethanol negative, subtherapeutic diazepam/flurazepam/escitalopram |
 | **Audit Boundary** | EMS moved bed victim supine prior to DSI (position reconstructed via lividity sparing); numeric drug levels and bed-case organ weights not reported; 8/17/2022 OA funding update noted |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **ADULT POSITIONAL ASPHYXIA:** **78% overweight/obese in 32 adult deaths** — A 17-year forensic audit (2003–2019) identified 32 adult positional asphyxia deaths (mean age 49, 3:1 male), with 78% overweight or obese and accidents (25%) leading alcohol and neurologic causes.
+- **Primary Surveillance Source:** [Byard RW, Leg Med (2020) · PMID 31982838](https://pubmed.ncbi.nlm.nih.gov/31982838/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -604,12 +603,12 @@ Second is the empathy trap. See a friend slumped over a steering wheel and every
 | **Cardiac Trajectory** | Bilateral chest-X-ray congestion; CK 97 → 286 IU/L (Day 2); echo EF 35% (basal hyperkinesis, apical akinesis/dyskinesis) → Day 3 EF 60% (+25 percentage points), V2–V6 T-wave inversions, non-obstructive angiography; discharged Day 4 |
 | **Audit Boundaries** | Ambient cabin CO₂ %, dry-ice mass, drive duration, catecholamines, cardiac MRI & long-term follow-up not reported; non-standard printed units for lactate/troponin T/CK-MB intentionally omitted; coworker anecdotes unconfirmed by testing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ENCLOSED-SPACE CO2 INTOXICATION:** **44% hospitalized in 25-patient CO2 surge** — In a 25-patient enclosed-space CO2 mass exposure, 44% needed hospitalization, 27% of chest X-rays showed pneumonitis (9% edema), and ECGs caught ST shifts (13.3%), AFib, and MI—with zero deaths after rapid evacuation.
+- **Primary Surveillance Source:** [Halpern et al., Ann Emerg Med (2004) · PMID 14747808](https://pubmed.ncbi.nlm.nih.gov/14747808/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -678,12 +677,12 @@ Now watch the denominator sleight of hand that tricks headlines every year. Beca
 | **Industrial Cohort & Denominator Audit** | Vitale et al. (2019), J Clin Med (PMID 31744068 · PMC6912633): 71 industrial grease/oil/paint cases, 20 amputations (28.2%); ≤6 h: 5/26 (19.2%) vs. >6 h: 15/45 (33.3%)—NOT 75% personal risk (15/20 is share of amputations); 42 follow-up / 34 functional scores |
 | **Audit Boundaries** | Exact machine PSI, injected fluid volume, numeric lab values, stay duration, antibiotic names/doses & follow-up dates not reported; Vitale industrial chemical rates cannot be directly transplanted onto household water injuries |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HIGH-PRESSURE INJECTION HAND TRAUMA:** **30% amputation rate across 435 hand cases** — A 1966–2003 review of 435 upper-extremity high-pressure injection cases found a 30% amputation rate—highest in fingers injected with solvents—while debridement <=6 h cut loss and steroids showed no benefit.
+- **Primary Surveillance Source:** [Hogan & Ruland, J Orthop Trauma (2006) · PMID 16891944](https://pubmed.ncbi.nlm.nih.gov/16891944/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -707,7 +706,7 @@ Now watch the denominator sleight of hand that tricks headlines every year. Beca
 
 ### Pulse 75, Pain Zero—And a Pinprick Inside the Cardiac Box
 
-If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. In a 2026 case report in Cureus, Tombul and colleagues documented a healthy 39-year-old male furniture worker who arrived at the emergency department within 30 minutes of an accidental pneumatic nail-gun strike to the chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)
+If Hollywood directed trauma bays, every dangerous chest wound would arrive spurting crimson while alarms screamed. Real emergency medicine is far sneakier. Writing in Cureus in 2026, Tombul and colleagues described a previously healthy 39-year-old furniture craftsman who reached emergency triage roughly half an hour after a pneumatic nail gun misfired into his anterior chest. (Honesty check: the medical chart records neither his exact shop task, nor the gun's trigger design, nor whether a ricochet occurred—we analyze the trauma documented, never an invented ladder mishap.)
 
 His intake chart looked like a practical joke. He felt completely fine—zero pain, zero breathlessness. His blood pressure sat at a textbook 120/70 mmHg, his heart rate hummed along at a zen 75 beats per minute, and his room-air oxygen saturation read 96%. Externally, all anyone saw was a tiny punctate red mark slightly left of midline over his lower breastbone.
 
@@ -752,12 +751,12 @@ Prevention starts before air hoses ever hiss. In a landmark 2006 cohort study of
 | **Extraction & Outcome** | Within 4 h: limited substernal incision under local anesthesia + sedation with intraoperative fluoroscopy extracted 2-cm, 23-gauge nail cleanly; post-op echo normal; discharged post-op Day 1 |
 | **Context & Audit Limits** | Exact shop task, trigger type, compressor PSI & long-term follow-up not reported; Lipscomb et al. (2006, 772 US apprentice carpenters, PMID 16758488): contact-trip vs. sequential trigger adjusted RR 2.0 (95% CI 1.2–3.3; separate population) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PNEUMATIC NAIL-GUN INJURIES:** **~37,000 U.S. ED visits/yr (40% consumers)** — U.S. NEISS and NEISS-Work surveillance (2001–2005) recorded ~37,000 annual nail-gun ED visits—including 14,800 (40%) among DIY consumers, roughly triple the 4,200 consumer visits seen in 1991.
+- **Primary Surveillance Source:** [CDC / NIOSH, MMWR (2007) · PMID 17431377](https://pubmed.ncbi.nlm.nih.gov/17431377/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -826,12 +825,12 @@ When CDC and local investigators audited the freeze, 109 of 124 symptomatic CO p
 | **NC 2002 Ice-Storm Audit** | CDC MMWR (2004; PMID 15017373, Mecklenburg County): 109/124 symptomatic CO patients had 'no reported functioning alarm' under ordinance permitting plug-in-only alarms & electric-home exemptions; county amended ordinance to require battery backups |
 | **Audit Boundaries** | Florida 10-hospital data omits mild unhospitalized cases; NC 'no reported functioning alarm' cannot separate missing alarms vs. dead batteries vs. grid-killed plug-ins; survivorship bias omits families safely alerted before ER care; CO half-life drops 4–5 h (air) → 40–80 min (100% O₂) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **PORTABLE GENERATOR CO POISONING:** **>800 U.S. deaths (1999–2012) · ~4,000/yr** — Portable generators caused >800 U.S. CO deaths (1999–2012) and ~4,000 estimated poisonings/yr; in 264 hyperbaric-treated patients across 33 states, 50% lost consciousness and 36 had cardiac ischemia.
+- **Primary Surveillance Source:** [Hampson & Dunn, J Emerg Med (2015) · PMID 26032763](https://pubmed.ncbi.nlm.nih.gov/26032763/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 
@@ -900,12 +899,12 @@ Had investigators trusted the low carbon monoxide alone, they might have chased 
 | **Organophosphate Off-Gas** | Ep 904 ledger: 42-yr male PEA arrest with cholinergic crisis, petroleum vomit odor, urine total DAP 200,000 nmol/L (Suicide); unzipped body-bag solvent vapors sickened morgue staff 12–24 h |
 | **Audit Boundary** | Takei et al. (2024) reports qualitative HS-SPME-GC-MS TICs only and omits exact age, PMCT, histology, and manner; H₂S, outdoor HCN, and organophosphate cases are drawn directly from Ep 904 verbatim transcript without external DOI extrapolation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **HOUSEHOLD-MIXED H2S GAS POISONING:** **208 deaths in 220 cases (Mar–Jun 2008)** — During Japan's 2008 homemade H2S surge (March 27–June 15), mixing bath additive and toilet detergent killed 208 of 220 exposed people (94.5%), with secondary deaths in relatives and injuries in paramedics.
+- **Primary Surveillance Source:** [Morii et al., J Occup Med Toxicol (2010) · PMID 20920221](https://pubmed.ncbi.nlm.nih.gov/20920221/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 
@@ -968,12 +967,12 @@ In a 2023 International Journal of Legal Medicine report, Alunni and colleagues 
 | **Silent Brain AVM & 8-mm Papilloma** | Zain Elabedin O et al. (2025), EJFS (10.1186/s41935-025-00472-y): 60M silent L parietal AVM (1,500 g brain) mimicking balcony assault. Zaara M et al. (2021), EJFS (10.1186/s41935-021-00249-z): 61M 0.8×1 cm 4th-ventricle papilloma (1,550 g brain) after 1 mo unimaged headaches |
 | **Remyelinated CPM & AMA Hypothermia** | Haynes HR et al. (2018 [© 2017]), FSMP (10.1007/s12024-017-9933-y · PMC5830465): 47M normonatremic alcoholic with remyelinated 25 mm pontine CPM cavity dying 72 h post-AMA of paradoxical-undressing hypothermia + Wischnewski spots |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **MISSED LETHAL DIAGNOSES AT AUTOPSY:** **19.3% major misses across 6,305 autopsies** — A 42-study meta-analysis of 6,305 adult ICU autopsies found major missed diagnoses in 19.3% of deaths and therapy- or survival-altering Class I diagnostic errors in 6.5%—a miss rate unchanged over time.
+- **Primary Surveillance Source:** [Marcoen et al., Intensive Care Med (2024) · PMID 39287650](https://pubmed.ncbi.nlm.nih.gov/39287650/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1042,12 +1041,12 @@ EPA residential guidance runs dead opposite to every energetic weekend-renovatio
 | **Causal Boundary** | All mesothelioma IHC markers (BAP1, calretinin, CK5/6, WT1, D2-40, HBME-1) negative (degradation caveat); asbestos explicitly excluded as COD given decompensated heart failure & no terminal dyspnea |
 | **Historical Cohort** | Richard Doll (1955) Rochdale cohort: 113 male textile workers (≥20 yrs exposed), 11 observed vs 0.8 expected lung-cancer deaths (observed/expected ratio 13.75—distinct from SEM LOD ratio) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **OCCUPATIONAL ASBESTOS LUNG CANCER:** **190,000 global deaths in 2021 (9.4% share)** — GBD 2021 data linked occupational asbestos to 190,000 lung cancer deaths worldwide in 2021 (9.4% of all lung cancer deaths, up from 130,000 in 1990), with mortality falling only ~25 years after total bans.
+- **Primary Surveillance Source:** [Huang et al., Environ Health (2025) · PMID 41168773](https://pubmed.ncbi.nlm.nih.gov/41168773/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1112,12 +1111,12 @@ First-minute physics follows December 2023 JOIN first-aid guidance and 2025 Resu
 | **ICU Course & Altered Recovery** | Day 3 fever & VAP (ETT grew S. aureus & Klebsiella, susceptible to linezolid/amikacin); weaned off ventilator Day 5; discharged Day 21 with no speech, recognizing mother, walking only with support; 6 weeks post-discharge began speaking & tiptoe walking (upper-motor-neuron hypertonia, not documented full baseline recovery) |
 | **Audit Boundary & Statistics** | Exact hammock geometry/force and compression interval unknown; Davies, Lang & Watts (1997–2007 Canadian review) 41/109 (37.6%) is strictly a chart-selection fraction, NOT a hammock incidence or survival rate |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **PEDIATRIC NEAR-HANGING BRAIN INJURY:** **24.0% cerebral edema in 1,929 U.S. kids** — Across 1,929 pediatric near-hanging cases at 47 U.S. children's hospitals (2015–2023), cerebral edema struck 24.0% and drove death (especially age <=12), whereas neck-spine (2.1%) and vessel (0.9%) injuries were rare.
+- **Primary Surveillance Source:** [Gorski et al., Am J Emerg Med (2024) · PMID 37924732](https://pubmed.ncbi.nlm.nih.gov/37924732/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1181,12 +1180,12 @@ Do not assume federal paperwork fixed the craft closet, either. The CPSC safety 
 | **Counter-Cohort Audit** | Mehmetoglu (2018) retrospective series: 21 children, mean age 7.2 yr (range 2–15) → 3/21 (14.3%) mild symptoms, 0/21 (0%) surgery (wider older-child gut lumen; cannot extrapolate to toddlers) |
 | **Audit & Regulatory Scope** | Dry bead brand, initial size, swallow count & exact time unreported; 1→3 cm = 27× volume is illustrative sphere geometry only; CPSC rule (eff. Mar 12, 2026) covers only post-date toys—not old stock or floral/garden beads |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **PEDIATRIC WATER-BEAD INGESTIONS:** **8,159 U.S. ED visits (2007–2022) · +130.9%** — U.S. NEISS data estimated 8,159 pediatric water-bead ED visits (2007–2022), jumping 130.9% from 2021 to 2022; children <5 made up 55.0% of cases and 89.5% of all hospital admissions—100% from ingestions.
+- **Primary Surveillance Source:** [Joynes et al., Am J Emerg Med (2024) · PMID 39096713](https://pubmed.ncbi.nlm.nih.gov/39096713/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -1253,12 +1252,12 @@ Historical data require equal discipline. A 2012 Chest cohort by Kramer and coll
 | **Serology & Therapy** | 18-mo CT worsening + GGO suggestive of alveolar proteinosis; ANA 1:640 centromere, anti-SSA, anti-Ro52 without overt CTD; nintedanib 150 mg BID paused at 1.5 yr (AST 36, ALT 153 U/L), restarted 100 mg daily Yr 3 |
 | **Cohort & Boundaries** | Kramer et al. (2012, Chest, 10.1378/chest.12-2254): 10/25 (40%) transplanted in highly selected Israeli referral cohort (not worker-wide risk); worker awaiting transplant assessment, no airborne exposure data |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ENGINEERED-STONE SILICOSIS:** **28.2% silicosis in 414 screened workers** — Among 544 screened benchtop workers (95% artificial stone), 28.2% (117/414) in secondary screening had silicosis (median age 42.1), yet 39.6% of simple HRCT cases had normal X-rays and only 14% had low FVC.
+- **Primary Surveillance Source:** [Hoy et al., Occup Environ Med (2023) · PMID 37328266](https://pubmed.ncbi.nlm.nih.gov/37328266/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1327,12 +1326,12 @@ OSHA and UK HSE draw one uncompromising line: the rescue decision belongs outsid
 | **Imaging & Follow-Up** | March 6 MRI: unilateral left basal ganglia 'softening foci' + left frontal signals; Chest CT: right lower-lobe exudation & pleural thickening; March 26 scans improved but lesions persisted; phone follow-up (timing unstated) lacked neurocognitive/PFT testing |
 | **Refinery Denominator** | 2013 Sri Lankan petroleum-refinery H₂S series: 7 survivors + 2 dead on admission = 7/9 (77.8%) among hospital-transported patients (not universal survival; excludes uncounted site exposures) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **WORKPLACE CONFINED-SPACE H2S DEATHS:** **52 U.S. worker deaths · 48% in year 1** — U.S. BLS fatality data (1993–1999) logged 52 occupational H2S deaths—98% male, 48% in their first year on the job, led by waste management and oil/gas—with a co-worker also dying in 21% of cases, often during rescue.
+- **Primary Surveillance Source:** [Hendrickson et al., Am J Ind Med (2004) · PMID 15029566](https://pubmed.ncbi.nlm.nih.gov/15029566/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 
@@ -1398,12 +1397,11 @@ Real survival happens upstream before steel or granite ever moves. UK HSE rules 
 | **Missing Data Boundaries** | Ages not paired to objects; NO compression duration, load force, blood gases, SpO₂, toxicology, or jack-failure narrative documented; 3/3 published deaths ≠ 100% real-world fatality probability |
 | **Historical Morgue Series** | Conroy (2008) abstract (37 San Diego vehicle-asphyxia deaths, 1995–2004): 48.6% compression + 16.2% combined = 64.8% (categories sum to 99.9% via rounding); Arslan (2018) abstract: 53 selected fatal crush cases |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **ADULT THORACIC CRUSH ASPHYXIA:** **51% of 79 deaths had only minor bruises** — Across 79 fatal adult crush-asphyxia autopsies over 25 years (1980–2004; 80% male, led by vehicle, industrial, and farm entrapment), 51% showed only minor bruises and abrasions and 5% lacked classic facial petechiae.
+- **Primary Surveillance Source:** [Byard et al., Forensic Sci Int (2006) · PMID 16183229](https://pubmed.ncbi.nlm.nih.gov/16183229/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 
 ### Primary Sources & Companion Links
 
@@ -1469,12 +1467,12 @@ Upstream safety does not mean stripping adults of dignity or turning young child
 | **Ontario Epidemiology** | Bain et al. (2018) abstract (2014–2016): 25 seizure-history drownings = 1.5/10,000 epilepsy person-years (95% CI 0.98–2.23; scaled 15/100,000, CI 9.8–22.3); 44% (11/25) unwitnessed bathtubs; included well-controlled epilepsy |
 | **First Aid & Home Safety** | CDC (May 2024): seizure in water = immediate 911 (no 5-min wait, no home clearance); Epilepsy Foundation/NHS: showers remain safer baseline, verify drainage, outward/pocket doors & outside unlock, dignified adult check-ins |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **EPILEPSY BATHROOM DROWNING:** **72.3% of 47 epilepsy drownings in tubs** — Auditing 1,346 seizure-related deaths across three U.S. medical examiner offices found 47 definite or possible drownings—72.3% in bathtubs—yet classic drowning signs appeared in just 58.3% of definite cases.
+- **Primary Surveillance Source:** [Cihan et al., Epilepsia (2018) · PMID 30146719](https://pubmed.ncbi.nlm.nih.gov/30146719/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1540,12 +1538,12 @@ Until every bargain-bin charger contains real galvanic isolation, geography is y
 | **Policy Benchmark** | Rodgers & Garland (2012), Inj Prev (PMID 22589363) · US 1980–2007 multivariable Poisson model of 1987/1991 hair-dryer immersion plugs: 96.6% fatality reduction (95% CI 90.8%–98.8%; remaining index 3.4/100; counterfactual ~280 deaths prevented) |
 | **Audit Boundary** | No scene forensic physician (airway water level unknown); no live ECG proving VF; older German apartment wiring lacked modern fault breaker yet met grandfathered local era rules; hair-dryer risk not linearly interchangeable with phones |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **WET-ENVIRONMENT AC ELECTROCUTION:** **19% lacked skin burns—100% in water** — In a German forensic series of 37 electrocution autopsies (mostly low-voltage AC), all 7 victims lacking external burn marks (19%) died in wet environments—6 in bathtubs—while verified defects caused 5 deaths.
+- **Primary Surveillance Source:** [Karger et al., Forensic Sci Int (2002) · PMID 12062943](https://pubmed.ncbi.nlm.nih.gov/12062943/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1609,12 +1607,12 @@ One survivor case proves biological possibility, not population odds—Parkinson
 | **Historical Context** | Fox et al. (1973), Br Med J (PMID 4686555 · PMC1588152; abstract scope): winter 1972 home surveys found deep temp <35.5°C in 10% of elderly studied (half a degree above modern <35.0°C hypothermia definition; not modern prevalence) |
 | **Audit Boundary** | Prose describes electrolytes as normal while Table 1 lists K⁺ 5.3 mEq/L (ULN 5.0); single N=1 case with no hypothalamic lesion or acute autonomic testing (Parkinson's role remains hypothesis); NHS hypothermia guidance page last reviewed Jun 9, 2023 (displayed overdue vs. CDC Aug 25, 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **INDOOR ACCIDENTAL HYPOTHERMIA:** **78% occurred indoors · 28.2% fatal** — Across 537 accidental hypothermia patients (<=35 °C) at 12 Japanese hospitals (2011–2016), 78% (418/537) cooled indoors—and indoor victims suffered 28.2% in-hospital mortality vs. 10.9% outdoors (adjusted OR 2.48).
+- **Primary Surveillance Source:** [Fujimoto et al., Ther Hypothermia Temp Manag (2020) · PMID 31329028](https://pubmed.ncbi.nlm.nih.gov/31329028/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -1679,12 +1677,12 @@ Prevention starts long before anything snaps, because ordinary prescription eyeg
 | **Historical Clinical Series** | Aldave et al. (2001), Ophthalmology 108:788–792 (PMID 11297499; abstract scope): 67 Wills Eye Hospital bungee-trauma patients (5 yrs, 1990s) — hyphema 42/67 (62.69%), commotio retinae 30/55 (54.55%; distinct denominator preserved), any surgery 21/67 (31.34%), plus open-globe injuries; overlapping categories, no user denominator |
 | **Audit Boundary** | Load, stance, bystanders, eyewear, and release mechanics unreported; rust was described, not mechanically proved causal; medication doses/schedules intentionally omitted; PDF copyright panel states CC BY 4.0 vs. XML CC BY 3.0 (discrepancy preserved) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ELASTIC-CORD BLUNT OCULAR TRAUMA:** **100% hyphema & 38% lens dislocation** — In a 10-year registry of 398 hospitalized eye contusions, elastic cords caused 5.8% (23 cases) yet inflicted 100% hyphema, 92% angle recession, 38% lens dislocation (vs. 13%), and 17% iridodialysis with worse vision.
+- **Primary Surveillance Source:** [Viestenz & Küchle, Clin Exp Ophthalmol (2002) · PMID 12121366](https://pubmed.ncbi.nlm.nih.gov/12121366/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1750,12 +1748,12 @@ If a heavy appliance ever does topple onto a child, switch instantly from hardwa
 | **U.S. Surveillance Benchmark** | Gottesman et al. (2009), Clin Pediatr (PMID 19414446; abstract scope): NEISS 1990–2007 (18 inclusive calendar yrs) estimated 264,200 pediatric furniture tip-over ED injuries (~14,677.8 ≈ 14,700/yr); TVs most common item; head/neck trauma prominent in young children |
 | **Audit Boundary** | Screen sizes, furniture types, climbing details, individual GCS, and long-term survivor testing unavailable; inconsistent age-table row totals excluded; neither study randomized anchoring; PDF p.307 states CC BY-NC (unversioned) vs. XML CC BY-NC 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **PEDIATRIC TV TIP-OVER HEAD TRAUMA:** **159,785 U.S. pediatric head/neck visits** — U.S. NEISS data (2000–2018) estimated 159,785 pediatric TV-related head and neck ED visits (mean age 4.11 yr, 61.3% boys); national cases peaked at 12,004 in 2009 before declining 72.1% by 2018.
+- **Primary Surveillance Source:** [Oleck et al., J Craniofac Surg (2021) · PMID 33606438](https://pubmed.ncbi.nlm.nih.gov/33606438/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -1822,12 +1820,12 @@ Because flesh often refuses to testify, survival belongs to prevention. OSHA 29 
 | **Instant-Death Histology Limit** | Kulvajtová M, Matěj R et al. (2026), Sci Rep (DOI 10.1038/s41598-026-35658-4 · PMID 41526665) · 21 rabbits (control, low-voltage, high-voltage) euthanized immediately: aside from direct skin contact burn, peripheral nerves, deep vessels, aorta & heart showed zero specific acute histological changes |
 | **Audit Boundary** | Equipment fault voltages (21 V / 220 V) measure environmental hazard, not transient current through the body; ventricular fibrillation and internal current paths without exit marks remain forensic inferences; Ep 1141 ASR once printed '201 volts' before repeating '21 volts' five times |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **WET LOW-VOLTAGE ELECTROCUTION:** **Water present in up to 52% of 104 fatal shocks** — Across 104 Western Australian electrocution deaths (1976–1990), young men exposed to low-voltage current in summer predominated, nearly half at work, and every victim suffered immediate lethal arrhythmia.
+- **Primary Surveillance Source:** [Fatovich DM, Med J Aust (1992) · PMID 1454003](https://pubmed.ncbi.nlm.nih.gov/1454003/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -1853,7 +1851,7 @@ Because flesh often refuses to testify, survival belongs to prevention. OSHA 29 
 
 Calling hydrofluoric acid a 'weak acid' is chemistry's deadliest euphemism. Strong acids like sulfuric or hydrochloric carry negative pKa values: on wet skin they dump all their protons immediately, char surface proteins, and accidentally build a coagulated barrier that slows deeper penetration. Hydrofluoric acid—hiding in quartz-wafer etchants and heavy-duty garage rust removers—has a pKa of 3.17. On slightly acidic skin it refuses to dissociate, staying zipped up as tiny, neutral, fat-soluble HF molecules that glide straight through intact stratum corneum like a Trojan horse without raising a single blister. The ambush triggers inside deep tissue at pH 7.4, where body chemistry violently forces a 17,000-to-1 split into free fluoride ions (F⁻) right beside nerves and blood vessels.
 
-In Ep 2047's toxicology vignette (Case B), a 32-year-old semiconductor technician arrives 45 minutes after a pinhole nitrile-glove tear exposes three right fingertip pads—barely 1.5% of his body surface area—to 50% aqueous HF. His fingers look merely pale, without blisters or charring. Yet he screams in 10-out-of-10 throbbing agony untouched by IV fentanyl, feels perioral numbness, and curls into rigid carpopedal spasms. Moments later his ECG monitor blares: a QTc stretched to 548 milliseconds firing polymorphic ventricular salvos on the brink of ventricular fibrillation.
+To trace the clinical cascade step by step, Ep 2047 walks through an illustrative teaching vignette (Case B—not a single published patient record): a 32-year-old semiconductor technician arrives 45 minutes after a pinhole nitrile-glove tear exposes three right fingertip pads—barely 1.5% of his body surface area—to 50% aqueous HF. His fingers look merely pale, without blisters or charring. Yet he screams in 10-out-of-10 throbbing agony untouched by IV fentanyl, feels perioral numbness, and curls into rigid carpopedal spasms. Moments later his ECG monitor blares: a QTc stretched to 548 milliseconds firing polymorphic ventricular salvos on the brink of ventricular fibrillation.
 
 ### Turning Blood Calcium Into Stone—and Locking the 1.36-Å Vault
 
@@ -1863,7 +1861,7 @@ Zoom to 1.36 Ångströms and the exact same ion—radius 1.33 Å, an atomic twin
 
 ### Decoy Calcium, Zero Pain, and the Salt That Kills Hands
 
-Opioids fail HF burns because they calm brain receptors while calcium-starved fingertip nerves keep firing locally. Only decoy calcium fixes the source—and 0/10 pain is the true endpoint proving every free F⁻ ion is neutralized into inert CaF₂. Rescue starts with copious water lavage and 2.5% calcium gluconate gel inside a loose surgical glove (bedside recipe: 3.5 g calcium gluconate powder or 35 mL 10% solution mixed into 100–115 g sterile water-soluble lubricant). Never inject bulky fluid subcutaneously into rigid fingertip pads, which triggers digital compartment syndrome and necrosis; refractory digital burns use slow intra-arterial calcium gluconate (10 mL of 10% in 40 mL D5W over 4 hours via radial or brachial artery) across the hand's own capillaries.
+Opioids fail HF burns because they calm brain receptors while calcium-starved fingertip nerves keep firing locally. Only decoy calcium fixes the source—and 0/10 pain is the true endpoint proving every free F⁻ ion is neutralized into inert CaF₂. Rescue starts with copious water lavage and 2.5% calcium gluconate gel sealed inside a loose nitrile or surgical glove (when commercial gel is unavailable, clinicians compound an equivalent ~2.5% topical gel by blending calcium gluconate powder or 10% IV solution into sterile water-soluble surgical jelly). Never inject bulky fluid subcutaneously into rigid fingertip pads, which triggers digital compartment syndrome and necrosis; refractory digital burns use slow intra-arterial calcium gluconate (10 mL of 10% in 40 mL D5W over 4 hours via radial or brachial artery) across the hand's own capillaries.
 
 Systemically, Case B received 30 mL (3.0 g / 13.95 mEq) of 10% IV calcium gluconate over 10 minutes, 2.0 g IV magnesium sulfate, and insulin/dextrose plus isotonic sodium bicarbonate—dropping potassium to 4.4 mmol/L while alkalinizing urine to pH 7.5–8.0 to ion-trap F⁻. One ironclad rule saves limbs: NEVER inject calcium chloride (CaCl₂) subcutaneously or intra-arterially—its triple osmolality shreds vessel walls into gangrene, restricting CaCl₂ strictly to central lines during arrest. Within 25 minutes, Case B's ionized calcium reached 1.18 mmol/L and QTc fell to 426 ms; by hour 3 pain hit 0/10, and he went home at 48 hours with all five fingers intact.
 
@@ -1886,18 +1884,17 @@ Systemically, Case B received 30 mL (3.0 g / 13.95 mEq) of 10% IV calcium glucon
 
 | Field | Verified Record |
 | --- | --- |
-| **Emergency HF Vignette (Case B)** | 32-yr semiconductor tech, nitrile pinhole → 50% HF on 3 fingertip pads (~1.5% BSA), pale unblistered skin, 10/10 fentanyl-refractory pain, perioral tingling, carpopedal spasms; QTc 548 ms, iCa²⁺ 0.68 mmol/L, Mg²⁺ 1.1 mg/dL, K⁺ 5.9 mmol/L → IV Ca-gluconate 3 g + MgSO₄ 2 g + insulin/dextrose/bicarb (urine pH 7.5–8.0) + radial-artery Ca-gluconate (10 mL 10% in 40 mL D5W / 4 h) → 25 min iCa²⁺ 1.18, QTc 426 ms; 3 h pain 0/10; home 48 h intact |
-| **Gray-Top Tube Vignette (Case A)** | 61-yr CMML patient (WBC 96,000/µL, ~28 mg/dL/h room-temp glycolysis): 2.5 h SST = 34 mg/dL (104 − 70), 90 min NaF gray-top = 61 mg/dL (step-9 enolase lag), bedside fingerstick & chilled citrate-NaF-EDTA (Terumo US Patent 4,780,419, pH 5.3–5.9 freezing step-1 hexokinase) = 104 mg/dL |
+| **Fluoride Precipitation & Tube Chemistry** | Free F⁻ binds Ca²⁺ into insoluble CaF₂ (Ksp = 3.9 × 10⁻¹¹) and depletes Mg²⁺, driving QTc prolongation and polymorphic VT even from <2% BSA high-concentration HF burns; NaF gray-top tubes inhibit step-9 enolase (slow glycolysis lag), whereas chilled citrate-NaF-EDTA tubes (Terumo US Patent 4,780,419, pH 5.3–5.9) block step-1 hexokinase immediately |
 | **1.36-Å Enolase Lock** | Qin J, Chai G, Brewer JM, Lovelace LL & Lebioda L (2006), Biochemistry 45(3):793–800 (PMID 16411755 · PDB 2AKZ, 1.36 Å) · Human ENO2 quaternary dead-end complex: Mg440 + Mg441 + bridging F444 (1.92/1.97 Å) + terminal F445 (2.10 Å) + PO₄442 locking Ser39 loop (explaining Warburg & Christian 1942) |
 | **Drug-Fluoride Bone Mimicry** | Voriconazole (Pfizer US Patents 5,278,175 & 5,567,817; 16.3% F; 400 mg/d = 65.3 mg/d F): cleaved 5-fluoropyrimidine elevates plasma F⁻ >15–35 µmol/L (ref 1–4); isosteric 1.33 Å F⁻ replaces 1.33 Å OH⁻ in hydroxyapatite → painful fluorapatite periostitis (ALP 300–800 U/L) despite normal drug troughs (1.5–4.0 µg/mL) |
-| **Audit Boundary** | Cases A & B are structured clinical teaching vignettes from Ep 2047 anchored to verified PDB 2AKZ crystallography and US patents (not named single journal case reports); Ep 2047 ASR slip '2.68' at 19:47 audited against confirmed 0.68 mmol/L iCa²⁺ at 53:40 |
+| **Audit Boundary** | Cases A (CMML glycolysis) and B (32-yr HF fingertip burn) in prose are explicitly illustrative clinical teaching vignettes from Ep 2047 anchored to verified PDB 2AKZ crystallography and US patents—not named single journal case reports; Ep 2047 ASR slip '2.68' at 19:47 audited against 0.68 mmol/L iCa²⁺ at 53:40 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **FINGERTIP HYDROFLUORIC ACID BURNS:** **229 hand burns <=1% TBSA · 19-h median delay** — In a 2008–2020 cohort of 229 hand hydrofluoric acid burns (<=1% TBSA, 206 men, mostly distal fingers), 36 needed surgery and 83 had scar sequelae, with prehospital delay driving surgery risk (OR 43.0).
+- **Primary Surveillance Source:** [Zhang et al., Chin J Burns Wounds (2022) · PMID 35220704](https://pubmed.ncbi.nlm.nih.gov/35220704/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
 
 ### Primary Sources & Companion Links
 
@@ -1920,7 +1917,7 @@ Systemically, Case B received 30 mL (3.0 g / 13.95 mEq) of 10% IV calcium glucon
 
 ### Two Machines, One Blood Draw, and a 24-Millimole Lie
 
-At 2:18 a.m. in Ep 2053's resuscitation vignette, a 44-year-old heavy-equipment diesel mechanic found depressed in his garage 10 hours earlier rolls in hovering at the airway cliff: Glasgow Coma Scale 9, afebrile at 36.6°C, blood pressure a deceptively steady 136/82 mmHg (heart rate 112), and lungs heaving in deep Kussmaul breaths at 34 per minute to blow off acid. Five minutes after simultaneous draws, the bedside arterial blood-gas (ABG) cartridge prints a nightmare: pH 7.03, pCO₂ 19 mmHg, bicarbonate 5 mEq/L (Winter's formula predicts 13.5–17.5 mmHg), and whole-blood lactate 26.4 mmol/L—a figure that usually sends teams chasing dead bowel or terminal septic shock. Twenty-two minutes later, the core lab reports plasma lactate from that exact same blood draw: 2.2 mmol/L.
+To illustrate how two calibrated hospital analyzers can disagree by more than 20 mmol/L on the same blood draw, Ep 2053 opens with an illustrative bedside teaching vignette (not a single published patient record): at 2:18 a.m., a 44-year-old heavy-equipment diesel mechanic found depressed in his garage 10 hours earlier rolls in hovering at the airway cliff: Glasgow Coma Scale 9, afebrile at 36.6°C, blood pressure a deceptively steady 136/82 mmHg (heart rate 112), and lungs heaving in deep Kussmaul breaths at 34 per minute to blow off acid. Five minutes after simultaneous draws, the bedside arterial blood-gas (ABG) cartridge prints a nightmare: pH 7.03, pCO₂ 19 mmHg, bicarbonate 5 mEq/L (Winter's formula predicts 13.5–17.5 mmHg), and whole-blood lactate 26.4 mmol/L—a figure that usually sends teams chasing dead bowel or terminal septic shock. Twenty-two minutes later, the core lab reports plasma lactate from that exact same blood draw: 2.2 mmol/L.
 
 Neither machine broke; both obeyed molecular geometry. Bedside ABG cartridges use an amperometric electrode coated with bacterial L-lactate oxidase (LOX), whose permissive active pocket oxidizes lactate into hydrogen peroxide at +0.7 V—and gets completely fooled by glycolate (MW 75.04 Da), ethylene glycol antifreeze's primary acid metabolite, which mirrors L-lactate (MW 89.07 Da) except missing one bulky C2 methyl group. Central core analyzers instead rely on strict mammalian L-lactate dehydrogenase (LDH, reading 340 nm NADH absorbance), whose tight hydrophobic pocket demands that methyl group and ignores glycolate entirely. Subtract the two—26.4 minus 2.2—and a +24.2 mmol/L lactate gap catches ethylene glycol in 22 minutes, beating forensic chromatography by 14 hours.
 
@@ -1955,18 +1952,17 @@ Two ICU dosing traps remain: CYP2E1 auto-induction (PDB 3E4E) slashes fomepizole
 
 | Field | Verified Record |
 | --- | --- |
-| **Resuscitation Vignette & Lactate Gap** | 44-yr diesel mechanic (~10 h post-ingestion), GCS 9, Kussmaul 34/min, BP 136/82, HR 112, temp 36.6°C; ABG pH 7.03, pCO₂ 19, HCO₃⁻ 5; bedside LOX ABG lactate 26.4 mmol/L vs core-lab LDH plasma lactate 2.2 mmol/L → +24.2 mmol/L lactate gap in 22 min |
-| **Gaps vs. 14-Hour Forensic GC-FID** | Freezing-point osmolality 329 vs calc 298 → +31 mOsm/kg osmolal gap (~192 mg/dL est.), AG 31 mEq/L, Cr 1.9 mg/dL, iCa²⁺ 0.89 mmol/L; 14-h external GC-FID confirmed 198 mg/dL ethylene glycol & 21.8 mmol/L glycolate; post-6-h HD lactate gap +0.3, osmolal gap +2, pH 7.39, GCS 15 |
+| **Lactate-Gap & EXTRIP Mechanics** | Glycolic acid (1 missing CH₃ group vs. lactate) cross-reacts on bedside lactate-oxidase (LOX) blood-gas analyzers while core-lab lactate dehydrogenase (LDH) assays read true lactate—producing a rapid diagnostic lactate gap hours before GC-FID confirmation; EXTRIP hemodialysis triggers include pH <7.15, glycolate >8–12 mmol/L, or AKI |
 | **META Trial & Orphan Drug Record** | Brent J et al., META Study Group (1999), NEJM (DOI 10.1056/NEJM199903183401102 · PMID 10080812); 1983 Orphan Drug Act (PL 97-414); FDA Antizol (fomepizole) approval Dec 4, 1997 (NDA 020696); purity process US Patent 7,553,863 (free of hepatotoxic unsubstituted pyrazole); melts at 25°C (77°F) |
 | **2.20-Å ADH1B & CYP2E1 Structures** | PDB 1DEH (Davis GJ et al. 1996, J Biol Chem 271:17057–17061 · PMID 8663387; 2.20 Å): 4-substituted pyrazole bridges Zn376 (N1 2.12 Å) & NAD⁺ C4N (N2 1.78 Å), 4-methyl in Phe93/Leu116 (Ki ~0.1 µM); PDB 3E4E (CYP2E1): hour-48 auto-induction cuts fomepizole t½ from 15 h to 1.5–3 h |
-| **Audit Boundary** | 44-yr mechanic case is Ep 2053's structured bedside teaching case anchored to META 1999, EXTRIP dialysis thresholds (pH <7.15, glycolate >8–12 mmol/L, AKI), and verified PDB 1DEH/3E4E coordinates; note 1DEH uses 4-iodopyrazole as a heavy-atom structural isostere for 4-methylpyrazole |
+| **Audit Boundary** | The 44-year-old mechanic timeline in prose is an illustrative bedside teaching vignette from Ep 2053 anchored to META 1999 (PMID 10080812), EXTRIP dialysis thresholds, and verified PDB 1DEH/3E4E coordinates (not a named single patient case report); PDB 1DEH uses 4-iodopyrazole as a structural isostere for 4-methylpyrazole |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **ETHYLENE GLYCOL ANTIFREEZE POISONING:** **45,097 U.S. exposures · 154 deaths (2006–2013)** — Across 45,097 U.S. National Poison Data System ethylene glycol cases, major toxicity and deaths skewed toward older men and rural areas, while adding bittering agents failed to cut exposure counts or severity.
+- **Primary Surveillance Source:** [Jobson et al., PLoS One (2015) · PMID 26566024](https://pubmed.ncbi.nlm.nih.gov/26566024/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2037,12 +2033,12 @@ The physics requires zero conspiracy. Rotary mower blades do not snip grass like
 | **National Surveillance Scale** | Harris et al. (2018), Am J Emerg Med (PMID 29395756) · NEISS 2005–2015 (11 inclusive yrs): 934,394 estimated U.S. ED lawnmower visits (~84,944.9/yr; abstract prints 84,944); no mowing-hours denominator |
 | **Projectile Share & Boundaries** | Ejected wood/metal/glass projectiles = 3%–17% of mower injuries (blade tips >200 mph); case report notes NO mower model, NO guard defect, NO wire origin, and NO claim of operator negligence |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **LAWNMOWER EJECTED-PROJECTILE TRAUMA:** **120,613 U.S. eye injuries (2004–2023) · 77% debris** — U.S. NEISS surveillance (2004–2023) tracked 120,613 lawnmower eye injuries—99% at home, 82% male, and 77% from ejected projectiles, with eye protection documented in only 2% and bystanders hospitalized more often.
+- **Primary Surveillance Source:** [Stange & Jennissen, Am J Ophthalmol (2025) · PMID 40349815](https://pubmed.ncbi.nlm.nih.gov/40349815/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -2112,12 +2108,12 @@ If the barrier fails and a hand is physically trapped, call emergency services i
 | **Historical Context & Typo Audit** | Borschel et al. (2003), J Trauma (PMID 12855892) · 9 children, 14 treadmill injuries (1.56/child), 2/9 (22.2%) needed operations; Zhang text misprinted 9/46 as 9.6% instead of 19.6% |
 | **Verified Prevention Authorities** | ACCC, NSW Government, UK HSE & NHS (verified Nov 20, 2026): locked-door or second-adult active separation, unplug + remove key when idle, zero DIY retrofits, zero ice/butter, urgent clinical burn review |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PEDIATRIC TREADMILL FRICTION BURNS:** **Only 50.8% regained full hand function (n=63)** — In a 10-year children's hospital cohort (63 treadmill burns, mean age 3.3 yrs), presentation averaged 16.6 days post-injury, 21 patients required 28 operations, and only 55.6% recovered full range of motion.
+- **Primary Surveillance Source:** [Marchalik et al., Plast Reconstr Surg Glob Open (2018) · PMID 30656122](https://pubmed.ncbi.nlm.nih.gov/30656122/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2184,12 +2180,12 @@ If exposure strikes, protect rescuers from barehanded contact, brush dry powder 
 | **Dublin Audit & Drift** | Alam et al. (2007), J Burns Wounds (PMID 18091981 · PMC2064966, 1996–2005): 46/2,118 burn admissions (2.17%); 38 surgical, 4 conservative, 4 unknown (82.6% all / 90.5% known vs prose “all but four”); 33 work, 6 DIY, 7 unknown (71.7% / 84.6% vs abstract “87% / 13%”) |
 | **Guidance Override** | Despite a stray mention of weak/muriatic acid neutralization in Zahoor’s text, official NHS chemical-burn guidance strictly forbids acids, solvents, or creams due to exothermic thermal injury |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+- **WET CEMENT ALKALINE BURNS:** **95% male · 1-day to 5-week treatment delays** — Across 52,219 U.S. National Burn Repository admissions (44 cement burns, 0.08%; mean 6% TBSA, 8-day stay) and 109 literature cases, working-age men predominated with 1.5–4 hour exposures and 2–7 week healing.
+- **Primary Surveillance Source:** [Chung et al., J Burn Care Res (2007) · PMID 17925652](https://pubmed.ncbi.nlm.nih.gov/17925652/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2258,12 +2254,12 @@ That volatility is why the NIOSH hierarchy of controls puts personal protective 
 | **Texas Poison Audit** | Forrester MB (2012), Int J Occup Med Environ Health (10.2478/S13382-012-0052-4) · 409 work-related HF calls (2000–2010): 211 non-serious (42 unfollowed), 194 serious (66 unfollowed; 2 deaths), 4 unrelated; 437 overlapping routes across 409 patients |
 | **Audit Boundary** | Factory failure mechanism and scene PPE unreported; single-case concurrent care cannot isolate surgery alone as a universal mortality cure; voluntary poison calls lack exposed-worker denominators |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+- **SYSTEMIC HYDROFLUORIC ACID TOXICITY:** **60.0% ionized vs 7.3% total hypocalcemia (n=316)** — Across 316 hospitalized hydrofluoric acid burn patients (2004–2016; 39 severe/fatal), ionized calcium detected hypocalcemia far more often than total calcium (42/70 vs 23/316), and 27 developed ECG abnormalities.
+- **Primary Surveillance Source:** [Tian et al., Chin J Burns (2018) · PMID 29804425](https://pubmed.ncbi.nlm.nih.gov/29804425/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2332,12 +2328,11 @@ When entanglement still happens, emergency protocols from Gloucestershire Hospit
 | **Clinical Survivor Cohort** | Singh et al. (2017), Chin J Traumatol (PMID 28336419 · PMC5392724) · 76 northern India scarf injuries: 35 (46.1%) spoke wheels, 22 (28.9%) belt machines; 41 minor, 12 major soft-tissue/head, 14 fractures, 6 mangled/amputated, 3 deaths (3.9%) |
 | **Audit Boundaries** | Case 1 guard presence/task unreported (strictly 'tractor axle,' not assumed PTO); Singh 35 spoke-wheel injuries and 35 admissions are unlinked table counts; hospital cohorts lack exposed population denominators |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ROTATING DRIVELINE & PTO ENTANGLEMENT:** **674 documented farm driveline cases (1970–2003)** — Purdue's 1970–2003 registry of 674 agricultural PTO and driveline entanglement injuries and fatalities peaked in fall, struck ages 11–15 most frequently, and most often involved augers, elevators, or conveyors.
+- **Primary Surveillance Source:** [Beer & Field, J Agromedicine (2005) · PMID 16537312](https://pubmed.ncbi.nlm.nih.gov/16537312/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 
 ### Primary Sources & Companion Links
 
@@ -2406,12 +2401,12 @@ When skin lumps, hand inflammation, or work-tied nasal symptoms appear, bring cl
 | **Negative Screens & IgE** | Standard patch test (with epoxy series) & inhalation panels IP6/IP7 negative; total serum IgE rose 325 → 435 units (+110 / ~33.8%, assay/ref unreported; epoxy-specific IgE not tested); SIC declined (travel + symptom fear); migration & cross-route sensitization unproven |
 | **Allergy Series (2015)** | Aalto-Korte et al. (2015, Contact Dermatitis, PMID 26230376, abstract only): 209 confirmed epoxy allergy cases—41/209 (19.6%) painters, 19/209 (9.1%) floor layers (cohort share, NOT workforce risk); ~82% DGEBA+ (~18% non-DGEBA); hand/arm 69% & face 60% (overlap = 129%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **EPOXY RESIN AIRWAY SENSITIZATION:** **13% confirmed by inhalation challenge (15/113)** — Among 113 symptomatic workers challenged with epoxy systems (1997–2018), 15 (13%) had confirmed occupational asthma after a median 10-year exposure, 12 with late-type reactions and just 2 with contact dermatitis.
+- **Primary Surveillance Source:** [Suojalehto et al., J Allergy Clin Immunol Pract (2019) · PMID 30075342](https://pubmed.ncbi.nlm.nih.gov/30075342/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -2480,12 +2475,12 @@ If a snag happens at work or during weekend DIY, NHS finger-injury guidance sets
 | **Landmark Series (1981)** | Urbaniak JR, Evans JP & Bright DS (1981, J Hand Surg Am, PMID 7204914, abstract only): 9 successfully revascularized of 24 acute ring avulsions reviewed (9/24 = 3/8 = 37.5%)—attempted-surgery denominator missing (NOT modern salvage odds); established Urbaniak Classes I–III |
 | **Prevention & First Aid** | UK HSE (Nov 2024 / May 2026): jewelry removal + machine guarding, maintenance, training, reporting & emergency plans; NHS (Nov 2025): emergency care for blue/numb/angled digit or visible bone; zero self-driving, DIY ring pulling, ice/heat, or home pulse-ox clearance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **CIRCUMFERENTIAL RING AVULSION:** **79.5% replant survival across 127 degloved digits** — In a systematic review of 127 replanted ring-avulsion digits, survival jumped from 51.9% with 1 repaired vein to 87% with 2 or more (P < 0.001), while secondary surgeries reduced mean active motion from 221° to 152°.
+- **Primary Surveillance Source:** [Bonastre Juliá et al., Ann Plast Surg (2020) · PMID 33170583](https://pubmed.ncbi.nlm.nih.gov/33170583/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2550,12 +2545,12 @@ SA Health’s aquarium coral guidance cuts through the guesswork. Zoanthids can 
 | **Retail Trade Study** | Deeds et al. (2011), PLoS One (PMID 21483745 · PMC3070722) · Initial blind search 1/7 (14.29%) + visually targeted search 3/8 (37.5%) = 4/15 (26.67%) selected colony fraction (NOT random market prevalence); 16 genetic specimens incl. separate Virginia case (10 dual-marker, 6 single-marker) |
 | **Mechanism & Guidance** | Artigas & Gadsby (2003 abstract): palytoxin converts Na⁺/K⁺-ATPase into an open ion channel (literature mechanism, not measured in patient); SA Health undated coral guidance (checked Nov 21, 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **AQUARIUM PALYTOXIN AEROSOL EXPOSURE:** **171 U.S. poison-center cases · 10 ICU admissions** — U.S. National Poison Data System records (2000–2014) logged 171 inhalational and dermal palytoxin exposures, mostly at home, with 10 patients requiring intensive care admission and no fatalities.
+- **Primary Surveillance Source:** [Murphy & Charlton, Environ Toxicol Pharmacol (2017) · PMID 28843098](https://pubmed.ncbi.nlm.nih.gov/28843098/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -2620,12 +2615,12 @@ That puts prevention squarely on engineering under UK HSE (January 2025) and NIO
 | **Denominator Correction** | 23/31 = 74.19% (~74.2%) of clean-lung welders had positive brain MRIs; discussion cited 23/86 = 26.74% (~26.7% share of MRI+ group)—never confuse those denominators; cross-sectional, no air ppm data, mixed fumes & source unit inconsistencies |
 | **Hierarchy of Controls** | UK HSE (Jan 2025) & NIOSH (July 2026): (1) avoid/reduce fume, (2) local exhaust ventilation (LEV) source capture overcoming thermal plume buoyancy, (3) fit-tested rated respiratory PPE last |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **WELDING MANGANESE NEUROTOXICITY:** **886 U.S. welders followed up to 9.9 years** — Across 1,492 specialist exams in 886 U.S. welders (398 followed up to 9.9 yrs), motor scores worsened +0.24 UPDRS3/yr per mg Mn/m3-yr, driving bradykinesia and rigidity most sharply in confined-space welding.
+- **Primary Surveillance Source:** [Racette et al., Neurology (2017) · PMID 28031394](https://pubmed.ncbi.nlm.nih.gov/28031394/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 - **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -2694,12 +2689,12 @@ On sick days, housekeeping is over. If cough, fever, or breathlessness arrives�
 | **1980 Domestic Survey** | Burge et al. (1980), Appl Environ Microbiol (PMID 7377779 · PMC291430) · 145 samples from 110 devices (table counts 58+53 / 57+53); thermophilic bacteria 72% furnace vs 43% console (29 pp gap, ratio 1.674 water ecology only); air rarely matched evaporative tanks |
 | **Evidentiary Caveats** | Provocation proved device-associated causation, not purified single-antigen M. gordonae isolation; T. asahii antibody reflected sensitization only; long-term post-discharge follow-up duration unstated |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **ULTRASONIC HUMIDIFIER LUNG:** **88.9% CT ground-glass · 37.3% BAL lymphocytes** — In a 2012–2018 series of 18 ultrasonic humidifier lung patients (mean age 67.3 yrs), 50.0% showed mosaic CT attenuation while WBC and CRP ran higher and BAL lymphocytes far lower than summer-type HP (37.3% vs 69.0%).
+- **Primary Surveillance Source:** [Sakamoto et al., Respir Med (2020) · PMID 33096316](https://pubmed.ncbi.nlm.nih.gov/33096316/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2767,12 +2762,12 @@ Second, walking out of a hospital feeling normal does not equal occupational cle
 | **Heart & Treatment** | Echocardiogram found patent foramen ovale (modality, shunt grade & bubble transit unspecified); 2 emergent hyperbaric sessions -> symptom resolution & discharge; advised to avoid pressurized tank pending specialist review (no long-term clearance/recurrence data) |
 | **Autopsy PFO Baseline** | Hagen et al. (1984), Mayo Clin Proc (PMID 6694427, indexed abstract only) · 263/965 normal autopsy hearts patent (27.3%; 702 sealed; ~1 in 3.7 ratio) — anatomical prevalence only, NOT occupational illness odds |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **NEUROLOGICAL DECOMPRESSION SICKNESS:** **Right-to-left shunt in 62.6% of neuro DCS (OR 3.83)** — A meta-analysis of 1,830 divers (954 neurological DCS, 876 controls) found right-to-left shunts in 62.6% vs 27.3% (OR 3.83), climbing to OR 4.96 for cerebral DCS and OR 4.98 for high-grade shunts.
+- **Primary Surveillance Source:** [Peppas et al., Healthcare (Basel) (2023) · PMID 37239692](https://pubmed.ncbi.nlm.nih.gov/37239692/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2841,12 +2836,12 @@ Following FDA immediate-assessment guidance—never inventing a wait-and-see aft
 | **Freiburg Cohort (2023)** | Farassat N et al. (2023), Int Ophthalmol (PMID 36670265 · PMC10313552, main text): 13-yr tertiary archive (2007–2020); 8/12 suspected confirmed = 66.67% (clinic selection rate, NOT population risk); 8 children = 11 eyes (3 bilateral, 5 unilateral—paired eyes non-independent); 7 kids/10 eyes followed, 1 lost |
 | **Steroid Mirage** | 4/5 (80%) steroid-treated eyes vs 1/5 (20%) untreated improved acuity (non-random, correlated, small n) → interaction p = 0.37 (absence of proof ≠ proof of equivalence); confirmed long-term coexistence of good chart acuity with scotomas & OCT scars |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HANDHELD LASER PHOTIC MACULOPATHY:** **159 UK retinal burn cases · 36% moderate, 17% severe** — A UK ophthalmologist survey logged 159 handheld laser retinal injuries—85% male, 80% under age 20, and mostly bought online—leaving 36% with moderate (6/18–6/60) and 17% with severe (<6/60) vision loss.
+- **Primary Surveillance Source:** [Linton et al., Eye (Lond) (2019) · PMID 30546136](https://pubmed.ncbi.nlm.nih.gov/30546136/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2915,12 +2910,12 @@ Out in the garage, Canadian Centre for Occupational Health and Safety (CCOHS) gu
 | **Durability & Necrosis** | 3/8 patients re-occluded (37.5% descriptive cohort fraction—NOT universal failure forecast or hand-level rate); group VAS pain 7 → 1.3 (−5.7 pts, NO non-surgical control); 2 patients needed limited fingertip amputations/debridements |
 | **Printed Contradictions** | Şahin Abstract/Discussion cite 3 revisions vs Results describing 2 re-operations + 1 asymptomatic non-operated occlusion; late recurrence dated 19 mo in Results vs 16 mo in Discussion—separating patency, recurrence, symptoms & function |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HYPOTHENAR HAMMER ULNAR ANEURYSM:** **aOR 17.04 from daily palm hammering (71 cases)** — In a multicenter study of 71 hypothenar hammer syndrome cases vs 105 matched controls, daily palm hammering (aOR 17.04), daily palm pressure (aOR 4.96), and daily vibrating tools (aOR 3.41) sharply raised risk.
+- **Primary Surveillance Source:** [Scharnbacher et al., Am J Ind Med (2013) · PMID 24038322](https://pubmed.ncbi.nlm.nih.gov/24038322/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -2989,12 +2984,12 @@ Back on the factory floor, prevention starts upstream with qualified source cont
 | **2025 Cohort Math** | Jouanjan et al. (2025), Chest (PMID 40609857 · PMC12831088) · 2002–2022: 1,234 BeLPTs across 431 people (~2.86/person—NOT 1,234 workers). Among 210 granulomatous patients: 87 (41.4%) CBD, 106 (50.5%) sarcoidosis, 17 (8.1%) inconclusive |
 | **Overlap & Bias Fences** | 2026’s 6 cases came from 2025’s 87 CBD patients (NOT independent replication); 41.4% is a specialist referral cohort (NOT workforce prevalence); repeated-BeLPT classification & re-testing negatives create verification bias (no independently validated accuracy) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **CHRONIC BERYLLIUM DISEASE:** **21,854 workers screened · 1.20% sensitized (BeLPT)** — Among 21,854 U.S. DOE workers screened (1998–2020), 262 (1.20%) were beryllium-sensitized, and accepted CBD claims among 177 interviewed sensitized workers climbed from 8.4% (<5 yrs) to 33.3% (>25 yrs).
+- **Primary Surveillance Source:** [Cloeren et al., Am J Ind Med (2022) · PMID 35833586](https://pubmed.ncbi.nlm.nih.gov/35833586/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3059,12 +3054,12 @@ Copenhagen’s chronic lung comorbidities and Yangzhou’s acid plume converge o
 | **Bayesian Math & Modality Context** | LUS Method 2 (B-lines and/or bilateral effusion): sens 80% (53/66), spec 84% (147/174; 27 false positives), PLR 5.18 -> pre-test odds 0.3793 x 5.18 = 1.965 post-test odds = 66.3% post-test probability (1/3 positive scans non-AHF in cohort with 52.5% COPD); same-day CXR (n=238) reached sens 68%, spec 91%, PLR 7.91, PPV 75% (conditional OR 2.07 vs. M1, 1.51 vs. M2). Proves B-lines measure physical lung density, NOT cardiac vs. toxic cause |
 | **ATSDR, MedlinePlus & OSHA Controls** | ATSDR Nitrogen Oxides MMG, NIH MedlinePlus (reviewed Jan 8, 2025) & US OSHA Nitric Acid (#627): immediate safe fresh-air egress (SCBA only in hot zones), water flush for liquid skin spills, 24–48 h medical observation across the 3–30 h latent window, acid-resistant enclosure/LEV, metal/organic segregation, fit-tested NIOSH gas/vapor or supplied-air respirators, and clinical follow-up for RADS or bronchiolitis obliterans |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
-- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+- **NITROGEN OXIDE INHALATION EDEMA:** **20% fatal · 5.0 cases per 100,000 workers/yr** — New York State surveillance of 20 acute nitrogen-oxide inhalation cases (silo filler's disease, mean age 31.5 yrs; 80% Sept–Oct) found 20% mortality (4/20), with only 1 victim using recommended ventilation.
+- **Primary Surveillance Source:** [Zwemer et al., Am Rev Respir Dis (1992) · PMID 1519842](https://pubmed.ncbi.nlm.nih.gov/1519842/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3131,12 +3126,12 @@ Below the neck, M. G. Curran and colleagues’ 2021 Trauma Case Reports series f
 | **Non-Dominant Arm & Cost Skew** | 2/2 (100%) upper-limb cuts struck the non-dominant stabilizing arm; 2/3 (66.7%) cut muscle/tendon and 2/3 fractured bone; guard status unrecorded in 5/6 combined charts (barring guard-prevalence extrapolation). Hospital costs totaled 143,447–149,674 EUR (6,332 + 6,982 + 130,133–136,360 EUR; 90.7%–91.1% from Pt 3’s secondary blast) |
 | **HSE HSG17, OPSS & OSHA Standards** | UK HSE HSG17 (Safety in the Use of Abrasive Wheels), UK OPSS Alerts PSA2/PSA5 (banning toothed wood-saw & chainsaw discs), and US OSHA 29 CFR 1910.215: locked guard, disc RPM >= spindle RPM, 3-yr resinoid expiry check, zero side-grinding on cut-off discs, clamped work, spark/fuel clearance, and ANSI Z87+ / EN 166 B visor over goggles |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **PORTABLE ANGLE GRINDER TRAUMA:** **82 of 742 acute hand ED visits (11.1%) in 1 yr** — In a prospective 1-year ED cohort (2016–2017), angle grinders caused 82 of 742 acute hand and forearm injuries—only 8 were occupational, 44% occurred in retirees, cases peaked 3–6 p.m., and mean severity hit MHISS 74.
+- **Primary Surveillance Source:** [Sozbilen et al., Hand Surg Rehabil (2018) · PMID 30078626](https://pubmed.ncbi.nlm.nih.gov/30078626/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3209,12 +3204,12 @@ The second trap kicks in when you actually DO feel a sharp prick in your throat 
 | **Surgical Finding** | Diagnostic laparoscopy: wire emerging through small bowel ~50 cm from ligament of Treitz inside 5-cm indurated zone + localized abscess; resected, discharged Day 3 |
 | **Population Context** | CDC MMWR (2012): 6 Providence cases after grilled meat; Baugh et al. (2016): 43 NEISS sampled cases → est. 1,698 US ED visits (95% CI 1,468–1,927) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **GRILL-BRUSH WIRE INGESTION:** **3,739 est. U.S. cases (2015–2023) vs. 1,632 prior** — Updated NEISS surveillance captured 85 raw cases representing 3,739 estimated U.S. grill-brush wire injuries in 2015–2023—more than doubling the 1,632 cases estimated in 2006–2014 (p = 0.01) despite warnings.
+- **Primary Surveillance Source:** [Coppola et al., Int J Pediatr Otorhinolaryngol (2026) · PMID 41825094](https://pubmed.ncbi.nlm.nih.gov/41825094/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 
@@ -3284,12 +3279,12 @@ Because scombroid masquerades so convincingly as IgE-mediated seafood anaphylaxi
 | **Regulatory & Traceback** | FDA CPG 540.525 histamine surveillance rules; contrasted with 2006 CDC Louisiana/Tennessee tuna traceback investigations |
 | **Clinical Distinction** | Intoxication (not permanent fish allergy); self-limited or responds to antihistamines, but airway/BP emergencies require full ER evaluation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **SCOMBROID HISTAMINE POISONING:** **35,142 est. U.S. cases/yr · 162 hospitalized** — Although U.S. outbreak surveillance captures only 28 scombroid clusters (108 cases) and 200 poison-center calls yearly, underdiagnosis-adjusted modeling estimates 35,142 annual illnesses and 162 hospitalizations.
+- **Primary Surveillance Source:** [Pennotti et al., Foodborne Pathog Dis (2013) · PMID 24093307](https://pubmed.ncbi.nlm.nih.gov/24093307/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3356,12 +3351,12 @@ Even worse is the DIY chemistry instinct—pouring vinegar, baking soda, or a th
 | **Clinical Support** | Rapid dyspnea within minutes; point-of-care lung ultrasound + noninvasive positive-pressure ventilation (NIPPV) rescue & observation |
 | **Population Signal** | Chang et al. (2020), CDC MMWR (PMC7188411): ~20.4% jump in US National Poison Data System cleaner/disinfectant calls over 37,822 baseline |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+- **HOUSEHOLD CHLORINE & CHLORAMINE GAS:** **85,104 U.S. poison calls (2015–2022) · 26 deaths** — U.S. poison-center calls for chlorine and chloramine gas climbed 61% from 8,385 in 2015 to 13,503 in 2022, with 84.9% occurring at home and causing 1,030 ward stays, 619 ICU admissions, and 26 deaths.
+- **Primary Surveillance Source:** [Atalla et al., Clin Toxicol (2024) · PMID 39263698](https://pubmed.ncbi.nlm.nih.gov/39263698/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3429,12 +3424,12 @@ In the ICU, rescuing this patient required central-line potassium replacement, i
 | **Hospital Rescue** | IV magnesium for rhythm stabilization, central-line potassium replacement, and mineralocorticoid receptor blockade (spironolactone) |
 | **Microbiome Caveat** | Individual susceptibility varies sharply with gut flora hydrolysis capacity, age, and concurrent potassium-wasting diuretics |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **LICORICE-INDUCED HYPOKALEMIA:** **24.2% hypokalemia across 389 Kampo patients** — In a Japanese hospital cohort of 389 patients on licorice-containing herbal remedies, 94 (24.2%) developed hypokalemia at 34 days (range 1–1,600), with diuretics or steroids nearly tripling risk (HR 2.74).
+- **Primary Surveillance Source:** [Shimada et al., BMJ Open (2017) · PMID 28619768](https://pubmed.ncbi.nlm.nih.gov/28619768/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -3498,12 +3493,12 @@ Phase 2 (roughly 24 to 72 hours post-ingestion) is where the floor drops out: bo
 | **Clinical Course** | Three-stage toxidrome: (1) early GI distress (<24 h), (2) bone-marrow/cardiac/multi-organ failure (24–72 h), (3) delayed alopecia & recovery in survivors |
 | **Treatment Reality** | No routine widely stocked antidote; large volume of distribution limits hemodialysis—early recognition & decontamination are decisive |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **AUTUMN CROCUS FORAGING POISONING:** **35% fatal across 74 accidental cases (26/74)** — Across a 20-year Slovenian series and literature review of 74 accidental Colchicum autumnale poisonings (95% mistaken for wild garlic), 35% died; early vomiting (<2 h) and elevated troponin I predicted lethal shock.
+- **Primary Surveillance Source:** [Razinger et al., Clin Toxicol (2021) · PMID 33156711](https://pubmed.ncbi.nlm.nih.gov/33156711/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -3567,12 +3562,12 @@ Put cooked rice and pasta in shallow containers inside the refrigerator promptly
 | **Synaptic Mechanism** | Botulinum protease cleaves SNARE vesicle-fusion proteins at neuromuscular junctions → descending cranial-nerve & respiratory flaccid paralysis |
 | **Prevention Anchor** | Refrigerate cooked starches within 2 h (rapid cooling); use calibrated USDA pressure canning (≥240°F / 116°C) for all low-acid home-canned foods |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **FOODBORNE BOTULISM OUTBREAKS:** **197 outbreaks (1920–2014) · 34% ventilated** — A global systematic review of 197 foodborne botulism outbreaks found a median 1-day onset, 70% point-source exposures, and a mean 34% of patients per cluster needing mechanical ventilation, led by toxin type A.
+- **Primary Surveillance Source:** [Fleck-Derderian et al., Clin Infect Dis (2017) · PMID 29293934](https://pubmed.ncbi.nlm.nih.gov/29293934/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -3639,12 +3634,12 @@ Both stories carry the same humbling reminder: your kitchen counter and your gut
 | **Microbial & Kinetic Cliff** | Saccharomyces/Candida & HiAlc Klebsiella pneumoniae fermentation overwhelms portal liver ~8 g/hr clearance capacity; confirmed via locked 24-h glucose challenge |
 | **Clinical Takeaway** | Both syndromes mimic social misconduct (overdrinking / closet drinking) when the actual mechanism sits inside mitochondrial and microbial enzymology |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **AUTO-BREWERY GUT FERMENTATION:** **20 confirmed patients in 17 global reports** — A PROSPERO-registered systematic review identified just 20 gut fermentation syndrome patients across 17 case reports worldwide, mainly driven by Saccharomyces, Candida, or Klebsiella after prior antibiotics.
+- **Primary Surveillance Source:** [Bayoumy et al., United European Gastroenterol J (2021) · PMID 33887125](https://pubmed.ncbi.nlm.nih.gov/33887125/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3709,12 +3704,12 @@ What DOES stack the odds against you is folk first aid. Current guidance from th
 | **Course & Literature** | Day 2 CT: enlarging abscess → sepsis + 4 d fever → 1 wk inpatient IV antibiotic optimization → laparoscopy couldn't spot buried stick → left lateral liver resection retrieved wooden toothpick → discharged POD 5; Steinbach et al. (2014): 136 selected cases across 116 papers (~1.17/paper, high publication bias) |
 | **Audit Boundary** | Exact lab reference ranges, absolute neutrophil count, sepsis shock BP numbers, repeat numeric CRP value/date, and long-term post-op CT not reported; no meal reconstructed |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **SWALLOWED WOODEN TOOTHPICKS:** **479 cases · 74.8% unaware · 5.0% fatal** — In the largest systematic review of 479 adult sharp-wood ingestions (92.5% toothpicks; 70.1% male), 74.8% never recalled swallowing one, CT detected just 54.7%, 87.5% perforated, 33.0% formed abscesses, and 5.0% died.
+- **Primary Surveillance Source:** [Chen et al., Gastroenterol Rep (2025) · PMID 40364971](https://pubmed.ncbi.nlm.nih.gov/40364971/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
+- **Country Demographic Context (South Korea — World Bank Open Data):** Pop. 51.7M (2025) · Life expectancy 83.63 yrs · Age >=65: 20.33% · Rural: 18.83% · Unintentional poisoning: 0.25 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3780,12 +3775,12 @@ Beware statistical shortcuts when reading older Boerhaave numbers. A 2007 retros
 | **Surgery & Recovery** | Emergency primary suture repair + chest drains + feeding jejunostomy; ICU extubated <24 h (SpO₂ 100%, BP 112/72, HR 98); Day 10 barium swallow leak-free; discharged Day 12; tube out Day 30; normal Day 60 |
 | **Audit Boundaries** | Original table prints WBC 15.09 with malformed units (preserved); no ABG/lactate/CRP/cultures or CK baseline reported; 2007 retrospective abstract (34 cases, 1991–2006) 17/22 (77.3%) swallow & 4/11 CT rates reflect denominator selection & older tech |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **BOERHAAVE ESOPHAGEAL RUPTURE:** **216 European cases · 40% delayed >24 h · 12% fatal** — Across 23 European tertiary centers (2019–2023), 216 Boerhaave syndrome patients (70% male, median age 62) saw 40% treated past 24 hours, a median 8-day ICU and 27-day hospital stay, and 12% 90-day mortality.
+- **Primary Surveillance Source:** [Hauge et al., Br J Surg (2025) · PMID 41324551](https://pubmed.ncbi.nlm.nih.gov/41324551/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3851,12 +3846,12 @@ If they lose consciousness, lower them safely and start CPR beginning with chest
 | **Historical 2006 Baseline** | 2006 forensic abstract (1993–2002, 44 food-asphyxia deaths: 1 infant, 43 adults): 22/44 (50%) in nursing homes (autopsy denominator, not resident risk); 27 neuro/psych history & 27 missing teeth (overlapping traits—do not sum to 54) |
 | **First-Aid & Caveats** | AHA 2025: alternate 5 back blows + 5 abdominal thrusts (chest thrusts if pregnant/unable to encircle), CPR compression-first if unresponsive; RCUK 2025: NO blind finger sweeps, mandatory post-thrust ER check; patent coronaries do not exclude arrhythmia, vagal arrest unproven |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **FOOD-CHOKING CARDIAC ARREST:** **1,106 FBAO arrests (1.1% OHCA) · 10.6% survival** — In 105,178 EMS-treated cardiac arrests (CanROC, 2005–2023), 1,106 (1.1%) stemmed from airway obstruction (median age 73; witnessed aOR 6.98), achieving 62.7% prehospital ROSC yet only 10.6% survival to discharge.
+- **Primary Surveillance Source:** [Dunne et al., Resuscitation (2026) · PMID 43044724](https://pubmed.ncbi.nlm.nih.gov/43044724/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -3866,28 +3861,30 @@ If they lose consciousness, lower them safely and start CPR beginning with chest
 - **Companion Audio:** [Ep 2607 Audio Stream — The Meal That Blocked the Airway (42:09)](https://drive.google.com/file/d/1Ocg7xXUcNNP71_SMpN2U5PLbMdbpmvie/view)
 - **Companion Audio (Google Drive):** [Stream Ep 2607 Audio](https://drive.google.com/file/d/1Ocg7xXUcNNP71_SMpN2U5PLbMdbpmvie/view)
 - **Direct 256 kbps .m4a Audio:** [Download / Stream .m4a](https://github.com/yorekms/deep-dive-podcasts/releases/download/v2026.11-characters-and-beyond/Ep2607_PREV_991_The_Meal_That_Blocked_the_Airway.m4a)
-## Chapter 50 (File № 117) — The Lemon-Water Pitcher, the 0.6 Serum Fakeout, and the Skeleton That Paid It Back
+## Chapter 50 (File № 117) — The Glaze in the Pitcher, the Serum-Tube Blind Spot, and the Skeleton That Pays It Back
 
-*How a centrifuge tossed 99.1% of a patient's lead into the biohazard bin—and why a charming low-fired ceramic pitcher filled with pH 2.4 citrus quietly wired heavy metal straight into bone.*
+*How traditional glazed ceramic ware poisoned a New York City family of five up to 53 µg/dL, why spinning serum discards >99% of blood lead, and why bone stores demand clinician-guided follow-up after chelation.*
 
 - **Part:** Part II · The Kitchen & Dining Table
 - **Companion Episode:** Ep 2041 (58:26, 9,468 spoken words)
-- **Looks Like:** A charming handcrafted lemon-water pitcher—and a reassuring 0.6 µg/dL urgent-care heavy-metal screen
-- **Actually Is:** pH 2.4 citrus leaching 42 mg/L lead into breakfast, hiding 99.1% inside red cells (68.4 µg/dL whole blood) and packing bone reservoirs
-- **Cause / Mechanism / Manner:** Chronic dietary inorganic lead (Pb²⁺) poisoning from acidic citrus stored in low-fired lead-glazed earthenware | Pb²⁺ (1.19 Å) displaces Zn²⁺ in erythrocyte ALAD using a relativistic 6s² hemidirected lone pair (halting heme synthesis and spiking neurotoxic δ-ALA), blocks P5N1 (causing basophilic stippling), substitutes for Ca²⁺ in bone hydroxyapatite, and disrupts developing pediatric NMDA synaptic pruning | Accidental (Domestic Kitchenware Poisoning)
-- **Avoidability:** 100% | **False Reassurance:** “My urgent-care blood lead came back 0.6 µg/dL—basically zero—and after 19 days of oral chelation it dropped to 19.2, so I'm completely cleared.”
+- **Looks Like:** Traditional glazed earthenware used daily for cooking, storing meals, and making coffee—plus a routine toddler screen of just 7 µg/dL
+- **Actually Is:** Imported lead-glazed ceramic ware reading 15.7 mg Pb/cm² by XRF linked to a family of five with blood lead 5–53 µg/dL (co-exposures unexcluded), hiding >99% inside red blood cells and bone
+- **Cause / Mechanism / Manner:** Chronic dietary inorganic lead (Pb²⁺) exposure linked to traditional glazed ceramic ware (CDC MMWR 2022 household investigation) | Pb²⁺ (1.19 Å) displaces Zn²⁺ in erythrocyte ALAD using a relativistic 6s² hemidirected lone pair (halting heme synthesis and spiking neurotoxic δ-ALA), blocks P5N1 (causing basophilic stippling), substitutes for Ca²⁺ in bone hydroxyapatite, and disrupts developing pediatric NMDA synaptic pruning | Accidental (Domestic Kitchenware Poisoning)
+- **Avoidability:** 100% | **False Reassurance:** “It’s traditional family cookware we’ve used for years—and a clear serum screen or a single end-of-chelation blood draw means the lead is gone.”
 
-### How an Urgent-Care Centrifuge Tossed 99.1% of the Crime Scene
+### Five Elevated Blood Draws, 15.7 mg/cm² of Glaze—and the Serum-Tube Blind Spot
 
-Imagine dropping to your knees with two weeks of wrenching abdominal 'painter's colic,' severe constipation, aching joints, and a suddenly paralyzed right wrist—only for urgent care to call back declaring your lead screen a squeaky-clean 0.6 µg/dL (adult background reference <3.5 µg/dL). Yet in Ep 2041's vignette of a 44-year-old stained-glass restorer and amateur ceramicist, his own mouth and microscope exposed the blunder: a blue-black Burtonian line of lead sulfide tattooed his lower gums (salivary lead meeting plaque bacterial H₂S), and pale red cells carried coarse purple basophilic stippling—clumped ribosomal RNA piling up after lead kicked magnesium out of the cleanup enzyme P5N1.
+In September 2017, routine pediatric screening in New York City flagged a three-year-old child with a blood lead level of 7 µg/dL—below the local health department’s 10 µg/dL home-inspection threshold at the time. A year later the child tested at 5 µg/dL, and the family declined an offered home inspection. As Hore, Alex-Oni, Bardhi, and Sedlar documented in the CDC’s Morbidity and Mortality Weekly Report (June 2022; MMWR 71(22):743–744, PMID 35653305), it took three more years before whole-household testing exposed the real footprint: in November 2020, retesting the child (5 µg/dL) alongside two adult siblings revealed levels of 17 and 53 µg/dL, followed swiftly by elevated whole-blood results in the mother (16 µg/dL) and father (37 µg/dL)—a family of five poisoned in the same kitchen.
 
-How did a lab miss lead tattooed onto a man's gums? By spinning a serum tube and dumping the red blood cells into the biohazard bin. In humans, 99.1% of circulating Pb²⁺ hides inside red cells bound to the heme enzyme ALAD (~0.06 pM affinity); testing clear serum scoops a swimming pool's surface and pronounces it fish-free. Proper whole-blood ICP-MS in a royal-blue K₂EDTA tube revealed 68.4 µg/dL (well past OSHA's 50 µg/dL removal cliff)—meaning at his 34% hematocrit, packed red cells held 199.4 µg/dL! Better twist: his studio tested clean. The culprit sat in his kitchen—an imported, low-fired, lead-glazed earthenware pitcher storing fresh pH 2.4 lemon water every morning for four months, leaching 42 mg/L of bioavailable lead straight into breakfast. Two clocks sealed the timeline: urinary δ-ALA (the GABA-mimicking acute neurotoxin driving gut spasms and radial wrist drop) hit 48.2 mg/g creatinine (ref <4.5), while fluorescent erythrocyte zinc protoporphyrin (ZPP—locked inside red cells for 120 days) blared at 185 µg/dL (ref <35).
+Risk-assessment interviews traced everyday cooking, meal storage, and coffee brewing to traditional glazed ceramic ware purchased in Mexico. Screened with a handheld Viken Detection X-ray fluorescence (XRF) analyzer, the glazed interior measured 15.7 mg of lead per cm²—a massive surface reservoir capable of leaching lead into hot or acidic foods and beverages such as coffee, citrus juice, tomatoes, and vinegar. Documentary boundary matters here: occupational exposures were ruled out for the adults, yet because the family declined an in-home inspection and did not submit Mexican spice samples (and the father performed home renovations), New York City DOHMH explicitly could not rule out contributing exposures from other household lead sources. Even so, once the family retired the glazed ceramic ware from food and drink use, every member’s blood lead dropped—falling to 2–21 µg/dL within 3–4 months and to 1–6 µg/dL after 14–16 months.
+
+That real-world household cluster pairs with one of clinical toxicology’s nastiest laboratory traps: ordering the wrong tube. In humans, more than 99% of circulating Pb²⁺ resides inside red blood cells tightly bound to the heme-synthesis enzyme ALAD (~0.06 pM affinity), where lead also displaces magnesium from pyrimidine 5′-nucleotidase (P5N1) and leaves coarse purple basophilic stippling on peripheral smears. Spinning a serum or plasma specimen dumps the red cells holding nearly the entire toxin load into the biohazard bin—producing deceptively tiny readings while poisoning progresses unchecked. Valid diagnosis always requires a whole-blood royal-blue-top K₂EDTA specimen analyzed by ICP-MS (often paired with erythrocyte zinc protoporphyrin, ZPP, as a 120-day exposure clock).
 
 ### Einstein's Umbrella Inside an Enzyme—and the Skeleton That Pays It Back
 
-Zoom to 2.50 Å inside ALAD (PDB 1QNV, Erskine & Cooper 2000, PMID 10739915; yeast Cys133/135/143 modeling human Cys122/124/132). Though Pb²⁺ (1.19 Å) is 60% larger than native Zn²⁺ (0.74 Å), lead outcompetes zinc 20-to-50-fold by clamping all three cysteine sulfurs onto one hemisphere (2.74, 2.82, and 2.84 Å). Driven by relativistic physics in lead's 82-proton nucleus, its unshared 6s² lone pair pops open across the empty hemisphere like an impenetrable electronic umbrella—physically blocking the second δ-ALA molecule from docking and halting heme synthesis.
+Zoom to 2.50 Å inside ALAD (PDB 1QNV, Erskine & Cooper 2000, PMID 10739915; yeast Cys133/135/143 modeling conserved human Cys122/124/132). Though Pb²⁺ (1.19 Å) is 60% larger than native Zn²⁺ (0.74 Å), lead outcompetes zinc 20-to-50-fold by clamping all three cysteine sulfurs onto one hemisphere (2.74, 2.82, and 2.84 Å). Driven by relativistic physics in lead’s 82-proton nucleus, its unshared 6s² lone pair pops open across the empty hemisphere like an impenetrable electronic umbrella—physically blocking the second δ-ALA molecule from docking, halting heme synthesis, and piling up neurotoxic δ-ALA.
 
-Modern chelation escaped brutal mid-century trade-offs—peanut-oil BAL injections capable of dragging neutral lead into the brain, and IV CaNa₂EDTA wasting 10–20× urinary zinc while risking cerebral edema—via Ernst Friedheim's 1953 carboxylate-leashed drug (US Patent 2,659,723) and Joseph Graziano's trials (US Patent 4,289,787; FDA oral succimer / Chemet approval Jan 30, 1991). Charged carboxylates confine succimer to extracellular water (Vd 0.2–0.3 L/kg), barring brain entry and slashing mineral loss below one-tenth of EDTA. After 19 days of oral succimer, blood lead fell from 68.4 to 19.2 µg/dL and colic vanished. Fourteen days later (day 33), with zero ongoing exposure, his blood lead snapped back to 41.8 µg/dL! Under Rabinowitz's three-compartment model, blood holds barely 2% of chronic adult lead while 90–95% impersonates calcium (1.00 Å) inside trabecular (half-life 1–2 yr) and cortical bone (10–30 yr). Empty the blood and the skeleton exponentially refills it (44.0 minus 24.8 times e to the −1.96 = 40.5 µg/dL predicted vs 41.8 observed)—demanding a 14–21 day wait before retesting and a second 19-day cycle before blood lead settled to 18.4 (month 3) and 11.2 µg/dL (month 6), ZPP normalized to 28, hemoglobin rose from 11.1 to 14.6 g/dL, and wrist strength returned to 5/5.
+Modern chelation escaped brutal mid-century trade-offs—peanut-oil BAL injections capable of dragging neutral lead into the brain, and IV CaNa₂EDTA wasting 10–20× urinary zinc while risking cerebral edema—via Ernst Friedheim’s 1953 carboxylate-leashed chelator (US Patent 2,659,723) and Joseph Graziano’s clinical development (US Patent 4,289,787; FDA oral succimer / Chemet approval Jan 30, 1991). Charged carboxylates confine succimer to extracellular water (Vd 0.2–0.3 L/kg), barring brain entry and slashing trace-mineral loss below one-tenth of EDTA. Yet emptying the bloodstream never empties the patient: under Rabinowitz’s three-compartment model, blood holds barely 2% of chronic adult body lead while 90–95% impersonates calcium (1.00 Å) inside trabecular (half-life 1–2 yr) and cortical bone (10–30 yr). Once chelation stops, skeletal stores redistribute lead back into blood—which is why FDA’s Chemet prescribing information calls for assessing pediatric blood lead after the 19-day course and every week until stable (with at least two weeks off between repeat courses unless levels warrant earlier treatment), and why adults and children alike must follow their treating clinician’s exact schedule for repeat blood lead testing rather than assuming one end-of-course draw means cure.
 
 ### What a 780-Child Trial Proves No Pill Can Undo
 
@@ -3897,38 +3894,40 @@ An adult radial nerve suffers a reversible metabolic traffic jam; a toddler's de
 
 ### RED FLAGS · KITCHENWARE & LAB TRAPS TO RETIRE — Four Ways Lead Hides in Plain Sight
 
-- Never store or serve acidic liquids or foods—lemon water, vinegar dressings, tomato sauce, wine, or hot coffee—in antique, handmade, souvenir, or imported low-fired glazed earthenware not certified food-safe and lead-free.
-- Never trust a 'normal' spun serum or plasma lead screen: 99.1% of circulating lead resides inside red blood cells, so valid testing requires a royal-blue-top K₂EDTA whole-blood specimen analyzed by ICP-MS.
-- Unexplained severe abdominal colic, constipation, anemia with coarse basophilic stippling, gum-line pigmentation (Burtonian line), or focal wrist drop warrant immediate whole-blood lead and ZPP testing.
-- Never declare chelation finished on the last day of pills: chronic bone reservoirs (90–95% of body lead) trigger predictable 14–21 day blood rebound—and in children, no chelator replaces eliminating the source first.
+- Never cook, brew coffee, or store acidic foods and drinks—citrus water, vinegar dressings, tomato sauce, or wine—in traditional, antique, souvenir, or imported glazed earthenware not certified food-safe and lead-free.
+- Never trust a 'normal' spun serum or plasma lead screen: more than 99% of circulating lead resides inside red blood cells, so valid testing requires a royal-blue-top K₂EDTA whole-blood specimen analyzed by ICP-MS.
+- When one household member records an elevated blood lead level, test the entire household—and audit cookware, spices, paint, dust, and renovations together rather than stopping at the first plausible culprit.
+- Never declare chelation finished on the final day of pills: chronic bone reservoirs (90–95% of body lead) cause predictable post-treatment blood lead rebound, so follow the treating clinician’s schedule for repeat blood lead testing—and for children, eliminate the source first because no chelator reverses lost synaptic wiring.
 
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · SUSPECTED POTTERY OR HOUSEHOLD LEAD EXPOSURE
 *Pull the acid-leaching dish off the table and make sure the lab tests the right blood tube.*
 
 1. **RETIRE UNCERTIFIED GLAZED POTTERY FROM FOOD USE:** Stop storing or serving acidic drinks or foods (citrus water, tomatoes, vinegar, wine, hot tea/coffee) in antique, souvenir, imported, or handmade low-fired ceramics—keep decorative pieces strictly decorative.
 2. **DEMAND WHOLE-BLOOD ROYAL-BLUE K₂EDTA TESTING:** If lead poisoning is suspected, confirm the order specifies whole-blood ICP-MS in a K₂EDTA tube—never let a spun serum or plasma heavy-metal test dismiss abdominal colic, anemia, or wrist weakness.
-3. **AUDIT BOTH KITCHEN AND WORKSPACE SOURCES:** Pair whole-blood lead with erythrocyte ZPP (120-day clock) and health-department environmental testing—everyday kitchenware can poison you even while a high-risk workshop tests completely clean.
-4. **WAIT 14–21 DAYS POST-CHELATION & PROTECT KIDS AT SOURCE:** After oral succimer therapy, schedule the mandatory 14–21 day skeletal rebound recheck; for children, eliminate peeling paint, dust, pipes, and glazed dishware immediately—no pill reverses lost synaptic wiring.
+3. **TEST THE WHOLE HOUSEHOLD & AUDIT ALL SOURCES:** When one child or adult tests elevated, ask clinicians to screen everyone sharing the kitchen—and welcome health-department inspections covering cookware, imported spices, paint, dust, and home renovations.
+4. **FOLLOW YOUR CLINICIAN'S POST-CHELATION RETEST SCHEDULE:** Because bone stores release lead back into blood after therapy stops, follow the treating clinician’s schedule for repeat blood lead testing after chelation—and for children, eliminate lead sources immediately since no pill reverses lost synaptic wiring.
 
 ### Autopsy & Clinical Proof Ledger
 
 | Field | Verified Record |
 | --- | --- |
-| **Domestic Exposure & Specimen Trap** | 44-yr stained-glass restorer/ceramicist, 4 mo pH 2.4 lemon water in imported low-fired lead-glazed pitcher leaching 42 mg/L; spun serum lead 0.6 µg/dL (false reassurance) vs royal-blue K₂EDTA whole-blood ICP-MS 68.4 µg/dL (99.1% in RBCs = 199.4 µg/dL at Hct 34%); Burtonian line, coarse basophilic stippling, urinary δ-ALA 48.2 mg/g Cr (<4.5), ZPP 185 µg/dL (<35) |
+| **CDC Household Investigation** | Hore P, Alex-Oni K, Bardhi N & Sedlar S (2022), CDC MMWR 71(22):743–744 (DOI 10.15585/mmwr.mm7122a3 · PMID 35653305) · NYC family of five with elevated BLLs 5–53 µg/dL in Nov 2020 (3-yr child 7→5, adult siblings 17 & 53, mother 16, father 37 µg/dL); Mexican traditional glazed ceramic ware measured 15.7 mg Pb/cm² by XRF (Viken Detection); after stopping ceramic ware, BLLs fell to 2–21 µg/dL (3–4 mo) and 1–6 µg/dL (14–16 mo) |
+| **Specimen & Cellular Trap** | >99% of circulating blood Pb²⁺ binds erythrocyte ALAD inside RBCs (~0.06 pM affinity) and inhibits P5N1 (coarse basophilic stippling); spinning serum/plasma discards RBC-bound lead, mandating royal-blue K₂EDTA whole-blood ICP-MS (with optional ZPP 120-day exposure clock) |
 | **2.50-Å ALAD Lone-Pair Structure** | Erskine PT, Cooper JB et al. (2000), Acta Crystallogr D (PMID 10739915 · PDB 1QNV, 2.50 Å) · Yeast Cys133/135/143 (2.74/2.82/2.84 Å; Ser179 3.38 Å) modeling human Cys122/124/132; Pb²⁺ (1.19 Å) outcompetes Zn²⁺ (0.74 Å) 20–50× with relativistic 6s² hemidirected lone pair sterically blocking second δ-ALA substrate |
-| **Succimer & Bone-Rebound Kinetics** | Friedheim US Patent 2,659,723 (1953) & Graziano US Patent 4,289,787 → FDA Chemet Jan 30, 1991 (Vd 0.2–0.3 L/kg, no BBB entry, <1/10th EDTA zinc loss); 19-d course 68.4→19.2 µg/dL → day-33 skeletal rebound 41.8 vs Rabinowitz model prediction 40.5 µg/dL (90–95% lead in bone) → cycle 2: 18.4 (mo 3), 11.2 (mo 6), ZPP 28, Hb 11.1→14.6, wrist 5/5 |
+| **Succimer & Post-Chelation Monitoring** | Friedheim US Patent 2,659,723 (1953) & Graziano US Patent 4,289,787 → FDA Chemet (Jan 30, 1991; 19-d course; Vd 0.2–0.3 L/kg, no BBB entry, <1/10th EDTA zinc loss); FDA pediatric label assesses BLL after the 19-d course and weekly until stable (≥2 wk off between courses unless levels warrant earlier treatment); Rabinowitz 3-compartment model places 90–95% of chronic adult lead in bone |
 | **Landmark Pediatric TLC Trial** | Rogan WJ, Dietrich KN et al., TLC Trial Group (2001), NEJM (DOI 10.1056/NEJM200105103441902 · PMID 11346806) · n=780 toddlers (12–33 mo, BLL 20–44 µg/dL), up to 3×26-d succimer vs placebo: −4.5 µg/dL mean lead drop at 6 mo yet 36-mo IQ difference −0.7 points (95% CI −2.7 to +1.3) |
-| **Audit Boundary** | 44-yr restorer vignette is Ep 2041's structured teaching case anchored to PDB 1QNV, Rabinowitz 3-compartment kinetics, FDA Chemet history, and TLC 2001; note PDB 1QNV is yeast ALAD modeling conserved human active-site cysteines |
+| **Audit Boundary** | Documentary index case is NYC DOHMH / CDC MMWR 2022 (PMID 35653305), which explicitly could not exclude co-existing household lead sources (paint, dust, renovations, or untested Mexican spices) because the family declined an in-home inspection and spice sampling; companion audio Ep 2041 illustrates the same serum-tube and bone-rebound physics using a teaching vignette; PDB 1QNV is yeast ALAD modeling conserved human cysteines |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **LEAD-GLAZED CERAMIC COOKWARE:** **30.7% vs. 11.8% child lead poisoning (1.4M)** — Across all 32 Mexican states, 17.4% of children aged 1–4 (1.4 million) had blood lead >=5 µg/dL, surging to 30.7% in households using lead-glazed ceramics versus 11.8% among non-users.
+- **Primary Surveillance Source:** [Tellez-Rojo et al., Salud Publica Mex (2020) · PMID 33620961](https://pubmed.ncbi.nlm.nih.gov/33620961/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
+- **Primary CDC Report:** [Hore P, Alex-Oni K, Bardhi N & Sedlar S (2022) — Notes from the Field: Lead Poisoning in a Family of Five Resulting from Use of Traditional Glazed Ceramic Ware — New York City, 2017–2022 (CDC MMWR 71(22):743–744 · PMID 35653305)](https://doi.org/10.15585/mmwr.mm7122a3)
 - **Landmark Clinical Trial:** [Rogan WJ, Dietrich KN et al., TLC Trial Group (2001) — Effect of Chelation Therapy With Succimer on Neuropsychological Development in Children Exposed to Lead (NEJM · n=780 · PMID 11346806)](https://doi.org/10.1056/NEJM200105103441902)
 - **Structural Paper:** [Erskine PT, Cooper JB et al. (2000) — X-Ray Structure of ALAD Bound to Pb²⁺ (Acta Crystallogr D · PDB 1QNV · PMID 10739915)](https://doi.org/10.1107/s0907444900000597)
 - **Crystal Structure:** [RCSB Protein Data Bank Entry 1QNV — Yeast 5-Aminolaevulinic Acid Dehydratase (ALAD) Complexed With Lead (2.50 Å)](https://www.rcsb.org/structure/1QNV)
@@ -3994,12 +3993,12 @@ Surviving the acute night, however, does not evict the tenant. Because ciguatoxi
 | **Scombroid Contrast & Treatment** | Broken 22°C cooler × 4 h → 50–500 mg histamine/100 g + cadaverine/putrescine DAO blockade (normally clears ~95%) → HR 128 bpm in 20 min, IV diphenhydramine + famotidine; ciguatera treated with fluids, atropine, early IV mannitol & ≥6-mo dietary trigger ban |
 | **Audit Boundary** | Verbatim audio transcript contains no inline journal citations, DOIs, PMIDs, or patient ages for the archived honeymoon/food-truck cases; internal header ID discrepancy ('Ep C121' vs. catalog 'Ep C122') preserved transparently |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **CARIBBEAN REEF-FISH CIGUATERA:** **5.6 per 100,000 adjusted incidence in Florida** — Combining 291 Florida reports (2000–2011) with 5,352 surveyed fishers revealed an underreporting-adjusted ciguatera rate of 5.6 per 100,000, driven by Bahamas and Florida Keys barracuda catches (Hispanic RR 3.4).
+- **Primary Surveillance Source:** [Radke et al., Am J Trop Med Hyg (2015) · PMID 26123957](https://pubmed.ncbi.nlm.nih.gov/26123957/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4066,12 +4065,12 @@ Because waggle dances recruit ~80 percent of one colony into one rhododendron ra
 | **Gamma Variance vs. Commercial Vat** | Single-comb Gamma (k=0.50, θ=72.6 µg/g; mean 36.3, SD 51.34, CV 141.4%): 25-g spoon P(≥100 µg/g / 2.50 mg) = 9.7%; 400-hive commercial vat (mean 12, SD 25/√400 = 1.25 µg/g): +70.4σ (p < 10⁻¹⁰⁰); heat decomposition >220–260°C |
 | **Audit Boundary** | Direct human NaV1.7/NaV1.5 cryo-EM structures bound to purified grayanotoxin are explicitly flagged as pending experiments; PDB 8T6L (batrachotoxin) & 7XVE/6J8J serve as verified Site-2 structural comparators; transcript's 'PDB 21TP' veratridine code noted verbatim without external re-attribution |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **GRAYANOTOXIN MAD HONEY CARDIOTOXICITY:** **47.9% ischemia-like ECGs in 117 ED cases** — In a 117-patient Turkish ED mad-honey series (77.8% male, median age 51), 47.9% showed ischemia-like ECG changes, and beta-blocker use sharply increased hospitalization odds (OR 52.9; cutoff 24.8 g).
+- **Primary Surveillance Source:** [Sumerkan et al., Sisli Etfal Hastan Tip Bul (2022) · PMID 36304212](https://pubmed.ncbi.nlm.nih.gov/36304212/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4140,12 +4139,12 @@ Even when forensic teams suspect monkshood, postmortem redistribution turns raw 
 | **Forensic PMR & Stability** | Invisible on routine tox panels; illustrative PMR spread 3.2 ng/mL femoral blood vs. 88 ng/mL heart blood vs. >1,000 ng/mL stomach; ester bond spontaneously hydrolyzes if warm/alkaline → requires cold pH-stabilized storage & targeted LC-MS/MS for benzoylaconine in bile/urine |
 | **Audit Boundary** | Verbatim audio transcript cites no inline DOIs/PMIDs and contains ASR proper-noun distortion in the herbal-soup couple's name (preserved without guessing unverified names); internal md header ID ('Ep C113' vs. catalog 'Ep C136') logged transparently |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **MONKSHOOD ACONITINE ARRHYTHMIAS:** **15% fatal in 65 arrhythmia cases · shocks 5/30** — Across 65 published aconite poisonings with ventricular dysrhythmias (1966–2016), 15% (10/65) died and direct cardioversion succeeded in only 5 of 30 attempts versus 6/7 with flecainide and 4/6 on cardiopulmonary bypass.
+- **Primary Surveillance Source:** [Coulson et al., Clin Toxicol (2017) · PMID 28421842](https://pubmed.ncbi.nlm.nih.gov/28421842/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4213,12 +4212,12 @@ Unlike generic leftover pasta reminders, the Austrian chalet proves the cold cha
 | **Outcome & Boundaries** | All 5 survived; 4 colleagues discharged in 2–3 d without ICU; cook 5 d ICU + 3 d ward (8 d total) with IV fluids, ammonia therapy & N-acetylcysteine (no causal single-drug proof) |
 | **1993 Virginia Outbreak** | CDC MMWR (1994, pp. 177–178 · PMID 8121375) · 91 exposed (82 children, 9 staff), 80 histories; lunch 14/67 (~21%) vs 0/13; chicken fried rice 14/48 (~29%) vs 0/16 definite non-eaters (3 uncertain preserved); 0 unexposed cases = undefined RR, not ‘infinite risk’ |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **BACILLUS CEREUS STARCH OUTBREAKS:** **419 outbreaks · 7,892 cases · 5 deaths (2010–20)** — China's national surveillance logged 419 Bacillus cereus outbreaks from 2010 to 2020 causing 7,892 illnesses, 2,786 hospitalizations, and 5 deaths, peaking May–September from improperly stored rice and fried-rice dishes.
+- **Primary Surveillance Source:** [Duan et al., China CDC Wkly (2023) · PMID 37663900](https://pubmed.ncbi.nlm.nih.gov/37663900/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -4287,12 +4286,12 @@ Finally, separate your seafood physics cleanly. In Velut and colleagues’ 2019 
 | **Barcoding Gap Math** | Ward et al. (2005), Philos Trans R Soc Lond B (PMID 16214743 · PMC1609232, abstract) · 754 COI sequences across 207 fish species; mean K2P distance 0.39% within species vs 9.93% within genus (~25.46× gap)—averages, not universal cutoff or illness risk |
 | **Mechanism Contrast** | Reef food-web ciguatera (asbestos in the bricks—unstopped by icing/freezing/cooking) vs Velut et al. (2019), Euro Surveill (PMID 31164189 · PMC6549462) tuna histamine poisoning (cold-chain breakdown); CDC 2013 NYC cited separately as traceback model |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **INDO-PACIFIC SNAPPER CIGUATERA:** **11.9% of Lutjanus bohar toxic (612 fish assayed)** — Across 33 Okinawa outbreaks (103 patients, 1997–2006) and 612 wild reef fish assayed, CTX1B contaminated 11.9% of Lutjanus bohar (none <4 kg) and 32.3% of L. monostigma, versus 0 of 35 L. argentimaculatus.
+- **Primary Surveillance Source:** [Oshiro et al., Toxicon (2010) · PMID 19520098](https://pubmed.ncbi.nlm.nih.gov/19520098/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Malaysia — World Bank Open Data):** Pop. 36.0M (2025) · Life expectancy 76.82 yrs · Age >=65: 8.03% · Rural: 22.61% · Unintentional poisoning: 0.65 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -4357,12 +4356,12 @@ The National Kidney Foundation draws one clean, blame-free boundary: people with
 | **Historical Series & Toxin** | Neto et al. (2003 abstract, PMID 12480969): 32 selected uremic patients (20 HD, 8 PD, 4 pre-dialysis), 30/32 (93.75%) hiccups, 7/32 (21.9%) seizures; Garcia-Cairasco et al. (2013 abstract, PMID 24281890): isolated caramboxin (excitatory ionotropic glutamatergic neurotoxin, distinct from oxalate nephrotoxicity) |
 | **Guidance Dates** | National Kidney Foundation star-fruit avoidance page (no visible review date as of Nov 22, 2026); NHS poisoning emergency guidance (reviewed June 12, 2025; next review June 12, 2028) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **STAR FRUIT NEUROTOXICITY IN CKD:** **24% fatal in 126 cases · 61% fatal with seizures** — Across 126 published star-fruit poisonings (1993–2016), mortality averaged 24%—reaching 36% in chronic renal insufficiency and 27% on dialysis versus 0% with normal kidneys—and spiked to 61% once seizures began.
+- **Primary Surveillance Source:** [Chua et al., Clin Toxicol (2017) · PMID 28443386](https://pubmed.ncbi.nlm.nih.gov/28443386/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -4428,12 +4427,12 @@ On the human and yard side, treat lead-positive hens as a shared-environment ala
 | **Data & Unit Boundaries** | Wet-basis tissue/egg numbers cannot be swapped with dry-basis soil or converted to human blood levels; Roegner Fig 1 (.22 shell casings in gizzard) came from a separate outside case; no yard sample, child blood result, or later clearance was reported in 2013 cases |
 | **Current Public Health Rules** | TVMDL (Aug 2024): pause egg consumption during investigation; CDC (2026): child blood Pb reference value 3.5 µg/dL (top 2.5% follow-up trigger, NO safe level; supersedes 2013 legacy 5 µg/dL & 6 µg/day context) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **URBAN BACKYARD EGG LEAD CONTAMINATION:** **98% of 51 Boston flocks had detectable egg lead** — Testing 201 backyard eggs from 51 Greater Boston households detected lead in 98% of flocks (mean 0.10 µg/g, up to 1.798 µg/g), tracking coop soil (r = 0.64) and raising modeled child blood lead 0.9–1.5 µg/dL.
+- **Primary Surveillance Source:** [Leibler et al., Environ Res (2018) · PMID 30125763](https://pubmed.ncbi.nlm.nih.gov/30125763/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4502,12 +4501,12 @@ At the kitchen tap, CDC private-well guidance draws a bright boundary: unlike mu
 | **2013 Adult SBS Study** | Mayeur C et al. (2013), PLoS One (PMID 23372709 · PMC3553129) · 16 adults with SBS + intact colon: 9/16 (56.25%) fecal lactate accumulators; 6/9 (66.7%) D-predominant = 6/16 (37.5%) of full cohort; 2 had prior encephalopathy yet were asymptomatic at sampling (signature ≠ predictive rule) |
 | **Hydration & Well Rules** | NIDDK: plain hypotonic water worsens osmotic electrolyte losses in SBS—use specialist ORS only; no DIY probiotics/fasting. CDC: private wells need annual state-certified lab testing (coliforms, nitrates, dissolved solids, pH) + certified safe water if positive |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **SHORT-BOWEL D-LACTIC ACIDOSIS:** **98 published cases · 21 of 99 SBS patients affected** — A 40-year systematic review (1977–2017) logged 98 short-bowel D-lactic acidosis cases (ages 7 months–86 years) and noted 21 of 99 consecutive short-bowel patients reported slurred speech, ataxia, or confusion.
+- **Primary Surveillance Source:** [Bianchetti et al., Pediatr Nephrol (2018) · PMID 29218437](https://pubmed.ncbi.nlm.nih.gov/29218437/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -4572,12 +4571,11 @@ That uncertainty drives two blunt survival paths grounded in National Capital Po
 | **Teen Imaging & Anatomy Precision** | Abdominal X-ray and CT showed massive pneumoperitoneum without pinpointing the tear; surgery repaired a 4 cm defect at the angularis incisura on the lesser curvature (specific landmark, not a contradiction with adult’s broad anterior aspect). Post-op Figure 4 is a contrast upper GI series checking for leaks, NOT an endoscopy. Neither report provides expansion ratios, Laplace math, injury-volume recipes, or a Leidenfrost vapor guarantee |
 | **Guidance & Regulatory Reality** | National Capital Poison Center advises avoiding point-of-sale liquid nitrogen novelties entirely (U.S. Poison Control: 1-800-222-1222; never delay EMS). 2018 FDA reference document on the 2017 Model Food Code covers immediate-consumption preparation, training, handling, and warnings—NOT a universal federal ban or automatically enforced local law. Unknown global serving denominator prevents incidence math or safe dose limits |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **LIQUID NITROGEN GI BAROTRAUMA:** **0.8% GI perforation even in 707 vented cases** — While consumer novelty servings lack a global denominator, a meta-analysis of 707 patients across 14 studies of vented medical liquid-nitrogen GI cryotherapy still saw 0.8% perforation and 4% strictures.
+- **Primary Surveillance Source:** [Chandan et al., Endosc Int Open (2022) · PMID 36397870](https://pubmed.ncbi.nlm.nih.gov/36397870/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
 
 ### Primary Sources & Companion Links
 
@@ -4642,12 +4640,12 @@ Paired with Hong Kong Centre for Food Safety Issue 213, two rules govern surviva
 | **11-Year Surveillance Math (Zhang 2023)** | Zhang H et al. (2023), PLOS ONE 18(1):e0279957 (PMID 36630445 · PMC9833544 · doi: 10.1371/journal.pone.0279957) · China CNFDOSS 2010–2020: 19 outbreaks (15/19 = 79.0% home; 95% May–Oct, July peak), 146 illnesses, 139 hospitalized (95.2%), 43 deaths (29.5% vs 301/667 = 45.1% in 1985–1994). Vehicles: homemade fermented corn 33/65 (50.8%), wet rice noodles 7/21 (33.3%), Auricularia 3/5 (60%, small N=5), vs one 52-case Tremella dinner with 0 deaths (outside 0-death clusters: 43/94 = 45.7%) |
 | **Symptom N=134 & HK CFS Prevention** | Excluding 12 missing charts gives N=134 in Table 2 (misreferenced as Table 3 in prose): vomiting 117/134 (87.3%), nausea 64.2%, vertigo 60.4%, weakness 49.3%, unconsciousness 29.1%; grave/fatal blood median 335 µg/L (70–879) vs 8.8 µg/L mild. HK CFS Issue 213 (rev. Jun 21, 2024): bacterial growth 30–37°C, toxin synthesis 22–30°C, heat-stable & unmasked by preservatives (sodium dehydroacetate); refrigerate overnight soaks & discard questionable batches |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **BONGKREKIC ACID MITOCHONDRIAL TOXIN:** **60% Indonesia · 32% Mozambique · 26.5% China CFR** — Reported bongkrekic acid case-fatality rates average 60% in Indonesia, 32% in Mozambique, and 26.5% in China—where a single October 2020 fermented corn-flour cluster killed all 9 diners (100% fatality).
+- **Primary Surveillance Source:** [Yuan et al., China CDC Wkly (2020) · PMID 34594817](https://pubmed.ncbi.nlm.nih.gov/34594817/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4713,12 +4711,12 @@ Two biological guardrails explain that 32-fold mercy: accidental foragers wander
 | **Intent Gap & Table Discrepancies** | Food confusions were 8.39x more frequent than Marseille’s 262 intentional plant self-poisonings (2,197/262) yet ~32x less severe (0.50% vs. 16%), reflecting wider species spread (331 vs. 43 species; Nerium oleander 13.1% [289] vs. 71%) and bitter-taste self-limitation unless masked by cooking. Transparent audit: Table 2 sums 289 + 1,898 = 2,187 (10 short of 2,197, though subgroup %s match 1,908); Table 1 species rows sum to 2,226 while severe column sums cleanly to 11 |
 | **Botanical Mimics & Culinary Trap** | USDA ARS Poisonous Plant Research Lab (Conium maculatum) & Ucar 2026: all plant parts carry coniine/gamma-coniceine (including hollow-stem whistles); mimics Chenopodium album (lamb’s quarters) and Apiaceae herbs/roots (parsley, wild parsnip, wild carrot, anise); juvenile rosettes may lack 2–3 m purple-spotted hollow stems, and sautéing/boiling fails to neutralize alkaloids |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **POISON HEMLOCK & TOXIC PLANT CALLS:** **15% of child & 2.3% of adult German PCC calls** — From 2011 to 2020, plant exposures drove 15% of pediatric and 2.3% of adult inquiries at Germany's Erfurt poison center—outnumbering mushrooms (1.5%)—with hemlock among 12 domestic plants causing severe toxicity.
+- **Primary Surveillance Source:** [Wendt et al., Dtsch Arztebl Int (2022) · PMID 35140011](https://pubmed.ncbi.nlm.nih.gov/35140011/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Türkiye — World Bank Open Data):** Pop. 85.9M (2025) · Life expectancy 77.42 yrs · Age >=65: 10.57% · Rural: 10.51% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -4784,12 +4782,12 @@ Whether PCE arrives by dead-end water main or a reused mineral-water bottle, pre
 | **Exposure Odds & Co-Located Vapor Effects** | 0-latency ever/never OR = (449x645)/(471x648) = 0.95 (~1.0); >90th percentile OR = (56x645)/(471x64) = 1.20 (AOR 1.3; smoothing RDD>35 AORs 1.3–2.0; 75/88 = 85% water validation, rho 0.65 vs. 0.54). Schreiber (2002) found visual-contrast-sensitivity deficits in 17 apartment residents above dry cleaners (mean 778 ug/m3) |
 | **ATSDR & ILO/WHO Emergency Rules** | ATSDR Tetrachloroethylene MMG (CAS 127-18-4) & ILO/WHO ICSC 0076: never induce vomiting, never administer milk/oils/fats/alcohol, position laterally for airway protection, ventilate heavy vapors (5.7x air), monitor ECG for catecholamine arrhythmias, and keep solvents strictly in original labeled containers |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **DECANTED CHEMICAL CONTAINER POISONING:** **45,512 U.S. cases (2007–2017) · 23 deaths** — U.S. poison centers logged 45,512 unintentional exposures to chemicals stored in secondary or unlabeled containers (median age 30; cleaners 38.2%, hydrocarbons 5.0%), sending 9,369 (20.6%) to EDs and killing 23.
+- **Primary Surveillance Source:** [Carpenter et al., Clin Toxicol (2021) · PMID 33078985](https://pubmed.ncbi.nlm.nih.gov/33078985/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -4856,12 +4854,12 @@ Why the 30-year age jump? Upper dentures roof over palatal touch receptors that 
 | **Serial 1-mm MPR Extraluminal Series (Yew 2024)** | Yew TT, Tang IP, Lim LY et al. (2024), J Med Case Rep 18:382 (PMID 39143481 · PMC11325708 · doi: 10.1186/s13256-024-04719-5) · 4/4 extraluminal cervical fish bones (1.5–3.1 cm, ages 50–70) missed initially, requiring serial 1-mm MPR CTs (including 4-segment fracture + pneumomediastinum and 80 mL bilateral submandibular abscess) |
 | **ESGE & Hong Kong Clinical Guidelines** | ESGE Upper-GI Foreign Body Guideline (Endoscopy 2016) & Hong Kong Adventist / Elderly Health Service guidance: stop eating immediately, zero rice/bread/vinegar boluses or blind finger probing, avoid barium contrast, obtain thin-slice CT for persistent symptoms after negative scope, and debone fish on the plate |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **UPPER-GI FISH BONE IMPACTION:** **92.0% of 1,572 throat foreign bodies · 63.9% scoped** — Across 1,572 throat foreign-body patients in Nanjing, fish bones accounted for 91.98% (1,446 cases), with video laryngoscopy retrieving 63.87% (1,004) and detection falling significantly as hospital arrival was delayed.
+- **Primary Surveillance Source:** [Lin et al., J Int Med Res (2020) · PMID 32686966](https://pubmed.ncbi.nlm.nih.gov/32686966/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 
@@ -4928,12 +4926,12 @@ If an unattended indoor death is discovered, first responders must never crack w
 | **Indoor Blowfly & Mummified Beetle Ecology** | Across n = 279 identified cases (55 taxa): Lucilia sericata led (53.8%), Calliphora vicina hit 39.8% (~70% indoor, active down to 1 °C), and Dermestidae hit 6.1% (17/279: D. lardarius 10, D. haemorrhoidalis 7)—100% on mummified bodies at PMI >=3 months |
 | **EAFE, WHO & NIA Prevention Standards** | Hard municipal welfare-entry triggers on uncollected certified mail/zero utility flow + hallway carrion-insect spillover; opt-in daily check-ins for solo residents; untouched window/heater logging + >80 °C maggot blanching / -20 °C beetle freezing into 96% ethanol |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **UNATTENDED SOLITARY INDOOR DEATHS:** **6× surge: 1.6% to 9.6% of autopsies (2000–2023)** — South Australian forensic records show decomposed solitary home deaths (age >=60) rose from 1.6% (27/1,673) in 2000–2004 to 9.6% (67/696) in 2019–2023 (78% male), with mean discovery delay doubling from 10.7 to 21 days.
+- **Primary Surveillance Source:** [Byard, J Forensic Leg Med (2025) · PMID 39689400](https://pubmed.ncbi.nlm.nih.gov/39689400/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Poland — World Bank Open Data):** Pop. 36.4M (2025) · Life expectancy 78.41 yrs · Age >=65: 20.75% · Rural: 39.91% · Unintentional poisoning: 1.22 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5006,12 +5004,12 @@ Emergency clinicians and a medical toxicologist gave him intravenous methylene b
 | **Antidote Response** | IV methylene blue → symptoms improved in 15 min; MetHb fell 27.4% → 0.9% (96.7% relative drop), oxyhemoglobin 94.5%; discharged at 4 h |
 | **Evidence Context** | Moore et al. (2004): 132/198 FDA benzocaine AE cases methemoglobinemia (2 deaths; pharmacovigilance, not incidence); Hersh et al. (2013): 0 cases in 120-min trial |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **TOPICAL BENZOCAINE METHEMOGLOBINEMIA:** **242 published episodes · 91.8% saturation gap** — Across 242 local-anesthetic methemoglobinemia episodes, 91.8% showed SpO2 <=90% despite PaO2 >=70 mmHg, adult coma began at 29.1% MetHb, and mucosal benzocaine rebounded up to 18 hours post-antidote.
+- **Primary Surveillance Source:** [Guay J, Anesth Analg (2009) · PMID 19224791](https://pubmed.ncbi.nlm.nih.gov/19224791/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5080,12 +5078,12 @@ Two weeks later he was found dead in bed surrounded by 20 empty 'Exotic Whip' cy
 | **Nitrous Clot Proof** | Plenzig et al. (2026), Int J Legal Med · 1 fatal accidental abuse (early-20s M, BMI 41.5, smoker): prior ED HR 120 bpm, B₁₂ 120 pg/mL, Hb 10.5 g/dL; fatal DVT/PE with N₂O 0.06 mL/L bronchial & 0.04 mL/L inside femoral clot |
 | **Audit Boundaries** | Organ weights/PMCT not reported across all 4 cases; Kohara consent claim contradicts Day-111 GCS E3V1M4 coma; Plenzig homocysteine/MMA never assayed & abstract says 'cartridges' vs. 'Exotic Whip' cylinders |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **OTC DIPHENHYDRAMINE SELF-POISONING:** **+35.8% U.S. youth DPH overdoses (2019–2022)** — U.S. poison-center surveillance (ages 10–19) ranked diphenhydramine among the top five self-poisoning agents, with cases surging 24.2% in 2021 and 35.8% in 2022 over 2019 baselines.
+- **Primary Surveillance Source:** [Farah R et al., CDC MMWR (2023) · PMID 37079475](https://pubmed.ncbi.nlm.nih.gov/37079475/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -5152,12 +5150,12 @@ One bedside subtlety deserves flashing neon tape: clinicians withheld intramuscu
 | **Airway Rescue** | Failed nebulized racemic epinephrine + IV methylprednisolone/famotidine/diphenhydramine → OR intubation (2 difficult attempts; severe posterior pharyngeal edema & pooled secretions); extubated Day 4 |
 | **Evidence Context** | Brown et al. (1997, n=82, 189 patient-years): 18.7 vs. 1.8 recurrences/100 patient-years continuing vs. stopping ACEi (~10.4×); Sinert (2017, n=118 treated): icatibant vs. placebo both median 4 h to discharge criteria |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **LATE-ONSET ACE-INHIBITOR ANGIOEDEMA:** **50.7% strike after >=1 year · 31.8% airway rescue** — In an urban cohort of 88 ACE-inhibitor angioedema cases (onset 1 day to 20 years), 50.7% occurred after >=1 year of therapy, 29.5% involved the larynx, and 68% of laryngeal cases required intubation.
+- **Primary Surveillance Source:** [Chan NJ & Soliman AM, Ann Otol Rhinol Laryngol (2015) · PMID 25059449](https://pubmed.ncbi.nlm.nih.gov/25059449/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -5223,12 +5221,12 @@ Medicine has known this trap since a 1952 JAMA report documented fatal postopera
 | **Pre-Steroid Cortisol** | Drawn before hydrocortisone: random cortisol 106 nmol/L; short Synacthen basal 25 → 30-min 40 nmol/L (increment 15 nmol/L); ICU rescue = 10 L IV fluids/48 h + norepinephrine + antibiotics + IV hydrocortisone (100 mg, then 50 mg q6h) |
 | **Audit Boundaries** | Exact cream amounts, sites, discharge day, ACTH/renin/antibodies, and recovery cortisol not reported; cannot separate exogenous suppression vs. CIRCI; 1952 JAMA fatal case & 2015 cohort (64 crises / 767.5 patient-years = 8.3/100 patient-years) kept distinct |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **TOPICAL STEROID HPA-AXIS SUPPRESSION:** **6.6% HPA suppression with Class 1–2 creams** — Across 12 trials (522 children) using cosyntropin testing after short-term topical steroids, HPA-axis suppression rose from 2% with Class 6–7 to 6.6% with Class 1–2 creams (3.8% overall).
+- **Primary Surveillance Source:** [Wood Heickman LK et al., Horm Res Paediatr (2018) · PMID 29898449](https://pubmed.ncbi.nlm.nih.gov/29898449/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -5292,12 +5290,12 @@ One piece of 1994 history belongs straight in the shredder: the original report 
 | **Regional Context** | Wisconsin hospital review (1984–1993): 25/27 (92.6%) hospitalized hyponatremic infant seizure cases attributed to dietary water intoxication (classification fraction, not population risk); 3 separate FDA cases kept distinct |
 | **Audit Boundaries** | No exact pH for Patient 1, no vasopressin levels in either Wisconsin infant (unlike 3/8 babies in David et al. 1981), no long-term developmental follow-up; 1994 'hot weather' water caveat explicitly overridden by current AAP guidance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **INFANT ORAL WATER INTOXICATION:** **34 infants at one U.S. center (24 in 3 years)** — A 15-year St. Louis Children's Hospital series (1975–1990) logged 34 infant water-intoxication admissions—24 in the final 3 years—with 31 of 34 in low-income households substituting water when formula ran out.
+- **Primary Surveillance Source:** [Keating JP et al., Am J Dis Child (1991) · PMID 1877579](https://pubmed.ncbi.nlm.nih.gov/1877579/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -5360,12 +5358,12 @@ Clinicians stopped dapagliflozin and rescued her with supervised IV fluids and I
 | **Insulin & 8-Day Tail** | Preserved insulin 14.7 µIU/mL & C-peptide 3.75 ng/mL (ref ≤2.5) → treated with IV fluids + IV glucose (no insulin); pH 7.418 next day, urine ketones cleared Day 4, 3+ glucosuria (>500 mg/dL) persisted 8 days post-stop; discharged walking Day 19 |
 | **Trial & Audit Context** | DAPA-HF (2019, n=4,744): 16.3% vs. 21.2% composite event rate (HR 0.74); Munro (1973): 37/211 episodes in mostly T1DM (<300 mg/dL cutoff, not modern rate); daily urine volume not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **SGLT2-INHIBITOR EUGLYCEMIC KETOACIDOSIS:** **10,195 FDA FAERS cases · ROR 16.69 for euDKA** — FDA pharmacovigilance logged 10,195 SGLT2-inhibitor ketoacidosis reports (1,680 euglycemic; ROR 16.69 vs other glucose-lowering drugs), with 31-day median onset and 75.6% requiring hospitalization.
+- **Primary Surveillance Source:** [He Z et al., Acta Diabetol (2023) · PMID 36576563](https://pubmed.ncbi.nlm.nih.gov/36576563/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -5431,12 +5429,12 @@ Prevention starts by destroying the Instagram laundry-room aesthetic: decanting 
 | **Endoscopy & Follow-Up** | IV fluids (no ventilator); next-day 'acidosis resolved' (no repeat numbers) + endoscopy Zargar Grade 1 mild proximal erythema; 4-wk upper GI series normal, oral intake still below baseline; missed subsequent follow-up |
 | **Surveillance & Audit Limits** | CDC MMWR (May 17–Jun 17, 2012; age ≤5 known outcomes): 364/454 (80.2%) packet vs. 261/414 (63.0%) non-packet minor/moderate/major outcomes (+17.1 pp; call surveillance, not population incidence); zero pod ingredients assayed in Case 3 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
+- **PEDIATRIC LAUNDRY DETERGENT PODS:** **114,826 U.S. poison-center exposures (2014–2022)** — U.S. poison centers logged 114,826 liquid laundry-packet exposures in 2014–2022, 86.8% in children under 6 (427.4 per million in 2022), though pediatric admissions dropped 68.6% from 2014 to 2018.
+- **Primary Surveillance Source:** [Zhang AM et al., Clin Toxicol (2023) · PMID 38112310](https://pubmed.ncbi.nlm.nih.gov/38112310/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5502,12 +5500,12 @@ Even modern mass spectrometry can convict the innocent when human context goes m
 | **Flecainide Pharmacogenetics** | Montana A et al. (2026), FSMP (10.1007/s12024-026-01188-8 · PMC13672392): 27M physician, CYP3A5 *3/*3 poor metabolizer, central 3.411 / peripheral 2.962 mg/L (ref 0.2–1.0); 2 × 20 × 100 mg packs found in workplace office (review quarantined) |
 | **Intimate GW1516 Transfer** | Breuer J et al. (2024), Forensic Toxicol (10.1007/s11419-024-00689-x · PMC11269478): 2 living female athletes, urinary GW1516 sulfoxide 4–14 pg/mL & sulfone 5 pg/mL; urinary semenogelin (RSID + LC-MS/MS, positive in 1/2) + ejaculate assay confirmed transfer, zero bans |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **FLECAINIDE & SODIUM-CHANNEL OVERDOSE:** **OR 574.1 for QRS widening across 11,945 overdoses** — In the ToxIC registry of 11,945 acute pharmaceutical overdoses (2016–2023), 3.1% developed QRS >0.12 s and flecainide conferred the highest conduction-block odds of any drug (OR 574.1).
+- **Primary Surveillance Source:** [Tang KB et al., Clin Toxicol (2024) · PMID 39194962](https://pubmed.ncbi.nlm.nih.gov/39194962/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5572,12 +5570,12 @@ His routine hospital urine amphetamine screen came back stone-cold negative; onl
 | **Tertiary Alcohol 2m2b** | Dokter M et al. (2026), IJLM (10.1007/s00414-026-03900-3 · PMC13658532): 26M, routine ethanol <0.2 g/L, custom HS-GC-FID 2m2b 245 mg/L blood & 225 mg/L urine, 800 mL full bladder (+ meth/venlafaxine) |
 | **2C-B Day-5 Herniation** | Spoelder AS et al. (2019), J Forensic Sci (10.1111/1556-4029.14214 · PMC6900031): 18M, GCS 3, HR 180, T 39.6 °C, CK 37,278 IU/L, troponin 3.2 µg/L, false-negative amphetamine screen, LC-MS/MS 2C-B, Day-5 midline shift |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **METHAMPHETAMINE MESENTERIC ISCHEMIA:** **60% mortality (6/10) in meth-linked NOMI series** — In a Northern California center cohort of 10 methamphetamine users with severe nonocclusive mesenteric ischemia (2015–2017), half suffered patchy pan-bowel necrosis and 6 died—3 within one week.
+- **Primary Surveillance Source:** [Anderson JE et al., J Trauma Acute Care Surg (2018) · PMID 29462085](https://pubmed.ncbi.nlm.nih.gov/29462085/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -5642,12 +5640,12 @@ First-trimester pregnancy hides even better behind triage stereotypes. In a 2021
 | **Concealed Abruption Rupture** | Jaiswani AK et al. (2021), EJFS (10.1186/s41935-021-00236-4): 2 term maternal deaths in rural referral transit (zero oxytocics); Case 1 (26F prior LSCS, 1.5 L blood); Case 2 (28F unscarred Couvelaire uterus, ZERO vaginal bleeding, 125 cm girth) |
 | **15-Year-Old 11-Wk Pregnancy PE** | Pina F et al. (2021), IJLM (10.1007/s00414-021-02710-z · PMC8484293): 15F mislabeled 'anxiety attacks,' 55 min ALS, VA-ECMO, CO 1.3 L/min, lactate 11.8 mmol/L, DIC; unrecognized 11-wk pregnancy, proximal PE + EPS syncytiotrophoblastic lung emboli |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **OCCULT PEDIATRIC AIRWAY FOREIGN BODIES:** **35% classic-triad sensitivity across 5,606 kids** — A meta-analysis of 5,606 pediatric airway bronchoscopies across 15 studies found the classic choking triad was 90% specific but only 35% sensitive, with no single finding exceeding 50% on both PPV and NPV.
+- **Primary Surveillance Source:** [Zoizner-Agar G et al., Int J Pediatr Otorhinolaryngol (2020) · PMID 33068947](https://pubmed.ncbi.nlm.nih.gov/33068947/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 
@@ -5716,12 +5714,12 @@ Meanwhile, every folk “sober-up” cure deserves immediate retirement. Black c
 | **Case 3 (19-yr Man)** | Abnormal state 10 p.m. post-party, failed hospital resuscitation, reported 'poor sleep' ×2 d; 18-day PMI; unfluoridated central blood 3.78 mg/mL (378 mg/dL); lung/gastric/cerebral edema & hemorrhage |
 | **Method & Mean Caveats** | Headspace GC (tert-butanol IS); NO femoral blood, vitreous humor, fluoride, or EtG/EtS reported; Heatley & Crane (1990, PMID 2348761) 175 fatal cases mean 355 mg/100 mL ≠ survival cutoff |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **ACUTE ETHANOL POISONING MORTALITY:** **2,221 U.S. deaths/yr (6/day) · 75.7% aged 35–64** — CDC vital-statistics surveillance (2010–2012) logged 2,221 annual U.S. alcohol poisoning deaths (8.8 per million; 6 per day), with 76.4% among men and 75.7% in adults aged 35–64.
+- **Primary Surveillance Source:** [Kanny D et al., CDC MMWR (2015) · PMID 25577989](https://pubmed.ncbi.nlm.nih.gov/25577989/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5787,12 +5785,12 @@ Current FDA DailyMed prescribing guidance (Divalproex ER v3.1, September 2026) w
 | **Mechanistic & Cohort Context** | Aires et al. (2011, J Hepatol): rat-liver LC-MS/MS NAGS/NAG inhibition; Murphy & Marquardt (1982): 29/55 (52.7%) asymptomatic valproate users (10/11 on valproate+phenytoin) had high ammonia vs. 0/12 controls (hypothetical 10% risk gives 0.9^12 = 28.2% zero-case odds); Alqahtani et al. (2007, CMAJ): separate 18F case (valproate 507 µmol/L, ammonia 185 µmol/L, diffuse EEG slowing) |
 | **Audit Boundary & FDA Label** | Raw LFTs, GCS, EEG, free valproate, carnitine, valproate metabolites, and exact urea-cycle panel unpublished; Sept 2026 FDA DailyMed Divalproex ER label directs ammonia testing for unexplained mental-status change/lethargy/vomiting EVEN WITH normal LFTs |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **VALPROATE HYPERAMMONEMIC ENCEPHALOPATHY:** **28% hyperammonemia (71/252) · uncorrelated with LFTs** — In a prospective cohort of 252 adults on valproate, 28% had hyperammonemia (0.7% overt VHE) uncorrelated with drug level or liver tests, while phenytoin (aOR 1.9) and phenobarbital (aOR 4.6) raised risk.
+- **Primary Surveillance Source:** [Woo PYM et al., World Neurosurg (2020) · PMID 32916358](https://pubmed.ncbi.nlm.nih.gov/32916358/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5856,12 +5854,12 @@ Here sits the darkest irony of the fairground booth: the FDA strongly warns agai
 | **Reference Value & RCT Context** | CDC BLRV lowered from 5 to 3.5 µg/dL (97.5th percentile NHANES ages 1–5 · DOI 10.15585/mmwr.mm7043a4; no safe level exists); Rogan et al. (2001, NEJM · DOI 10.1056/NEJM200105103441902, n=780, 12–33 mo, 20–44 µg/dL): succimer cut 6-mo lead by 4.5 µg/dL (95% CI 3.7–5.3) with no significant 36-mo cognitive gain |
 | **Audit Boundary** | No hemoglobin, MCV, ferritin, blood smear, enzyme assay, capillary-vs-venous method, chelation course, repeat lead value, developmental recovery, or fatality documented in the published report |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **NON-PAINT CONSUMER LEAD EXPOSURES:** **15%–38% of U.S. child lead probes tied to products** — Across four U.S. jurisdictions (2010–2021), 15%–38% of childhood elevated-blood-lead probes traced exposure to non-paint consumer products—spices, cookware, and remedies—often sourced internationally.
+- **Primary Surveillance Source:** [Porterfield K et al., Environ Health Perspect (2024) · PMID 39012763](https://pubmed.ncbi.nlm.nih.gov/39012763/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5926,12 +5924,12 @@ That leaves two iron rules for families navigating kidney disease. First, never 
 | **PK & Cohort Evidence** | Vlavonou et al. (2014): similar Cmax across renal tiers, massive AUC & half-life surge; Chauvin et al. (2020) Ontario dialysis cohort: 26/360 (7.2%, ~1 in 14) new baclofen users hospitalized for encephalopathy in 30 d vs. <6/6,109 non-users (suppressed cell) |
 | **Audit Boundary** | Internal text discrepancy (2 doses within 24 h vs. 24-h gap) preserved; exact doses, dialysis settings & numeric vitals omitted per source limits; single CVVHD recovery does not prove modality superiority or a universal 48-h clock |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **RENAL BACLOFEN NEUROTOXICITY IN CKD:** **19.8× encephalopathy risk in CKD (>=20 mg/day)** — In 15,942 older non-dialysis CKD patients starting baclofen, >=20 mg/day led to 30-day encephalopathy admission in 1.11% (RR 19.8 vs 284,263 nonusers), with risk difference hitting 2.90% at eGFR <30.
+- **Primary Surveillance Source:** [Muanda FT et al., JAMA (2019) · PMID 31705755](https://pubmed.ncbi.nlm.nih.gov/31705755/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -5995,12 +5993,12 @@ Medicine has known this pill can bite for over four decades: a 1981 Swedish Adve
 | **Population Benchmarks** | 1981 Swedish ADR review (1966–1976): 447 pulmonary reports (no exposed denominator); Santos et al. (2016): 13,421 nitrofurantoin patients ≥65 yr, chronic vs. acute adjusted RR 1.53 (95% CI 1.04–2.24); no systemic steroids used during index admission |
 | **Audit Boundary** | Exact ER blood pressure, unlisted BAL macrophage fraction, and exact home oxygen discontinuation date not reported; residual subtle reticulations remained on 9-mo CT |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **CHRONIC NITROFURANTOIN LUNG DISEASE:** **94% women · median 23 months on UTI prophylaxis** — In a Mayo Clinic cohort of 18 chronic nitrofurantoin-induced lung disease cases (1997–2002), 94% were women (median age 72) developing dyspnea after a median 23 months (range 10–144) of UTI prophylaxis.
+- **Primary Surveillance Source:** [Mendez JL et al., Mayo Clin Proc (2005) · PMID 16212142](https://pubmed.ncbi.nlm.nih.gov/16212142/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -6033,7 +6031,7 @@ The day before hospital referral, she visited her general physician for fatigue 
 
 Her ER chemistry read like a metabolic crime scene: potassium had sunk to 1.7 mEq/L (numerically identical to 1.7 mmol/L—yet strictly a serum concentration, never a bucket-math formula for swallowing home supplements), CK sat at 4,449 IU/L, and an arterial blood gas revealed severe metabolic alkalosis (pH 7.54, pCO₂ 51.8 mmHg, pO₂ 62.2 mmHg, HCO₃⁻ 43.9 mmol/L). Remarkably, initial kidney tests looked spotless (creatinine 0.57 mg/dL, BUN 7.0 mg/dL), and an initial echocardiogram showed visually normal left ventricular function. The engine block looked intact; its potassium-driven spark plugs had simply shorted out.
 
-The endocrine panel exposed the con job. Both plasma renin activity (<0.2 ng/mL/h) and plasma aldosterone (<4.0 pg/mL) were slammed below assay detection limits (not mathematical zero, just deeply suppressed), while a spot urine potassium measured 9.9 mEq/L (a single concentration snapshot, not 24-hour excretion). How can kidneys dump potassium as if flooded with aldosterone when the body has shut aldosterone off? Enter licorice's active compound, glycyrrhizin, which gut bacteria convert into glycyrrhetinic acid. Normally, circulating cortisol—which fits the kidney's mineralocorticoid receptor just like aldosterone—is neutralized at the door by a molecular security guard called 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2), which disarms cortisol into inert cortisone. Glycyrrhetinic acid knocks that guard unconscious. Everyday cortisol storms the receptor, commanding the kidneys to hoard sodium and flush potassium—true physiological mimicry called pseudoaldosteronism. Even in healthy volunteers in a 2001 Iceland-and-Sweden study (reviewed from its abstract alone, without a published participant count or safe threshold), licorice pushed systolic blood pressure up by 3.1 to 14.4 mmHg.
+The endocrine panel exposed the con job. Her endocrine workup pinned down the mimicry: laboratory assays registered suppressed plasma renin activity below 0.2 ng/mL/h alongside plasma aldosterone under 4.0 pg/mL (below detection cutoffs rather than literal zero), while a single spot urine sample showed 9.9 mEq/L potassium (a snapshot concentration, not a 24-hour total). Why would kidneys waste potassium as though drenched in aldosterone when the adrenal glands had silenced it? Licorice root carries glycyrrhizin, which intestinal microbes hydrolyze into active glycyrrhetinic acid. Normally, circulating cortisol—which fits the kidney's mineralocorticoid receptor just like aldosterone—is neutralized at the door by a molecular security guard called 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2), which disarms cortisol into inert cortisone. Glycyrrhetinic acid knocks that guard unconscious. Everyday cortisol storms the receptor, commanding the kidneys to hoard sodium and flush potassium—true physiological mimicry called pseudoaldosteronism. Even in healthy volunteers in a 2001 Iceland-and-Sweden study (reviewed from its abstract alone, without a published participant count or safe threshold), licorice pushed systolic blood pressure up by 3.1 to 14.4 mmHg.
 
 ### Why Day-Four Relief Never Clears Day Six
 
@@ -6066,12 +6064,12 @@ On Day 8, potassium slipped back to 2.5 mEq/L, paroxysmal atrial fibrillation sp
 | **Cardiac & Stroke Arc** | Day 4 K⁺ 3.6 → Day 6 LVEF 24%, BNP 2,251.1 pg/mL → Day 8 K⁺ 2.5, AF, left MCA M1 stroke rescued with IV tPA → LVEF 50% (Day 14), 59% (Day 21, +35 percentage points), cardiac MRI LGE fibrosis, symptom-free Day 25 |
 | **Audit Boundaries** | No QTc, arrest duration, baseline numeric LVEF, licorice blood assay, heart biopsy, or post-Day-25 outcomes reported; 2001 Iceland/Sweden volunteer abstract (+3.1 to +14.4 mmHg SBP) lacks N & safe threshold |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **KAMPO LICORICE PSEUDOALDOSTERONISM:** **537 JADER cases · 1.125 g/day licorice cutoff** — Across 961,171 Japanese JADER drug-safety reports (2004–2024), 537 pseudoaldosteronism cases emerged—all top 20 implicated herbal formulas contained licorice, with ROC risk rising above 1.125 g/day.
+- **Primary Surveillance Source:** [Nakao S et al., J Ethnopharmacol (2026) · PMID 41534754](https://pubmed.ncbi.nlm.nih.gov/41534754/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -6137,12 +6135,12 @@ Two statistical and charting traps still trip patients and doctors alike. First,
 | **Rescue & Discharge** | IV CaCl₂, insulin/dextrose, albuterol, fluids & empiric IV hydrocortisone → HR 97, BP 140/52, alert; 24-h K⁺ 5.0 (no dialysis); Day 3 discharge K⁺ 4.1, BUN 31, Cr 1.4, eplerenone stopped |
 | **Audit Boundaries** | No cortisol/ACTH proof of adrenal crisis, no carvedilol assay or crystal nephropathy proof; 2010 Ontario abstract (age ≥66 on ACEi/ARB, OR 6.7, 95% CI 4.5–10.0) is not a 6.7% absolute risk or universal antibiotic ban |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Canada — World Bank Open Data):** Pop. 41.7M (2025) · Life expectancy 82.11 yrs · Age >=65: 20.26% · Rural: 17.12% · Unintentional poisoning: 0.3 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **HYPERKALEMIC BRASH SYNDROME SHOCK:** **5.7% hospital mortality · 33% needed pacing** — A systematic review of published BRASH syndrome cases (mean age 69; 75% on beta-blockers; mean HR 36 bpm) found >50% had K+ <6.5 mmol/L, yet 33% required pacing, 20% dialysis, and 5.7% died in hospital.
+- **Primary Surveillance Source:** [Majeed H et al., Curr Probl Cardiol (2023) · PMID 36842470](https://pubmed.ncbi.nlm.nih.gov/36842470/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -6165,7 +6163,7 @@ Two statistical and charting traps still trip patients and doctors alike. First,
 
 ### Position Is Not History
 
-An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. After hours of observation, an abdominal X-ray spotted a coin lithium battery resting in the fundus of her stomach, prompting transfer to a pediatric referral center.
+An abdominal X-ray is a shadow map of metal density taken at a single millisecond—a snapshot of a traveler standing politely at a hotel front desk that reveals nothing about the three fences flattened on the drive over. In a 2018 Journal of Medical Case Reports paper, Antonino Granata and colleagues documented a three-year-old girl brought to a community hospital with vague abdominal pain, unknown ingestion timing, and no identified source gadget. Following several hours of bedside monitoring, plain abdominal radiography finally revealed a metallic lithium coin cell seated inside the gastric fundus, triggering immediate transfer to a specialized pediatric center.
 
 Six hours later, she erupted with massive hematemesis—vomiting catastrophic volumes of blood—and plunged into hypovolemic shock, far too unstable for a CT scanner. Urgent endoscopy stared straight into an opaque ocean of fresh blood and clots. Roughly eight hours from onset, surgeons opened her abdomen and stomach via emergency laparotomy and gastrotomy, retrieved the coin battery from the upper stomach, and sutured a visible gastric burn. By every ordinary rule of mechanical troubleshooting, the villain sat in a steel tray. Yet hemorrhage and shock refused to stop. Packed with a Sengstaken-Blakemore balloon tamponade tube, massive transfusions, and high-dose vasopressors, she was transferred a second time to a tertiary center where three distinct tools finally answered three separate questions: the first X-ray had mapped only metal density and location; repeat endoscopy read the inner tunnel surface, tracing the gusher to the mid-esophagus and plugging it temporarily with a dilation balloon; and angiography mapped vascular integrity, watching contrast dye extravasate straight from her descending aorta into her esophagus.
 
@@ -6206,12 +6204,12 @@ Nor does new federal legislation like Reese's Law retroactively screw shut the f
 | **Historical Survival Context** | Spiers et al. (2012), ANZ J Surg (PMID 22510136) · Prior documented survival of aortoesophageal fistula following button battery ingestion |
 | **Audit Boundary** | Exact ingestion time and source gadget unknown in 2018 case; never multiply all-age 8,648 total by under-6 61.8% share (subgroup denominator absent in abstract); N=1 rescue with simultaneous therapies is not a comparative survival guarantee |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **BUTTON-BATTERY AORTOESOPHAGEAL FISTULA:** **82% fatality in 51 pediatric vascular injuries** — Among 361 severe pediatric button-battery cases (NCPC registry and PubMed), 19% (69) died and 14% (51) suffered vascular injury—75% aortoesophageal fistulae, of which 82% were unsurvivable.
+- **Primary Surveillance Source:** [Akinkugbe O et al., Pediatrics (2022) · PMID 36032017](https://pubmed.ncbi.nlm.nih.gov/36032017/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -6280,12 +6278,12 @@ Peeling off a patch stops fresh drug from entering the sponge; it never wrings o
 | **Re-Narcotization Clocks** | Stopped breathing again 45 min after stopping IV naloxone despite patch removal & skin wash; post-removal apparent serum fentanyl t½ ~17 h vs. naloxone t½ 60–90 min → required 24-h continuous IV naloxone for full neurological recovery |
 | **Audit Boundary** | Verbatim audio transcript cites no inline journal author, DOI, or PMID for the 62-yr emergency-medicine case, and renders the 1984 ALZA patent number/co-inventor with ASR distortion (omitted rather than guessed); internal md header ('Ep C112' vs. catalog 'Ep C113') preserved transparently |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **TRANSDERMAL FENTANYL PATCH FATALITIES:** **99 UK patch deaths (1997–2024) · 77 safety flags** — Across England, Wales, and Northern Ireland (1997–2024), 99 fentanyl-patch deaths generated 77 coroner safety flags—led by usage (34%) and administration (32%)—with 83% of coroner-report deaths accidental.
+- **Primary Surveillance Source:** [Mshari E et al., Br J Clin Pharmacol (2026) · PMID 41844190](https://pubmed.ncbi.nlm.nih.gov/41844190/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -6347,17 +6345,16 @@ Regulatory history also deserves clean boundaries. On August 9, 1999, the FDA fo
 | Field | Verified Record |
 | --- | --- |
 | **Real Case & Chemistry Anchors** | Syed et al. (2009): real doxylamine toxicity (with seizure) had Day-1 CK 153 U/L → Day-4 CK 9,432 U/L; Sperber et al. (1949), JACS 71:887–890 (free base C17H22N2O MW 270.37; racemic succinate 388.46); delivery architecture patents US 4,842,867 A (ALZA 1989) & US 9,375,404 B2 (Duchesnay 2016) |
-| **Composite Teaching Trajectory** | Ep 2029 explicitly fictional 46-yr teaching case: Day-1 delirium, 6-mm pupils, 610 mL urinary retention, HR 124, T 38.1°C, QRS 94 ms, AG 12, lactate 2.0, Cr 0.92, CK 180 → Day-2 lucid (HR 88, T 37.0°C) yet brown urine (3+ heme, 0–2 RBC/HPF), CK 6,800→22,800, Cr 1.45, K⁺ 5.3, PO₄ 4.9, Ca 8.3, AST 260/ALT 74 → Day-5 CK 4,200, Cr 1.02 |
 | **Structural & Analytical Proof** | Wang et al. (2024) PDB 8X63 (3.20 Å cryo-EM of mepyramine on H1-BRIL [HRH1 UniProt P35367]: Tyr431 2.91 Å, Trp428 3.64 Å — labeled comparator, NOT doxylamine pose); Videla et al. (2013) LC-MS/MS (150 µL plasma, doxylamine-d5, BEH C18, m/z 271.22→167.02, LOQ 1 ng/mL) resolves false-positive methadone UDS |
 | **Metabolism & Regulatory Scope** | CYP2D6/1A2/2C9 N-dealkylation; Thompson et al. (1996, n=48 men): phenobarbital raised antipyrine clearance 36→45 mL/h/kg (t½ 11→9 h) while doxylamine showed no induction; FDA 9 Aug 1999 FR notice: Bendectin's 9 Jun 1983 withdrawal was not for safety/effectiveness (pregnancy indication only) |
 | **Audit Boundary** | 46-yr bedside trajectory is explicitly framed as a fictional teaching composite grounded in Syed (2009) & cited literature; no invented doxylamine muscarinic Ki values, unproven mitochondrial mechanism, or unvalidated CYP2D6 dosing rules; Ep 2029 transcript omits inline PMIDs/DOIs |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **DELAYED DOXYLAMINE RHABDOMYOLYSIS:** **21% (35/169) developed delayed rhabdomyolysis** — Among 169 ED doxylamine-overdose patients arriving with normal initial creatine kinase (1998–2009), 21% still developed delayed rhabdomyolysis, predicted by ingested dose (p = 0.004) and tachycardia (p < 0.001).
+- **Primary Surveillance Source:** [Kim HJ et al., Am J Emerg Med (2011) · PMID 21159475](https://pubmed.ncbi.nlm.nih.gov/21159475/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -6423,12 +6420,12 @@ Every toxicology reflex reaches for hypertonic sodium bicarbonate—the classic 
 | **Gap Junctions, Bicarb & VA-ECMO** | Caillier patch-clamp/FRAP: 100 µM cut NaV1.5 only 7% (NS, n=4; hERG IC50 ~34 µM) while 10 µM cut connexin-43 gap-junction transfer 48%; Simpson et al. (2023, n=13): NaHCO₃ median QRS change −2 ms; 2025 AHA VA-ECMO Class 2a (LOE B-NR); Heise et al. (n=2): pulmonary hemorrhage & limb compartment syndrome/fasciotomies |
 | **Audit Boundary** | 31-yr Hour-2 (QRS 94 ms, lactate 1.4) → Hour-14 (QRS 152 ms, BP 74/56, MAP 62, LVEF 20–25%, lactate 7.6, AG 20, pH 7.23) → Day-4 LVEF 55% narrative is explicitly flagged as Ep 1493's fictionalized blueprint case anchored in the real cohorts above; PDB 8HFL is a static pose and does not measure in-vivo residence time |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **EXTENDED-RELEASE BUPROPION TOXICITY:** **10 of 29 U.S. youth psychotropic deaths (#1 drug)** — Across 356,548 pediatric psychotropic ingestions in U.S. poison centers (2009–2018), bupropion drove 25% moderate-to-major toxicity and 10 of all 29 deaths—surpassing SSRIs (7) and tricyclics (6).
+- **Primary Surveillance Source:** [Hunter K et al., Clin Toxicol (2022) · PMID 34196239](https://pubmed.ncbi.nlm.nih.gov/34196239/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -6497,12 +6494,12 @@ Genetics widened the gulf: she was a CYP3A5 expresser running a second cousin en
 | **Human PK & Gut-Cell Proof** | Naylor & Robichaud (2013, PMC3867568): trough crashed within 4 days of starting rifampin, graft preserved; Hebert et al. (1999, PMID 9987705; n=6 healthy men, 18 d rifampin): oral bioavailability 14.4% → 7%, IV clearance ~36 → ~53 mL/h/kg; Glaeser et al. (2005, PMC1884745; n=6, 10 d rifampin): shed enterocyte CYP3A4 mRNA ~2×, protein >3×, P-gp upregulated (verapamil probe confirmed) |
 | **Audit Boundary** | Catalog subtitle mentions modified-release pills/pharmacobezoars, whereas Ep 1408's verbatim transcript exclusively examines rifampin–tacrolimus PXR/CYP3A4/P-gp induction offset and itraconazole unmasking; exact CDR curves, non-rifampin antibiotic names, and multi-variable attribution percentages are not isolated by two clinical charts |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **RIFAMPIN TRANSPLANT CYP3A4 INDUCTION:** **24.2% vs 5.6% rejection · 66.5% 10-yr graft survival** — Among 109 kidney transplant recipients treated for tuberculosis, rifampin regimens saw 24.2% acute rejection vs 5.6% with quinolones and cut 10-year graft survival from 88.1% to 66.5% (p = 0.022).
+- **Primary Surveillance Source:** [Yoon HE et al., Transplant Proc (2012) · PMID 22483479](https://pubmed.ncbi.nlm.nih.gov/22483479/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -6569,12 +6566,12 @@ Science also marks what remains unseen: no experimental cryo-EM structure shows 
 | **Outbreak & Regulatory Status** | CDC NJ Neptune's Fix MMWR (Counts et al. 2024, PMC10843069): 20 encounters / 17 patients, 13 ICU, 7 intubated, synthetic cannabinoids detected; checked Nov 16, 2026: zero FDA-approved U.S. use; DEA proposed Schedule I rule Jul 8, 2026, final eCFR rule not found |
 | **Audit Boundary** | Ep 2115's 52-yr-old ER patient (RR 6, pH 7.23, PaCO2 64, AG 10, Cr 1.8→1.4) is explicitly flagged as a fictional teaching vignette, kept distinct from Dempsey's real 36-yr case; no experimental tianeptine–MOR cryo-EM pose exists (PDB 8EFQ maps DAMGO at Asp149 2.78 Å / His299 3.63 Å proximity only) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **UNREGULATED TIANEPTINE EXPOSURES:** **892 U.S. poison-center cases · +1,400% surge** — U.S. poison centers logged 892 single-substance tianeptine exposures in 2015–2023—a 1,400% rate surge—with 40.1% admitted, 22.9% needing ICU care, and a 74.6% drop after Alabama scheduled it.
+- **Primary Surveillance Source:** [Quadir M et al., J Med Toxicol (2025) · PMID 39724478](https://pubmed.ncbi.nlm.nih.gov/39724478/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -6639,12 +6636,12 @@ Yet naloxone rescues only the lungs, not the liver or heart. Parent mitragynine 
 | **Fatal Cases & Tube Artifact** | Eccarius et al. (2026, PMID 42879701 · PMC13700065): 139 fatal kratom-involved cases, mean MP 194 ± 239 ng/mL (median 120 ng/mL); >200 refrigerated death-investigation tubes showed 89% 7-OH-MG degradation over 112 days with spontaneous ex vivo conversion to MP |
 | **Audit Boundary** | The 28-yr-old ER patient (RR 6, 1-mm pupils) and 100,000-worker Bayes stadium are illustrative clinical/statistical models grounded in published assay parameters (Qu et al. 2023 PDB 7T2G, Kruegel 2019, Váradi 2016, Reisfield 2026, Heywood 2026, Eccarius 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **KRATOM POISON CENTER SURGE:** **14,449 U.S. poison calls (2015–2025)** — U.S. poison-center kratom reports jumped roughly 1,200% from 258 in 2015 to 3,434 in 2025, with polysubstance co-exposures driving 79% (184 of 233) of associated deaths.
+- **Primary Surveillance Source:** [Towers et al., MMWR Morb Mortal Wkly Rep (2026) · PMID 41886310](https://pubmed.ncbi.nlm.nih.gov/41886310/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -6711,14 +6708,14 @@ Both halves of Ep 2258 enforce one ruthless forensic rule: labels and mirrors li
 | **Structural Twin Pockets** | Vascular PDE5 (PDB 1UDT, 2.30 Å, Sung et al. 2003): Gln817 H-bonds 2.77/3.21 Å, Phe820/Leu804 clamp, IC50 ~3.5 nM; Retinal PDE6 (PDB 6MZB dark / 7JSN light): twin Gln773 (2.88/3.16 Å) + Phe776, looser M-loop, IC50 ~34–37 nM (~10:1 window); tadalafil PDE6 selectivity 700:1 but hits muscle PDE11A |
 | **Modeled Cyanopsia PK Math** | Rx 50 mg sildenafil (41% bioavail., 96% bound → fu 0.040): 474 nM total / 19.0 nM free → 84.4% PDE5 vs. 35.2% PDE6 (~3% mild blue tint); 2 honey packets (190 mg, 3.8×) + grapefruit CYP3A4 block (×1.35): 2,432 nM total / 97.3 nM free → 96.5% PDE5 & 73.5% PDE6 → 1.4× cGMP cubed (Hill n=3.0) = 2.74× S-cone current |
 | **One Medicine Genetic Parallel** | Recessive PDE6B loss-of-function in purebred Irish Setter dogs & rd1 mice mirrors human retinitis pigmentosa via chronic cGMP overload, open CNG channels, and Ca²⁺-mediated photoreceptor degeneration |
-| **Audit Boundary** | Ep 2258's 51-yr delivery driver (BP 82/48, neon blue headlights) is a teaching vignette anchored in FDA surveillance and modeled Hill-Langmuir PK; Ep 2258's companion half audits glabellar BoNT/A depression RCTs (Wollmer 2012, Finzi 2014, Bang 2004, PDB 1XTG) |
+| **Audit Boundary** | Documentary evidence rests on FDA Forensic Chemistry Center / EU RASFF LC-QTOF-MS surveillance, PDB 1UDT/6MZB/7JSN structures, and modeled Hill-Langmuir PK; companion audio Ep 2258 illustrates the highway-cyanopsia trap with a teaching vignette (51-yr driver) not presented as a named clinical case report |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **TAINTED SEXUAL SUPPLEMENTS:** **353 of 776 FDA-tainted products (45.5%)** — Sexual-enhancement products led FDA tainted-supplement alerts (2007–2016) with hidden sildenafil in 47.0% (166 of 353), and 67.9% of repeat-warned products swapped in new undeclared drugs.
+- **Primary Surveillance Source:** [Tucker et al., JAMA Netw Open (2018) · PMID 30646238](https://pubmed.ncbi.nlm.nih.gov/30646238/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -6785,12 +6782,12 @@ In 2007, Arthur Grollman and colleagues solved a decades-old riddle along Europe
 | **DNA Adducts & 150 Mut/Mb Signature** | Grollman AP et al. (2007, PNAS · PMC1913550): dA-AL-I adducts in 4/4 Balkan endemic nephropathy kidneys vs. 0/5 CKD controls, TP53 A:T→T:A in 11 tumors; Poon SL et al. (2013, Sci Transl Med · PMID 23926199; n=9 tumors): 150 mutations/Mb (vs. ~8 tobacco lung, ~111 UV melanoma), A[C/T]AGG motif on non-transcribed strand, KDM6A mutations, reproduced in vitro |
 | **Audit Boundary** | 46% cancer prevalence applies strictly to Nortier's 39 heavily exposed ESRD surgical patients (not general herbal users); ancient Dioscorides texts document recorded belief, not ancient pathology; Ep 2141's spoken ASR reference 'PMC 1332722' for the Balkan soil/bread/groundwater review resolves to an unrelated PMC record and is omitted from source links |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **ARISTOLOCHIC ACID CANCER LATENCY:** **1,147 UTUC cancers across 752,232 adults** — In Taiwan's national cohort (2000–2016), 27.59% of 752,232 adults received 1–150 mg and 4.12% >150 mg of aristolochic acid, with upper-tract urothelial cancers emerging 7–9 years after exposure.
+- **Primary Surveillance Source:** [Jhuang et al., Front Public Health (2023) · PMID 36969664](https://pubmed.ncbi.nlm.nih.gov/36969664/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -6855,12 +6852,12 @@ Imagine an 82-year-old non-diabetic man accidentally swallowing his spouse's sin
 | **Dextrose Paradox & Octreotide** | Single D50W bolus ('Lazarus effect') spikes glucose → GLUT2/ATP drives explosive rebound insulin surge across locked SUR1; octreotide (1983 Sandoz 8-aa somatostatin analog, t½ ~90 min vs. native ~2 min) binds SSTR2/SSTR5 → Gi opens GIRK K+ channels & closes CaV1.2, suppressing insulin up to 12 h/dose |
 | **Audit Boundary** | Ep C129's 'Margaret' (78-yr MALA) and 'Arthur' (82-yr mistaken 10-mg glyburide, glucose 19→14 mg/dL) are explicitly framed as illustrative composite teaching scenarios, not named hospital case charts; source transcript header prints 'Ep C128' while catalog/filename index it as Ep C129 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **METFORMIN LACTIC ACIDOSIS:** **36.2% mortality across 170 MALA cases** — Across 44 studies of metformin-associated lactic acidosis (median age 68.5, pH 7.02, lactate 14.45 mmol/L), 36.2% died, yet neither lactate (AUC 0.59) nor pH (AUC 0.43) predicted survival.
+- **Primary Surveillance Source:** [Blumenberg et al., J Med Toxicol (2020) · PMID 31907741](https://pubmed.ncbi.nlm.nih.gov/31907741/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -6927,12 +6924,11 @@ Even without trauma, instruments color reality. In a 2024 Veterinary World study
 | **Feline Imaging & Device Bias** | CT/US: right globe shortened (20 vs 23 mm) with occult posterior scleral rupture; left posterior lens luxation (139 vs 150–151 HU) & capsule rupture (phacoclastic uveitis). Ricci et al. (2024, PMC11422646, 45 outpatient cats): TonoVet mean 19.7 vs Kowa HA-2 mean 14.5 mmHg on identical healthy eyes |
 | **Audit Boundary** | Feline trauma mechanism unknown and no necropsy performed post-euthanasia; human case had no surgical iridotomy; transcript ASR '2022' verified against PMC8409355 as BCVA 20/22 OU; device reference ranges remain model- and species-specific |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **TOPIRAMATE ANGLE-CLOSURE GLAUCOMA:** **83 of 86 cases bilateral · 38% mistreated** — Among 115 FDA, WHO, and registry reports of topiramate ocular toxicity, 83 of 86 acute angle-closure cases struck both eyes, yet 38% (21 patients) received ineffective laser or surgical iridectomy.
+- **Primary Surveillance Source:** [Fraunfelder et al., Ophthalmology (2004) · PMID 14711721](https://pubmed.ncbi.nlm.nih.gov/14711721/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 
 ### Primary Sources & Companion Links
 
@@ -7001,12 +6997,12 @@ The remedy is neither lab paranoia nor amateur supplement experiments. Never del
 | **Regulatory Cardiac Warning** | U.S. FDA (current Jun 21, 2022) & Health Canada (Jan 10, 2025): biotin interference can cause falsely low cardiac troponin on unmitigated sandwich assays, risking missed myocardial infarction |
 | **Strict Analytical Boundaries** | Platform-dependent (not all hospital analyzers use streptavidin-biotin capture); 39% applies only to the 23 tested cartridges; no universal washout rule; zero endorsement of biotin for MS |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **ED BIOTIN LAB INTERFERENCE:** **4.1% of 7,118 U.S. ED samples >=10 ng/mL** — Across five U.S. emergency departments, 4.1% (291 of 7,118) of patient samples screened >=10 ng/mL for biotin (peaking at 355 ng/mL), with LC-MS/MS confirming biotin or its metabolites in 1.3% overall.
+- **Primary Surveillance Source:** [Gunsolus et al., Clin Biochem (2021) · PMID 33771568](https://pubmed.ncbi.nlm.nih.gov/33771568/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -7075,12 +7071,12 @@ Modern UK guidance verified in November 2026 leaves zero ambiguity about timing.
 | **1998 MRI Benchmark** | Antunez et al. (1998), AJR (PMID 9763009, abstract appraisal): n=15 acute Wernicke’s vs 15 chronic alcohol vs 15 controls; thalamic 7/15 (46.67%, printed 46%), periaqueductal 6/15 (40%) -> logical union 7–13 (not 13); sensitivity 53%, specificity 93% |
 | **5-Month Outcome** | Treated with admission vitamins + high-dose IV thiamine -> rehab w/ rolling walker -> 5 mo: walking unaided, nystagmus resolved, persistent short-term memory impairment (no formal Korsakoff label) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **POST-BARIATRIC WERNICKE SYNDROME:** **49% incomplete recovery across 84 cases** — In a systematic review of 84 post-bariatric Wernicke cases, 94% presented within 6 months of surgery, 18% followed IV glucose without thiamine, and 49% were left with lasting memory or gait deficits.
+- **Primary Surveillance Source:** [Aasheim, Ann Surg (2008) · PMID 18948797](https://pubmed.ncbi.nlm.nih.gov/18948797/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7145,12 +7141,12 @@ Because hospital care saves lives rather than running single-variable experiment
 | **Genetic Case-Control Math** | Uchigata et al. (1992), Lancet (PMID 1346661 · 27 IAS vs. 51 controls = 78): HLA-DR4 in 27/27 (100%) patients vs. 43% controls (57 percentage-point gap, NOT 57× risk); 3-marker combo in 19/27 (~70.4%, absent in 8) |
 | **Regulatory Reviews** | Health Canada safety review (June 30, 2016) & EFSA Scientific Opinion (adopted Apr 8 / published June 3, 2021 · 49 IAS case reports): missing user denominator prevents calculating incidence or a universally safe ALA intake threshold |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
+- **INSULIN AUTOIMMUNE SYNDROME:** **294 global cases · 35 identified triggers** — Across 294 published Hirata disease cases (mean age 54), alpha-lipoic acid led non-Asian triggers while antithyroid drugs led in Japan; 56% remitted with diet and trigger removal and 70% within 6 months.
+- **Primary Surveillance Source:** [Patel et al., Clin Endocrinol (2020) · PMID 32064669](https://pubmed.ncbi.nlm.nih.gov/32064669/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -7219,12 +7215,12 @@ DailyMed oral desmopressin labels already warn plainly of water intoxication, hy
 | **ICU Recovery** | 1 L of 3% hypertonic saline over first 24 h → controlled Na rise 111 → 119 → 126 → 133 mEq/L by Day 3 (then normal saline); extubated with zero neurological deficit (muscle pain only) |
 | **Trial Denominators** | Mattiasson et al. (2002), BJU Int (PMID 12010228) · 224 run-in → 151 randomized (86/65) → 146 ITT (83/63): efficacy 28/83 (33.7%) vs 2/63 (3.2%); safety Na <130 in 10/224 (4.46%, ~4%), NOT 10/151 (6.6%); 8 coded adverse events in Table 3 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **DESMOPRESSIN HYPONATREMIA:** **5.1× hyponatremia risk across 2,191 adults** — In a meta-analysis of 10 nocturia trials (2,191 adults), desmopressin increased hyponatremia risk 5.1-fold (RR 5.1) even though 4 trials pre-excluded early adverse-event dropouts during run-in titration.
+- **Primary Surveillance Source:** [Ebell et al., J Urol (2014) · PMID 24704009](https://pubmed.ncbi.nlm.nih.gov/24704009/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -7293,12 +7289,12 @@ Today’s clinical lessons belong in NHS limping, scurvy, and NHS Autism Central
 | **1747 Naval Benchmark** | James Lind (1753), HMS Salisbury (1747) · 12 scorbutic sailors in 6 pairs; citrus pair (2/12 = 16.7%; 1 sailor = 50 pp swing) improved most yet retained residual signs/nursing role; unrandomized, unblinded, sickest cases placed elsewhere—no ‘100% cure rate’ |
 | **Mechanism & Scope** | Ascorbic acid cofactor failure (prolyl hydroxylase collagen cross-linking) distinct from thiamine/beriberi ATP failure; zero evidence that vitamin C treats autism—treats secondary structural deficiency only |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **MODERN PEDIATRIC SCURVY:** **Incidence jumped 8.2 to 26.7 per 100,000** — Across 19,413,465 U.S. pediatric inpatients (2016–2020), scurvy more than tripled from 8.2 to 26.7 per 100,000; 64.2% had autism and patients were significantly more likely to be obese.
+- **Primary Surveillance Source:** [Reikersdorfer et al., JAAOS Glob Res Rev (2024) · PMID 39018570](https://pubmed.ncbi.nlm.nih.gov/39018570/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7363,12 +7359,12 @@ NIH Vitamin C guidance (updated July 31, 2025) and NHS acute kidney injury (Marc
 | **2005 Human Crossover Trial** | Massey et al. (2005 abstract), J Nutr (PMID 15987848) · Randomized controlled-feeding crossover in 48 adults (29 stone formers, 19 non-stone formers): 19/48 (39.58%, ~40%) >10% urine oxalate responders; responder endogenous oxalate synthesis rose 391 → 544 µmol/day (+153 µmol/day = +39.13%) |
 | **Clinical Guidance Dates** | NIH Vitamin C fact sheet (updated July 31, 2025); NHS AKI guidance (reviewed March 11, 2026) & NHS poisoning guidance (reviewed June 12, 2025) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **SECONDARY OXALATE NEPHROPATHY:** **54% kidney failure · 29% dead (113 cases)** — Among 11,617 Mayo Clinic native kidney biopsies (2001–2023), 113 (0.97%) showed secondary oxalate nephropathy—23% driven by excess ingestion led by vitamin C—with 54% developing kidney failure and 29% dying.
+- **Primary Surveillance Source:** [Nasr et al., Mayo Clin Proc (2024) · PMID 38310502](https://pubmed.ncbi.nlm.nih.gov/38310502/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -7437,12 +7433,12 @@ In the dental chair, official FDA guidance (September 4, 2018) draws a fair, bio
 | **Zinc-Free Comparator** | Dalal N, Hooberman A, Mariani R, Sirota R & Lestingi T (2015), Clin Case Rep (PMID 25984314 · PMC4427377) · 74-yr-old man post-esophageal cancer surgery on jejunal feeding: marrow vacuoles & megaloblastoid MDS mimic; normal zinc 86 µg/dL (60–130), censored copper <10 µg/dL (70–140) |
 | **Staggered Rebound** | Dalal patient’s ANC rose 300 → 5,400/µL at 1 mo (18-fold recovery from deficit, NOT super-immunity or general supplement efficacy), while MCV rose 95 → 120 fL (unresolved macrocytosis) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **ZINC-INDUCED COPPER DEFICIENCY:** **19.9% of 198 cases linked to denture cream** — Across 198 copper-deficiency myelopathy cases (63.8% female), zinc denture cream ranked second only to gastric surgery (19.9% vs. 36.2%), and just 5.1% recovered fully to baseline despite treatment.
+- **Primary Surveillance Source:** [Chen et al., Spine J (2024) · PMID 38909910](https://pubmed.ncbi.nlm.nih.gov/38909910/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7509,12 +7505,12 @@ For slower declines in chronic care, trigger a blame-free professional medicatio
 | **2016 Teaching-Hospital Series** | Hunter RW, Lawson C, Galitsiou E, Gifford F & Neary JJ (2016), Clin Med (Lond) 16(6):524–529 (PMID 27927815 · PMC6297337) · 5 selected recognized cases over 7 yr (descriptive ONLY—no population incidence or sensitivity). All 5 had regular paracetamol + nutritional trouble + urinary pyroglutamate; 3/5 renal failure, 3/5 flucloxacillin |
 | **Timing, Sepsis & EMA 2024** | Hunter outcomes: 4/5 (80%) resolved within 1 wk (NOT guaranteed efficacy—Case 4 stayed acidotic for weeks with recurrent sepsis & renal failure). Blood/urine paired ≤48 hr in Cases 1–4 vs. split 7 & 4 days earlier in Case 5. EMA (adopted Oct 31, 2024): paracetamol pyroglutamic acidosis risk wording (unknown frequency; distinct from flucloxacillin) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **PARACETAMOL PYROGLUTAMIC ACIDOSIS:** **18% fatal across 131 published cases** — In a systematic review of 131 acquired pyroglutamic acidosis cases (79% female), at least 92% took therapeutic paracetamol over 10 days alongside illness or undernutrition, with 18% overall fatality.
+- **Primary Surveillance Source:** [Scafetta et al., J Clin Med (2024) · PMID 39407841](https://pubmed.ncbi.nlm.nih.gov/39407841/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7579,12 +7575,12 @@ Long-term continuity demands carrying your own context across fragmented clinics
 | **Thinning Math & Swelling** | OD RNFL change: 79 − 67 = 12 µm (12 ÷ 79 ≈ 15.2% physical thickness reduction—NOT 15.2% vision loss or neuron count). Swelling hypothesis (early axonal edema masking atrophy as “fake normal”) + recovery of metabolically stunned fibers explains partial functional gain amid structural thinning |
 | **2019 Subclinical Cohort** | Jin KW, Lee JY, Rhiu S & Choi DG (2019), PLoS One 14(4):e0215297 (PMID 30995284 · PMC6469811) · 114 − 15 (no baseline) − 13 (no follow-up) − 2 (unable to test) = 84 patients (168 clustered eyes; pre-existing eye disease excluded; 24-plate color test). Subclinical shifts in 22/168 eyes (13.1%) / 14/84 people (16.7%); ZERO clinical neuropathy; 21/84 (25%) 1-mo post-stop follow-up (evidence availability, NOT recovery probability) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **ETHAMBUTOL OPTIC NEUROPATHY:** **2.8% incidence across 206,157 users** — In 206,157 South Korean ethambutol initiators (2015–2021), 2.8% developed optic neuropathy and 0.7% optic atrophy, yet only 12.0%–13.1% got baseline screening and 2021 follow-up fell to 7.9%.
+- **Primary Surveillance Source:** [Kim et al., Front Pharmacol (2024) · PMID 39474613](https://pubmed.ncbi.nlm.nih.gov/39474613/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7651,12 +7647,12 @@ Second, when unexplained intestinal injury persists after the acute fluid crisis
 | **2012 Mayo Discovery** | Rubio-Tapia A et al. (2012), Mayo Clin Proc 87(8):732–738 (PMID 22728033 · PMC3538487) · 24 records reviewed, 2 excluded → 22 selected cases (15 total + 7 partial villous atrophy = 22; overlapping collagen/lymphocytes not separate groups; 14/22 hospitalized for dehydration—referred subset, NOT general-user risk). Improvement after stopping was an INCLUSION RULE, so 22/22 is selection criteria, NOT 100% population efficacy |
 | **Follow-Up & Limits** | 18/22 had follow-up biopsies (weeks to >1 yr): 17/18 histologic recovery, 1 clinically improved with focal atrophy, 4/22 never re-biopsied; no control group; exact cellular pathway unresolved; no class-wide ARB claim. Current FDA DailyMed olmesartan labeling (updated Oct 23, 2026) flags spruelike enteropathy & clinician-guided alternative therapy |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **OLMESARTAN SPRUELIKE ENTEROPATHY:** **10.65× risk after 2 years · 218 events** — Across 4,546,680 French patients (2007–2012), olmesartan carried no excess malabsorption hospitalization under 1 year (RR 0.76) but surged to 10.65× beyond 2 years and 4.39× for celiac-coded admissions.
+- **Primary Surveillance Source:** [Basson et al., Gut (2016) · PMID 26250345](https://pubmed.ncbi.nlm.nih.gov/26250345/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7721,12 +7717,12 @@ Taiwan’s victory was never a bare lab printout—it was clinical wiring that i
 | **2015 Taiwan Prospective Cohort** | Ko TM et al. (2015), BMJ 351:h4848 (PMID 26399967 · PMC4579807) · 15 Taiwanese centers, Han Chinese cohort: 2,910 genotyped; 571/2,910 (19.6%) HLA-B*58:01 carriers (cohort carrier share, NOT disease risk or global allele frequency) steered off allopurinol. Of 2,339 negatives: −155 never took drug −11 lost to follow-up = 2,173 exposed & monitored → 0/2,173 SCARs (DRESS/SJS/TEN) vs. 7 expected from 2001–2004 NHI historical rates (no concurrent randomized control) |
 | **Residual Risk & Paper Warts** | 94/2,173 (4.3%) HLA-B*58:01-negative allopurinol recipients still developed mild transient rash/itching (proving no magic shield). Published warts preserved transparently: follow-up stated as 2 mo (abstract), 3 mo (flowchart caption), and ≥9 mo (discussion), plus 1 stray discussion typo printing HLA-B*15:02 (carbamazepine marker) instead of HLA-B*58:01 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **ALLOPURINOL HYPERSENSITIVITY SCARS:** **26.7% in-hospital mortality · HR 9.68** — Across 65,625 person-years of U.S. Medicaid allopurinol initiators, severe cutaneous reaction hospitalizations rose 9.68-fold (0.69 per 1,000 person-years), 91.1% struck within 180 days, and 26.7% died.
+- **Primary Surveillance Source:** [Kim SC et al., Arthritis Care Res (2013) · PMID 22899369](https://pubmed.ncbi.nlm.nih.gov/22899369/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -7793,12 +7789,12 @@ Real-world survival relies on acute escalation and bridging specialist silos. Fa
 | **Qualified 3-Month Recovery** | HCQ discontinued alongside non-HCQ lupus immunosuppression, fluid control, and renal support. At 3 months, dyspnea eased and LVEF returned to 30–35% (still an abnormal postpartum cardiomyopathy baseline—NOT a pristine cure). Zero repeat biopsy was done; cellular burden and clearance remain unquantified |
 | **2015 Rat Mechanistic Study** | Chaanine AH et al. (2015), Physiol Rep (PMID 26152691 · PMC4552516 · doi: 10.14814/phy2.12413) · Rat aortic-banding pressure overload using chloroquine (NOT human HCQ); n=6/group (saline, chloroquine, 3-methyladenine) + 4 sham. Lower cardiac mass accompanied systemic weight loss and worse mechanics: Table 2 terminal catheter mean LVEF 57.96% (saline) vs. 53.04% (chloroquine) = 4.92 percentage-point group snapshot (cannot subtract from Table 1 echo 80.82%); lamellar bodies, mitochondrial injury & altered LC3 confirmed mechanism without dictating human protocols |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **ANTIMALARIAL CARDIOTOXICITY:** **30.8% died after withdrawal (127 cases)** — In a review of 127 chloroquine or hydroxychloroquine cardiotoxicity cases (median 7 years), 85% had conduction defects and 26.8% heart failure; of 78 withdrawn from therapy, 44.9% recovered while 30.8% died.
+- **Primary Surveillance Source:** [Chatre et al., Drug Saf (2018) · PMID 29858838](https://pubmed.ncbi.nlm.nih.gov/29858838/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -7867,12 +7863,12 @@ Yet the mirror-image mistake is just as foolish: flushing necessary iron pills o
 | **Divergent Airway Trajectories & The ‘3-Hour Clock’ Myth** | Caterino Cases 2 & 4: 40F scarred into bronchus intermedius stenosis within 1 month (relieved via bronchoscopy); 55F developed circumferential granuloma and recurrent stenosis (stabilized at 1 year with minor scar diaphragm). Case 3 (70M): pill removed ~3 hr post-aspiration -> mucosal pigmentation without severe stenosis (single descriptive case, NOT a guaranteed 3-hr safe window) |
 | **Series Statistics & Regulatory Warnings** | Caterino series: 3/4 (75%) developed major stenosis (selection-biased case series, NOT population risk); 2/3 (66.7%) severe stenosis cases restored via bronchoscopy avoiding resection (descriptive pathway, NOT efficacy rate). Ferrous sulfate SmPC (Section 4.4) explicitly warns of bronchial injury and stenosis; dysphagia affects any age and requires professional multidisciplinary planning |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** **180,000 burn deaths / yr globally (WHO)** — Household cleaning/caustic agents account for 6.94% (~145,000) of all 2.09M annual U.S. human poison calls
-- **Demographic Risk Skew:** Low- and middle-income households bear the vast majority of global fatal burns—disproportionately affecting women and children under 5—while fluoride, alkali, and acid splashes cause systemic electrolyte arrest beyond small skin footprints.
+- **IRON PILL ASPIRATION SYNDROME:** **Suspected pre-biopsy in just 1 of 11 cases** — In a 2013–2023 pathology series of 11 ferrous-sulfate aspiration patients (mean age 70; range 44–82), only 2 recalled inhaling a pill and clinicians suspected iron injury before biopsy in just 1 case.
+- **Primary Surveillance Source:** [Xing et al., Mod Pathol (2023) · PMID 37769995](https://pubmed.ncbi.nlm.nih.gov/37769995/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns)
 
 ### Primary Sources & Companion Links
 
@@ -7937,12 +7933,12 @@ Most counterintuitively, fixing the route can be deadlier than finding it. On Se
 | **Growth Despite Control & Pathology** | 4 yr later, HbA1c was stable at 7.4%—yet mass grew to 60×20×35 mm (2× max length, >2× 3D volume; prior 8-yr CT showed 17×12×14 mm across 3 discrete snapshots, NOT constant linear growth). Excision: Congo-red positive, negative for AA & light-chain amyloid (no anti-insulin stain reported); discharged safely day 25 (single surgical case ≠ universal mandate) |
 | **MHRA & NHS Safety Boundaries** | UK MHRA (Sept 23, 2020): contact doctor BEFORE moving injections off lumpy/altered sites due to severe hypoglycemia risk; plan proactive dose cut, close monitoring & hospital-to-home handoff. UK NHS severe hypoglycemia advice (reviewed Aug 3, 2023; Aug 3, 2026 review overdue as of Nov 24, 2026): zero oral juice/gels/pastes during unconsciousness or seizure; call EMS immediately. Population incidence unknown |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **INSULIN-DERIVED AMYLOIDOSIS:** **127 reviewed cases · mean HbA1c 8.8%** — Across 44 studies covering 127 insulin-derived amyloidosis patients, lesions clustered on the abdominal wall (77.63%), struck men twice as often (66.13% vs. 33.87%), and averaged an 8.8% HbA1c.
+- **Primary Surveillance Source:** [Karkhaneh et al., Diabetes Metab Syndr (2024) · PMID 39079306](https://pubmed.ncbi.nlm.nih.gov/39079306/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -8007,12 +8003,12 @@ Poison Control and Hong Kong Centre for Food Safety (Issue 172) guidance turn bo
 | **Drought Induction Trial (Mkhize 2023)** | Mkhize P, Shimelis H, Mashilo J (2023), Plants 12(19):3492 (PMID 37836232 · PMC10574769 · doi: 10.3390/plants12193492) · 12 Lagenaria siceraria accessions (11 Limpopo landraces + retail GC, 3 reps) at ~40% moisture vs 7/14/21-d drought (to ~0–5%). 230 nm LC-UV: 0/12 Cuc E; non-stressed leaves 0/12 (0%) Cuc B/I. Drought: prose cites 6/12 (50%), whereas Table 1 prints 3/12 (25%) leaves & 7/12 (58.3%) roots |
 | **2.0x Root Doubling & Scope Limits** | Root Cuc B doubled 2.0-fold from mild to severe drought in BG-81 (0.04 -> 0.05 -> 0.08 mg/g) & retail GC (0.03 -> 0.04 -> 0.06 mg/g; GC root Cuc I +75%, 0.04 -> 0.07); BG-48 prints 0.3/0.5/0.6 in prose vs 0.03/0.05/0.06 mg/g in Table 1 (both 2.0-fold). DPPH/FRAP scavenging = plant oxidative defense, NOT human safety; pot leaf/root data != safe fruit threshold. Poison Control (2026) & HK CFS Issue 172: stop at bitterness; heat-stable |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **CUCURBITACIN BITTER SQUASH:** **353 French poison-center cases (2012–2016)** — Across 353 French poison-center cases of bitter squash toxicity, 71.7% occurred in group meals, 55.8% involved store-bought produce, and 57.8% fell ill, with older adults suffering worse severity.
+- **Primary Surveillance Source:** [Le Roux et al., Clin Toxicol (2018) · PMID 29323540](https://pubmed.ncbi.nlm.nih.gov/29323540/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -8078,12 +8074,12 @@ Upstream, the U.S. FDA’s 2023 class-wide prescription-stimulant Boxed Warning 
 | **Consumption-Time Slope & Metabolite Partition** | In 30 Mainz/Bonn inpatients (40.0% 24-h binge; 80.0% nasal among known routes), (R)/(S) = 0.861 + 0.021 x hours (R^2 = 0.728, 6-h upper 95% CI = 1.09); minor metabolites across N = 425 partitioned cleanly into 179 neither (42.1%), 109 both (25.6%), 70 4-OH-AM only (16.5%), and 67 (1R,2S)-norephedrine only (15.8%) |
 | **FDA 2023 Boxed Warning & 988 Safety Rules** | U.S. FDA Prescription Stimulant Boxed Warning Update (2023), SAMHSA 988 Lethal Means Safety, & America’s Poison Centers: lock Schedule II prodrugs and co-prescribed SNRIs, banish indoor/balcony fuel cans, monitor hours-delayed sympathomimetic/serotonergic toxicity, and preserve -20 °C fluoride femoral blood + urine |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
+- **LISDEXAMFETAMINE EXPOSURES:** **7,113 U.S. poison-center calls (2007–2012)** — In U.S. poison-center data (2007–2012), 21.2% of 7,113 lisdexamfetamine calls had serious outcomes (agitation 19.8%, tachycardia 19.2%), and 28.4% of teen/adult amphetamine cases were suicide attempts.
+- **Primary Surveillance Source:** [Kaland & Klein-Schwartz, Clin Toxicol (2015) · PMID 25832473](https://pubmed.ncbi.nlm.nih.gov/25832473/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
 
 ### Primary Sources & Companion Links
 
@@ -8150,12 +8146,12 @@ Second, stop trusting unregulated labels or routine hospital immunoassays. Count
 | **The 0-for-24 Blood Detection Gap** | In Kaneko (2017), 5F-ADB led all individual compounds (24/96 = 25.0% of crashes; vomiting in 14/23 = 60.9%), yet ultra-low transient levels yielded 0/24 (0.0%) blood detections and 2/24 (8.3%) urine detections—proving why physical vape/pouch seizure + early fluoride plasma is essential |
 | **EUDA & Poison Center Clinical Standards** | European Union Drugs Agency (EUDA) Synthetic Cannabinoids Guide & America’s Poison Centers Triage Standards: lateral airway protection against emesis, calm space without prone floor restraint, zero driving/unverified vape use, and gloved product handoff for targeted LC-MS/MS |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **SYNTHETIC CANNABINOID POISONING:** **7,600 U.S. calls · 61 deaths (2016–2019)** — U.S. poison centers logged 7,600 synthetic cannabinoid exposures from 2016 to 2019, with 64.8% requiring medical care and 61 deaths; states with permissive cannabis laws saw 37% fewer poisonings.
+- **Primary Surveillance Source:** [Klein et al., Clin Toxicol (2022) · PMID 35942512](https://pubmed.ncbi.nlm.nih.gov/35942512/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 
@@ -8222,12 +8218,12 @@ Second, fix the upstream toxicology pipeline before evidence hits the sink. Unwe
 | **100% Cathinone Agitation & Ketamine Filter** | Excluding 3/20 (15.0%) EMS-administered ketamine hits left 17/67 (25.4%) street ketamine alongside 50/67 (74.6%) cocaine and 3/67 (4.5%) NPS—100% synthetic cathinones (including MDPHP 16 ng/mL); psychomotor agitation struck 3/3 (100%) cathinone cases vs. 25/64 (39.1%) other positives (RR = 2.56, p = 0.037) |
 | **ACMT/ACEP & EUDA Sympathomimetic Rules** | ACMT/ACEP Severe Agitation Guidance, EUDA Synthetic Cathinones Profile & America’s Poison Centers: strict prohibition of prone physical restraint and beta-blockers, hospital-titrated benzodiazepines, rapid active cooling, early electrolyte/CK monitoring, and -20 °C admission blood/urine biobanking |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **MDPHP SYNTHETIC CATHINONE SURGE:** **47 Italian intoxications in 2023 · 2 deaths** — With synthetic cathinones ranking as the second most prevalent NPS class in 2024, Italy's Early Warning System tracked rising MDPHP seizures (2021–2024), peaking at 47 intoxications in 2023 and 2 deaths.
+- **Primary Surveillance Source:** [La Maida et al., J Anal Toxicol (2025) · PMID 40088058](https://pubmed.ncbi.nlm.nih.gov/40088058/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -8300,12 +8296,11 @@ Do not try to out-hack rhabdomyolysis from home. Painkillers mute nerve alarms w
 | **Treatment & Outcome** | 6-day admission with 3 L/day IV Hartmann's solution; discharged at CK 1,933 U/L (~9.6× ULN); complete clinical and lab resolution at 2-week outpatient review |
 | **Comparator & Audit Gaps** | Clarkson et al. (2006) arm-exercise cohort: 111/203 CK >2,000, 51/203 >10,000 (nested), 0 renal failure (smaller muscle mass); Case 1 vitals, myoglobin, bike resistance, hydration & compartment pressures not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **INDOOR SPINNING RHABDOMYOLYSIS:** **97 published cases · 7.2% AKI, 4.1% fasciotomy** — Across 22 indoor-spinning rhabdomyolysis studies, most patients were healthy first-time female riders presenting at 3.1 days; 7.2% developed AKI (2.1% dialyzed) and 4.1% required thigh fasciotomy.
+- **Primary Surveillance Source:** [Masuda et al., Phys Sportsmed (2023) · PMID 35254210](https://pubmed.ncbi.nlm.nih.gov/35254210/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
 
 ### Primary Sources & Companion Links
 
@@ -8372,12 +8367,12 @@ Ever since Maulitz, Pratt, and Schocket shattered static-allergy dogma with a 19
 | **Allergy Workup** | Day-after eosinophils normal (0.10 × 10⁹/L), normal chest CT/PFTs; total IgE 480 IU/mL (ref 0–100), wheat sIgE 1.47 kUA/L (cutoff >0.35, Grade 2); SPT wheat 4 mm, unstandardized wet gluten 6 mm, wormwood 16 mm |
 | **Audit & Cohort Context** | Omega-5 gliadin sIgE, acute tryptase, gut permeability & provocation challenge not performed; Kennard et al. (2018) 132 UK adults: 80% exercise cofactor, 11% no identifiable cofactor, sIgE did not predict severity |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **OMEGA-5-GLIADIN WHEAT ANAPHYLAXIS:** **Only 26 of 67 cases looked like classic FDEIA** — In a 67-adult audit of omega-5-gliadin allergy (2007–2013), 16/67 showed no obvious food link and 10/67 mimicked idiopathic anaphylaxis, while O5G-specific IgE achieved 91% sensitivity and 92% specificity.
+- **Primary Surveillance Source:** [Le et al., Intern Med J (2016) · PMID 27059930](https://pubmed.ncbi.nlm.nih.gov/27059930/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -8447,12 +8442,12 @@ Cold-water diving IPE flips the rescue playbook completely upside down. Because 
 | **Diving IPE Autopsy Ledger** | 56-year-old novice diver (BMI 33), 7 °C Lake Geneva, 19.5 m at 10 min → 13-min ascent, hemoptysis, arrest (104 min CPR; 84-min pH 6.38, lactate 27 mmol/L); PMCT anterior panlobar consolidations; lungs 940 g R / 820 g L; 540 g hypertrophic heart; no drowning signs |
 | **Audit Caveats** | Mackerel: exact fish speed, organ weights, PMCT, histology & numeric moclobemide level not reported (commotio cordis excluded). IPE: NT-proBNP 132 ng/L normal from rapid death; hs-troponin T 1,319 ng/L hemolysis-confounded; pre-arrest hemoptysis & PMCT excluded CPR artifact |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **BLUNT TRAUMATIC DIAPHRAGM RUPTURE:** **52.2% had splenic injury · CXR caught just 56.5%** — Across 46 blunt diaphragmatic ruptures (1995–2007), 73.9% tore the left hemidiaphragm and 52.2% involved splenic injury, yet chest X-ray was diagnostic in only 56.5% and 4.3% proved fatal.
+- **Primary Surveillance Source:** [Al-Refaie et al., Interact Cardiovasc Thorac Surg (2009) · PMID 19349291](https://pubmed.ncbi.nlm.nih.gov/19349291/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -8521,12 +8516,12 @@ Two statistical guardrails keep perspective sharp. First, an odds ratio of 3.84 
 | **Treatment & Timeline** | 0.08% PHMB ophthalmic monotherapy → stable 48 h, cysts still visible at 1 mo, 20/50 at 4 mo (text) vs. 3 mo (structured summary); 7 mo: 20/25 (decimal 0.8), mild residual haze, no transplant |
 | **Epidemiology & Discrepancy** | Carnt et al. (2023), Ophthalmology (DOI 10.1016/j.ophtha.2022.08.002): 83 cases vs. 122 controls; reusable vs. daily crude OR 3.71; adjusted OR 3.84 (95% CI 1.75–8.43) in Table 1/final abstract vs. 3.49 in earlier accepted abstract |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **ACANTHAMOEBA CONTACT-LENS KERATITIS:** **7× higher rate in reusable vs. daily soft lenses** — In a 2015 UK national survey of 124 Acanthamoeba keratitis cases, 87% wore contact lenses (50.65 vs. 7.24 per million for reusable vs. daily disposables) and 20.2% were initially misdiagnosed as herpes keratitis.
+- **Primary Surveillance Source:** [Jasim et al., Cornea (2024) · PMID 38097200](https://pubmed.ncbi.nlm.nih.gov/38097200/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 
@@ -8594,12 +8589,12 @@ If lightning drops someone nearby, junk the cartoon myth that their body stays e
 | **Clinical Course & Boundary** | Supportive IV fluids, analgesia & cardiac monitoring → improvement within 12 h, full recovery within 1 week; NO cardiac arrest, NO CPR, and NO death occurred in this patient |
 | **Epidemiology Context** | Cooper (1980, PMID 7362103): 66 selected serious cases linking arrest to death; Jensenius NWS (2006–2013): 261 US deaths (30 fishing, 14 farming/ranching, 8 golf; raw counts without exposure denominators) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **RURAL LIGHTNING STRIKE EXPOSURE:** **8.73× higher rural risk · 19.89 injuries/100,000** — In a 2003 Bangladesh survey of 819,429 residents, lightning hit rural areas at 8.73 times the urban rate (3.66 deaths per million annually), with 60.1% male victims and 43% struck between noon and 6 p.m.
+- **Primary Surveillance Source:** [Biswas et al., F1000Research (2016) · PMID 28184286](https://pubmed.ncbi.nlm.nih.gov/28184286/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -8667,12 +8662,12 @@ In snake country, bury two deadly folk habits forever. Never drink alcohol after
 | **Krait Autopsy & Delay** | Unsealed floor net, exorcist delay → all 3 DOA at ~6 h; 20–114 mg venom store; neurotoxic arrest + gross bilateral renal cortico-medullary hemorrhage & Case 3 tubular blebbing (CK/myoglobinuria/tox not reported) |
 | **Supporting Adder Case** | Mittendorf & Winskog (2024), FSMP · DOI 10.1007/s12024-023-00776-2 · PMC11790695 · 52M single-fang Vipera berus bite + 0.36% femoral / 0.43% vitreous BAC → gelatinous tryptase-positive epiglottic anaphylaxis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **PAINLESS KRAIT NEUROTOXIC BITES:** **75.6% intubated across 78 krait bites · 6.4% fatal** — Across 78 krait envenomations in a 9-year Thai poison-center cohort, all had minimal local bite signs yet neurotoxicity hit at a median 3 hours, requiring intubation in 75.6% (median 6 days) with 6.4% mortality.
+- **Primary Surveillance Source:** [Tongpoo et al., Ther Clin Risk Manag (2018) · PMID 30271155](https://pubmed.ncbi.nlm.nih.gov/30271155/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 
@@ -8714,7 +8709,7 @@ Serial bloodwork proved the oven had roared, unfolding on staggered clocks: ED p
 
 Zoom out to an organized race system and the thermodynamics look extraordinary. In a 2024 Journal of Athletic Training study of the ~11.3-kilometer Falmouth Road Race, Stearns and colleagues analyzed 180 new exertional heat stroke cases from 2012–2019 (added to 274 prior cases for 454 combined historically—never double-count them). EHS made up 180 of 419 heat-tent visits (43.0% of tent caseload, NOT a 43% race risk), and 180 out of 180 (100%) survived via rapid on-site cold-water immersion (an observational outcome, not a randomized trial; age n=167, cooling time n=59).
 
-At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember "you are not dead until you are warm and dead." On hot roads, never wait for dry skin or a thermometer before cooling a confused or seizing runner—and NEVER pour drinks into an altered victim's mouth, turning water straight into lung aspiration.
+At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember "you are not dead until you are warm and dead." On hot roads, the 2025 Society of Critical Care Medicine (SCCM) Heat Stroke Guidelines strongly endorse rapid active cooling (cold-water immersion first, or rotating ice-water-soaked towels—which cooled runners at 0.12 °C/min in a 2024 field cohort—when no tub is on hand) and explicitly recommend against antipyretics like acetaminophen or ibuprofen; apply "cool first, transport second" for exertional heatstroke at supervised venues, never wait for dry skin, and NEVER pour drinks into an altered victim’s mouth.
 
 ### RED FLAGS · WATCH THE BRAIN, NOT THE THERMOMETER — Thermal Traps at Both Ends of the Scale
 
@@ -8726,7 +8721,7 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · EXTREME COLD & EXERTIONAL HEAT
 *Warm the core gently in snow; cool fast without forcing drinks in heat.*
 
-1. **HEAT COLLAPSE + CONFUSION: CALL 911 & COOL FIRST:** Move to shade, strip outer gear, and start immediate cold-water immersion, ice packs, or soaked cold towels—NEVER wait for dry skin or a thermometer reading.
+1. **HEAT COLLAPSE + CONFUSION: CALL 911 & COOL FIRST:** Move to shade, strip outer gear, and start immediate cold-water immersion (or continuously rotated ice-water-soaked towels if no tub is available)—NEVER give antipyretics (2025 SCCM Guidelines) or wait for dry skin.
 2. **NEVER FORCE DRINKS IN HEAT STROKE:** Altered mental status breaks gag/swallowing reflexes—pouring water into a confused or seizing runner's mouth risks choking and aspiration.
 3. **COLD EMERGENCY: STRIP WET GEAR & WARM CORE FIRST:** Call 911, move to warm dry shelter, replace wet clothes with dry insulation, and warm chest/neck/head/groin first—NEVER rub frozen limbs (prevents fatal afterdrop arrhythmias).
 4. **HANDLE GENTLY & NEVER CALL COLD DEATH EARLY:** Move severe hypothermia victims gently to avoid cardiac arrest; if pulseless/unresponsive, begin CPR immediately—'you are not dead until you are warm and dead.'
@@ -8741,12 +8736,12 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 | **Heat Multi-Organ Clocks** | ED pH 7.24, lactate 8.06 mmol/L (<1.0 Day 2), HCO₃⁻ 14.8, K 3.37, Cr 149 µmol/L (eGFR 53 → 86 → 81); CK 247 → 3,745 U/L (15.2×); hs-TnI 0.38 → 3.87 ng/mL (3,870 ng/L) at 12 h; LVEF 60%; discharged Day 4 (pace/weather & rectal temp not reported) |
 | **Falmouth Race Cohort** | Stearns RL et al. (2024), J Athl Train 59(3):304–309 · DOI 10.4085/1062-6050-0065.23 · PMC10976335 · 180 new EHS (+274 prior = 454 total; 43.0% of 419 heat-tent visits); 180/180 (100%) survived with on-site cold-water immersion (age n=167, cooling time n=59) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **EXERTIONAL HEAT-ILLNESS ED VISITS:** **54,983 U.S. ED visits (1997–2006) · +133.5% surge** — U.S. NEISS surveillance logged an estimated 54,983 exertional heat-injury ED visits (1997–2006), jumping 133.5% over the decade; 75.5% struck during sport or exercise, 11.0% during yard work, and 47.6% in youth <=19.
+- **Primary Surveillance Source:** [Nelson et al., Am J Prev Med (2011) · PMID 21146768](https://pubmed.ncbi.nlm.nih.gov/21146768/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -8813,12 +8808,12 @@ Blast physics offer the same invisible lesson. After an extension-cord welding s
 | **Hyperacute <12-h PE** | Thivaharan Y et al. (2023), EJFS (10.1186/s41935-023-00327-4 · PMC9869291): 41-yr M driver, chest hit + R femur fracture; SpO₂ 97%, clear CXR/ECG/TTE & negative leg DVT duplex; Troponin I 1.7 ng/mL, D-dimer 3.40 mg/L -> CTPA proved L posterior segmental PE <12 h (survived) |
 | **Audit Caveats** | Bell 2017 PMCT-only (internal autopsy/tox not reported); Zerbo Table 2 prints Death number: 1 beside Pilot + Referee & Ethics says 'systematic review'; Thivaharan omits CK ('creatinine kinase' 1826) & CRP (122) units and anticoagulation details |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **BARIATRIC CRASH-RESTRAINT MORTALITY:** **52% higher crash death odds across 214,306 occupants** — Across 214,306 U.S. trauma-registry crash occupants (2007–2010), morbid obesity (BMI >=40; 4.8%) raised adjusted death odds 1.52-fold—persisting with seatbelts alone (OR 1.48) or seatbelts plus airbags (OR 1.49).
+- **Primary Surveillance Source:** [Joseph et al., Obes Res Clin Pract (2017) · PMID 26996285](https://pubmed.ncbi.nlm.nih.gov/26996285/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -8883,12 +8878,12 @@ On land, canine attacks fool both rescuers and crime labs. Di Nunzio and colleag
 | **JPX/JPX6 Pepper-Jet Ballistics** | Weber B et al. (2023, PMC9902301): 45M neck shot at ~0.3 m (>0.1 J/mm² skin / 0.03 J/mm² eye). Hajdu S et al. (2026 [© 2025]), IJLM (PMC12957625): 53M (ethanol 2.5‰), groin JPX6 shot transecting BOTH walls of R internal iliac artery; orange stain mimicked iodine |
 | **Backblast & Aviation Series** | Jellinghaus K et al. (2020, PMC7578127): 22M PzF 3 backblast at 1.5 m thrown 8 m (13 cm evisceration) + Swiss gas-jet heart/lung tear. de Bakker HM et al. (2018, PMC5830469): 29 Dutch crash deaths (69% pelvic, 66% acetabular fx); Dahal S et al. (2022, PMC9930785) Makalu DVI |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **NONPOWDER AIR-GUN HEAD & NECK TRAUMA:** **55,060 U.S. ED visits (2005–2014) · 34.9% penetrating** — U.S. NEISS data estimated 55,060 ED visits for nonpowder air-, BB-, and pellet-gun head and neck injuries (2005–2014)—80.9% male, 37.9% in children aged 6–12, and 34.9% causing penetrating foreign-body wounds.
+- **Primary Surveillance Source:** [Dandu et al., Otolaryngol Head Neck Surg (2017) · PMID 28457218](https://pubmed.ncbi.nlm.nih.gov/28457218/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -8955,12 +8950,12 @@ Nor should miracle machinery breed complacency. In Fiedler’s separate ten-year
 | **Local PICU Cohort** | 40 pediatric drowning admissions over 10 yrs (kept distinct from featured case): 3/40 deaths (7.5%); 3/30 deaths (10.0%) among CPR subgroup (retrospective local sample, not individual survival odds) |
 | **Audit Boundary** | Transcript walkthrough specifies veno-arterial ECMO (episode header cites VV-ECMO); CK printed with ambiguous comma ('1,298 U/L') left uninterpreted; 3-month follow-up (IQ 87, depression, lower QoL) lacks pre-event baseline neurocognitive testing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **PEDIATRIC DROWNING BYSTANDER CPR:** **38% higher 30-day death risk without rescue breaths** — Among 740 pediatric drowning arrests in Japan's registry (2012–2023), compression-only CPR (58.4%) carried 1.38-fold higher 30-day mortality and worse neurological outcomes than rescue-breathing CPR.
+- **Primary Surveillance Source:** [Obara et al., Resuscitation (2026) · PMID 41819340](https://pubmed.ncbi.nlm.nih.gov/41819340/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
 
 ### Primary Sources & Companion Links
 
@@ -9024,12 +9019,12 @@ PDSA (July 2020) and Blue Cross (March 2023) guidance translates that botanical 
 | **Surgery & Microbiology** | Median sternotomy extracted 5 grass awns embedded in thickened pericardial tissue beside heart (not inside chambers); tissue culture grew Actinomyces canis, Peptostreptococcus canis & Prevotella heparinolytica; Day 1 post-op TTE normalized filling |
 | **Cohorts & Audit Boundary** | 1983 review: 182 awn cases (61% of foreign-body cases, 8 cats); 2016 cohort (43 intrathoracic dogs): initial US saw 23/43 (53.5%), 1st-try removal 21/23 (91.3%), 16/20 unseen later formed draining tracts, 4 never seen; 8-mo outcome was owner phone call (no repeat TTE); fluid protein/cell counts unreported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **CANINE GRASS-SEED FOREIGN BODIES:** **1,037 UK cases in 4.58M consults · 90.6% Jun–Sep** — Across 4,580,503 canine visits at 245 UK clinics (2014–2020), 90.6% of 1,037 grass-seed cases struck June–September (July OR 175.6 vs. January), with spaniels at 7.7-fold higher odds than retrievers.
+- **Primary Surveillance Source:** [Brant et al., Prev Vet Med (2021) · PMID 34583207](https://pubmed.ncbi.nlm.nih.gov/34583207/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -9095,12 +9090,12 @@ Preventing the tragedy means admitting human memory fails when routines shift—
 | **Cabin Heating Physics** | McLaren et al. (2005), Pediatrics (PMID 15995010, abstract): 1 dark sedan, 16 clear sunny days (72–96°F / 22.2–35.6°C outdoor) → avg +40°F (+22.2°C) 1-h cabin rise; cracked windows (2 days) gave NO significant reduction |
 | **Prevention & First Aid** | NHTSA whole-vehicle check & locked cars; CDC/NIOSH external cooling, NO oral drinks in suspected heatstroke, hospital clearance mandatory; Manitoba 'Count Your Children' name-to-face positive handoffs & resolved callbacks |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **PEDIATRIC VEHICULAR HEATSTROKE:** **296 U.S. child deaths (2005–2019) · 58.1% under 2** — In 296 U.S. child-death reviews of vehicular heatstroke (2005–2019), 76.0% of victims were left unattended and 13.5% gained access independently, with children under age 2 comprising 58.1% of deaths.
+- **Primary Surveillance Source:** [Chandler et al., Traffic Inj Prev (2024) · PMID 38108664](https://pubmed.ncbi.nlm.nih.gov/38108664/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
 - **Country Demographic Context (Malaysia — World Bank Open Data):** Pop. 36.0M (2025) · Life expectancy 76.82 yrs · Age >=65: 8.03% · Rural: 22.61% · Unintentional poisoning: 0.65 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -9167,12 +9162,12 @@ If someone does fall or get caught, call emergency services and facility staff i
 | **U.S. Senior Surveillance Context** | O’Neil et al. (2008), Accid Anal Prev (PMID 18329403) · U.S. NEISS 1991–2005 (15 inclusive yr), adults ≥65 yr: 39,850 estimated injuries (~2,656.7/yr smoothed mean), 0 abstract fatalities (non-comparable methodology) |
 | **Verified Official Guidance** | State of Maryland & Singapore BCA Safety Playbook (released Nov 20, 2026) + UK NHS head-injury advice (reviewed May 29, 2025): free hand for rail, lifts for strollers/bags, zero DIY extraction, factual witness reporting |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **PEDIATRIC ESCALATOR FALLS & ENTRAPMENT:** **26,000 U.S. child ED visits (1990–2002) · ~2,000/yr** — U.S. NEISS surveillance estimated 26,000 pediatric escalator ED visits (1990–2002), led by falls (51.0%) and entrapment (29.3%); children under 5 bore 12,000 injuries and 71.4% of all amputations and avulsions.
+- **Primary Surveillance Source:** [McGeehan et al., Pediatrics (2006) · PMID 16882773](https://pubmed.ncbi.nlm.nih.gov/16882773/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -9237,12 +9232,12 @@ Both survivors also paid a permanent anatomical tax. Because the splenic artery 
 | **Pediatric Denominator** | Dai et al. (2015), Eur J Trauma Emerg Surg (PMID 26038003 · 2005–2013): 219 hospitalized children (187 boys, 32 girls) → 33 pancreatic injuries (15.1%), 13 hollow-organ injuries (true union 33–46 due to unknown overlap), 24 operations (11.0%) |
 | **Lifelong Spleen Risk** | Splenectomy creates lifelong risk of overwhelming post-splenectomy infection (OPSI) from S. pneumoniae, H. influenzae & N. meningitidis; NHS spleen guidance (last reviewed Feb 2023, overdue Feb 2026 review) stresses medical alert ID & prompt fever triage |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **BICYCLE HANDLEBAR ABDOMINAL TRAUMA:** **100% of bike pancreatic injuries · >50% misdiagnosed** — In 462 pediatric bike-trauma cases (<17 yr), handlebar impacts were just 9% of crashes yet caused 100% of pancreatic and 87.5% of hollow-organ injuries, carrying 10× severe-injury risk with >50% initially misdiagnosed.
+- **Primary Surveillance Source:** [Cherniawsky et al., Clin Pediatr (2014) · PMID 24634426](https://pubmed.ncbi.nlm.nih.gov/24634426/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -9311,12 +9306,12 @@ If contact still happens, NHS cuts-and-grazes guidance (reviewed April 2026) def
 | **Denominator Discipline** | Singh 23/26 (88.5%) male reflects selected hospital paperwork, not population sex risk; 24 non-fatal records lack long-term functional follow-up; proposed U-bars/helmet guards remain untested |
 | **Standing Guidance** | Beijing Municipal Health Commission (29 Apr 2021): open flat sites away from roads/wires, no DIY overhead retrieval; NHS Cuts & Grazes (reviewed 2 Apr 2026): no probing, string removal, or tight neck wraps |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **ABRASIVE KITE-STRING (MANJHA) TRAUMA:** **9.5% fatal in 42 children · bystanders hurt worse** — Across 42 children treated for manjha kite-string trauma (2017–2022), mortality hit 9.5%, and passively involved bystanders suffered worse injury severity (mean Pediatric Trauma Score 5.58 vs. 8.02 overall).
+- **Primary Surveillance Source:** [Tiwari et al., Indian Pediatr (2023) · PMID 37950475](https://pubmed.ncbi.nlm.nih.gov/37950475/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9385,12 +9380,12 @@ Symptomatic Paget-Schroetter syndrome strikes only an estimated 1 to 2 per 100,0
 | **Mechanical Rescue** | Catheter-directed thrombolysis (local tPA) → therapeutic subcutaneous enoxaparin → specialist thoracic outlet decompression with first rib resection → improved to prior functional status (uncontrolled single outcome, not universal mandate) |
 | **Registry Denominator** | Joffe et al. (2004), Circulation (PMID 15353493, abstract) · 592 UEDVT (324 catheter = 54.73%; 268 non-catheter = 45.27%) vs 4,796 leg DVT = 5,388 registry patients (10.99% arm); adjusted catheter OR 7.3 (95% CI 5.8–9.2)—inapplicable without catheter; Paget-Schroetter ~1–2/100,000/yr |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **PAGET-SCHROETTER EFFORT THROMBOSIS:** **46% stayed symptomatic on blood thinners alone** — Across 60 studies (2,653 Paget-Schroetter patients, 1990–2021), anticoagulation alone left 46% with persistent symptoms, versus 96% symptom-free after catheter thrombolysis plus first-rib resection (OR 13.89).
+- **Primary Surveillance Source:** [Hoexum et al., Eur J Vasc Endovasc Surg (2023) · PMID 37678659](https://pubmed.ncbi.nlm.nih.gov/37678659/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9459,12 +9454,12 @@ CDC prevention guidance (dated August 28, 2024; verified November 21, 2026) keep
 | **Separate 1995 Case** | CDC (1996) investigation of 1995 Washington 2-yr F (altered gait, absent reflexes, drooling, tachypnea) → tick near hairline by ear removed → improved within 7 h, discharged next day (timing not transferable to 2023 case) |
 | **50-Year Surveillance** | Dworkin et al. (1999), Clin Infect Dis (PMID 10585792, abstract) · 33 Washington State cases (1946–1996), 2 deaths (2/33 = 6.06%; 1 case = 3.03 pp swing); 28/33 with hospitalization data (54% hospitalized; 5 missing) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **TICK PARALYSIS MISDIAGNOSED AS GBS:** **6.0% fatal across 50 U.S. cases (1946–2006)** — A 60-year U.S. meta-analysis of 50 tick paralysis cases (1946–2006) found 6.0% fatality and rising Guillain-Barré misdiagnosis during 1992–2006 (P = 0.005), triggering unneeded IVIG and plasmapheresis.
+- **Primary Surveillance Source:** [Diaz, J Med Toxicol (2010) · PMID 20186584](https://pubmed.ncbi.nlm.nih.gov/20186584/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 
@@ -9533,12 +9528,12 @@ Biology explains the hazard cleanly. Chlorine fluctuates in warm building pipes,
 | **Histology & Assay** | Perivascular trophozoites negative for human CD45/CD68 IHC; Qvarnstrom et al. (2006), J Clin Microbiol (PMID 17021087 · PMC1594764) validated multiplex 18S rRNA PCR on 22 cultured strains + 9 clinical specimens (incl. 1 horse; 3/9 = 33.3% N. fowleri; 9/9 IFA, 8/8 culture) |
 | **Exposure Boundary** | Family confirmed ZERO freshwater swimming; daily nasal irrigation with holiday tap water + 1 tbsp table salt → proven organism in brain vs suspected tap-water source (no positive holiday water assay) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **NAEGLERIA FOWLERI BRAIN INFECTION:** **381 global cases · only 7 confirmed survivors** — A global review merging international reports with CDC surveillance through 2018 identified 381 Naegleria fowleri PAM cases worldwide—75% male, median age 14 years—with only 7 confirmed survivors.
+- **Primary Surveillance Source:** [Gharpure et al., Clin Infect Dis (2021) · PMID 32369575](https://pubmed.ncbi.nlm.nih.gov/32369575/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Thailand — World Bank Open Data):** Pop. 71.6M (2025) · Life expectancy 76.56 yrs · Age >=65: 16.02% · Rural: 37.2% · Unintentional poisoning: 0.38 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9602,12 +9597,12 @@ The American Academy of Pediatrics (updated September 3, 2024) advises children 
 | **Crash-Dummy Biomechanics** | Whyte et al. (2022), Ann Biomed Eng (PMID 35381914 · PMC9079033) · Adult Hybrid-III head-first drops into loose foam (independent post-2019 study; 1 author commercial disclosure); test TFP-21: −5.74 kN peak compression (1.435× / ~44% over 4 kN ref) & 76.1 ms >2.7 kN (3.044× the 25 ms ref) |
 | **Surrogate & Guidance Limits** | Small samples, high repeat cube variability, vertical drops, borrowed automotive/aerospace thresholds (favorable tests never certify safety); AAP (Sept 3, 2024) discourages recreational trampolines & bans age <6; AAOS warns nets don't alter surface physics; Australian Healthdirect (Feb 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **TRAMPOLINE FOAM-PIT INJURIES:** **13,256 park injuries · 1.91/1,000 foam-pit hrs** — Across 8,387,178 jumper hours at 18 trampoline parks (2017–2019), 11% of 13,256 injuries were significant, and foam-pit or airbag zones hit 1.91 injuries per 1,000 hours versus 1.14 overall.
+- **Primary Surveillance Source:** [Teague et al., Pediatrics (2024) · PMID 38058227](https://pubmed.ncbi.nlm.nih.gov/38058227/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (South Korea — World Bank Open Data):** Pop. 51.7M (2025) · Life expectancy 83.63 yrs · Age >=65: 20.33% · Rural: 18.83% · Unintentional poisoning: 0.25 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -9675,12 +9670,12 @@ If entrapment occurs, shout explicitly that pool equipment is trapping someone�
 | **Tour-Operator Survey** | Davison & Puntis (2003) · 42 UK firms contacted -> 24 offered pool holidays (valid denominator); only 7/24 (29.2%) ran own drain checks, 17/24 (70.8%) did not; 37.5% gave generic safety leaflets, 0% routine suction warnings |
 | **Regulatory Context** | US 2007 Virginia Graeme Baker Pool and Spa Safety Act / 16 CFR Part 1450 (US framework, not retroactive to European cases) + Sept 2026 CPSC drain-cover brand warning proving hardware degrades and requires continuous maintenance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **POOL & SPA SUCTION ENTRAPMENT:** **11 U.S. victims (2014–2018) · 100% under age 15** — Post-mandate CPSC tracking logged 11 U.S. circulation-entrapment victims (2014–2018)—2 fatal (18%) and 9 injured—all younger than 15, split across spas (64%) and pools (36%) via hair (55%) or limb (36%) suction.
+- **Primary Surveillance Source:** [U.S. CPSC Circulation/Suction Entrapment Report (2019)](https://www.cpsc.gov/s3fs-public/2019_Circulation_Entrapment.pdf)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9746,12 +9741,12 @@ Upstream prevention does not mean banning limes from summer camp—eating citrus
 | **1984 Maryland Day Camp** | CDC MMWR (1985, PMID 3925324) · Initial 12 kids -> active case finding found 97/622 kids + 7/104 counselors (0/57 adult staff) after lime-pomander crafts + sun; 23/82 mothers missed rash or scrubbed it as dirt; curve plotted discovery dates |
 | **Counselor Sub-Analysis** | Among 51 surveyed counselors (53 others unassumed): 7/17 exposed (41.2%) vs 0/34 unexposed (0%) = 41.2 percentage-point gap; risk ratio mathematically undefined (division by zero, NOT “infinite risk”) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **PHYTOPHOTODERMATITIS MISDIAGNOSIS:** **30.8% of abuse-mimic pediatric rashes (n = 26)** — In a systematic review of 26 children initially investigated for nonaccidental trauma (26.9% involving Child Protective Services), phytophotodermatitis accounted for 30.8% of final dermatitis diagnoses.
+- **Primary Surveillance Source:** [King & Pope, Pediatr Dermatol (2024) · PMID 38400817](https://pubmed.ncbi.nlm.nih.gov/38400817/)
+- **Broader Hazard Domain (Thermal Burns, Flash Fires & Caustic Chemical Injuries):** 180,000 burn deaths / yr globally (WHO) ([WHO Fact Sheet: Burns & Beuhler et al., 42nd NPDS Annual Report (Clinical Toxicology, 2025)](https://www.who.int/news-room/fact-sheets/detail/burns))
+- **Country Demographic Context (South Korea — World Bank Open Data):** Pop. 51.7M (2025) · Life expectancy 83.63 yrs · Age >=65: 20.33% · Rural: 18.83% · Unintentional poisoning: 0.25 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9820,12 +9815,12 @@ Long-term, knowledge replaces panic with planning. The CDC Yellow Book tags sick
 | **Colorado Series (2014)** | Goodman J, Hassell K, Irwin D, Witkowski EH & Nuss R (2014), High Alt Med Biol (PMID 25361178 · PMC4273194): 25 referred splenic infarcts (1986–2006; 10 prospective with chromatography/ESI-MS, 15 retrospective); 16/25 (64%) unaware of SCT (9/25 = 36% aware); 25/25 male (referral selection, NOT female immunity or global risk) |
 | **Pathology Proof** | 5/25 Colorado patients underwent splenectomy; excised spleens confirmed hemorrhage, infarction, and widespread sinusoidal sickling with ZERO overt major-vessel intravascular thrombosis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **SICKLE-TRAIT SPLENIC INFARCTION:** **85 global cases (1970–2020) · 39% below 3,000 m** — A 50-year systematic review of 85 sickle cell trait splenic infarctions across 54 studies (ages 7–65; 12% female) found 39% of altitude-linked cases occurred below 3,000 m and 88% with recorded HbS exceeded 35%.
+- **Primary Surveillance Source:** [Jefferson et al., EJHaem (2021) · PMID 34870278](https://pubmed.ncbi.nlm.nih.gov/34870278/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -9894,12 +9889,12 @@ Upstream prevention belongs on Britain’s Health and Safety Executive (HSE) liv
 | **Repairs & Gaps** | Left chest tube, mandibular ORIF, continuous IV lidocaine, surgical plating of left ribs 5, 6 & 7 (rib 7 plated twice = 3 rib numbers, 4 plate sites); liver & spleen managed non-operatively in ICU; discharged via rehab to home (LOS, rehab length & return-to-work unprinted) |
 | **CDC Surveillance (2009)** | CDC MMWR (2009; PMID 19644440) · 21 occupational cattle deaths in IA, KS, MO, NE (2003–2008; road crashes excluded). 2003–2007 KS/MO/NE: CFOI caught 15 (4+7+4) vs press 10 (2+6+2) = 66.7% captured, 33.3% (5/15) missed (Iowa multi-source caught 7/7); ascertainment gap ≠ fatality rate; no exposure denominators for age risk |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **OCCUPATIONAL CATTLE TRAUMA:** **2,659 Wisconsin cow injuries (2017–2023)** — In Wisconsin hospital discharge data (2017–2023), 2,659 cow-related cases made up 13.1% of farm injuries (#2 occupational cause), striking head, face, or neck (22.1%), chest (15.2%), and brain (5.1%).
+- **Primary Surveillance Source:** [Modji et al., Am J Ind Med (2025) · PMID 40696541](https://pubmed.ncbi.nlm.nih.gov/40696541/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -9968,12 +9963,12 @@ Upstream, 2026 CDC and EPA guidance is blunt: no licensed human WNV vaccine or p
 | **2003 Colorado Cohort** | Sejvar JJ et al. (2005), Emerg Infect Dis (PMID 16022775 · PMC3371783) · Active surveillance (3 counties, 8 hospitals): 32 WNV paralysis cases = 27 polio-like (84.4%; EMG anterior horn in 14/27), 4 GBS-like (12.5%; demyelinating EMG in 3/4), 1 long thoracic palsy |
 | **Respiratory Stakes** | 12/32 paralyzed patients (37.5%; abstract rounds 38%, prose prints 39%) needed mechanical ventilation; 3 died after ventilator withdrawal; 4-mo recovery varied widely. 84.4%/12.5% are paralyzed-group shares—NOT general bite paralysis odds (<1% neuroinvasive) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **WEST NILE NEUROINVASIVE DISEASE:** **1,300 U.S. cases & 130 deaths/yr (2014–2023)** — U.S. surveillance averaged 1,300 neuroinvasive West Nile cases and 130 deaths yearly (2014–2023); ~10% mortality doubles to 20% at age >=70, while >50% of hospitalized survivors face lasting sequelae.
+- **Primary Surveillance Source:** [Gould et al., JAMA (2025) · PMID 40622703](https://pubmed.ncbi.nlm.nih.gov/40622703/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -10042,12 +10037,12 @@ Upstream, protection is a document and a plan. Ask a clinician to review verifie
 | **California PEP Audit** | Yen C et al. (2015), MMWR (PMID 25763876 · PMC5779607) · Jan 2008–Mar 2014: 21 adult tetanus cases (19 ICU, 5 deaths); 16 acute injuries → 9/16 (56.25%) sought prior care → only 2/9 (22.2%) got recommended PEP, leaving 7/9 (77.8%) missed opportunities (retrospective case subset—NOT general ER risk) |
 | **Record & Immunity Traps** | Among Yen’s 21 adults: 9/21 (42.9%) had unknown vaccine history, 3 recalled 0 doses, 9 recalled ≥1 dose (1 shot ≠ complete series); passive reporting & missing histories limit exact rates; clinically, natural tetanus infection confers ZERO protective immunity |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **U.S. TETANUS & PROPHYLAXIS GAPS:** **402 U.S. cases · 12.4% fatal (2009–2023)** — CDC logged 402 U.S. tetanus cases and 37 deaths (12.4% CFR among 299 known outcomes; 62.2% male) from 2009 to 2023, yet 43.9% were unvaccinated and only 2.3% of eligible wounds got TIG.
+- **Primary Surveillance Source:** [Hughes et al., MMWR Surveill Summ (2026) · PMID 41980046](https://pubmed.ncbi.nlm.nih.gov/41980046/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -10114,12 +10109,12 @@ On the water, U.S. NOAA public guidance (explicitly U.S. regional policy, not gl
 | **Telemetry Denominator** | 15 satellite-tagged releases (30-day window; mortality criteria = prolonged surface float or 24-hr constant bottom depth): 11 survived ≥30 days + 3 classified deaths within 6 days + 1 unknown fate = 15 → 3 ÷ 15 = 20% classified mortality (exclude 16th untagged turtle; never convert unknown to survivor; no dive-profile proof of self-recompression) |
 | **2014 Spanish Foundation** | García-Párraga D et al. (2014), Dis Aquat Organ 111(3):191–205 (PMID 25320032) · 29/67 bycaught turtles had gas embolism proved on LIVING turtles via X-ray, ultrasound & CT (ruling out rot); 13 nitrogen-dominated gas samples ALL from ONE dead turtle; hyperbaric O₂ + supportive care improved 2 turtles (n = 2 proof of concept, NOT an RCT) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **BYCAUGHT SEA TURTLE GAS EMBOLISM:** **50% estimated mortality at 65 m trawl depth** — Modeling 128 loggerhead sea turtle trawl and gillnet captures showed fatal decompression gas embolism rises directly with gear depth, reaching an estimated 50% bycatch mortality at an average 65 m trawl.
+- **Primary Surveillance Source:** [Fahlman et al., Sci Rep (2017) · PMID 28572687](https://pubmed.ncbi.nlm.nih.gov/28572687/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10184,12 +10179,12 @@ Once professionals take custody, the rule is simple: match prevention to the dia
 | **2022 Telemetry Twin (175)** | Millsap BA et al. (2022), Ecol Appl 32(3):e2544 (PMID 35080801 · PMC9286660) · 1997–2016 survival analyses of 512 transmitter-marked golden eagles + banding + Bayesian IPM: 175 recovered dead, 126 assigned causes (49 unknown), 16/126 (12.7%) shot. Coincidental 175 count ≠ Thomason’s 175—NEVER pool or subtract 12.7% from 66.3% to claim a time trend |
 | **Telemetry & Effort Limits** | Stationary GPS dots can reflect dead batteries, fouled solar panels, broken antennas, or shed Teflon harnesses (observation process modeled mathematically); IPM posterior estimates ≠ literal extra necropsies or current legal take quotas; unlogged survey effort doubles apparent mortality when search crews double |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **RAPTOR POWER-LINE NECROPSY TRAPS:** **417 USFWS electrocutions · 18% single <3 cm burn** — Between 2000 and 2015, the USFWS National Forensics Lab confirmed 417 raptor electrocutions (led by bald and golden eagles), yet 18% of 377 whole carcasses showed only one external burn under 3 cm.
+- **Primary Surveillance Source:** [Kagan, Vet Pathol (2016) · PMID 27154543](https://pubmed.ncbi.nlm.nih.gov/27154543/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -10254,12 +10249,12 @@ That split defines the Tale of Two Clocks: erratic organism detection versus mon
 | **Overlapping Therapy & 3-Wk Milestone** | Concurrent atovaquone + azithromycin, prednisone, and blood transfusion (overlap precludes crowning any single agent). Marked recovery over 6-day admission; at 3-wk follow-up, Babesia PCR negative and zero smear parasites, YET DAT stayed strongly positive for IgG (finite 3-wk milestone—autoimmune relapse remains possible) |
 | **2014 Longitudinal Donor Cohort** | Leiby DA et al. (2014), Transfusion (PMID 24673297 · PMC4772885 · doi: 10.1111/trf.12622) · 2000–2006 blood donors: 115 eligible seropositive → 84 enrolled; 18/84 (~21.4%) showed active parasitemia (selected seropositive cohort—NOT community prevalence or PCR sensitivity). 30/181 specimens positive (~16.6% of specimens, NOT separate people). Red Cross vs. CDC parallel PCR agreed on 521/533 tests (~97.7% reproducibility, NOT omniscient accuracy below detection limits) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **POST-BABESIOSIS AUTOIMMUNE HEMOLYSIS:** **6 of 86 cohort cases · 2–4 wks post-clearance** — In a 7.5-year cohort of 86 babesiosis patients (18 asplenic), 6 developed IgG-positive warm autoimmune hemolysis 2 to 4 weeks after diagnosis despite clearing parasites, and 4 of 6 needed immunosuppression.
+- **Primary Surveillance Source:** [Woolley et al., N Engl J Med (2017) · PMID 28273010](https://pubmed.ncbi.nlm.nih.gov/28273010/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10282,7 +10277,7 @@ That split defines the Tale of Two Clocks: erratic organism detection versus mon
 
 ### The Rope Around the Waist—and the Second Trap Waiting Inside a Certified Harness
 
-Gravity offers two completely different ways to lose an argument with a rope, and confusing mechanical shear with autonomic physiology gets people hurt at both ends. In Awaneesh Katiyar and colleagues’ December 2019 Trauma Case Reports account from India, a 28-year-old man clearing cliffside brush tied a rope around his abdomen and anchored the other end to a parked vehicle without telling the driver. When the unaware driver sped off, dragging him violently upward in reverse suspension trauma, his elastic skin stayed completely intact—showing only a patterned rope abrasion below the navel across both flanks—yet ultrasound and contrast CT revealed free abdominal air and fluid. Beneath unbroken skin, laparotomy exposed complete muscular flank-wall transection, multiple complete small-bowel transections, and colon seromuscular tears with nonviable mucosa (sparing aorta, vena cava, ureters, and spine), requiring layered repair, bowel anastomoses, protective ileostomy, skin grafting, and 2-month ileostomy reversal. That blunt-blade physics is why U.S. OSHA (29 CFR 1926.502(d)) banned waist body belts in fall arrest effective January 1, 1998.
+Gravity offers two completely different ways to lose an argument with a rope, and confusing mechanical shear with autonomic physiology gets people hurt at both ends. In Awaneesh Katiyar and colleagues’ December 2019 Trauma Case Reports account from India, a 28-year-old man clearing cliffside brush tied a rope around his abdomen and anchored the other end to a parked vehicle without telling the driver. When the unaware driver sped off, dragging him violently upward in reverse suspension trauma, his elastic skin stayed completely intact—showing only a patterned rope abrasion below the navel across both flanks—yet ultrasound and contrast CT revealed free abdominal air and fluid. Beneath unbroken skin, laparotomy exposed complete muscular flank-wall transection, multiple complete small-bowel transections, and colon seromuscular tears with nonviable mucosa (sparing aorta, vena cava, ureters, and spine), requiring layered repair, bowel anastomoses, protective ileostomy, skin grafting, and 2-month ileostomy reversal. That concentrated visceral-shear hazard is the exact engineering reason U.S. federal fall-protection rules (OSHA 29 CFR 1926.502(d)) outlawed single waist belts for fall arrest starting in 1998.
 
 Yet retiring the waist belt uncovered a quieter hazard: suspension syndrome. Even when a fitted sit harness spreads force cleanly across pelvis and thighs without scratching an organ, hanging motionless upright can trigger sudden syncope and death. In Bolzano, Italy, Simon Rauch and colleagues ran a randomized crossover trial (European Journal of Applied Physiology, 2019; NCT02726776) enrolling 20 healthy ASA class 1 male climbers (mean age 31.1 years, range 21–46) across 40 indoor sit-harness hangs 50 centimeters off the floor for up to 60 minutes—once rested, once after 10 minutes of moderate climbing—with legs held still for ultrasound. Twelve of 40 hangs (30.0%) ended early in sudden pre-syncope at 44.7 ± 13.3 minutes, striking unpredictably between 13.4 and 59.7 minutes (rounded to 59 in Discussion; 7/12 post-climbing, 5/12 rested).
 
@@ -10324,12 +10319,12 @@ ICAR MedCom 2023 and OSHA 29 CFR 1926.502(d) establish two survival rulesets. Fi
 | **Three Denominators (ICAR MedCom 2023)** | Rauch S, Lechner R, Strapazzon G et al. (2023), Scand J Trauma Resusc Emerg Med 31:95 (PMID 38071341 · PMC10710713 · doi: 10.1186/s13049-023-01164-z; 23 studies from 121 records) · Contrasts Flora 1972 alpine hangs (10/23 = 43.5% deaths in chest/belt harnesses; Stuehlinger 1972 n=10 benign horizontal arrhythmia misread as ‘rescue death’) vs Rauch 2019 motionless lab (12/40 = 30.0% pre-syncope) vs Seddon 2002 UK IRATA industrial rope access (0 events in 5,800,000 rope hours) |
 | **OSHA 1926.502(d) & Rescue Rules** | US OSHA 29 CFR 1926.502(d) banned waist body belts in fall arrest Jan 1, 1998 (dorsal attachment, pre-use check, post-impact retirement, prompt rescue). ICAR MedCom 2023: rapid extrication (1B), immediate horizontal supine + ALS (1A), >2 h hang transport to dialysis-capable center for rhabdomyolysis/hyperkalemia/no succinylcholine (2C), never on rope alone + hang-tested harness (1C), active leg pumping/foot loops (2B/2C) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **HARNESS SUSPENSION TOLERANCE:** **43.05 vs 33.35 min hang time (n = 24, p = 0.007)** — Across 24 climbers suspended up to 45 minutes in harnesses, raising the legs extended mean tolerable hang time from 33.35 to 43.05 minutes (p = 0.007) and cut mid-hang heart rate from 100 to 80 bpm.
+- **Primary Surveillance Source:** [Willihnganz et al., Wilderness Environ Med (2024) · PMID 38465643](https://pubmed.ncbi.nlm.nih.gov/38465643/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10396,12 +10391,12 @@ Against the 15 drowning, trauma, and lightning arrests—where 10 of 15 (66.7%, 
 | **Non-Shockable Gap & Registry Blind Spot** | Other 15 external sports OHCAs (8 drownings [5 pools, 2 canal/river ball retrieval, 1 rowboat], 3 head injuries [falling goalpost, baseball, ski], 2 lightning, 1 ski chest, 1 avalanche): 53.3% witnessed, 26.7% VF, 66.7% asystole, 1/15 (6.7%) shocked & 1/15 (6.7%) CPC 1–2 (73.3 percentage-point descriptive contrast). SPIRITS lacked universal inpatient MRI/genetics/autopsy to exclude underlying cardiomyopathy or channelopathy |
 | **Sideline EAPs, Equity & Venue Controls** | AHA Commotio Cordis (Nov 2025), UConn Korey Stringer Institute EAPs & ERC 2025: rehearsed venue EAPs applying unlocked AEDs within 3–5 min across youth & community adult fields (countering lower survival tied to delayed CPR/lower AED access), specialist cardiac clearance before return to play, recognition that chest protectors do not prevent VF, and primary hazard controls (goalpost anchoring, waterway non-entry, pool lifeguards, lightning suspension) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **COMMOTIO CORDIS REGISTRY SURVIVAL:** **72% fatal across 216 cases · 40% vs 5% at <3 min** — In 216 U.S. Commotio Cordis Registry cases (95% male; mean age 15), survival rose from 10% (1970–1993) to 58% recently, hitting 40% with resuscitation under 3 minutes versus 5% beyond 3 minutes.
+- **Primary Surveillance Source:** [Maron et al., Heart Rhythm (2013) · PMID 23107651](https://pubmed.ncbi.nlm.nih.gov/23107651/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10468,12 +10463,12 @@ So survival splits cleanly across two windows. In the first 60 minutes, exit the
 | **Natural History & Indication Confounding** | Pain-free in 163/313 (52.1%) at wk 1; resolved/improved in 261/279 (93.5%) at mo 1 (5.4% unchanged). 245/313 (78.3%) needed no doctor, 259/313 (82.7%) took no antibiotics, 2 foreign bodies removed, 0 admissions (ambulance transfers excluded; Table 4 antibiotic-pain link P<.001 reflects indication bias) |
 | **StatPearls (2026) & CDC Yellow Book Rules** | Charnigo et al., StatPearls Stingray Sting (updated Sept 14, 2026) & CDC Yellow Book: 30–90 min soak at 43–45°C, clean water/saline irrigation, tetanus update, non-removal of proximal/trunk/joint barbs, and targeted Aeromonas (freshwater) or Vibrio (saltwater) therapy for high-risk hosts or evolving cellulitis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **AMAZON FRESHWATER STINGRAY STINGS:** **6.3% annual rate (n = 300) · 63.2% ulcerated** — Among 300 Amazon riverine adults surveyed in Pará, Brazil, 6.3% (19) suffered a freshwater stingray sting in 12 months—68.4% while fishing, 73.7% in September–November, and 63.2% developing ulcers.
+- **Primary Surveillance Source:** [Abati et al., Rev Soc Bras Med Trop (2017) · PMID 28700056](https://pubmed.ncbi.nlm.nih.gov/28700056/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10540,12 +10535,12 @@ Second, inside the mortuary and family conference room, single-environment ADD t
 | **C1–C2 Chop Vitality & 350 km Tattoo Lead** | Case 2 (40–50M buried 10–12 d under damp sand/tarpaulin): adipocere preserved clavicular scar & occipital C1–C2 chop wound with antemortem bony blood infiltration. Case 3 (50M Kerala fisherman washed ashore ~350 km away at 10–14 d): waxy adipocere preserved right forearm cross tattoo & wrist thread alongside molar-tooth DNA |
 | **U.S. NIJ 2024 Scene & Identification Standards** | National Institute of Justice — Death Investigation: A Guide for the Scene Investigator (NCJ 308955, July 2024): preserve shoreline/submerged context until scaled photography and water/air temperature logging, recover in water bags to cold storage, and verify visual/tattoo leads via dental, fingerprint, radiographic, or DNA identification |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **AQUATIC DECOMPOSITION PMI BIAS:** **663 estimated vs 349 actual ADD (n = 53 bodies)** — Across 53 submerged human autopsies in Haryana (2016–2017), applying Heaton's U.K. aquatic decomposition formula nearly doubled true thermal age—predicting a mean 663 ADD versus 349 actual ADD.
+- **Primary Surveillance Source:** [Dalal et al., J Forensic Sci (2023) · PMID 36789865](https://pubmed.ncbi.nlm.nih.gov/36789865/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
 - **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -10612,12 +10607,12 @@ Second, once an unresponsive drowning victim reaches firm ground, override the H
 | **Toxicology Gap, Alcohol, & Putrefactive Ethanol** | Toxicology commissioned in 79/158 (50.0%): 41.8% alcohol-only, 20.3% analgesics/psychotropics-only, 11.4% both (53.2% any alcohol; 31.6% any medication), 3.8% illicit, and 22.8% (18/79) negative (14/56 = 25.0% of tested men)—with 7/18 (38.9%) negatives showing endogenous putrefactive ethanol |
 | **2024 AHA/AAP & WHO Drowning Standards** | AHA/AAP 2024 Resuscitation Following Drowning Update (Circulation), WHO Global Status Report on Drowning Prevention 2024, & RLSS UK Water Safety Code: Reach-Throw-Don't-Go, 60–90 s Float to Live, oxygenation-first CPR with rescue breaths + compressions, zero abdominal thrusts, & 4–8 h hospital oximetry observation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **PMCT DROWNING DIAGNOSTIC LIMITS:** **32%–70% sinus-fluid specificity (11 CT studies)** — Across 11 autopsy-confirmed PMCT case-control studies (1995–2025), paranasal sinus fluid showed just 32%–70% specificity and stomach fluid layering 47%, versus 68%–91% specificity for lung CT metrics.
+- **Primary Surveillance Source:** [Grosso et al., Int J Legal Med (2026) · PMID 43123174](https://pubmed.ncbi.nlm.nih.gov/43123174/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10684,12 +10679,12 @@ Second, before any multi-month contract or family trip abroad, bypass 30-day pha
 | **Fatal Influenza Misdiagnoses & Treatment Discordance** | All 7 U.S. deaths (100%) involved African P. falciparum (mean 7.2-day symptom-to-admission delay; 2/7 initially misdiagnosed as influenza and discharged, 1 diagnosed at autopsy); 52.1% (124/238) of severe cases received guideline-discordant therapy vs 8.3% uncomplicated (RR = 6.30) |
 | **CDC & WHO Clinical & Molecular Autopsy Rules** | CDC Malaria Clinical Guidance, WHO Guidelines for Malaria, & RCPath Autopsy Standards: urgent travel disclosure, 3 serial thick/thin blood smears q12–24h, immediate first-line IV artesunate with conservative fluid titration, full-trip + post-return prophylaxis overrides, and solid-organ qPCR when vessels are decomposed or embalmed |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **IMPORTED MALARIA DIAGNOSTIC DELAY:** **6,064 imported cases · 81.0% overseas workers** — Across 6,064 imported malaria cases in four Chinese provinces (2011–2019; 75.6% P. falciparum, 81.0% overseas laborers), only 54.6% visiting general clinics were diagnosed within 3 days versus 71.3% at CDC centers.
+- **Primary Surveillance Source:** [Wang et al., Front Public Health (2023) · PMID 37448654](https://pubmed.ncbi.nlm.nih.gov/37448654/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Poland — World Bank Open Data):** Pop. 36.4M (2025) · Life expectancy 78.41 yrs · Age >=65: 20.75% · Rural: 39.91% · Unintentional poisoning: 1.22 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -10756,12 +10751,12 @@ Second, at aquatic death scenes and labs (NIJ 2024 Guide & Pittner’s 2022 mult
 | **2022 Multicenter Cold-Chain Protocol (PMC9576658)** | Pittner S et al. (2022), Int J Legal Med 136(6):1913–1923 (PMID 35710956 · PMC9576658) · Mid-depth vastus lateralis (avoiding trauma/atrophy/burns/freezing), <1 mm subdivision in 1 mL RIPA + protease inhibitor per 100 mg without formalin; 20 °C storage altered 31/320 (9.69%) bands (22.50% at 24 h) vs 3.44% at 4 °C -> freeze at -20 °C/dry ice |
 | **CDC/ACOG Strangulation & NIJ 2024 Scene Rules** | CDC/ACOG Intimate Partner Violence Guidance & U.S. NIJ Death Investigation Guide 2024 (NCJ 308955): urgent airway/CTA imaging and crisis safety planning after non-fatal strangulation regardless of external bruising; undisturbed aquatic temperature, rigor/lividity, and hairline petechiae logging before recovery |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
+- **MUSCLE-PROTEIN PMI VALIDATION:** **17 muscle-protein PMI studies (2014–2024 review)** — A 10-year PubMed review screened 287 protein-degradation records and found just 17 skeletal-muscle PMI studies (2014–2024), concluding single markers remain vulnerable to climate, host, and species shifts.
+- **Primary Surveillance Source:** [Kori et al., Int J Legal Med (2026) · PMID 41483101](https://pubmed.ncbi.nlm.nih.gov/41483101/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10828,12 +10823,12 @@ In the first 60 seconds after spotting bones, shoes, or abandoned sacks outdoors
 | **12-Month Cortical Etching & Crop Signatures** | 6/7 (85.7%) exhumed ribs showed root marks—4/5 (80.0%) already marked at 1 year, and 5/5 (100%) at 40–50 cm depth vs 1/2 (50%) at 25 cm—distinguishing Quercus ilex (pH 5 clay, dense grooves/pits), Vitis vinifera (pH 6 loam, 51–75% at 3 yr), and Olea europaea (pH 7 sand, slower marks + hyphae) |
 | **ENFSI & NamUs Recovery Standards** | Zero-wait missing-person reporting; 60-s scene freeze by hikers/road crews; 4-zone botanical sampling (under/on/beside/control); sawing roots intact with bark into breathable paper bags; <=3-min ultrasonic bone cleaning + SEM |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **UNIDENTIFIED HUMAN REMAINS BURDEN:** **726 Milan unidentified cases (1995–2019)** — Over 25 years at Milan's Institute of Legal Medicine (1995–2019), 726 unidentified remains (~3% of autopsies; 29/year) left 13.8% (100) completely nameless and 13.5% (98) unconfirmed.
+- **Primary Surveillance Source:** [Mazzarelli et al., Int J Legal Med (2021) · PMID 33748873](https://pubmed.ncbi.nlm.nih.gov/33748873/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -10906,12 +10901,12 @@ Stopping either catastrophe requires replacing polite panic with blunt physics. 
 | **AV Shunt Autopsy Proof** | 0.3-cm cutaneous ostium into 4-cm-circumference aneurysm (400–2,000 mL/min flow); EvG/IHC confirmed severe elastic-fiber loss from 'area-technique' cannulation; suicide/homicide/malpractice excluded |
 | **Scene Irony** | Case 2 walked phoning a friend; Schof case walked to bedroom for scissors/bandages leaving her home emergency call button unused |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **VARICOSE VEIN EXSANGUINATION:** **8 of 10,686 autopsies · 100% alone at home** — A 10-year South Australian autopsy series (1996–2005) found victims averaged 78 years old (range 58–84), skewed 3:1 female, and bled out alone at home—often pooling blood in bathrooms.
+- **Primary Surveillance Source:** [Byard et al., Am J Forensic Med Pathol (2007) · PMID 18043015](https://pubmed.ncbi.nlm.nih.gov/18043015/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -10977,12 +10972,12 @@ Worse still, on the arterial left side of the heart, it takes less than a quarte
 | **ERCP Air Embolism Audit** | Ali Z et al. (2016, PMC6197118): 77F post-Whipple ERCP, HR 40 bpm on withdrawal, Egger Grade III cardiac air; Abstract claims CO₂ vs. History line 56 verbatim 'Normal air was used instead of CO₂' |
 | **Lung Biopsy Air Embolism** | Pigaiani N et al. (2024, PMC10944409): 81M (Table 1 prints 80), 17G/18G coaxial RLL biopsy; post-removal cough → LV/aorta/RCA air (0.5–1.0 mL lethal); proven by underwater pericardial syringe test |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **OCCULT NECROTIZING FASCIITIS:** **Nearly 3 in 4 misdiagnosed (1,463 cases)** — Across nine clinical series, early symptoms mimicked routine swelling (80.8%), pain (79.0%), and redness (70.7%), while plain X-rays caught telltale soft-tissue gas in only 24.8% of patients.
+- **Primary Surveillance Source:** [Goh et al., Br J Surg (2014) · PMID 24338771](https://pubmed.ncbi.nlm.nih.gov/24338771/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -11051,12 +11046,12 @@ What keeps a new parent alive is not memorizing MRV physics or trying to diagnos
 | **Definitive Imaging & Recovery** | MRV: left transverse & sigmoid dural venous sinus thrombosis + bilateral acute infarcts; ICU recovery in 3 d (GCS 10 → 15, ONSD 6.2 → 3.2 mm); discharged 7 d from symptom onset (1-y visit planned, not observed) |
 | **Critical Correction & Cohort** | Authors' claim that normal prior BP excluded eclampsia is rejected by current guidelines; Ferro et al. (2004) ISCVT (624 mixed adults): 540/624 (86.5%) mRS 0–2, 356/624 (57.1%) mRS 0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **POSTPARTUM CEREBRAL VENOUS CLOTS:** **7 per 100,000 deliveries (47 studies)** — A global meta-analysis of 14,218 pregnancies found postpartum cerebral venous thrombosis strikes 19 per 100,000 deliveries in Asia versus 3 per 100,000 in Europe, recurring at 10.2 per 1,000 births.
+- **Primary Surveillance Source:** [Zhang et al., Int J Stroke (2025) · PMID 40552725](https://pubmed.ncbi.nlm.nih.gov/40552725/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (India — World Bank Open Data):** Pop. 1.46B (2025) · Life expectancy 72.23 yrs · Age >=65: 7.38% · Rural: 64.31% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -11080,7 +11075,7 @@ What keeps a new parent alive is not memorizing MRV physics or trying to diagnos
 
 Humans adore a plastic test strip that hands down a clean yes-or-no verdict. A single control line feels like an iron vault door slamming shut on an entire branch of medicine. Unfortunately, a chemical immunoassay does not read your anatomy; it only measures whether a specific molecule cleared its preset cutoff inside one cup of urine at one fleeting minute.
 
-In a 2016 report in Case Reports in Emergency Medicine, Sheele, Bernstein, and Counselman documented a 35-year-old woman who walked into an emergency department with a chief complaint that barely whispers gynecology: rectal discomfort. She also had two days of diffuse abdominal pain radiating into her lower back, pain with intercourse (dyspareunia), painful bowel movements (dyschezia), and nausea without vomiting—plus zero urinary symptoms, zero discharge, and zero vaginal bleeding. Her last menstrual period was roughly four weeks earlier (human recall, not precision dating). Her physical exams were unremarkable, her vitals were documented as stable, her hemoglobin sat at a healthy 13.2 g/dL, and pelvic ultrasound showed an empty uterus with no gestational sac. Her urine pregnancy test was only weakly positive, and her serum beta-hCG came back at a whisper-low 23 mIU/mL. Given the flat surface data, clinicians rationally diagnosed pregnancy and constipation and discharged her with a referral for repeat blood draws and imaging.
+In a 2016 report in Case Reports in Emergency Medicine, Sheele, Bernstein, and Counselman documented a 35-year-old woman who walked into an emergency department with a chief complaint that barely whispers gynecology: rectal discomfort. She also had two days of diffuse abdominal pain radiating into her lower back, pain with intercourse (dyspareunia), painful bowel movements (dyschezia), and nausea without vomiting—plus zero urinary symptoms, zero discharge, and zero vaginal bleeding. Her last menstrual period was roughly four weeks earlier (human recall, not precision dating). Her physical exams were unremarkable, her vitals were documented as stable, her hemoglobin sat at a healthy 13.2 g/dL, and pelvic ultrasound showed an empty uterus with no gestational sac. A point-of-care urine pregnancy screen produced only a faint positive line, paired with a deceptively tiny quantitative serum beta-hCG of 23 mIU/mL. Given the flat surface data, clinicians rationally diagnosed pregnancy and constipation and discharged her with a referral for repeat blood draws and imaging.
 
 Biology ignored the appointment calendar. Three days later she returned with worsening abdominal pain, escalating nausea, and new painful urination—yet still zero vaginal bleeding, no shoulder-tip pain, and no fainting. Her vitals were still labeled "stable" (exact HR and BP were not printed). And on paper, the lab printout looked almost celebratory: her repeat urine pregnancy test had flipped completely negative, and her serum beta-hCG had plunged more than half, from 23 down to 10 mIU/mL.
 
@@ -11121,12 +11116,12 @@ Updated 2026 NICE guidelines for pregnancies of unknown location (recommendation
 | **OR Proof & Audit Boundary** | US: large complex cul-de-sac fluid; emergency laparoscopy: hemoperitoneum + ruptured ectopic with gestational tissue; side, blood volume, exact procedure, transfusion, & LOS not reported |
 | **Large Cohort Context** | Kleinschmidt et al. (2021, PMC8087939): 171/10,924 (1.6%) negative ED urine hCG tests were pregnant (12 ectopics); in 2,732 pain/bleeding patients, 97 (3.6%) pregnant & 10/12 ectopics; Romero (1985, PMID 4037000): 184 ectopics |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **RUPTURED ECTOPIC HEMORRHAGE:** **22.9% of U.S. pregnancy hemorrhage deaths** — In CDC Pregnancy Mortality Surveillance (2012–2019; 606 hemorrhage deaths), ruptured ectopic pregnancy ranked #1—surpassing postpartum hemorrhage (21.2%)—with zero significant decline over eight years.
+- **Primary Surveillance Source:** [Hollier et al., Obstet Gynecol (2024) · PMID 38815264](https://pubmed.ncbi.nlm.nih.gov/38815264/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -11193,12 +11188,12 @@ Second, never read three days of prior tenderness as proof that torsion carries 
 | **Surgical Finding & Gaps** | 720° twist (2 full turns); detorsion showed adequate color & no visible ischemia → bilateral orchiopexy; triage vitals, labs, door-to-OR time, discharge day, & long-term atrophy/fertility data not reported |
 | **Multicenter Context** | Kalfa et al. (2004, PMID 15371792): absent flow 31/44 vs. cord twist 44/44; Kalfa et al. (2007, PMID 17162068; 919 acute scrotums, 11 centers): absent flow 158/208 (missed 50/208 = ~24%) vs. cord twist 199/208 (~96%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **TESTICULAR TORSION SALVAGE CLOCK:** **97.2% salvage <=6 h vs. 7.4% past 48 h** — Across 30 studies (2,116 torsion patients; 1,283 in 6-hour bins), surgical salvage fell from 97.2% within 6 hours to 79.3% at 7–12 hours and 42.5% at 19–24 hours—yet 18.1% survived beyond 24 hours.
+- **Primary Surveillance Source:** [Mellick et al., Pediatr Emerg Care (2019) · PMID 28953100](https://pubmed.ncbi.nlm.nih.gov/28953100/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -11265,12 +11260,12 @@ One supreme rule overrides even spinal stillness. Under the 2025 Resuscitation C
 | **Strict Audit Boundaries** | NO AUTOPSY performed (no histology, toxicology, direct cord inspection, or terminal ECG) → imaging established probable severe cervical trauma; 3 m = structure height, NOT witnessed fall distance or known ladder-break sequence |
 | **Guidance Anchors** | AHA/ARC (2024): activate EMS, keep still, ZERO improvised collars; Resuscitation Council UK (2025): airway/CPR override spinal alignment in arrest; NICE NG41: CT bone + MRI if neuro signs persist; OSHA ladder inspection |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **COMBINED C1–C2 NECK FRACTURES:** **26.7% 120-day mortality in C1–C2 breaks** — In a Scottish regional CT cohort of 171 adults with upper cervical fractures (2013–2015), 26.7% with combined C1–C2 breaks died within 120 days versus 18.5% with isolated fractures, skewing older.
+- **Primary Surveillance Source:** [Riddoch et al., Cureus (2022) · PMID 36059318](https://pubmed.ncbi.nlm.nih.gov/36059318/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -11333,12 +11328,12 @@ Mechanically, a third-ventricle colloid cyst behaves like a loose rubber sink st
 | **Colloid Cyst Report** | Alzahrani et al. (2023), Egypt J Forensic Sci · 8F admitted with intense headaches, died pre-diagnosis; 1,700 g edematous brain + PAS+ third-ventricle mucoid cyst (queried colloid vs. enterogenous cyst); vitals/imaging not reported |
 | **Shared Diagnostic Trap** | All 3 bypass textbook expectations: normal-sized spleen + 99% SpO₂, 'stomach bug' retching without vomit, and 'migraine' headache that turns off when lying down |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **ATRAUMATIC SPLENIC RUPTURE:** **12.2% mortality across 845 global cases** — A 28-year systematic review (632 studies) traced 30.3% of atraumatic ruptures to cancer, 27.3% to infections, and 7.0% to structurally normal spleens—requiring total splenectomy in 84.1% of patients.
+- **Primary Surveillance Source:** [Renzulli et al., Br J Surg (2009) · PMID 19787754](https://pubmed.ncbi.nlm.nih.gov/19787754/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -11403,12 +11398,12 @@ Most humbling of all is Roger Byard’s 2023 case: a 39-year-old woman (BMI 36.9
 | **Unbruised Youth & Court** | Ep 907 ledger: Zerbo (14-yr M, 320 g heart, slit-like single-ostium interarterial RCA); Gentile (14-yr moped hit, ER LBBB missed, Day-5 700 cc tamponade, 3 mm posterior LV tear); Gao (21-yr M, BAC 0.213 g/dL, >5.1 kN elbow at end-diastole, 0.3 × 0.1 cm apical tear + vital platelet thrombus) |
 | **Audit Caveats** | Zerbo swaps football/basketball; Byard swaps post-cesarean vs. post-discharge day; Hernández-Guerra prints LLOQ 100 µg/L (for 1.00) & '200 mL' (for µL); Basilicata contradicts HTN therapy, prints 132.0 µg/mL blood COC vs. ng/g organs, and mislabels Type B 'most severe' |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **EXERTIONAL ATHLETE CARDIAC DEATH:** **100% exertional in coronary anomalies** — Across 20 years of NCAA surveillance (2002–2022; 143 cardiac deaths, 1:63,682 athlete-years), every coronary-anomaly fatality struck during exertion, with Division I male basketball highest at 1:8,188.
+- **Primary Surveillance Source:** [Petek et al., Circulation (2024) · PMID 37955565](https://pubmed.ncbi.nlm.nih.gov/37955565/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 
@@ -11472,12 +11467,12 @@ In a companion series (Amadasi et al., 2025b), a 12-year-old girl’s irregular,
 | **Ötzi 3D Rigging** | Villa C et al. (2025), IJLM (10.1007/s00414-025-03510-5 · PMC12354122): lowering frozen left arm aligned 5–6 cm subclavian arrow track; 61% dehydration correction (1,574 vs. 626 cm³ brain) revised clot from 64 cm³ raw to ~110 mL |
 | **Companion Audits** | Vol VI/VIII: Kaliszan 2021 (0.5 cm probe holes, intact dura); Amadasi 2025a (1-mo unchanged Mongolian spots); Amadasi 2025b (12-yr bathroom CO syncope); Kaye & Rhodes 2026 (Stub #675 erratum, 12/17 Ti–Sb debunked); Zschiesche 2026 ('MDPHP' = >98% ADB-BUTINACA; 4.38 µg misprinted 'mg') |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **NITAZENE SYNTHETIC OPIOID DEATHS:** **36 Norwegian deaths · 1 to 21/yr (2021–24)** — National Norwegian autopsies logged nitazene fatalities leaping from 1/year (2021–2022) to 21 in 2024—94.4% male, median age 29, >90% polydrug, and half co-exposing users to designer benzodiazepines.
+- **Primary Surveillance Source:** [Vevelstad et al., Forensic Sci Int (2026) · PMID 41477999](https://pubmed.ncbi.nlm.nih.gov/41477999/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -11542,12 +11537,12 @@ Even 'controlled' operating-room sprays obey the same brutal pressure math. In B
 | **Wall O₂ Into IV Hub** | Comment L et al. (2017), FSR (10.1080/20961790.2017.1329695 · PMC6197113): 68-yr M, ~2 L/min (~33 mL/s) wall O₂ via peripheral IV; <12 h PMCT RAI = 75/100, exogenous O₂ + scuba-level cardiac CO₂ off-gassing, zero H₂/H₂S/CH₄ |
 | **Companion Volume IX** | Yamada et al. (2025, 10.1007/s12024-024-00917-1): CCE 35 d post-PCI & fresh renal CCs 5 yr post-TEVAR (BUN 49.6, Cr 3.65); Natanti et al. (2021, 10.1007/s00414-021-02630-y): 2 fatal HCU M. chimaera cases with negative routine cultures & TEE |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **EARLY PROSTHETIC VALVE SEPSIS:** **49.3% CoNS · 52.6% heart-wall damage** — In Spain's national registry (1,305 prosthetic valve infections, 2008–2022), coagulase-negative staphylococci drove 49.3% of first-year cases—peaking at 52.1% in months 1–6—with 52.6% intracardiac complications.
+- **Primary Surveillance Source:** [Calderón-Parra et al., Open Heart (2025) · PMID 40571490](https://pubmed.ncbi.nlm.nih.gov/40571490/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -11612,12 +11607,12 @@ Nor are all tube-and-valve hazards instant. In MacDonald, Langlois, and Byard (2
 | **Lung Valve Hemoptysis** | MacDonald E, Langlois NEI, Byard RW (2025), FSMP (10.1007/s12024-025-01009-4 · PMC12799741): 80-yr M with LUL EBVs on apixaban, ~1 tbsp hemoptysis, normal Hb/CXR -> same-day discharge & death; benign perivalvular granulation bleed (no cancer recurrence), IHD + cor pulmonale |
 | **Audit Note** | Ep 912 also contrasts rapid breaches against multi-year M. chimaera HCU latency (Natanti et al. 2021, 10.1007/s00414-021-02630-y); Wittschieber prosecutor closed criminal inquiry citing lack of formal safety guidelines |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **MISPLACED LUNG FEEDING TUBES:** **62 FDA lung misplacements · 10 fatal** — FDA MAUDE reports (2019–2021) logged 62 intrapulmonary feeding-tube placements even with electromagnetic guidance—causing 35 pneumothoraces, 11 lung feedings, and 10 deaths; X-rays caught 23 of 28 reviewed.
+- **Primary Surveillance Source:** [Metheny et al., Am J Crit Care (2023) · PMID 36854913](https://pubmed.ncbi.nlm.nih.gov/36854913/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -11682,12 +11677,12 @@ Severe stress stalls the gut in bizarre ways across the lifespan. In Gadsby, Tho
 | **Young Iliac FMD Tear** | Xu X et al. (2019), FSR (10.1080/20961790.2016.1274467 · PMC6968554): 25-yr healthy nonsmoker, 3 h loin/belly pain, Hb 10.8 g/dL, WBC 23.79 × 10⁹/L; given saline + dezocine -> arrested at 4 h with ~1.6 L hemoperitoneum from 2.5 cm R common iliac FMD tear |
 | **Companion Volume X** | Kovařík 2025 (45-yr cirrhosis, zero esophageal varices, subdiaphragmatic ectopic varices); Bonasoni 2025 (84-yr EVAR, 'enteritis' discharge -> 6 h blackish gastric infarct); Gadsby 2024 (DKA 'black duodenum', BHB 2.4 mmol/L); Piras 2023 (4-yr, zero alopecia, 425 g trichobezoars) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **DIEULAFOY ARTERIOLE GI BLEEDS:** **1.6 per 100,000 U.S. adults · aOR 1.50 shock** — U.S. nationwide inpatient data showed Dieulafoy lesions carry higher odds of hypovolemic shock (aOR 1.50), repeat endoscopies (aOR 1.57), and 30-day rebleed readmission (aOR 1.73) than other upper GI bleeds.
+- **Primary Surveillance Source:** [Wang et al., Gastrointest Endosc (2021) · PMID 33359438](https://pubmed.ncbi.nlm.nih.gov/33359438/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -11752,12 +11747,12 @@ Dynamic physiology pulls the same trigger outside the hospital. In biventricular
 | **ACM Scuffle & 11-Wk Pregnancy ARVC** | Fnon N et al. (2025), EJFS (10.1186/s41935-025-00471-z): 50M, 450 g heart, 0–1 mm RV, zero blows. Vadysinghe AN et al. (2017), FSR (PMC6197088): 27F 11-wk pregnant (5 cm / 13 g fetus), 255 g heart, 1–3 mm fibrofatty RV |
 | **APS-2 Low-Volume Tamponade** | Tan L, Gilbert JD, Byard RW (2025 [© 2024]), FSMP (10.1007/s12024-024-00851-2 · PMC12325495): 27M Addison + Hashimoto, 287 g sterile fibrinous pericardial effusion, paracetamol ~21 mg/L, codeine ~0.024 mg/L |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **CASEOUS MITRAL VALVE CALCIUM:** **19.2% stroke rate across 130 CCMA cases** — Across 86 publications (130 patients), caseous mitral calcification carried 19.2% cerebrovascular embolization—exceeding standard annular calcium (11.8%; OR 1.78)—with only 16.0% having atrial fibrillation.
+- **Primary Surveillance Source:** [Dietl et al., Open Cardiovasc Med J (2016) · PMID 27990181](https://pubmed.ncbi.nlm.nih.gov/27990181/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -11822,12 +11817,12 @@ Thermodynamics misfired just as dangerously in a German cell. Potente and collea
 | **Hypothermic Sepsis vs. Henßge** | Potente S et al. (2024), IJLM (10.1007/s00414-024-03193-4 · PMC11164732): 59 kg prisoner alive on CCTV at 13:23, apneic 13:28, tricuspid endocarditis, Wischnewski spots, renal HSP70 +2/+3; invalidated 37.2 °C Henßge nomogram |
 | **Elder-Abuse CT & Pediatric BHB** | Zhou Y et al. (2025, PMC12302708): 66F & 57F elder abuse, 0% rib-palpation tenderness vs. multi-stage 3D chest CT fractures. Haghandish N et al. (2026, PMC12967725): 20/512 pediatric autopsies vitreous BHB 2.0–11.86 mmol/L (#1 infection; renal vacuoles p = 0.014) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **INFANT BESS SUBDURAL MIMICS:** **5.8% incidental subdurals · OR 3.68** — In 538 infant macrocephaly scans (age <=2 years), benign subarachnoid enlargement (311 cases) carried 5.8% incidental subdural collections (OR 3.68)—confirming an anatomical mimic of abusive head injury.
+- **Primary Surveillance Source:** [Tucker et al., J Neurosurg Pediatr (2016) · PMID 26942270](https://pubmed.ncbi.nlm.nih.gov/26942270/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -11896,12 +11891,12 @@ Nor can anyone extrapolate 5 carriers out of 19 into community prevalence (ascer
 | **Family Breakdown (n = 19)** | 1 deceased proband + 3 living LDAC carriers (2 definite: LGE in 21 & 19 LV segments; 1 63-yr possible) + 1 sister (normal CMR, Holter ectopy/NSVT) + 14 variant-negative; 4 deceased obligate carriers excluded from n = 19 |
 | **Audit Boundaries** | No 2008 rhythm strip, cardiac enzymes, or exact DSP molecular breakpoints; 2 ICDs = intervention, not proven longitudinal shock outcome; 9-yr gap is timeline, not guideline |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **DESMOPLAKIN DSP CARDIOMYOPATHY:** **2.6% annual sustained VA (471 carriers)** — In the multinational DSP-ERADOS registry (471 DSP carriers, mean age 37.8, 65.6% female), 71 suffered sustained ventricular arrhythmias over median 4.0 years even though only 26% had baseline LVEF <50%.
+- **Primary Surveillance Source:** [Carrick et al., Eur Heart J (2024) · PMID 39011630](https://pubmed.ncbi.nlm.nih.gov/39011630/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -11970,12 +11965,12 @@ For patients and families, the CDC’s recognition prompts—confusion or disori
 | **Postmortem PCT Caveat** | Femoral blood (72 h PMI + 48 h frozen): 0.92 ng/mL (= 920 pg/mL = 0.92 µg/L); lab cutoff '0.5' printed without units; living 25–30 h half-life CANNOT back-calculate premortem level |
 | **Comparator & ICU Rules** | Tsokos et al. (2000, DOI 10.1007/s004149900105) lung cohort n = 37 (6 definite, 7 possible, 24 non-sepsis); 2026 SCCM guidelines (DOI 10.1097/CCM.0000000000007075): start antibiotics clinically without PCT; use PCT to stop after source control |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **SEPSIS-ASSOCIATED ENCEPHALOPATHY:** **53% of ICU sepsis · aHR 1.38 even mild** — In a prospective multicenter ICU cohort of 2,513 septic adults, 53% (1,341) arrived encephalopathic, and even mild confusion (GCS 13–14) independently raised mortality hazard (adjusted HR 1.38).
+- **Primary Surveillance Source:** [Sonneville et al., Intensive Care Med (2017) · PMID 28466149](https://pubmed.ncbi.nlm.nih.gov/28466149/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -12044,12 +12039,12 @@ Two practical rules survive the forensic fog. First, under NHS guidance, ordinar
 | **Discordant Specimens** | Postmortem aerobic/anaerobic blood culture: NO GROWTH; postmortem valve vegetation culture: Granulicatella adiacens (typical pathogen in 2023 Duke-ISCVID criteria); ASOT 400 IU/mL (= 400,000 IU/L; antibody history, not species ID) |
 | **Audit Boundaries** | No clinic vitals, murmur exam, premortem cultures, echo, or antibiotic name/dose/timing; natural dentition & good oral hygiene documented (portal of entry remains unknown) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **GRANULICATELLA VALVE ENDOCARDITIS:** **1.2% of 822 IE cases · 70% valve surgery** — Across 822 endocarditis cases (2004–2021), fastidious Abiotrophia and Granulicatella caused 1.2%—mean age 46, 2 of 10 blood-culture-negative until valve PCR, 70% needing surgery, and 20% 1-year mortality.
+- **Primary Surveillance Source:** [Estévez et al., Front Biosci (Elite Ed) (2022) · PMID 36137991](https://pubmed.ncbi.nlm.nih.gov/36137991/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -12116,12 +12111,12 @@ For suspected exposure when someone is still awake and breathing normally, call 
 | **¹H-NMR & Comparator** | Postmortem urine (−80°C) vs Locci et al. (2018, PMID 29668681 · PMC5906012): 10 perinatal-asphyxia/HIE newborns + 16 healthy controls → clustered with 3 non-surviving newborns via lactate surge |
 | **Statistical Boundaries** | Constant-sum 100 normalization distorts relative drops; 3-component PCA 63.3% variance ≠ diagnostic accuracy; 7-fold cross-validation ≠ 7 opioid cases (still N = 1); exploratory research only |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **PEDIATRIC HOME OPIOID FATALITIES:** **1,696 U.S. child deaths · 65.3% at home** — National Fatality Review data (2004–2020) tied 91.8% of 1,696 pediatric opioid deaths to prescription opioids—and among children aged 0–4, 45.0% had caregiver substance misuse and 33.9% were homicides.
+- **Primary Surveillance Source:** [Gaither et al., Pediatrics (2024) · PMID 39484873](https://pubmed.ncbi.nlm.nih.gov/39484873/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -12189,12 +12184,12 @@ What we can change is the silent paralysis that keeps living people waiting unti
 | **Histology & Biomarker** | Moderately differentiated (G2 = microscopic grade, not stage) partially keratinizing cSCC; marked p63+ nuclear epithelial staining confirming keratinocyte origin |
 | **Nambour Trial Data** | Green et al. (1999, Lancet, PMID 10475183; n = 1,621, 4.5 yr): SCC tumor RR 0.61, person RR 0.88 (CI crossed 1); van der Pols (2006, +8 yr): tumor RR 0.62 (95% CI 0.38–0.99 = 38% relative drop; primary prevention only) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **GIANT INVASIVE CUTANEOUS SCC:** **RR 19.10 death risk >20 mm (23,421 cSCCs)** — A meta-analysis of 36 studies (17,248 patients) found cSCC diameter >20 mm raised disease-specific death risk (RR 19.10), while deep invasion beyond fat drove local recurrence (RR 7.61) and death (RR 4.49).
+- **Primary Surveillance Source:** [Thompson et al., JAMA Dermatol (2016) · PMID 26762219](https://pubmed.ncbi.nlm.nih.gov/26762219/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12260,12 +12255,12 @@ The deadlier misconception lives outside the lab. Public health checklists from 
 | **Diagnostic Assay Math** | Binnicker et al. (2012, Clin Vaccine Immunol · PMC3535868): LFA vs. latex agglutination on 634 sera (632 routine, 2 archived) — 9/9 positive agreement (100%, 95% CI 65.5%–100%) and 624/625 negative (99.84%) |
 | **Audit Boundary** | No ward antifungal drugs, LP opening pressure, antigen titers, or exposure source recorded; CDC issues no general environmental avoidance rules (CrAg screening targets advanced untreated HIV, transplant, or heavy immunosuppression) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **CRYPTOCOCCAL MENINGITIS:** **194,000 global cases/yr · 75.8% fatal** — A global fungal disease audit across >120 countries (2019–2021) estimated 194,000 annual cryptococcal meningitis cases causing 147,000 deaths—ranking among the deadliest invasive mycoses worldwide.
+- **Primary Surveillance Source:** [Denning, Lancet Infect Dis (2024) · PMID 38224705](https://pubmed.ncbi.nlm.nih.gov/38224705/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -12333,12 +12328,12 @@ Real life leaves zero time for that philosophical luxury. When an aortic emergen
 | **Living-Assay Benchmark** | Park et al. (2019, Clin Infect Dis · PMC6326891): 7 syphilis assays across 959 living participants (262 current, 294 prior treated, 403 uninfected) — living clinical denominators cannot be converted into a single postmortem false-negative probability |
 | **Audit Boundary** | No living blood-pressure trace, microfocal wall thickness, or aneurysm growth rate available; cause of death structurally certain (ruptured thoracic aneurysm), biological root etiology formally unconfirmed |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **RUPTURED THORACIC AORTIC ANEURYSM:** **97%–100% fatal · only 41% reach ER alive** — Population-wide Stockholm registries (1980 and 1989; 158 ruptured thoracic aneurysms, 5 per 100,000) found just 41% of patients arrived alive at an emergency hospital, with 97%–100% overall mortality.
+- **Primary Surveillance Source:** [Johansson et al., J Vasc Surg (1995) · PMID 7776479](https://pubmed.ncbi.nlm.nih.gov/7776479/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12404,12 +12399,12 @@ Modern guidelines therefore pair scheduled imaging with maternal vigilance. UK N
 | **Placental Plumbing** | Single disc with roughly symmetrical territories, superficial bidirectional AAAs + uncompensated deep cotyledon AVAs (two donors A/C → one recipient B); donor immature edematous villi vs. recipient congested villi with degenerated syncytiotrophoblast nodules |
 | **Landmark Trial & Guidelines** | Senat et al. (2004, NEJM · PMID 15238624): 142 twins <26w — laser vs. amnioreduction 76% vs. 56% ≥1-twin 28-day survival (RR double demise 0.63, 95% CI 0.25–0.93; NOT directly generalizable to 32w triplets); NICE NG137 mandates scans q14d from 16w |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **TRIPLET FETO-FETAL TRANSFUSION:** **57.5% fetal survival in MC triplet FFTS** — A pooled meta-analysis of laser-treated triplet feto-fetal transfusion found 57.5% overall fetal survival (80.6% >=1 survivor) in 29 monochorionic pregnancies versus 76.1% (94.4% >=1) in 132 dichorionic.
+- **Primary Surveillance Source:** [Peeva et al., Fetal Diagn Ther (2016) · PMID 26910557](https://pubmed.ncbi.nlm.nih.gov/26910557/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12473,12 +12468,12 @@ Modern care even extends upstream: in the 2020 industry-funded ENVISION trial (9
 | **Rescue & Evidence Context** | 3-day IV hematin + IV dextrose resolved pain/ileus (sustained at 2-week follow-up); Wang et al. (2023 AGA update · PMC10335308) recommends random urine ALA/PBG/creatinine + genetic confirmation; 2020 ENVISION trial (n=94, 89 AIP): givosiran 3.2 vs. 12.5 annualized attacks (74.4% relative reduction; NOT used in this patient) |
 | **Audit Boundary** | No genetic HMBS sequencing, enzyme activity, or motor paralysis/seizures reported; prose prints 'mg/g' for PBG/ALA while Table 2 specifies per-gram creatinine; hypothesized triggers cannot be individually proven as sole cause |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACUTE HEPATIC PORPHYRIA DELAY:** **9.6-year delay · 62 visits to diagnosis** — In Brazil's REBRAPPO registry (148 acute hepatic porphyria patients), diagnosis took a mean 9.6 years and 62.04 medical visits—with 52% first presenting with abdominal pain and 25% enduring >=4 attacks/year.
+- **Primary Surveillance Source:** [Souza et al., Orphanet J Rare Dis (2023) · PMID 36890577](https://pubmed.ncbi.nlm.nih.gov/36890577/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12542,12 +12537,12 @@ Current National Eye Institute (updated November 2025) and NHS guidance (verifie
 | **Benchmark Cohort** | Tanner et al. (2000), Br J Ophthalmol (PMID 11049952 · PMC1723305): 200 phakic eyes with acute symptomatic PVD → 25/200 (12.5%) retinal breaks; 23/25 (92%) Shafer’s pigment-positive, 2/25 negative (sensitivity only—PPV uncalculable from abstract) |
 | **Audit Boundary** | Single confounded case cannot prove causal vitreolysis risk rate; Snellen 8/20 → 10/20 is foveal resolution, not '% of total sight'; intermediate visual curve unreported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **MACULA-OFF RETINAL DETACHMENT:** **89% arrive macula-off · mean 15-day delay** — Across 29 studies (1,671 eyes with rhegmatogenous retinal detachment), 89% arrived already macula-off after a mean 15-day duration, with photoreceptor disruption costing 3 Snellen lines post-surgery.
+- **Primary Surveillance Source:** [Murtaza et al., Ophthalmol Retina (2023) · PMID 36435422](https://pubmed.ncbi.nlm.nih.gov/36435422/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12612,12 +12607,12 @@ Current NHS guidance (reviewed March 2026) and AANS standards (April 2024, check
 | **Diagnostic Delay Cohort** | Davis et al. (2004), J Emerg Med (PMID 15028325) · 63 SEA cases vs. 126 spine-pain controls: classic triad present in only 7.9% at triage (~13% peak ED temp); 47/63 (74.6%) experienced diagnostic delays |
 | **Audit Boundary** | Internal paper timeline discrepancies (12 d + 1 wk vs. Fig 2 '2 wks' vs. Abstract '14 d') preserved unreconciled; uterine-myoma-to-Batson-plexus path unproven; authors' speculative >65 GBS vaccine idea is NOT personal medical guidance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **SPINAL EPIDURAL ABSCESS FAILURE:** **29.3% failed medical therapy (489 SEA cases)** — Across 12 cohorts totaling 489 medically treated spinal epidural abscess patients, pooled nonoperative failure reached 29.3%—and 35.1% in intended-treatment analyses—requiring surgical crossover.
+- **Primary Surveillance Source:** [Stratton et al., J Neurosurg Spine (2017) · PMID 27636865](https://pubmed.ncbi.nlm.nih.gov/27636865/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -12682,12 +12677,12 @@ Remember the final rule from MedlinePlus, CDC, and NHS airway guidance: never an
 | **Microbiology & Hib Shift** | Culture grew anaerobic Gram-negative bacilli (NOT Hib; not vaccine failure); Eskola et al. (1990), NEJM (PMID 2233904): ~114,000 Finnish infants (odd/even birth date) → 4 vs. 64 bacteremic Hib cases (94% efficacy, 95% CI 83–98%) |
 | **Audit Boundary** | CT mm vs. scope cm reflect modality rounding, not interval growth; 24-h return gap & ED supine tolerance are historical observations only (never home waiting rules or tests); CDC advises NO routine adult/diabetes-only Hib booster |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ADULT EPIGLOTTITIS AIRWAY CRISIS:** **15.6% needed airway rescue (10,630 adults)** — In a meta-analysis of 56 studies covering 10,630 adults with epiglottitis (1980–2020), 15.6% required airway intervention, 10.2% underwent intubation, and 4.2% (about 1 in 25) suffered failed intubation.
+- **Primary Surveillance Source:** [Booth et al., BJA Open (2024) · PMID 38230383](https://pubmed.ncbi.nlm.nih.gov/38230383/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12751,12 +12746,12 @@ If that feels like an unfair outlier, the broader numbers are worse. In Blanch a
 | **Resolution & Cohort** | RLQ target sign on US → failed hydrostatic enema → laparotomy reduction, viable bowel, no resection, no lead point → BP 90/40 (50th pct), nicardipine stopped; Blanch et al. (2007, PMID 17305660): only 46% of 141 cases had ≥3 of 4 classic features (median confirmation 19 h) |
 | **Audit Boundary** | Text states water-soluble contrast enema vs. table labeling barium enema; exact numeric CBC/lactate/ammonia, discharge clock, neurohormone assays, and long-term recurrence not reported; PDF license CC BY-NC-ND 3.0 vs. XML CC BY-NC 3.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **INFANT ILEOCOLIC INTUSSUSCEPTION:** **74 per 100,000 infants <1 yr (44,454 cases)** — Across 82 global studies capturing 44,454 pediatric intussusception events, infant incidence averaged 74 per 100,000 and peaked at 5–7 months, with surgical rates spanning 13%–29% in high-resource regions.
+- **Primary Surveillance Source:** [Jiang et al., PLoS One (2013) · PMID 23894308](https://pubmed.ncbi.nlm.nih.gov/23894308/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -12820,12 +12815,12 @@ Treat those numbers with forensic discipline. That 80% figure describes anatomy 
 | **Historical Series & WSES** | Peking Union series (2000–2018): 40 delayed surgical cases (ages 15–65), 32/40 (80%) left-sided, 36 with prior trauma 4 mo–21 yr earlier, 40/40 pre-op CT positive, 39 elective / 1 emergency, 1 later obstruction & 1 2-yr recurrence; WSES 2023 (PMC10373334): individualized surgical planning |
 | **Audit Boundary** | Arrival BP, arterial blood gas, serial SpO₂, original 2-yr-old CT films, and post-discharge long-term follow-up not reported; zero evidence of prior clinical negligence |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **DELAYED BLUNT DIAPHRAGMATIC RUPTURE:** **75.9% of delayed tears missed on first scan** — In a 20-year Level 1 registry of 155 blunt diaphragmatic injuries, initial CT detected only 50.8% overall and 18.7% were diagnosed after 24 hours—75.9% of whom showed zero early signs on X-ray or CT.
+- **Primary Surveillance Source:** [Hogarty et al., Emerg Med Australas (2023) · PMID 37308166](https://pubmed.ncbi.nlm.nih.gov/37308166/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12889,12 +12884,12 @@ Never misread that word. In pituitary apoplexy, as the Society for Endocrinology
 | **Follow-Up & 2004 Series** | Follow-up MRI involuted to 9 × 2 mm (no surgical histology); 6-mo pituitary recovery except residual GH deficiency; 2004 33-patient apoplexy series (1994–2004): 15 surgery vs. 18 conservative hospital care (54.5%), 1 regrowth in each group |
 | **Audit Boundary** | Day 6 ACTH (<5 pg/mL) drawn after IV steroids (confounded baseline); prose vs. Table 1 urine Osm 570 vs. 575; follow-up MRI lacks 3rd dimension (no valid % volume drop); GH stimulation details unreported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACUTE PITUITARY APOPLEXY:** **73.2% chronic hormone loss (220-case cohort)** — Across 220 acute pituitary apoplexy adults at 15 tertiary centers (2010–2023), 94.1% presented with headache and 73.2% had lasting hypopituitarism—including 58.2% with adrenal ACTH deficiency.
+- **Primary Surveillance Source:** [Guerrero-Pérez et al., Endocrine (2026) · PMID 41803534](https://pubmed.ncbi.nlm.nih.gov/41803534/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -12960,12 +12955,12 @@ One final trap lurked in the software: the electronic medical record initially f
 | **Experimental Proof** | 2006 lab study (5 healthy non-lithium volunteers): control mean 0.16 mmol/L vs. Li-heparin tube 1.05 mmol/L (+0.89 diff; Results 0.16 vs. Discussion 'non-detectable' preserved; NOT a correction factor) |
 | **Care & Boundaries** | IV fluids + K⁺, beta-blocker/sedatives held, Li⁺ not restarted acutely, hemodialysis avoided, discharged to inpatient psychiatric care; pill counts/motives, 'unremarkable' lab numbers & post-transfer course not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **PRE-ANALYTICAL SPECIMEN TUBE ERRORS:** **68.2% of stat lab errors are pre-analytical** — In a prospective audit of 40,490 hospital stat lab analyses, 68.2% of confirmed errors arose before testing began—driving unnecessary workups in 19% of affected patients and improper therapy in 6.4%.
+- **Primary Surveillance Source:** [Plebani & Carraro, Clin Chem (1997) · PMID 9267312](https://pubmed.ncbi.nlm.nih.gov/9267312/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -13031,12 +13026,12 @@ Survival isn't about memorizing Scandinavian decimals; it is about respecting th
 | **Outcome & Variance** | ~1-month IV then oral antibiotics → full recovery & complete CT abscess resolution without surgical drainage (detailed course prevails over Discussion shorthand saying 'IV alone') |
 | **Epidemiology Bounds** | 2008 Danish survey (1998–2001, ~15.99M person-yrs): 58 head/neck Lemierre variants (37 throat, 21 other) = 3.6/million/yr (95% CI 2.8–4.7); angioma & sexual history non-causal; no baseline Cr/ABG or Lemierre vaccine |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **LEMIERRE SEPTIC THROMBOPHLEBITIS:** **82% septic emboli · 4.0% fatal (712 cases)** — In a global individual-patient analysis of 712 Lemierre syndrome cases (2000–2017; median age 21), 84% had head-or-neck vein clots, 82% had septic emboli, 4.0% died, and 10.4% had lasting sequelae.
+- **Primary Surveillance Source:** [Valerio et al., J Intern Med (2021) · PMID 32445216](https://pubmed.ncbi.nlm.nih.gov/32445216/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -13104,12 +13099,12 @@ Per NHS guidance, sudden severe abdominal pain on anticoagulants triggers an imm
 | **Course & NICE Rule** | Expectant care (IV fluids, analgesia, apixaban held; no surgery/transfusion/reversal); Day 2 Hb nadir 9.5, PT 12.3 s; ~1-mo stay (hospital pneumonia/vancomycin); 2-mo CT 4.5 × 4.5 × 5.3 cm; aspirin resumed for IHD (NICE NG196 June 2021 advises against aspirin alone solely for AFib stroke prevention) |
 | **Historical Denominator** | Cherry & Mueller (2006), Mayo Clinic abstract (1992–2002, 126 diagnosed RSH patients): 37/126 (29.4%) coughing documented, 2/126 (1.6%) died of RSH bleeding — selected warfarin/heparin-era cohort, not general cough risk |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ANTICOAGULANT RECTUS SHEATH BLEED:** **77.4% anticoagulated · 33.9% cough-triggered** — Among 115 hospitalized patients with CT-confirmed rectus sheath hematoma, 77.4% took anticoagulants, 58.3% had stage >=3 chronic kidney disease, and 33.9% had coughing—with CKD and transfusion predicting death.
+- **Primary Surveillance Source:** [Sheth et al., Clin Appl Thromb Hemost (2016) · PMID 25294636](https://pubmed.ncbi.nlm.nih.gov/25294636/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -13173,12 +13168,12 @@ Population averages save hundreds of patients from unnecessary CT radiation, and
 | **ADvISED Diagnostic Cohort** | Nazerian et al. (2018), Circulation (PMID 29030346; abstract scope): 1,850 suspected AAS across 6 hospitals; among 924 with ADD-RS 0–1 + negative D-dimer, 3 had AAS (3/924 = 0.325% ≈ 0.3% failure rate, 95% CI 0.1%–1.0%) |
 | **Audit Boundary** | Published Introduction misprints D-dimer cutoff as '<500 mg/mL' (standard clinical unit is ng/mL) and omits FEU/DDU assay convention; PDF lists CC-BY 4.0 vs. XML 3.0; exact discharge day unspecified; Day-1 IMH was inferred in hindsight |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **AORTIC INTRAMURAL HEMATOMA (IMH):** **26.6% hospital mortality in Type A IMH** — Across 2,830 IRAD acute aortic syndrome cases (178 with intramural hematoma), Type A IMH showed fewer pulse deficits than classic dissection yet matched its 26.6% hospital mortality—hitting 40.0% without surgery.
+- **Primary Surveillance Source:** [Harris et al., Circulation (2012) · PMID 22965999](https://pubmed.ncbi.nlm.nih.gov/22965999/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -13243,12 +13238,12 @@ Equally instructive is what Kenagy's small study failed to prove: it did not dem
 | **Case-Control Benchmark** | Kenagy et al. (2017), Emerg Infect Dis 23:1148–1154 (DOI 10.3201/eid2307.161429 · PMC5512494; full text read): 31 hospitalized L. longbeachae cases vs. 172 Canterbury controls; Table 3 purchased compost/potting mix: 26/31 cases vs. 84/172 controls → crude OR (26×88)/(5×84) = 2,288/420 ≈ 5.45; reported adjusted OR 6.2 (95% CI 2.2–17.3); small study did not demonstrate mask/glove benefit |
 | **Audit Boundary** | Exact timing between 9 L/min SpO₂ and room-air ABG unreported (no FiO₂ inferred); no environmental potting-mix isolate proved source bag; patient precautions unknown (zero blame); primary PDF & XML agree on CC BY-NC 4.0 (noncommercial scope noted) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **LEGIONELLA URINARY ANTIGEN BLIND SPOT:** **74% pooled UAT sensitivity (99.1% specific)** — A meta-analysis of 30 studies (40 assays, 28 restricted to serogroup 1) found Legionella urinary antigen tests had 99.1% specificity but only 74% pooled sensitivity—leaving over one-quarter of infections missed.
+- **Primary Surveillance Source:** [Shimada et al., Chest (2009) · PMID 19318671](https://pubmed.ncbi.nlm.nih.gov/19318671/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -13315,12 +13310,12 @@ Today, surviving TTP runs on two distinct tracks: recognizing acute emergencies 
 | **Historical RCT Benchmark** | Rock et al. (1991), NEJM 325:393–397 (PMID 2062330; abstract scope): 102 randomized TTP patients (51 exchange vs. 51 infusion); Day-9 first-cycle platelet response 24/51 (47.1%) vs. 13/51 (25.5%) — diff 11/51 (21.6 pct pts), relative ratio 24/13 ≈ 1.85× |
 | **Audit Boundary** | Discussion prints '34 days after rituximab' vs. Day 31→57 = 26 days (discrepancy preserved without reconciliation); doses/volumes/tapering excluded; multi-drug course isolates no single causal agent; PDF & XML agree on CC BY 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **IMMUNE TTP MORTALITY & RECURRENCE:** **7.4% 6-month mortality across 390 episodes** — Across 15 U.S. comprehensive centers (2017–2021), 280 immune TTP patients (187 women, 93 men) logged 390 acute or relapsing episodes, with 3.7% 30-day and 7.4% 6-month mortality despite modern plasma exchange.
+- **Primary Surveillance Source:** [Jacobs et al., J Clin Apher (2025) · PMID 40145682](https://pubmed.ncbi.nlm.nih.gov/40145682/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -13386,12 +13381,12 @@ Even constipation turns biomechanical when volume overwhelms the container. Fore
 | **Fatal Constipation & Iatrogenesis** | 66-yr woman with 7.6 kg (~17 lb) feces → diaphragmatic splinting & respiratory failure; 17-yr-old with 4.6 kg rectosigmoid feces → pelvic-vein compression & fatal PE; iatrogenic traps: anti-diarrheals for paradoxical overflow diarrhea, magnesium laxatives in CKD (hypermagnesemia), hypotonic enemas in Hirschsprung disease (water intoxication) |
 | **Audit Boundary** | Compiled strictly from Ep 906 verbatim multi-case forensic debate transcript (3,782 words); individual source-paper DOIs, PMIDs, patient vitals beyond cited figures, and full autopsy organ weights are not embedded in Ep_906.md and are not invented |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
+- **PEDIATRIC BUTTON BATTERY INGESTION:** **70,322 U.S. pediatric battery ED visits** — National NEISS surveillance (2010–2019) recorded an estimated 70,322 U.S. pediatric battery ED visits—90.0% ingestions and 84.7% button batteries—peaking at 24.5 per 100,000 annually in children aged <=5 years.
+- **Primary Surveillance Source:** [Chandler et al., Pediatrics (2022) · PMID 36032018](https://pubmed.ncbi.nlm.nih.gov/36032018/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
 
 ### Primary Sources & Companion Links
 
@@ -13456,12 +13451,12 @@ The monitor stayed disturbingly polite: 25.4%—more than one in four truly hype
 | **ECG Sensitivity & Delay** | 25.4% had completely normal ECGs; blinded detection sensitivity 35.8% (cardiologist) and 28.4% (emergency physician); mean triage-to-treatment delay 63.8 minutes |
 | **Audit Boundary** | Exact individual potassium-lowering drugs or mortality outcomes in the Raffee cohort and specific chemotherapy agents in the Mansoor CLL discharge course are not itemized in the transcript; preserved without extrapolation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **LEUKOCYTOSIS PSEUDOHYPERKALEMIA:** **41.2% of CLL high-potassium alerts were false** — In a 2008–2018 chronic lymphocytic leukemia cohort (119 hyperkalemia episodes), 41.2% were pseudohyperkalemia—charted in just 8.1%—yet 34.7% received potassium-lowering therapy, causing hypokalemia in 6 patients.
+- **Primary Surveillance Source:** [Bnaya et al., Int J Hematol (2021) · PMID 33782816](https://pubmed.ncbi.nlm.nih.gov/33782816/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 
@@ -13527,12 +13522,12 @@ Finally, even a flawless biopsy only certifies its exact postal address and dept
 | **Dual-Site GI Discordance** | Caulfield S, Priestnall SL, Kathrani A (2021), Animals (PMID 34679959 · PMC8532859): 74 dogs with paired duodenal & ileal endoscopic biopsies → 20/74 discordant (4 normal duodenum/inflamed ileum; 7 normal ileum/inflamed duodenum) |
 | **Audit Boundary** | 1998 human cellular status is permanently unknowable (no biopsies taken); canine Helicobacter species/causation unproved (no PCR, culture, or repeat scope—commensal bystander vs pathogen unresolved, and drug vs diet effects bundled together) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ENDOSCOPICALLY SILENT EOE:** **17% had a normal-looking esophagus (4,678 EoE)** — A meta-analysis of 100 studies (4,678 eosinophilic esophagitis patients) found endoscopy looked completely normal in 17% (7% prospectively), with individual visual signs carrying just 15%–48% sensitivity.
+- **Primary Surveillance Source:** [Kim et al., Clin Gastroenterol Hepatol (2012) · PMID 22610003](https://pubmed.ncbi.nlm.nih.gov/22610003/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -13597,12 +13592,12 @@ Then comes the family’s genetic trap. MH is autosomal dominant—a 50% shot fo
 | **1-Ångström Structural Lock** | Kim, Hendrickson, Marks, Clarke et al. (2026, Nat Commun, PMID 42838934): PDB 9ZLH (2.14 Å rabbit RyR1 RY12—97% identical to human—with ADP + dantrolene 3.37 Å π-stack; Arg1020/His993/Trp996/Thr928/Ser925); PDB 9ZLF = ATP complex (2.71 Å); full-channel PDB 9CGP (Iyer et al. 2025, PMID 39708816) |
 | **Audit Boundary** | Index rower case is an explicitly disclosed composite model; episode title cites PDB 9ZLF while transcript traces 2.14-Å ADP coordinates in 9ZLH (both from the same 2026 Kim/Clarke paper); DNA panels detect only 60–75% of proven MHS families (CHCT sensitivity ~97%, specificity 78–85%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **MALIGNANT HYPERTHERMIA ANTIDOTE DELAY:** **100% complication rate at 50-min delay** — Across 310 anesthetic-triggered malignant hyperthermia cases in U.S. and Canadian registries, morbidity ran 20%–37% (1%–10% fatal; 15 U.S. deaths), rising every 10 minutes of delay to 100% by 50 minutes.
+- **Primary Surveillance Source:** [Larach et al., Anesthesiology (2019) · PMID 30550426](https://pubmed.ncbi.nlm.nih.gov/30550426/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -13638,9 +13633,9 @@ How do you pry a crowbar out of an atomic lock? By accident. Managing a young pa
 
 ### Why Standard Code Reflexes Kill—and What Lurks After Return of Pulse
 
-Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), strictly capped at 12 mL/kg (840 mL)—because exceeding that ceiling churns fat into ‘butter’ that clogs VA-ECMO oxygenators if bypass is needed. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.
+Surviving LAST demands unlearning standard ACLS muscle memory. Airway oxygen and midazolam halt seizure-acidosis (never propofol—despite its milky 10% lipid carrier, it is a lethal cardiodepressant). Immediately push 20% Intralipid dosed by lean body weight: 1.5 mL/kg bolus (105 mL for 70 kg) plus 0.25 mL/kg/min infusion (17.5 mL/min, or 1,050 mL/h), capped around 10–12 mL/kg total across published society guidance (840 mL max at 12 mL/kg for 70 kg)—exceeding cumulative lipid ceilings risks clogging VA-ECMO circuits and causing iatrogenic hyperviscosity syndrome (reported in 2026), and non-Intralipid lipid emulsions should not be substituted interchangeably without equivalence data. Cap epinephrine at micro-boluses ≤1 µg/kg (50–70 µg, NEVER 1 mg, which spikes afterload and blocks lipid clearance); ban vasopressin (pulmonary hemorrhage), lidocaine/procainamide (double sodium blockade), and beta- or calcium-blockers.
 
-Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours.
+Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain. First, plasma turns into strawberry milk (triglycerides 1,500–3,000 mg/dL), blinding colorimetric analyzers and creating fake indirect-ISE hyponatremia (124 vs true direct-ABG 139 mmol/L) that demands 100,000×g ultracentrifugation and lipase checks for pancreatitis. Second, Intralipid clears with a 15–30 minute half-life while 120+ mg of bupivacaine still sits in the neck depot—causing late rebound arrests 40–90 minutes post-bolus unless continuous infusion runs past stability and ICU telemetry continues at least 12 to 24 hours—and even more vigilantly after sustained-release or liposomal local-anesthetic blocks, which 2026 reviews warn can trigger delayed or bimodal recurrence after initial stabilization.
 
 ### RED FLAGS · SHOUT AT THE FIRST COPPER TASTE — Four LAST Warnings That Flip Standard Emergency Rules Upside Down
 
@@ -13654,25 +13649,25 @@ Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain.
 
 1. **SPEAK OUT LOUD AT THE VERY FIRST STRANGE SENSATION:** Tell your anesthesia provider immediately if you notice numb lips, metallic copper taste, ringing ears, visual shimmer, or sudden anxiety during or after a numbing injection—do not 'tough it out.'
 2. **BEFORE ELECTIVE BLOCKS, CONFIRM SAFETY HABITS:** Patients can ask whether ultrasound guidance, incremental dosing, safer S-enantiomer anesthetics (like ropivacaine), and bedside 20% Intralipid are standard in the block bay.
-3. **FOR CLINICIANS: TRIGGER ASRA LAST, NOT STANDARD ACLS:** Stop injecting, secure 100% oxygen, stop seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + infusion (max 12 mL/kg), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine.
-4. **MONITOR PAST THE MIRACLE AND WARN THE LAB:** Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound, and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood.
+3. **FOR CLINICIANS: TRIGGER ASRA LAST, NOT STANDARD ACLS:** Stop injecting, secure 100% oxygen, halt seizures with midazolam (never propofol), push 1.5 mL/kg 20% Intralipid + 0.25 mL/kg/min infusion (observing 10–12 mL/kg max ceilings to avoid hyperviscosity and avoiding unvalidated lipid swaps), cap epinephrine ≤1 µg/kg, and avoid vasopressin and lidocaine.
+4. **MONITOR PAST THE MIRACLE AND WARN THE LAB:** Keep cardiovascular LAST survivors on continuous telemetry ≥12–24 hours for depot rebound (especially after liposomal/sustained-release blocks), and alert the lab to use direct blood-gas electrolytes and ultracentrifugation on lipemic blood.
 
 ### Autopsy & Clinical Proof Ledger
 
 | Field | Verified Record |
 | --- | --- |
-| **Representative Teaching Case** | Explicitly hypothetical 44-yr, 70-kg rock climber (30 mL 0.5% racemic bupivacaine = 150 mg): negative aspiration misses up to 2% of low-pressure veins → 45 s numb lips/copper taste/tinnitus (1.5–2.0 µg/mL) → +20 s seizure → +30 s 220-ms wide-QRS PEA/asystole |
+| **ASRA & 2025 AHA LAST Protocol** | Rosenblatt et al. (2006, PMID 16810018), Weinberg et al. (1998), 2025 AHA Part 10 (Cao et al., Circulation) & Nendumba et al. (2025, Ann Intensive Care): 20% Intralipid 1.5 mL/kg bolus + 0.25 mL/kg/min infusion (10–12 mL/kg cumulative cap; avoid non-Intralipid swaps & hyperviscosity overdose), epinephrine ≤1 µg/kg, midazolam for seizures (never propofol/vasopressin/lidocaine) |
 | **Fast-In / Slow-Out Biophysics** | Clarkson & Hondeghem (1985, Anesthesiology, PMID 2580463): lidocaine tau 0.15 s (clears 0.45-s diastole; CC:CNS ~7:1) vs bupivacaine log P 3.41, tau 1.5–2.0 s (ratcheting NaV1.5 block; CC:CNS ~2:1) + CACT inhibition + acidosis ion trapping (pKa 8.1); Albright (1979, PMID 484889) spurred 0.75% OB ban |
 | **ASRA 20% Lipid Code Math** | Weinberg (1998, PMID 9579517; 2003 dogs; US Pat 7,261,903) & Rosenblatt (2006, PMID 16810015): lean-weight 1.5 mL/kg bolus (105 mL/70 kg) + 0.25 mL/kg/min (1,050 mL/h), strict 12 mL/kg max (840 mL; ECMO creaming risk); epi ≤1 µg/kg; 0 vasopressin/lidocaine/propofol; ≥12–24 h ICU monitoring vs 15–30 min lipid t½ |
 | **Atomic Pore Block** | Wu, Huang, Yan et al. (2023, Nat Commun, PMID 37270609 · PMC10239435 · PDB 8I5B, 2.70 Å human NaV1.7): butyl C08 2.56 Å to Leu1760 (DIV-S6), N03 3.47 Å to Leu968 (DII-S6), O01 2.94 Å to Ile1457 & C17 3.20 Å to Gly1454 pinning DIII–DIV IFM latch |
 | **Audit Boundary** | Climber timeline and post-ICU numbers (direct Na⁺ 139 vs fake 124, lactate 6.8→1.3, lipase 38) are an explicitly disclosed teaching model; PDB 8I5B resolves peripheral NaV1.7 rather than cardiac NaV1.5, bridged via conserved S6/IFM fenestration residues |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
+- **LOCAL ANESTHETIC SYSTEMIC TOXICITY:** **0.27 LAST events per 1,000 nerve blocks** — Registry surveillance across 251,325 peripheral nerve blocks found 0.27 LAST events per 1,000 blocks (0.03%), presenting most often with seizures (61%) and proving fatal in 4.3% of 47 recent published cases.
+- **Primary Surveillance Source:** [Gitman & Barrington, Reg Anesth Pain Med (2018) · PMID 29303925](https://pubmed.ncbi.nlm.nih.gov/29303925/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -13696,7 +13691,7 @@ Even after a 220-ms sine wave snaps back to a 96-ms pulse, two ICU traps remain.
 
 ### The Colorblind Bouncer on Your Fingertip
 
-Standard bedside pulse oximeters are marvelous cost-saving machines with a lethal optical blind spot: they shine only two wavelengths—660-nanometer red and 940-nanometer near-infrared—and treat carbon-monoxide-poisoned carboxyhemoglobin almost identically to oxygen-rich blood. In Ep 2064’s clinical case, paramedics pulled a 49-year-old custom furniture upholsterer apneic and comatose (Glasgow Coma Scale 4) from a closed basement space-heater fire smoldering polyurethane foam, nylon, and polyacrylonitrile fabric. He had zero major skin burns, black airway soot, blood pressure crashing to 74/40 mmHg, and a failing heart rate slipping from 128 to 58 bpm—yet the glowing clip on his finger happily flashed 99%.
+Standard bedside pulse oximeters are marvelous cost-saving machines with a lethal optical blind spot: they shine only two wavelengths—660-nanometer red and 940-nanometer near-infrared—and treat carbon-monoxide-poisoned carboxyhemoglobin almost identically to oxygen-rich blood. To walk through the exact two-wavelength oximetry and hydroxocobalamin stoichiometry, Ep 2064 opens with an illustrative smoke-inhalation teaching vignette (not an indexed single-patient journal report): paramedics pulled a 49-year-old custom furniture upholsterer apneic and comatose (Glasgow Coma Scale 4) from a closed basement space-heater fire smoldering polyurethane foam, nylon, and polyacrylonitrile fabric. He had zero major skin burns, black airway soot, blood pressure crashing to 74/40 mmHg, and a failing heart rate slipping from 128 to 58 bpm—yet the glowing clip on his finger happily flashed 99%.
 
 Multi-wavelength co-oximetry unmasked the math: true oxyhemoglobin sat at 76.2% while carboxyhemoglobin hogged 22.5%. The two-wavelength clip simply added 76.2 + 22.5 = 98.7% and rounded up to 99%. Worse, blood drawn from both his radial artery and his femoral vein (confirmed venous by a 9 mmHg transducer wave) filled both syringes bright cherry red. Despite 392 mmHg of dissolved arterial oxygen on 100% FiO₂, his central venous saturation hit 91% (normal 65–75%), collapsing his body’s oxygen extraction gap from a healthy 25–30% down to 8%. Arterial pH plummeted to 7.05, bicarbonate to 7.5 mEq/L, and lactate to 16.4 mmol/L. Never wait for spy-novel ‘bitter almonds’—40 to 60% of humans genetically lack the olfactory receptor to smell hydrogen cyanide. By Frédéric Baud’s landmark 1991 NEJM study of Paris house fires, plasma lactate ≥10 mmol/L without major thermal burns predicts toxic blood cyanide ≥40 µmol/L with 87% sensitivity and 94% specificity. Days later, forensic GC-MS confirmed a lethal 68 µmol/L (1.77 mg/L).
 
@@ -13731,18 +13726,18 @@ Hydroxocobalamin (1,346 Da) absorbs fiercely at 500–550 nm—directly overlapp
 
 | Field | Verified Record |
 | --- | --- |
-| **Trauma-Bay Paradox** | 49-yr upholsterer pulled from smoldering polyurethane/nylon/polyacrylonitrile basement fire: GCS 4, BP 74/40, HR 128→58, no major skin burns, finger SpO₂ 99% yet true O₂Hb 76.2% + COHb 22.5% (76.2+22.5=98.7%); arterial PaO₂ 392, pH 7.05, HCO₃⁻ 7.5, lactate 16.4 mmol/L; femoral venous (9 mmHg) cherry-red ScvO₂ 91% → 8% O₂ extraction gap; GC-MS CN⁻ 68 µmol/L (1.77 mg/L) |
+| **Smoke-Inhalation Optical & Assay Traps** | Standard two-wavelength pulse oximeters (660 nm / 940 nm) cannot distinguish COHb from O₂Hb, falsely reporting normal SpO₂ during smoke inhalation; cyanide blocks mitochondrial Complex IV causing arterialized venous blood (high ScvO₂, narrow A–V O₂ extraction) and severe lactic acidosis; 500–550 nm hydroxocobalamin dye interferes with colorimetric creatinine/bilirubin assays and hemodialysis optical blood-leak detectors |
 | **Baud’s Lactate Rule** | Baud FJ et al. (1991), N Engl J Med (PMID 1944484): in smoke-inhalation victims without major thermal burns, plasma lactate ≥10 mmol/L predicts toxic blood CN⁻ ≥40 µmol/L (87% sensitivity, 94% specificity) |
 | **Antidote Stoichiometry** | 1933 nitrite kit (~25% MetHb + 22.5% COHb = 47.5% lost Hb + left-shift + NO shock) vs 5.0 g IV hydroxocobalamin (FDA NDA 022041, 2006; 1,346 Da = 3.71 mmol Co³⁺) neutralizing 96.6 mg CN⁻ 1:1 into Vitamin B₁₂ → BP 74/40 to 112/68 in 10 min; 100% O₂ cuts COHb t½ ~300→75 min |
 | **1.60-Å Lock & Optical Recovery** | Shimada et al. (2023, J Biol Chem, PMID 37742916 · PDB 7VUW): CN⁻ bridges 4.87-Å Complex IV pocket (C–Fe_a3 2.15 Å, N–Cu_B 2.21 Å). 500–550 nm cobalamin dye caused fake Cr 1.1→3.8 & dialysis alarms; Hour-2 amperometric lactate 4.1, pH 7.33, ScvO₂ 71% (28% gap); Hour-6 lactate 1.3, cystatin-C eGFR 88 mL/min; extubated intact Day 2 |
-| **Audit Boundary** | Transcript synthesizes the upholsterer & coworker ICU clinical dataset alongside Baud (1991) and PDB 7VUW (bovine heart, 100% conserved human subunit I catalytic site) without citing a standalone case-report PMID for the index upholsterer vignette |
+| **Audit Boundary** | The 49-year-old upholsterer and coworker narrative in prose is an illustrative teaching vignette from Ep 2064 synthesized around verified Baud (1991) NEJM thresholds, FDA NDA 022041 hydroxocobalamin stoichiometry, and PDB 7VUW (bovine heart, 100% conserved human subunit I catalytic site)—not a standalone indexed journal case report |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** **28,900 – 30,890 global unintentional CO deaths / yr** — 641,932 incident unintentional CO poisonings globally (GBD 2023); 0.366 deaths per 100,000
-- **Demographic Risk Skew:** Nearly 70% of fatal unintentional CO poisonings strike males; peak absolute deaths occur at ages 50–54, highest mortality rate at ≥85 years, and Eastern Europe records 2.12 deaths per 100,000 (5.8× the global rate).
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8)
+- **SMOKE-INHALATION CYANIDE POISONING:** **67% survival in confirmed smoke cyanide** — In a prospective cohort of 69 smoke-inhalation ICU victims given empiric IV hydroxocobalamin, 42 had confirmed toxic blood cyanide (>=39 µmol/L), with 72% overall and 67% confirmed-case survival.
+- **Primary Surveillance Source:** [Borron et al., Ann Emerg Med (2007) · PMID 17481777](https://pubmed.ncbi.nlm.nih.gov/17481777/)
+- **Broader Hazard Domain (Carbon Monoxide, Toxic Fumes & Asphyxiant Gases):** 28,900 – 30,890 global unintentional CO deaths / yr ([GBD 2021 Carbon Monoxide Collaborators (The Lancet Public Health, 2023; 8:e839–e849) & GBD 2023 Unintentional Poisoning Collaborators (2026)](https://doi.org/10.1016/S2468-2667(23)00185-8))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -13811,12 +13806,12 @@ Against specialist exams, emergency POCUS logged an eye-popping 96.9% sensitivit
 | **ED POCUS Accuracy Benchmark** | Lahham et al. (2019), JAMA Netw Open (PMID 30977855 · PMC6481597) · 75 ED clinicians, 4 academic centers; 225/252 analyzed (89.29% retention; 27 excluded); RD sensitivity 96.9% (80.6–99.6%), specificity 88.1%, PPV 64.5% |
 | **Public Sight-Saving Standards** | NEI (updated Dec 4, 2024) & UK NHS (reviewed Jun 20, 2023; review overdue Jun 20, 2026): sudden floaters, flashes, or dark curtain/shadow require immediate urgent eye/ED care |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **VALSALVA HEMORRHAGIC RETINOPATHY:** **42.3% subhyaloid bleed · 20/163 to 20/22** — Across 58 Valsalva retinopathy eyes (2010–2020), lifting (34.4%), vomiting (20.6%), straining (20.6%), and coughing (17.2%) drove subhyaloid bleeds (42.3%) that improved from 20/163 to 20/22 by one year.
+- **Primary Surveillance Source:** [Rohowetz et al., Retina (2023) · PMID 36893442](https://pubmed.ncbi.nlm.nih.gov/36893442/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -13883,12 +13878,12 @@ Never drive yourself or let a panicked relative speed you to the ER; an unstable
 | **North American Cohort Denominators** | Saw et al. (2019), Eur Heart J (PMID 30698711 · PMC6462308) · 22 centers, 750 core-lab acute SCAD patients (ages 24–89; 254 without conventional risk factors); 1,002 lesions (603/1,002 = 60.18% Type 2); FMD: 233/750 (31.07%) vs 233/411 screened (56.69%; 339 = 45.2% incompletely screened) |
 | **Verified Clinical Guidance** | UK NHS (reviewed Mar 31, 2026) & AHA SCAD Scientific Statement (reviewed Dec 11, 2024): immediate EMS for spreading/tight chest pain, zero self-driving, individualized SCAD management, FMD screening discussion |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPONTANEOUS CORONARY DISSECTION:** **88% female · 48.5% NSTEMI (1,801 SCAD cases)** — A systematic review of 1,801 SCAD patients (mean age 49.1 years; 88% women) found low rates of diabetes (3.9%) and smoking (17.8%), 48.5% presenting as NSTEMI, 65.2% treated conservatively, and recurrence up to 31%.
+- **Primary Surveillance Source:** [Petrović et al., Front Cardiovasc Med (2024) · PMID 38298759](https://pubmed.ncbi.nlm.nih.gov/38298759/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -13957,12 +13952,12 @@ Equally clear is what stays locked in the drawer. Never aim scissors, needles, r
 | **Cohort Denominators** | Aslantürk et al. (2019), Acta Orthop Traumatol Turc (PMID 31104884 · PMC6738272, 2012–2018): 16 children, 24 digits (1.5/child); 22/24 toes (91.7%), 2 fingers in 1 bilateral child -> 15/16 kids (93.75%) toe-involved; 14/16 (87.5%) ≤6 mo |
 | **Statistical & Ethical Limit** | 16/16 favorable outcomes is a small non-random snapshot (1 patient = 6.25 percentage points); postpartum telogen effluvium explains environmental risk, not proven fiber origin or fault |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **INFANT HAIR-THREAD TOURNIQUET:** **68% occur in winter · 0% in summer (41 infants)** — In an infant hair-tourniquet cohort (41 cases <=1 year; median age 4 months), 68% struck during winter months versus zero in summer, with 97.5% constricting toes (21.9% multiple) and only one involving a finger.
+- **Primary Surveillance Source:** [Martonovich et al., Pediatr Dermatol (2023) · PMID 36178258](https://pubmed.ncbi.nlm.nih.gov/36178258/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14031,12 +14026,12 @@ After any crash, defeat old-test reassurance. A Day-1 CT captures one millisecon
 | **Seatbelt-Sign Math** | Chandler, Lane & Waxman (1997), Am Surg (PMID 9322665, abstract): 117 consecutive crash adults; sign+ 9/14 (64.29%, 3 perforations; 5 uninjured) vs sign− 9/103 (8.74%, 2 perforations) -> RR 7.36, ARD 55.55 percentage points |
 | **Clinical Boundaries** | Zero proof of belt misuse; brief subjective relief from unspecified traditional Chinese medicine is patient timeline history, not efficacy; post-traumatic ischemia is forensic deduction |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **BLUNT HOLLOW-VISCUS & MESENTERIC TRAUMA:** **2,632 blunt bowel injuries in 227,972 cases** — Across 95 trauma centers tracking 227,972 blunt trauma admissions (1998–1999), hollow-viscus injury struck 2,632 patients—with perforating small-bowel injury under 0.3%—yet carried elevated severity-adjusted mortality.
+- **Primary Surveillance Source:** [Watts et al., J Trauma (2003) · PMID 12579054](https://pubmed.ncbi.nlm.nih.gov/12579054/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 
@@ -14105,12 +14100,12 @@ Because no diet or routine prevents spontaneous autoimmune inhibitors, St. James
 | **EACH2 Registry Funnel** | Baudo et al. (2012), Blood (PMID 22618709, abstract): 501 registered -> 482 bleeding (96.2%, 19 non-bleeding) -> 338 treated (144 untreated) -> 307 hemostatic agents (31 symptomatic; 174+63+56+14=307); 269/338 (79.6%) achieved control (69 missed endpoint ≠ automatic death) |
 | **Workup & Boundaries** | CT chest/abdomen/pelvis & later bone marrow biopsy unremarkable; anticoagulation not restarted (individual decision); exact follow-up duration & prior subtherapeutic INR value not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACQUIRED HEMOPHILIA A (FACTOR VIII):** **0.65 per million/yr · 64% 1-year survival** — In a nationwide Finnish registry (2006–2019; 55 unselected cases, median age 76), acquired hemophilia A hit 0.65 per million annually—92% with severe bleeding, 13% bleed mortality, and 9% fatal treatment infections.
+- **Primary Surveillance Source:** [Nummi et al., Haemophilia (2024) · PMID 38941448](https://pubmed.ncbi.nlm.nih.gov/38941448/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14177,12 +14172,12 @@ During open right adrenalectomy, surgeons peeled the tumor off the inferior vena
 | **Surgical Prep & Pathology** | Doxazosin 4 → 6 mg/day first, then atenolol 25 mg/day + IV fluids 84 → 100 cc/hr, IV phentolamine; open right adrenalectomy adherent to IVC/liver/renal hilum → brief SICU norepinephrine; pathology pT2N0, Ki-67 1–2%, lymphovascular invasion present; 6-month CT & labs unremarkable |
 | **Benchmark PPV Math** | Lenders et al. (2002), JAMA (PMID 11903030 · 214 pheo, 644 excluded): plasma free metanephrines 99% sensitivity, 89% specificity → in 10,000 tested, PPV is ~8.3% at 1% prevalence (99 TP / 1,188 pos) vs. 50% at 10% prevalence (990 TP / 1,980 pos) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ADRENAL PHEOCHROMOCYTOMA SURVEILLANCE:** **0.29 to 0.46 per 100,000/yr (1,493 cases)** — In a 20-year nationwide Dutch registry of 1,493 confirmed cases (1995–2015), age-standardized pheochromocytoma incidence climbed from 0.29 to 0.46 per 100,000 person-years as scans caught smaller tumors at older ages.
+- **Primary Surveillance Source:** [Berends et al., Eur J Intern Med (2018) · PMID 29361475](https://pubmed.ncbi.nlm.nih.gov/29361475/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14249,12 +14244,12 @@ Just as vital is respecting the throat’s neurological software—dysphagia. Wh
 | **Historical Clinical Series** | Limper & Prakash (1990), Ann Intern Med (PMID 2327678 · 60 tertiary-referral adults, 59 foreign bodies found): 25/60 (41.7%) impaired protective airway mechanisms vs. 35/60 (58.3%) outside list; sequential overlap of 23 fiberoptic + 44 rigid = 67 procedures |
 | **Public Guidance Anchors** | NHS denture & dysphagia guidance (checked Nov 2026: fit reviews for jawbone resorption, no DIY superglue, avoid overnight wear unless dentist advises) & Resuscitation Council UK 2025 choking protocol (no blind finger sweeps) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **INGESTED & ASPIRATED DENTAL PROSTHESES:** **37.6% major complications · 2 deaths (85 cases)** — A 10-year review of 85 swallowed or aspirated dentures (2009–2019) logged major complications—including perforation and airway blockage—in 37.6% (2 fatal), rising sharply when removal waited past 4 days.
+- **Primary Surveillance Source:** [Daniels et al., Ear Nose Throat J (2021) · PMID 32293908](https://pubmed.ncbi.nlm.nih.gov/32293908/)
+- **Broader Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** 7,032 U.S. pediatric battery ED visits / yr ([Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -14318,12 +14313,12 @@ For patients crossing between infusion centers, clinics, and emergency rooms, th
 | **HIT Confirmation & Pivot** | PF4 immunoassay OD 2.879 (prose) / 2.997 (table); positive functional SRA returned Day 32 (exact % unstated); author retrospective 4Ts = 7; stopped all heparin, started argatroban → fondaparinux (6 mo), canceled IVC filter, curtailed platelets |
 | **Landmark Trial Denominator** | Warkentin et al. (1995), NEJM (PMID 7715641 · 665 hip-surgery patients, 387 antibody subgroup): HIT 9/332 (2.71%) UFH vs. 0/333 (0%) LMWH; thrombosis 8/9 (88.9%) HIT vs. 117/656 (17.8%) non-HIT; OR 36.9 (95% CI 4.8–1,638) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **HEPARIN-INDUCED THROMBOCYTOPENIA:** **72,515 U.S. inpatient cases (2009–2011) · 34.3% clotted** — Across 98.6 million U.S. adult admissions, HIT struck 0.07% of stays, triggered arterial or venous clots in 34.3%, and lifted inpatient mortality to 9.63%—12.28% with thrombosis—versus 2.19% without.
+- **Primary Surveillance Source:** [Pathak et al., J Hosp Med (2017) · PMID 28182804](https://pubmed.ncbi.nlm.nih.gov/28182804/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -14392,12 +14387,12 @@ Current European Association of Urology guidance rejects 4 cm alone as an automa
 | **Historical Cohort** | Yamakado et al. (2002), Radiology (PMID 12354988, abstract only) · 23 patients / 29 kidneys (8/29 = 27.6% hemorrhagic); ≥4 cm tumor + ≥5 mm aneurysm had 100% sensitivity (8/8 finite sample), specificity 38% vs 86% |
 | **Audit Boundaries** | Imaging-only AML diagnosis (no biopsy histology or autopsy); raw typos preserved (initial BUN '19' unitless; Ca '3.8 MDDL'); fatal outcome is not proof of negligence or preventable delay |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPONTANEOUS PERIRENAL HEMORRHAGE:** **56% ultrasound vs. 100% CT detection (165 cases)** — In a meta-analysis of 165 spontaneous perirenal hemorrhages, ultrasound spotted bleeding in only 56% of 100 scans versus 100% of 135 CTs, with renal tumors driving 61% of bleeds—led by 48 angiomyolipomas.
+- **Primary Surveillance Source:** [Zhang et al., J Urol (2002) · PMID 11912370](https://pubmed.ncbi.nlm.nih.gov/11912370/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14466,12 +14461,12 @@ For parents, Cambridge University Hospitals and NIDDK guidance clears dangerous 
 | **Recovery & Follow-Up** | PICU ventilation/pressors; extubated POD 1, ward POD 4, NG tube out POD 10, discharged POD 12; 2-mo normal bowel/school/sports; abstract cites 5-mo vs body text 10-mo follow-up (no documented 10-mo exam) |
 | **Historical Cohort** | Samuel et al. (2000), Aust N Z J Surg (PMID 10779056, abstract only) · 7 consecutive children in 6 yr: 7/7 constipation, 6/7 distension, 6/7 bloody mucoid discharge (minimum overlap 5), 0/7 deaths; blood culture organisms in 2024 case unreported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (New Zealand — World Bank Open Data):** Pop. 5.3M (2025) · Life expectancy 82.01 yrs · Age >=65: 17.61% · Rural: 16.0% · Unintentional poisoning: 0.2 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **CECAL & COLONIC VOLVULUS:** **63,749 U.S. volvulus admissions · 6.64% cecal mortality** — Among 3.35 million U.S. bowel-obstruction admissions (2002–2010), volvulus caused 63,749 emergencies; cecal rates rose 5.53% yearly with 6.64% mortality, 89% surgical resection, and gangrene predicting death.
+- **Primary Surveillance Source:** [Halabi et al., Ann Surg (2014) · PMID 23511842](https://pubmed.ncbi.nlm.nih.gov/23511842/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -14540,12 +14535,12 @@ In the late period, metalworkers achieved an adjusted incidence rate ratio of 0.
 | **4-Week Course** | Topical antibiotic/steroid drops, head-elevated bed rest, no Valsalva/straining; VA improved left 6/18 → 6/9 (2x decimal) & right 6/9 → 6/6; Week 1 minimal 1 mm hyphema resolved on steroids (initial presence not excluded); treatment ended at 4 wks with clinical improvement & no neuro symptoms |
 | **Prevention Benchmark** | Mancini et al. (2005, Occup Environ Med, DOI 10.1136/oem.2004.019570, PMC1740928, abstract only): 237 Imola metalworking factories, education + TV/radio + unannounced inspections → late-period adjusted IRR 0.58 (95% CI 0.43–0.77; 42.4% modeled decline) vs construction/wood/ceramics, adjusted for non-eye injury rates |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **COMPRESSED-AIR ORBITAL EMPHYSEMA:** **40% intracranial gas across 15 published cases** — Across 15 published compressed-air eye injuries—all male, 40.0% industrial—pressurized gas dissected into the orbit in 86.7%, skull in 40.0%, and neck or chest in 20.0%, causing permanent blindness in one victim.
+- **Primary Surveillance Source:** [Hiraoka et al., BMC Ophthalmol (2013) · PMID 24195485](https://pubmed.ncbi.nlm.nih.gov/24195485/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 - **Country Demographic Context (Egypt — World Bank Open Data):** Pop. 118.4M (2025) · Life expectancy 71.81 yrs · Age >=65: 5.27% · Rural: 57.1% · Unintentional poisoning: 0.21 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14614,12 +14609,12 @@ In fragmented multi-specialty care, patients and families protect themselves thr
 | **Outcome** | Steroids tapered & ivermectin initiated once larvae identified; progressive respiratory & renal failure; life-saving measures withdrawn per patient wishes; patient died |
 | **Serology Audit (2014)** | Bisoffi et al. (2014, PLoS Negl Trop Dis, DOI 10.1371/journal.pntd.0002640): 399 archived sera across 5 tests (114 stool+, 115 unexposed, 170 exposed stool−); ≥3/5 rule caught 107/114 (93.9%, 7/114 = 6.1% missed) & reclassified 16/170 (9.4%) → 130/399 composite infected; EXPLICITLY EXCLUDED hyperinfection & disseminated disease |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **STRONGYLOIDES HYPERINFECTION:** **68.5% fatal in disseminated disease (244 cases)** — In a systematic review of 244 severe strongyloidiasis cases (1991–2011), corticosteroids triggered 67% of flares, fatality hit 60% in hyperinfection and 68.5% in disseminated disease, and microscopy confirmed 100%.
+- **Primary Surveillance Source:** [Buonfrate et al., BMC Infect Dis (2013) · PMID 23394259](https://pubmed.ncbi.nlm.nih.gov/23394259/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14688,12 +14683,12 @@ Second comes secondary prevention across the family blueprint. Under NIDDK guida
 | **Transplant Timeline** | Transferred to liver transplant center at 51 hours; underwent emergency liver transplant 4 days after initial admission; reported alive and well as of June 2024 (bounded follow-up) |
 | **Diagnostic Cohort (2008)** | Korman et al. (2008, Hepatology, PMID 18798336 · PMC4881751, full manuscript): 16 ALF Wilson vs 124 non-Wilson ALF (ALP in 120) + 17 stable Wilson + 29 chronic liver; ALP/bili <4 caught 15/16 (93.75% / 94% sensitivity; 1 outlier 7.76); no independent validation; sensitivity ≠ outpatient PPV |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **FULMINANT WILSON DISEASE:** **1 in 7,026 genetic vs. 1 in 30,000 diagnosed** — Sequencing ATP7B in 1,000 UK controls predicted biallelic Wilson disease in 1 in 7,026 people versus 1 in 30,000 clinically diagnosed (P=0.00093), exposing widespread underdiagnosis of a treatable disorder.
+- **Primary Surveillance Source:** [Coffey et al., Brain (2013) · PMID 23518715](https://pubmed.ncbi.nlm.nih.gov/23518715/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14762,12 +14757,12 @@ Upstream prevention targets invisible aerosols rather than visible bites. Under 
 | **1993 Outbreak Series** | Duchin JS et al. (1994, N Engl J Med, PMID 8121458, abstract only): first 17 confirmed Four Corners cases (severe early-outbreak selection bias—NOT modern personal odds); 15/17 (88.2%, printed 88%) acute pulmonary edema; 13/17 (76.5%, printed 76%) died (keep denominator 17) |
 | **Public Health Guardrails** | CDC clinician brief (May 8, 2026): treat suspected HPS urgently before reference confirmation; CDC environmental guidance (May 13, 2024): seal entry points, remove food/shelter, never dry-sweep droppings/nests, use qualified pros (no DIY hazmat recipes); Andes virus note: strain spread varies geographically |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** **236,000 – 300,000 drowning deaths / yr globally (WHO)** — Over 2.5 million preventable drowning deaths worldwide in the past decade; >90% occur in low- and middle-income countries
-- **Demographic Risk Skew:** Children aged 1–4 years suffer the highest global drowning rate (followed by ages 5–9), and males experience roughly 2× the overall drowning mortality of females.
+- **HANTAVIRUS PULMONARY SYNDROME:** **719 U.S. cases (1993–2018) · 35.4% fatal** — Across 719 U.S. HPS cases in 39 states (97% of national reports), 35.4% died across all ages, with median time from symptom onset to death just 5 days in adults, 4 days in teens, and 2 days in children <=12.
+- **Primary Surveillance Source:** [Thorp et al., Pediatrics (2023) · PMID 36855865](https://pubmed.ncbi.nlm.nih.gov/36855865/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning)
 
 ### Primary Sources & Companion Links
 
@@ -14836,12 +14831,12 @@ That retrospective, non-random association is impressive at sample draw, yet tec
 | **WBIT Scanning Math** | Kaufman et al. (2019), Transfusion (PMID 30549289, abstract) · Sample-collection WBIT: 16 manual sites (>1.6M samples) = 1 in 3,046 (~32.83/100k) vs 4 electronic-scan sites (>0.5M samples) = 1 in 14,606 (~6.85/100k); manual rate ~4.80× higher (~79% lower with scanning; retrospective/non-random) |
 | **System Follow-Through** | Post-incident grand meeting ‘encouraged’ closed-loop electronic wristband-to-bag scanning with zero measured post-intervention error reduction data reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ABO-INCOMPATIBLE RBC TRANSFUSION:** **80 FDA-reported U.S. deaths (2000–2019)** — Over 20 years of FDA reporting, fatal ABO-incompatible RBC rates dropped from 1 per 2 million to 1 per 7.14 million units, yet wrong-patient administration and sample errors still claim ~2 U.S. lives yearly.
+- **Primary Surveillance Source:** [Storch et al., Transfusion (2020) · PMID 33064880](https://pubmed.ncbi.nlm.nih.gov/33064880/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14905,12 +14900,12 @@ If muffled hearing or ringing starts after a scan, switch to NIDCD guidance (Mar
 | **1988 Landmark Cohort** | Brummett et al. (1988 abstract), Radiology (PMID 3175004) · 24 MRI patients: temporary hearing shifts in 6/14 (42.9%) unprotected vs 1/10 (10.0%) protected (−32.9 pts; high small-sample volatility); returned within 10 dB of baseline by 15 min post-second test (never a modern wait-it-out rule) |
 | **Official Safety Guidance** | FDA MRI safety guidance (checked Nov 2026; no visible revision date): staff-approved MR-safe protection only, zero consumer electronics; NIDCD sudden hearing loss guidance (Mar/Sept 2018, checked Nov 22, 2026): treat sudden change as emergency; MedWatch triggers review concurrently without proving individual causation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **MRI ACOUSTIC GRADIENT NOISE:** **6% of 1,548 FDA MRI injury reports (2008–2017)** — A 10-year FDA review of 1,548 MRI adverse event reports (2008–2017) found acoustic injuries made up 6% of events—ranking fourth behind thermal burns (59%), mechanical injuries (11%), and projectiles (9%).
+- **Primary Surveillance Source:** [Delfino et al., Med Phys (2019) · PMID 31419320](https://pubmed.ncbi.nlm.nih.gov/31419320/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -14978,12 +14973,12 @@ Long-term safety hinges on turning one diagnosis into durable family continuity.
 | **Baghdad Donor Cohort** | Al-Musawi et al. (2012), BMC Blood Disord (PMID 22452742 · PMC3323424) · 109/1,810 (6.0%) healthy male blood donors deficient; 101 DNA-tested (8 failed): 75 Med (74.3% of 101; 4.14% of 1,810), 5 Chatham, 2 A-, 0 Aures, 19 uncharacterized; only 1 recalled favism (selection bias) |
 | **Modern Framework** | Luzzatto et al. (2024), Bull World Health Organ (PMID 39070600 · PMC11276151) updated WHO variant classification; CPIC (2022/2023) guides variant-specific medication safety over outdated blanket drug bans |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
+- **FAVA-BEAN G6PD HEMOLYSIS:** **51.6% of 236 pediatric G6PD crises · Hb 4.8 g/dL** — In a 3-year cohort of 236 children hospitalized for G6PD hemolytic crises, fava beans triggered 51.6% of episodes, hitting younger children with steeper anemia (4.8 vs. 6.7 g/dL; P<0.001) than non-fava causes.
+- **Primary Surveillance Source:** [Prashanth et al., Pediatr Blood Cancer (2025) · PMID 39956941](https://pubmed.ncbi.nlm.nih.gov/39956941/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
 
 ### Primary Sources & Companion Links
 
@@ -15051,12 +15046,12 @@ Before the next fever, current CDC Q fever guidance emphasizes targeted risk red
 | **Serology, PCR & Therapy** | Screen Phase II IgG >1:400; reference Phase I & II IgG both >1:8,192 (right-censored limits — no exact ratio or serial rise); blood PCR positive for C. burnetii SNP1 (linked to sheep/goats; local animal tests negative); 6 mo targeted therapy -> ongoing improvement, not declared cure |
 | **1996 Duke Modification** | Fournier et al. (1996), Am J Med (PMID 8678083, abstract only) · 20 pathology-proven Q fever cases: old Duke 16/20 (80%) definite -> modified 20/20 (100%, +20 pp scoring change, not assay sensitivity); prospective 4/5 -> 5/5; zero non-disease controls in abstract |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **Q FEVER INFECTIVE ENDOCARDITIS:** **185 pooled cases · 98% seropositive · 17% fatal** — Across 185 pooled Q fever endocarditis cases (1950–2019), 76% were male, only 11% had normal valves, 98% tested seropositive, 56% required surgery, and mortality fell from 28% pre-1999 to 5% in recent series.
+- **Primary Surveillance Source:** [Jaltotage et al., Heart Lung Circ (2021) · PMID 34052129](https://pubmed.ncbi.nlm.nih.gov/34052129/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Belgium — World Bank Open Data):** Pop. 11.9M (2025) · Life expectancy 82.3 yrs · Age >=65: 20.96% · Rural: 12.33% · Unintentional poisoning: 0.42 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 
@@ -15125,12 +15120,12 @@ Once discharged on dialysis, flip the internet wellness script: generic drink-mo
 | **Historical Cohort (2001)** | Levy JB, Turner AN, Rees AJ & Pusey CD (2001), Ann Intern Med (PMID 11388816, abstract only): 25-yr single UK referral center, n = 71, ALL treated (PLEX + prednisolone + cyclophosphamide; no untreated control/RCT) |
 | **Presentation Strata Gap** | 19 Cr <500 µmol/L (1-yr renal survival 95%, patient 100%) vs 13 Cr ≥500 non-dialysis vs 39 dialysis-dependent (39/71 = 54.9% referral share; 1-yr renal survival 8%, patient 65%) → 87 percentage-point renal gap reflects arrival scarring, NOT treatment efficacy |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ANTI-GBM GLOMERULONEPHRITIS:** **0.60–1.79 per million/yr · 30.2% 1-yr kidney survival** — A 47-study meta-analysis of 2,830 anti-GBM patients found annual incidence of 0.60–1.79 per million, lung hemorrhage in just 32.6%, and pooled 1-year kidney survival of 30.2% versus 76.2% patient survival.
+- **Primary Surveillance Source:** [Kuang et al., Autoimmun Rev (2024) · PMID 38493958](https://pubmed.ncbi.nlm.nih.gov/38493958/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -15199,12 +15194,12 @@ After confirmation—guided by NCBI GeneReviews (revised November 14, 2024) and 
 | **Control Comparison** | 12/286 older pediatric lab controls (4.2%, tested for other severe indications like intellectual disability/leukodystrophy) had elevated cholestanol; age-adjusted p = 0.014 vs 17.2% cataract share (statistical difference, NOT causal proof) |
 | **U.S. Screening Denominators** | Freedman SF et al. (2019 JAMA Ophthalmol interim): 3 confirmed CTX / 170 enrolled (1.76%) vs 3 / 16 biochemically selected (18.75%); 2023 final analysis: 4 / 426 completers (~0.9%)—overlapping cohort, NEVER add 3 + 4 = 7 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **CEREBROTENDINOUS XANTHOMATOSIS:** **1 in 44,407 to 233,597 genetic prevalence** — Population gnomAD modeling of pathogenic CYP27A1 alleles estimates CTX prevalence at 1 in 44,407–93,084 in Asians and 1 in 70,795–233,597 in Europeans, Americans, and Africans—far above clinically diagnosed counts.
+- **Primary Surveillance Source:** [Pramparo et al., Orphanet J Rare Dis (2023) · PMID 36650582](https://pubmed.ncbi.nlm.nih.gov/36650582/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -15272,12 +15267,12 @@ After confirmation, rare-disease honesty matters just as much as consistency. Bo
 | **Long-Term Phlebotomy** | Monitored phlebotomy (>19 yrs younger sister; >6 yrs older) dropped ferritin <50 ng/mL in both; NO printed numerical hormone/cardiac follow-up to prove organ reversal; p.I281T delay & green-tea/estradiol notes are unproven speculation |
 | **Mouse Knockout Proof** | Huang FW et al. (2005), J Clin Invest (PMID 16075059 · PMC1180543) · Total Hjv knockout (Fig 1: 6 WT + 7 het + 4 KO = 17; 23.5% is chart makeup, NOT human risk): ~20× wet-tissue liver iron + low splenic iron (low hepcidin mRNA, open ferroportin)—YET zero frank cardiomyopathy, diabetes, fibrosis, or infertility |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **HJV JUVENILE HEMOCHROMATOSIS:** **132 global HJV cases · 66.0% vs. 91.3% early onset** — In a systematic review of 132 HJV hemochromatosis cases (117 biallelic), early onset struck 91.30% of exon 2–3 homozygotes versus just 66.00% of exon 4 homozygotes (P=0.024), with missense hypogonadism at 72.55%.
+- **Primary Surveillance Source:** [Kong et al., Orphanet J Rare Dis (2019) · PMID 31286966](https://pubmed.ncbi.nlm.nih.gov/31286966/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -15346,12 +15341,12 @@ When brain alarms fire, NHS meningitis guidance (reviewed June 12, 2026) brooks 
 | **Missing Boundaries** | Short-term report: no post-repair CSF counts, vision/hearing checks, or multi-year cure data; NO LP opening pressure recorded & NO idiopathic intracranial hypertension diagnosis made despite obesity/IIH background discussion |
 | **Assay Series Math** | Warnecke A et al. (2004), Arch Otolaryngol Head Neck Surg (PMID 15492165) · 205 beta-2 transferrin assays in 182 patients (17 with 1 repeat + 3 with 2 repeats = 23 extra): 35 positive (17.1%), 169 negative, 1 unassessable (specialist referral pool, NOT general runny-nose risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **CSF RHINORRHEA MENINGITIS RISK:** **19% meningitis risk across 111 CSF-leak patients** — In a 12-year prospective cohort of 111 confirmed CSF rhinorrhea patients totaling 190 active leak-years, 19% developed meningitis (57 episodes; 0.3 per leak-year), clustering in year one yet persisting until sealed.
+- **Primary Surveillance Source:** [Daudia et al., Ann Otol Rhinol Laryngol (2007) · PMID 18217509](https://pubmed.ncbi.nlm.nih.gov/18217509/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 
@@ -15420,12 +15415,12 @@ Between crises, survival runs on logistics as much as molecules, anchored by the
 | **Bounded Follow-Up** | IV plasma-derived C1-INH (500 U weekly + PRN): 1-mo qualitative reduction in attack frequency/severity (NO attack diary, NO repeat labs, NOT a cure; Fig 5 photo caption notes 7-wk follow-up vs 1-mo text) |
 | **1968 Proof & 2025 WAO** | Klemperer MR et al. (1968), J Clin Invest (PMID 4170149 · PMC297206): antihistamine blocked histamine wheal but NOT C1-esterase swelling in 2 normal volunteers (early C2-kinin hypothesis later refined to bradykinin) · Vázquez DO et al. (2026), WAO J (PMID 42165046 · PMC13184495): prophylaxis, family counseling & trigger review |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **HEREDITARY ANGIOEDEMA (C1-INH):** **70 asphyxiation deaths in 728 patients · 63 undiagnosed** — In a 728-patient pedigree cohort across 182 HAE families, 70 of 214 deaths came from laryngeal asphyxiation—63 in undiagnosed patients versus 7 diagnosed—cutting lifespan by ~31 years with dyspnea averaging 41 minutes.
+- **Primary Surveillance Source:** [Bork et al., J Allergy Clin Immunol (2012) · PMID 22841766](https://pubmed.ncbi.nlm.nih.gov/22841766/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Nepal — World Bank Open Data):** Pop. 29.6M (2025) · Life expectancy 70.64 yrs · Age >=65: 6.62% · Rural: 33.0% · Unintentional poisoning: 2.93 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 
@@ -15495,12 +15490,12 @@ Long-term prevention runs on counterintuitive discipline, even as official docum
 | **Referral Cohort** | Boother EJ et al. (2017), Clin Infect Dis (PMID 28430880 · PMC5849101) · 445 consecutive PAVM adults (2005–2016): 37/445 (8.3%) had neurosurgically drained brain abscesses (32 prior, 5 after)—referral-clinic prevalence, NOT annual risk |
 | **Cohort Discrepancies** | Residual neurological deficits in drained subgroup: 19/37 (51.4%) in Results vs 21/37 in Abstract; adjusted rate 6.1% text vs 6.2% Table 1; strong dental bacteremia link; observational iron/hypoxemia models NEVER justify stopping prescribed iron |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **HHT & PULMONARY AVM SHUNTS:** **20% pulmonary AVMs · 18.9% neurologic complications** — In Uruguay's national HHT registry (134 cases; 3.83 per 100,000), 88.9% of 90 profiled patients had nosebleeds, 20% harbored pulmonary AVMs, 18.9% suffered neurologic complications, yet only 21.1% finished screening.
+- **Primary Surveillance Source:** [Criscuolo et al., Orphanet J Rare Dis (2026) · PMID 43074068](https://pubmed.ncbi.nlm.nih.gov/43074068/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -15567,12 +15562,12 @@ Before any future surgery or dental appointment, bring specialist documentation 
 | **Danish Cohort** | Opstrup MS et al. (2014), Allergy (PMID 24957973) · 343 perioperative-allergy referrals (2004–2012) → 228 completed full 4-test panel (115 / 33.5% excluded for incomplete panels) |
 | **Multi-Test Threshold** | 22/228 (9.65%, reported 9.6%) confirmed chlorhexidine allergy via reaction + ≥2 positive tests (referral fraction, NOT general surgery risk); 32 had ≥1 positive test (10 single-positives NOT labeled allergic); leave-one-test-out math cut circular bias |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **CHLORHEXIDINE SURGICAL ANAPHYLAXIS:** **#3 surgical trigger (18/199) · 1 in 10,000 overall** — Across 266 Grade 3–5 UK perioperative anaphylaxis cases in NAP6 (~1 in 10,000 anesthetics; 40 cardiac arrests, 10 deaths), chlorhexidine ranked third among 199 culprits (18 cases) with characteristically delayed onset.
+- **Primary Surveillance Source:** [Harper et al., Br J Anaesth (2018) · PMID 29935567](https://pubmed.ncbi.nlm.nih.gov/29935567/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -15639,12 +15634,12 @@ If you feel healthy after a possible recent exposure, CDC guidance urges immedia
 | **CDC 2013 MMWR Data** | CDC (2013), MMWR 62(24) (PMID 23784012 · PMC4604890) · Phoenix ED: 12/37 new HIV cases acute (some via Western blot). STOP (NY/NC/SF convenience sample, do NOT pool with Phoenix): 37,876 screened → 654 reactive combo → 99 discordant Multispot |
 | **Discordant Split** | Among 99 STOP discordant panels: 55 (55.6%) RNA+ acute HIV vs 44 (44.4%) uninfected false alarms—split inside 99 discordant tests ONLY (≠ population prevalence or test accuracy), proving RNA tiebreaker is mandatory |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACUTE HIV-1 WINDOW PERIOD:** **6.7 log10 peak RNA at day 13 · antibody at day 14** — Twice-weekly RNA screening of 2,276 high-risk adults caught 112 acute HIV-1 infections: viremia peaked at 6.7 log10 copies/mL by median day 13 before day-14 immunoassay reactivity, with a median of only one symptom.
+- **Primary Surveillance Source:** [Robb et al., N Engl J Med (2016) · PMID 27192360](https://pubmed.ncbi.nlm.nih.gov/27192360/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -15713,12 +15708,12 @@ After discharge, remember that restored muscle strength never proves hormone exc
 | **Preserved Chart Anomalies** | Arrival ABG (pH 7.52, pCO₂ 29, HCO₃⁻ 30) internally inconsistent (retained unadjusted); negative urine drug screen ≠ all-substance exclusion; prior isotretinoin ≠ proven cause; absent family history ≠ genetic exclusion of familial periodic paralysis |
 | **135-Patient Cohort Reality** | Chang et al. (2013), Eur J Endocrinol (PMID 23939916 · PMC3789562) · Titled ‘10-year’ across Jan 2002–Dec 2012 (11 inclusive yrs), Taiwan: only 23/135 overt Wayne clinical signs; 46/135 (34.1%) identified triggers vs 89 (65.9%) none; monitored hospital glucose load in 55 triggered paralysis in only 10 (18.2%) with similar insulin responses |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **THYROTOXIC PERIODIC PARALYSIS:** **23% rebound hyperkalemia · 0.5% of hyperthyroid cases** — Over 16 years at a U.S. tertiary center, TPP affected ~0.5% of hyperthyroid patients (33 cases; 100% male, median age 28, 85% Hispanic), and 23% developed rebound hyperkalemia following potassium repletion.
+- **Primary Surveillance Source:** [Gulde et al., J Emerg Med (2023) · PMID 36710091](https://pubmed.ncbi.nlm.nih.gov/36710091/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -15787,12 +15782,12 @@ After specialist procedures like POEM, NHS achalasia guidance frames care as ong
 | **2008 Classification Study** | Pandolfino et al. (2008), Gastroenterology (PMID 18722376 · PMC2894987) · 1,000 consecutive motility referrals → 99 untreated achalasia cases (preserved raw quirk: prose 47M/42F vs Table 1 46/53); retired ‘vigorous achalasia’ into Types I, II & III |
 | **Strict Denominator Fences** | 49/99 (49.5%) Type II (tertiary-lab achalasia share—NOT general heartburn risk); Table 3: 427/490 (87.1%) repeat Type II swallows showed panesophageal pressurization (within-group consistency—NOT diagnostic sensitivity); 83/99 (83.8%) follow-up coverage (NOT cure rate; non-random treatments) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ESOPHAGEAL ACHALASIA DELAY:** **24-month median delay · 76.6% diagnosed after 1 year** — Across 278 achalasia patients (2013–2023), dysphagia hit 96% and regurgitation 70.1%, yet median delay ran 24 months (IQR 12–72) with 76.6% waiting over a year—and 60 months in more deprived patients.
+- **Primary Surveillance Source:** [Pasta et al., Dig Liver Dis (2024) · PMID 38762352](https://pubmed.ncbi.nlm.nih.gov/38762352/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -15861,12 +15856,12 @@ Upstream safety requires an individualized pre-work occupational assessment matc
 | **Serology & OD Math** | Day 12 antibodies negative (sequence relative to VIGIV infusion unrecorded); Days 25 & 32 IgG+ likely reflected passive donor VIGIV infusion. ELISA IgM optical density fell 0.096 (Day 25, positive) → 0.02 (Day 57), which falls inside the assay’s 0.00–0.04 equivocal range—NOT categorically negative |
 | **2008 CDC Series** | CDC (2008), MMWR 57(15):401–404 (PMID 18418346) · 5 voluntary consultation reports (2005–2007; missing denominator forbids incidence/efficacy rates): 4 lab-supported infections + Case 4 exposure with no early clinical infection. 3 unvaccinated, 2 older/unsuccessful. Care delays: 0, 3, 6, 8, 11 days → median 6 days, mean 5.6 days (28 ÷ 5; descriptive failure only, NEVER safe wait guidance) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **LAB-ACQUIRED VACCINIA INFECTIONS:** **#3 global lab-acquired pathogen (13 of 309 LAIs)** — A 2000–2021 global review of 309 laboratory-acquired infections across 51 pathogens (2.6% fatal overall) ranked vaccinia virus third worldwide at 13 cases (4.2%), trailing only two Salmonella serotypes.
+- **Primary Surveillance Source:** [Blacksell et al., Lancet Microbe (2024) · PMID 38101440](https://pubmed.ncbi.nlm.nih.gov/38101440/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -15935,12 +15930,12 @@ Once a variant is confirmed, the real challenge turns logistical. Simply repeati
 | **ADAG Math Laundering** | Nathan DM et al. (2008), Diabetes Care 31(8):1473–1478 (PMID 18540046 · PMC2742903 · DOI 10.2337/dc08-0545) · 661 screened → 507 analyzed (268 T1D, 159 T2D, 80 non-diabetic; ~2,700 day-weighted readings/person), explicitly excluding hemoglobinopathies & anemia. Formula eAG = 28.7 × A1c − 46.7: 10.0% → 240.3 mg/dL (Table 2: 240, range 193–282) vs. 5.4% → 108.28 mg/dL (132.02 mg/dL phantom gap) |
 | **Standards & Portability** | NIDDK (reviewed Mar & Oct 2020): investigate discordant A1c before treating. NGSP table (updated Oct 2026) centers on common HbS/C/E/D—general NGSP certification does NOT guarantee immunity to rare Hemoglobin Wayne; hospital analyzer upgrades require re-checking method compatibility |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **HEMOGLOBIN VARIANT A1C ERRORS:** **52.9%–83.3% CE-HPLC failure across 102 carriers** — Across 102 carriers of 16 sequenced hemoglobin variants, two cation-exchange HPLC analyzers gave unacceptable HbA1c errors in 52.9% and 83.3% of samples versus 3.9% on immunoassay.
+- **Primary Surveillance Source:** [Yang et al., Scand J Clin Lab Invest (2023) · PMID 36534489](https://pubmed.ncbi.nlm.nih.gov/36534489/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16009,12 +16004,12 @@ If autoimmune PAP is suspected or confirmed (remembering tailored workups do not
 | **1999 Mechanism & Math Guardrail** | Kitamura T et al. (1999), J Exp Med 190(6):875–880 (PMID 10499925 · PMC2195627) · Lavage n = 80 selected donors (11/11 idiopathic PAP IgG+ vs. 0 in 2 secondary PAP, 14 other lung disease, 53 healthy). Overlapping serum subset n = 36 (30 normal, 1 secondary, only 5/11 = 45.5% idiopathic tested; 5/5 positive—NEVER inflate to 11/11 or 116 donors) |
 | **TF-1 Proof & Remission Paradox** | Isolated PAP IgG blocked GM-CSF–supported TF-1 cell proliferation in vitro while leaving IL-3–supported growth intact (specific neutralization, not generic toxicity; cell line ≠ patient’s living macrophages). 3 deep-remission patients with clear chest X-rays still had detectable blood antibody. Guidance: NHS (early 2024) & ERS follow-up (2025) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **AUTOIMMUNE ALVEOLAR PROTEINOSIS:** **6.87 per million U.S. prevalence · 91.5% autoimmune** — Across ~15 million U.S. claims records, PAP affected 6.87 per million people equally by sex, and 91.5% of 249 confirmed cases (2004–2018) were autoimmune vs. 4% secondary, 3% hereditary, or 1.5% congenital.
+- **Primary Surveillance Source:** [McCarthy et al., Orphanet J Rare Dis (2018) · PMID 30064481](https://pubmed.ncbi.nlm.nih.gov/30064481/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -16083,12 +16078,12 @@ Own your hardware paper trail across clinics: keep device make, insertion date, 
 | **2014 Surgical Series** | Kho KA & Chamsy DJ (2014), J Minim Invasive Gynecol (PMID 24462588 · PMC6661232) · 37 abdominal removals (19 copper + 17 levonorgestrel + 1 Lippes Loop; hysteroscopic vaginal removals excluded; NO all-user insertion denominator): 16/37 (43.2%) asymptomatic; 14/25 initial ultrasounds (56%, or 14/37 = 37.8%) failed to visualize device |
 | **Textual & Policy Bounds** | Kho & Chamsy internal discrepancies preserved honestly: Methods end Jan 2012 vs. Results through June 2012; 56% ultrasound miss rate cited as 58% in Discussion. Modern duration is product/indication-specific (not universally 10 yr); CDC 2024 requires NO routine follow-up visits for asymptomatic IUD users |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **IUD UTERINE PERFORATION:** **1,008 perforations across 326,658 U.S. IUDs** — In the U.S. APEX-IUD cohort (2001–2018), 51.2% of 1,008 uterine perforations were complete, with 5-year risk rising from 0.29% non-postpartum to 1.37% postpartum (6.71× hazard at 4 days to 6 weeks).
+- **Primary Surveillance Source:** [Reed et al., Lancet (2022) · PMID 35658995](https://pubmed.ncbi.nlm.nih.gov/35658995/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16157,12 +16152,12 @@ Ending two belongs to family counseling, where mosaicism shatters the clean 50% 
 | **5.5-Year High Excreter** | At 5.5 yr post-attack: urine ALA 12.5 & PBG 25.0 remained above reference limits while patient stayed completely attack-free through writing (no exact final date or lifetime guarantee)—proving elevated baseline labs ≠ acute clinical crisis |
 | **2016 Wet-Lab Reality** | Chen B, Solis-Villa C, Hakenberg J, et al. (2016), Hum Mutat (PMID 27539938 · PMC5063710) · 69,530 database genomes (45,955 European ancestry) → 58 protein-changing HMBS variants (NOT 58 sick patients). E. coli assays (≥3 replicates): 7 ≤3% activity + 3 thermolabile = 10/58 (17.2% lab subset, NOT penetrance). Variant R225Q scored 0.93 deleterious across 16 algorithms yet ran at 102% ± 19% wild-type activity (14 total prediction mismatches) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACUTE INTERMITTENT PORPHYRIA:** **7.4-year average diagnostic delay (range 1–30 yr)** — In Finland's 515-patient porphyria registry (333 AIP), acute-symptom penetrance was 50% in women vs. 17% in men, and proactive genetic diagnosis cut subsequent attack-hospitalization odds (OR 0.180).
+- **Primary Surveillance Source:** [Baumann et al., Mol Genet Metab (2020) · PMID 32067921](https://pubmed.ncbi.nlm.nih.gov/32067921/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16231,12 +16226,12 @@ Second, hand over the entire event, never just the last flattering number. Sayin
 | **2007 Protein Ratio Proof** | Fremont RD, Kallet RH, Matthay MA & Ware LB (2007), Chest (PMID 17413051 · PMC2783608) · 341 intubated edema patients (1982–2002; prospective fluid/plasma sampling; blinded retrospective review; NO anesthesia incidence denominator; 4/10 overlapped prior reports) → 10 severe ventilated POPE cases. Patient 2: 2.38 ÷ 5.53 g/dL = 0.43 (dimensionless hydrostatic ratio—NOT 43% blood loss or lung damage; unmeasured in 2026 teen) |
 | **Mortality & RCoA Rules** | Fremont cohort: 9/10 survived, 1/10 died after severe anoxic brain injury from the initial obstruction prompted withdrawal of life support. RCoA guidance (June 2026 leaflet 7th ed.; GPAS Ch. 2 2023–2025): structured full-event handover, clear discharge escalation contacts, accurate future anesthesia history—never false ‘allergy’ labels |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **POST-EXTUBATION PULMONARY EDEMA:** **0.019% incidence across 85,561 anesthetics** — Over 8.5 years of airway-instrumented general anesthesia, 16 definite immediate post-extubation NPPE cases occurred, driven independently by endotracheal intubation (AOR 10.87) and active smoking (AOR 7.66).
+- **Primary Surveillance Source:** [Tsai et al., Perioper Med (2018) · PMID 30534363](https://pubmed.ncbi.nlm.nih.gov/30534363/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16303,12 +16298,12 @@ When escalating after earlier care, share exact onset times and what persisted w
 | **Confirmation & Recovery** | Foley catheter + positive bladder methylene blue dye in abdominal fluid confirmed leak. Observed output: 1,510 mL over 19 hr (do NOT silently extrapolate to 24 hr). Day 26: serum Cr 0.65 mg/dL, ascites Cr 0.60 mg/dL. Later cystogram & repeat dye negative after prolonged decompression (healed wall; exact follow-up duration unstated) |
 | **2011 Transplant Cohort** | Hall IE et al. (2011), Am J Nephrol 33(5):407–413 (PMID 21494031 · PMC3100377) · 91 deceased-donor transplant recipients (33 DGF [36.3%], 34 SGF, 24 IGF; blinded Day 1–2 URINE cystatin C = proximal tubule marker, NOT blood/bladder-rupture assay). 6-hr urine cystatin C/Cr AUC 0.74 (95% CI 0.62–0.86; ranking metric only, vulnerable to non-steady-state denominator distortion) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPONTANEOUS BLADDER RUPTURE:** **64% initially misdiagnosed · 15% fatal (351 cases)** — Across 351 spontaneous bladder ruptures in 278 reports, 89% were intraperitoneal (42% confirmed at open surgery), led by pelvic radiation (13%) and alcohol (11%), with 15% overall mortality.
+- **Primary Surveillance Source:** [Reddy et al., BJU Int (2023) · PMID 36683400](https://pubmed.ncbi.nlm.nih.gov/36683400/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16373,12 +16368,12 @@ The institutional ending belongs inside the operating room, guided by 2025 Agenc
 | **The 80.6% Conditional Trap** | Counts performed in 247/319 → declared “correct” in 199/247 (80.6%—strictly conditional on retention + recorded count, NOT overall failure rate or test sensitivity). Explicit no-count: 28/319; unclassified remainder: 44/319 (319 − 247 − 28; missing paperwork ≠ proof no count occurred) |
 | **Swiss Cheese & Adjunct Tech** | 1,430 contributing factors across 318 sufficiently described events (layered causes, NOT 1,430 patients). Adjunct detection tech mentioned in only 9/319 reports (detected in 8/9—too tiny/uncontrolled for counterfactual prevention claims); AHRQ 2025 separates manual inventory counts from adjunct presence evidence & requires tracked retrieval for planned packing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **RETAINED SURGICAL SPONGES:** **8.8× higher risk after emergency surgery** — In a case-control audit of 54 patients with 61 retained surgical items (69% sponges) vs. 235 controls, emergency operations raised risk 8.8-fold, unplanned changes 4.1-fold, and 69% required reoperation.
+- **Primary Surveillance Source:** [Gawande et al., N Engl J Med (2003) · PMID 12529464](https://pubmed.ncbi.nlm.nih.gov/12529464/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -16443,12 +16438,12 @@ Translate that ledger into NIDDK, NHS, and NICE survival strategy. In an acute c
 | **2021 Surgical Urology Cohort** | Yang K et al. (2021), BMC Women’s Health (PMID 34001081 · PMC8130255) · 16-yr review (May 2004–May 2020): 42 records − 2 missing pathology = 40 surgically treated ureteral endometriosis patients. 40/40 hydronephrosis; 19/40 (47.5%, rounded to 48%) asymptomatic (selected urology surgical cohort ONLY—NOT general population risk); only 6/40 had known prior endometriosis on chart (34 lacked label, not proven negative) |
 | **Absolute GFR & Cohort Limits** | 24/40 (60%) had preoperative dynamic renal scans: mean affected-side GFR 23.4 mL/min vs. contralateral 54.9 mL/min (absolute volume rates—cannot substitute for or pool with 95%/5% relative split percentages). Follow-up available for 28/40 (70%; 2 too recent, 10 uncontactable); non-randomized surgery (ureterolysis vs. ureteroneocystostomy) prevents universal comparative efficacy claims; milder pelvic cases stayed in gynecology |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **URETERAL ENDOMETRIOSIS:** **Only 9.9% had ureteral symptoms (1,337 cases)** — Across 1,337 ureteral endometriosis cases in 22 studies (2008–2020), just 9.9% had ureteral obstructive symptoms; lesions skewed left-sided (55% vs. 28.9% right, 8.7% bilateral), with 21% needing reimplantation.
+- **Primary Surveillance Source:** [Cunha et al., J Minim Invasive Gynecol (2021) · PMID 33253957](https://pubmed.ncbi.nlm.nih.gov/33253957/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16517,12 +16512,12 @@ The denominators teach a ruthless lesson in asking “100% of what?” Across al
 | **2016 NIH Prospective Localization Cohort** | El-Maouche D et al. (2016), J Clin Endocrinol Metab (PMID 27533306 · PMC5052344) · 11 previously unlocalized TIO referrals (2 spared repeat FDG due to recent prior scans). Overall localization: 6/11 (54.5%; 5/11 unresolved). Among 6 localized cases: 68Ga-DOTATATE 6/6 (100%) vs. FDG PET/CT 4/6 (66.7%) and Octreoscan SPECT/CT 4/6 (66.7%); 1 metastatic, 5 cured after varied surgery |
 | **Imaging & Assay Scale Limits** | No NIH tumor was localized solely by DOTATATE; blinded reads needed multidisciplinary confirmation; 1 DOTATATE false positive plus cross-modality false-positive agreement occurred. Small difficult referral cohort and confirmation bias bar sweeping specificity slogans; FGF-23 RU/mL (C-terminal) and pg/mL (intact) are non-interchangeable scales |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **TUMOR-INDUCED OSTEOMALACIA:** **4.8-year mean delay across 1,979 global cases** — A global review of 1,979 TIO cases across 769 reports found lower-limb tumors predominated, 99.8% had hypophosphatemia (95.5% elevated FGF23), and 97.6% improved clinically after resection.
+- **Primary Surveillance Source:** [Álvarez-Rivas et al., Bone Rep (2024) · PMID 38774264](https://pubmed.ncbi.nlm.nih.gov/38774264/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16591,12 +16586,12 @@ Even invasive spinal angiography missed lesions when earlier catheters omitted p
 | **2016 Delayed-Diagnosis Referral Cohort** | Brinjikji W et al. (2016), AJNR Am J Neuroradiol (PMID 26338916 · PMC7959966) · 2000–2014 retrospective review of 53 selected patients with missed/misdiagnosed SDAVF despite earlier imaging features. Median 6-mo delay from first relevant scan (NOT symptom onset); 51/53 (96.2%) worsened; overlapping 32/53 (60.4%) newly required walker/wheelchair; published text retains internal percentage discrepancies (53 of 100 listed as 40.8%, 8 angiograms as 18.9%) |
 | **Proof Limits & Unproven Triggers** | Prior negative angiograms occurred when catheter scope omitted feeding pelvic vessels; hindsight bias and only 5 available outside radiology reports bar blaming frontline readers; cohort proves reassessment value, NOT guaranteed full recovery with earlier surgery. Prone sleeping in the 2025 report is strictly an unproven hypothesis, not a proven trigger |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **SPINAL DURAL AV FISTULA:** **59.5% initial MRI miss · 281 vs. 22-day delay** — Across 37 SDAVF patients imaged at seven centers over 11 years, intradural vessels appeared on 100% of initial MRIs yet went unrecognized in 59.5%, stretching diagnosis from 22 to 281 days.
+- **Primary Surveillance Source:** [Hunt et al., Clin Radiol (2018) · PMID 29898828](https://pubmed.ncbi.nlm.nih.gov/29898828/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16667,12 +16662,12 @@ Nor is cetuximab a gentle wand, because healthy skin and hair follicles rely on 
 | **2009 Foundational Clinical Trial** | Fiske WH et al. (2009), Science Translational Medicine (PMID 20368185 · PMC3638759) · Prospective, open-label, single-arm trial requiring 8 yrs to enroll 9 adults with severe refractory Ménétrier’s (>6 mo symptoms, facing gastrectomy; active CMV/H. pylori excluded). 7/9 (77.8%) completed 1-mo protocol (1 withdrew from personal concern without toxicity; 1 excluded after baseline biopsy review revealed preexisting tiny gastric cancer) |
 | **Asynchronous Clocks, Surgery Math & Cancer Limits** | Table 2 (1-mo paired n=7): mean albumin 3.04 -> 3.02 g/dL (p=0.97) despite improved quality of life and histology (do NOT merge 1-mo trial clock with 2-mo case report). 4/7 (57.1%) completers later underwent gastrectomy (post-cessation dysplasia, severe infusion reaction, or personal trade-off vs. indefinite IV therapy—NOT a uniform failure rate); 2 stopped drug in remission. NCI notes possible elevated population-level gastric cancer risk; cetuximab is NOT proved to prevent cancer |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **MÉNÉTRIER'S GASTROPATHY:** **65.0% 10-year survival · 8.9% gastric cancer** — In Mayo Clinic's cohort of 76 Ménétrier's patients (1975–2005; 59% male, mean age 56), 5- and 10-year survival fell to 72.7% and 65.0% vs. 100% in controls, with 8.9% developing gastric cancer by 10 years.
+- **Primary Surveillance Source:** [Almazar et al., Clin Gastroenterol Hepatol (2021) · PMID 32184187](https://pubmed.ncbi.nlm.nih.gov/32184187/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16743,12 +16738,12 @@ Current FDA guidance for MoM hips (distinct in scope from Stepien’s revised me
 | **Post-Removal Course (Stabilization ≠ Cure)** | Prosthesis removed and necrotic debris cleared. At 6 months: cobalt 61.72 µg/L, chromium 23.97 µg/L (still elevated; specimen matrix/method unspecified). Neuropathy, hearing loss, and visual decline stabilized without documented hearing restoration or LVEF normalization. At 2 years: repeat plasma lactate (shifted label from serum), plasma acylcarnitines, and urine organic acids reported as unremarkable (numeric values unpublished) |
 | **2013 Asymptomatic MoM Cohort Audit** | Langton DJ et al. (2013), BMJ Open (PMID 23482990 · PMC3612810): Single-center retrospective audit (not RCT/prospective trial) of 299 initially asymptomatic, X-ray-normal MoM hip resurfacings across 278 people (246 ASR, 53 BHR across different surgeon eras). 41/299 (~13.7%) all-cause revisions; 40/299 (~13.4%) ARMD revisions; 1 unrelated. Cannot divide 41 joints by 278 patients; variable-follow-up proportions are NOT annualized odds or systemic toxicity prevalence |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **PROSTHETIC HIP COBALT TOXICITY:** **79 PHACT cases · 1,078 ppb after ceramic revision** — Across 79 prosthetic cobalt-toxicity cases in 67 reports, 32 followed revised fractured ceramic hips (mean 1,078.2 ppb cobalt vs. 123.7 ppb in 38 MoM hips), presenting with sensory (24%) and cardiac (22.1%) symptoms.
+- **Primary Surveillance Source:** [Crutsen et al., EFORT Open Rev (2022) · PMID 35298414](https://pubmed.ncbi.nlm.nih.gov/35298414/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16819,12 +16814,12 @@ That is why NIH-NIDDK and NHS guidance reject both diagnostic delay and post-tre
 | **Nationwide Italian Mortality Cohort (2024)** | Arosio M et al. (2024), J Endocrinol Invest (PMID 38214852 · PMC11142937) · 811 patients diagnosed 1980–2002 across 11 centers with ≥95% life-status ascertainment (database closed Dec 2014; mean follow-up 15.7 yr). Overall: 153 observed vs. 90 expected deaths (SMR 1.7). Controlled subgroup at last IGF-1 visit (Table 2): 88 observed vs. 66 expected (88/66 ≈ 1.33, reported SMR 1.3) |
 | **Statistical & Clinical Surveillance Boundaries** | SMR 1.7 is a historical aggregate count ratio—NOT 70% mortality or a personal forecast for modern care (era confounding, last-visit IGF-1 snapshots, missing interim biochemistry, non-randomized therapies). NIDDK & NHS guidance mandate individualized whole-body monitoring: BP, glucose, cardiac structure, sleep, bowel polyps, and all pituitary axes |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **GH-SECRETING PITUITARY ADENOMA:** **4.5–5 yr median delay · 2.8–13.7 per 100,000** — Global population studies place acromegaly prevalence at 2.8–13.7 per 100,000 (0.2–1.1 new cases/100,000/yr), with a 4.5–5-year median diagnostic delay leaving most tumors already macroadenomas.
+- **Primary Surveillance Source:** [Lavrentaki et al., Pituitary (2017) · PMID 27743174](https://pubmed.ncbi.nlm.nih.gov/27743174/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -16889,12 +16884,12 @@ Healthy family dogs need zero stigma—just two disciplined habits anchored in U
 | **Host Myth-Busting & Outcome Rates** | Only 7/73 (9.6%) were immunocompromised (splenectomy 2/73 = 2.7%, both survived) -> 66/73 (90.4%) non-immunocompromised! Exposure: bitten 50.7%, non-bite contact 20.5%, unknown 28.8% (4/5 = 80% rare non-ABC serovars had bites). 25/70 (35.7%) needed HDU/ICU, 30-d mortality 4.1%, amputations 8.2% |
 | **U.S. CDC Capnocytophaga Guidance (2025)** | CDC About Capnocytophaga & HCP Clinical Overview (Aug 26, 2025): immediate soap-and-water irrigation, broken-skin barriers, urgent triage disclosure for any systemic/GI/purpuric symptoms 1–14 d post-contact, pre-antibiotic smear/cultures, and standing rapid-care plans for asplenic (30–60× mortality risk) or hepatic patients |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
+- **IMMUNOCOMPETENT CAPNOCYTOPHAGA:** **29.7% fatal (55.7% if septic) in 128 healthy hosts** — Across 128 immunocompetent C. canimorsus cases (2002–2019; 74.2% male, median age 58), 47.7% arrived septic, incubation <=3 days raised sepsis odds 7.98×, and early wound cleansing cut death odds (OR 0.05).
+- **Primary Surveillance Source:** [Mader et al., Infect Dis (Lond) (2020) · PMID 31709860](https://pubmed.ncbi.nlm.nih.gov/31709860/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
 
 ### Primary Sources & Companion Links
 
@@ -16961,12 +16956,12 @@ Years earlier in primary care, measure both arms with properly sized cuffs at ba
 | **8.45-Year Outcomes & Stent Restenosis** | Drug-only (n=70) vs combination revascularization + drugs (n=30; 19 PTA/stent, 11 bypass): CV events 40.0% vs 16.7% (RR = 2.40, p = 0.0355) and all-cause death 47.1% vs 13.3% (adjusted Cox HR = 3.45, 95% CI 1.198–9.941, p = 0.0218; non-randomized age/pulse selection noted), with 4/19 (21.1%) 5-year stent restenosis at median 45 mo |
 | **ACC/AHA, ESC 2024, & BTS Pleural Standards** | ACC/AHA 2022 Aortic & BP Guidelines, ESC 2024 PAAD Guidelines, & BTS Pleural Guideline: check bilateral brachial BPs and titrate to the higher-reading arm, evaluate >=10–15 mmHg inter-arm systolic gaps, extend acute hemothorax CTA through supra-aortic trunks, and pair resuscitation with covered-stent/surgical repair |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **OCCULT SUBCLAVIAN STENOSIS:** **1.9% general · 7.1% clinical adults (N = 4,223)** — Across 4,223 adults in four cohorts, subclavian stenosis (>=15 mmHg inter-arm BP gap) affected 1.9% of free-living and 7.1% of clinical subjects, linked to smoking (OR 2.61), systolic BP, and PAD (OR 5.11).
+- **Primary Surveillance Source:** [Shadman et al., J Am Coll Cardiol (2004) · PMID 15358030](https://pubmed.ncbi.nlm.nih.gov/15358030/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -17033,12 +17028,12 @@ Second, eliminate sleep hazards under AAP 2022 rules by placing infants supine i
 | **Liveborn Epilepsy & Regression Divergence** | After 77.5% (62/80) pregnancy termination (87.5% TSC+ vs 62.5% TSC-), among 18/80 liveborns (6 TSC+, 12 TSC-): TSC+ neonates had 450 g lower median birth weight (3,050 vs 3,500 g, P = 0.025), 0% (0/6) spontaneous tumor regression vs 50.0% (6/12) in TSC-, and 100% (6/6) postnatal epilepsy vs 0% (0/12) in TSC- (P < 0.001) |
 | **AHA 2025 BLS, AAP 2022 Sleep, & TSC Consensus** | 2025 AHA Infant BLS (two-thumb encircling hands or heel of one hand at 100–120/min, ~4 cm deep, eliminating two-finger compressions), AAP 2022 Safe Sleep (Pediatrics e2022057990: firm flat crib, stop swaddling at rolling ~3–4 mo), & 2021 International TSC Consensus (proactive neonatal EEG + familial cascade testing) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **INFANT CARDIAC RHABDOMYOMA:** **12% fetal demise · 8% neonatal death (400 cases)** — In a review of 400 fetuses with cardiac rhabdomyoma across 61 studies (354 meta-analyzed), 13% had prenatal arrhythmias, 16% outflow obstruction, 60% tuberous sclerosis, and 9% needed postnatal heart surgery.
+- **Primary Surveillance Source:** [Mustafa et al., Prenat Diagn (2024) · PMID 39164800](https://pubmed.ncbi.nlm.nih.gov/39164800/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17105,12 +17100,12 @@ In an acute emergency where rigor mortis or dependent lividity is absent, bystan
 | **Complementary Modality Blind Spots** | Across 339 fractures (222 both, 67 PMCT-only per Tables 2–3, 50 autopsy-only; kappa = 0.78): 5-mm PMCT missed 5/9 (55.6%) paravertebral and 7/7 Rib 1 breaks (posterior miss OR = 4.76, p = 0.01), while manual autopsy missed 55/146 (37.7%) buckle fractures (incomplete OR = 8.49, p < 0.01) |
 | **2025 Rescue, Vascular CTA & Prevention Standards** | AHA 2025 Adult BLS (30:2 rescue-breath CPR at 5–6 cm depth after torso-supported ligature release), mandatory ED airway observation + neck CTA for carotid Amussat tears, WHO LIVE LIFE / 988 outreach, and sloped anti-ligature radiator shrouds |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **HANGING NECK-AUTOPSY BLIND SPOT:** **92% external exam only across 1,401 hangings** — Across 1,401 Los Angeles County hanging deaths (2016–2020), only 8% (114) had neck autopsy and <1% (5) had PMCT plus autopsy, finding hyoid (5%), thyroid-cartilage (3%), and zero vertebral fractures.
+- **Primary Surveillance Source:** [Schellenberg et al., J Surg Res (2021) · PMID 33831602](https://pubmed.ncbi.nlm.nih.gov/33831602/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17177,12 +17172,12 @@ At home, caregivers of any infant recovering from sepsis or duplex-kidney urosep
 | **Echo Sensitivity & Duration Gap** | Echocardiography was positive in 27/32 (84.4%) overall and 16/17 (94.1%) of Gram-positive bacterial IE; median antibiotic duration was 47.0 days (IQR 34.8–55.5 d)—3.36x longer than 14-day sepsis monotherapy (with 18.8% still recurring) |
 | **ESC 2023, NICE NG195/NG51 & 2025 BLS Rules** | Mandatory inpatient TTE (+ 5–7 d repeat if suspicion persists) and 4–6 wk bactericidal therapy in neonatal Enterococcus bacteremia; NICE NG51 afebrile shock triage; bedside POCUS before blind fluid boluses; 2025 AHA/AAP 2-thumb infant CPR (~4 cm depth) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
-- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
+- **PEDIATRIC INFECTIVE ENDOCARDITIS:** **3,840 U.S. pediatric cases · 0.43 per 100,000** — In U.S. Nationwide Inpatient Sample data (2000–2010), 15.4% of pediatric endocarditis patients were <=1 year old, only 53.5% had underlying cardiac disease, 30.2% were culture-negative, and 2.8% died.
+- **Primary Surveillance Source:** [Gupta et al., Congenit Heart Dis (2017) · PMID 27885814](https://pubmed.ncbi.nlm.nih.gov/27885814/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17249,12 +17244,12 @@ If a newborn ever goes limp, pale, or apneic on a chest, lift them flat immediat
 | **Urinary PGE2 Arousal-Blunting Biomarker** | Underlying etiology found in only 20/149 (13.4%: 7 cardiac incl. SCN5A, 3 GBS, PHOX2B); serial urine assays (115 samples: 10 SUPC vs 14 controls) showed elevated PGE2 metabolites in the first 48 h (p < 0.05), blunting brainstem hypoxia/CO2 drive |
 | **AAP Safe Skin-to-Skin & 2025 AHA/AAP Rules** | 30–45 deg maternal incline, visible nose/mouth in sniffing head turn, ward lights on, no phones, RAPP checks, immediate supine bare-bassinet handoff on drowsiness, and <=60-s PPV (30–60/min; 3:1 compressions if HR <60) + <=6-h hypothermia evaluation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** **10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED)** — 137,119+ annual U.S. EMS-treated cardiac arrests in CARES; bystander CPR occurs in only ~41%–42% of arrests despite nearly doubling survival
-- **Demographic Risk Skew:** Over 70% of out-of-hospital cardiac arrests happen in private homes rather than public stadiums, while commotio cordis, inherited ion-channelopathies, and biphasic/cofactor anaphylaxis strike healthy children and young adults.
-- **Country Demographic Context (Sweden — World Bank Open Data):** Pop. 10.6M (2025) · Life expectancy 84.06 yrs · Age >=65: 20.91% · Rural: 10.92% · Unintentional poisoning: 0.15 / 100k
-- **Epidemiology Source:** [Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/)
+- **NEWBORN POSTNATAL COLLAPSE:** **616 U.S. newborn deaths · 1.5 per 100,000 births** — Across 41,125,233 U.S. CDC linked births (2003–2013), 616 healthy >=35-week newborns (5-min Apgar >=7) died of week-1 SUPC—11% on day 1 and nearly three-quarters on days 3–6.
+- **Primary Surveillance Source:** [Anderson et al., MCN Am J Matern Child Nurs (2021) · PMID 33587345](https://pubmed.ncbi.nlm.nih.gov/33587345/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17321,12 +17316,12 @@ In unidentified-remains and disaster-victim reconciliation under INTERPOL DVI st
 | **Clinical MRI & Intraoral Corrosion Hazards** | 47.36 g/kg (4.74%) ferromagnetic Ni+Fe inside ‘gold-looking’ Cu-Al bronze bridges causes severe head/neck MRI susceptibility artifacts and potential RF heating; intraoral galvanic corrosion leaches allergenic Ni and Cu ions |
 | **FDA MR Safety & INTERPOL DVI Standards** | Screen fixed foreign dental bridges before MRI (remove partial dentures pre-Zone IV, provide squeeze-ball + MARS); maintain personal dental-alloy records; confirm unidentified dental alloys via non-destructive XRF before DVI exclusion |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **FORENSIC DENTAL IDENTIFICATION:** **32% of mass-disaster victims ID'd by teeth alone** — A meta-analysis of 32 mass-disaster studies found comparative dental analysis alone identified 32% of victims, with success 3× higher in closed than open disasters and highest in Europe and North America.
+- **Primary Surveillance Source:** [Merdietio Boedi et al., Forensic Sci Med Pathol (2025) · PMID 39158821](https://pubmed.ncbi.nlm.nih.gov/39158821/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -17392,12 +17387,12 @@ Second, whenever death is unmistakable, follow NIJ 2024 rules to the letter: sto
 | **Decomposed Brain Bleed HU Contrast (Tappero 2020)** | Tappero C, Thali MJ, Schweitzer W (2020), Forensic Sci Med Pathol 16:571–576 (PMID 32840712 · PMC7669795 · doi: 10.1007/s12024-020-00283-8) · Among 11 putrefied intracranial bleeds (RAI >= 49; 0/11 grey-white visibility), pre-saw PMCT localized 11/11 (100%) bleeds >= 5 mm via 74.67 ± 5.43 HU hemorrhage vs. 42.01 ± 3.75 HU liquefied brain (+32.66 HU, +77.7%) before Flechsig sawing poured brain out |
 | **NIJ 2024 & CDC Solitary-Safety Standards** | U.S. DOJ NIJ Death Investigation Guide (NCJ 308955, 2024) & CDC/ASA Stroke Guidance: same-day response to missed solitary check-ins, lateral recovery position without oral fluids/aspirin in live suspected stroke, untouched 360-degree scene head-posture photography, and scan-before-saw coronal PMCT |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **POSTMORTEM CT VS. AUTOPSY:** **32% major CT discrepancy vs. autopsy (182 deaths)** — In a masked UK coroner trial of 182 adult deaths, postmortem CT had a 32% major cause-of-death discrepancy vs. autopsy (43% for MRI), staying at 16% even when radiologists judged autopsy unneeded.
+- **Primary Surveillance Source:** [Roberts et al., Lancet (2012) · PMID 22112684](https://pubmed.ncbi.nlm.nih.gov/22112684/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 
@@ -17463,12 +17458,12 @@ Second, protect cranial anatomy at both the recovery scene and the autopsy table
 | **100% Sensitivity & Specificity at 0.96 mm RMS** | Across 50 matches + 50 mismatches x 4 protocols (400 runs), matches averaged 0.18 mm RMS in all 4 groups (SD 0.07–0.08 mm) vs. 2.26–2.76 mm for mismatches (12.6x–15.3x higher); 200/200 matches (<0.96 mm) and 200/200 mismatches (>0.96 mm) separated with 0/400 overlaps, led by sinus breadth (R^2 = 54.5%–61.3%, p < 0.001) |
 | **INTERPOL DVI 2023 & HIPAA DICOM Access Rules** | INTERPOL Disaster Victim Identification Guide (2023), NIST OSAC Radiographic ID Standards & HHS HIPAA 45 CFR 164.524 (paired with LGPD/GDPR): raw uncompressed DICOM retrieval, recovery-site soil sifting for loose anterior teeth, pre-craniotomy sinus X-rays, and high-vault saw cuts above the glabella |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **FRONTAL SINUS BIOMETRIC ID:** **3.5% bilateral agenesis across 19,453 exams** — Across 19,453 exams in 47 studies across 22 countries, bilateral frontal sinus agenesis occurred in just 3.5% (670 cases; unilateral 2.7% right, 2.4% left), consistent across 2D X-ray and 3D CT.
+- **Primary Surveillance Source:** [Silva et al., J Forensic Leg Med (2026) · PMID 41690010](https://pubmed.ncbi.nlm.nih.gov/41690010/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17534,12 +17529,12 @@ Second, whenever an adolescent or adult reports unexplained breathlessness, nois
 | **91.7% Upfront FNA Miss Rate (Seipel 2022)** | Seipel AH, Mechahougui H, Mach N, Triponez F, Faquin WC, De Vito C (2022), Head Neck Pathol 16(2):581–586 (PMID 34312795 · PMC9187785 · doi: 10.1007/s12105-021-01365-x) · Across N = 16 thyroid EES/ALES/CEFTE cases (ages 9–67, mean 34.6 y; 3/16 aged 9, 15, 19; 85.7% >= 4.0 cm), FNA alone recognized ALES in 1/12 (8.3%) vs. 11/12 (91.7%) missed (50.0% misread as follicular/carcinoma; p40/p63+ in 8/9 = 88.9%) |
 | **83.3% Disease-Free Survival & AHA/WHO/NCCN Rules** | Despite 7/9 (77.8%) vascular invasion in Seipel et al. (2022), 10/12 (83.3%) treated patients survived disease-free (sole death = 1/12 FNA lymphoma misdiagnosis without EWSR1 check); AHA CPR/ECC & WHO/NCCN guidelines mandate rescue-breath PEA CPR, subglottic micro-tube/surgical airway readiness, flow-volume loops/laryngoscopy above the clavicles, and core-biopsy EWSR1 FISH |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **OCCULT PRIMARY TRACHEAL TUMORS:** **0.9 per million/yr · 40% emergency presentation** — In England's registry of 874 tracheal cancers (1996–2011), 40% arrived as emergencies, 86% went to units seeing <1 case/yr, and just 6.9% got curative resection (60.8% vs. 19.5% 10-yr palliation-free survival).
+- **Primary Surveillance Source:** [Nouraei et al., Laryngoscope (2014) · PMID 23868448](https://pubmed.ncbi.nlm.nih.gov/23868448/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17599,7 +17594,7 @@ Two statistical traps also ambush worried owners. Bennett and Reineke’s (2013)
 
 1. **REMOVE THE CAT & CALL AN ER VET NOW:** Separate your cat from the bouquet and vase water immediately, then call an emergency veterinarian even if your cat is purring, eating, and acting totally normal.
 2. **IDENTIFY THE EXACT PLANT SAFELY:** Snap a clear photo of the flowers and leaves—or seal a sample in a closed bag inside your car trunk so your cat cannot brush against pollen again en route.
-3. **SKIP HOME REMEDIES COMPLETELY:** Do NOT induce vomiting, give home fluids, or administer human diuretics. Early professional decontamination and IV fluid diuresis are the core rescue tools.
+3. **SKIP HOME REMEDIES COMPLETELY:** Do NOT induce vomiting, give home fluids, or give human diuretics. Early vet decontamination and individualized IV fluid therapy—monitoring urine output and electrolytes to prevent fluid overload (2024 IRIS/AAHA guidelines)—are the core rescue tools.
 4. **BAN TRUE LILIES FROM CAT HOMES:** Keep all Lilium and Hemerocallis species out of the house and yard permanently—high shelves do not defeat a species engineered to leap onto kitchen counters.
 
 ### Autopsy & Clinical Proof Ledger
@@ -17612,12 +17607,12 @@ Two statistical traps also ambush worried owners. Bennett and Reineke’s (2013)
 | **Resolution & Bounds** | Urination 6 h post-furosemide (>6 mL/kg/hr); sinus rhythm Day 2; Cr 0.9 Day 6; discharged Day 4, asymptomatic at 3 months (bounded follow-up; spontaneous recovery not excluded) |
 | **Data Transparency** | Preserved Table 1 vs. prose variances (D0 K⁺ 9.6 vs 9.36; D0 21:30 K⁺ 9.36 vs 9.49 & Na⁺ 138.4 vs 133.0); Bennett & Reineke (2013) 25/25 survival & Chawla (2013) human FST AUC 0.87 are non-prescriptive |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **TRUE LILY FELINE NEPHROTOXICITY:** **Only 27% of owners knew lilies were toxic** — In an APCC survey of 57 lily-exposed cats across 48 households, 69% of owners recognized lilies yet only 27% knew they were toxic; despite 93% getting prompt care, 5% suffered renal insufficiency and 5% were euthanized.
+- **Primary Surveillance Source:** [Slater & Gwaltney-Brant, J Am Anim Hosp Assoc (2011) · PMID 22058344](https://pubmed.ncbi.nlm.nih.gov/22058344/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -17686,12 +17681,12 @@ Spain’s medicines agency (AEMPS, October 26, 2026) puts the triage rule bluntl
 | **Outcome & Audit Limit** | Discharged Hospital Day 11; bloodwork & chest X-rays normal Day 18 (7 days post-discharge); NO minoxidil blood levels, creatinine, K⁺, lactate, troponin, or EF measured |
 | **APCC Historical Bounds** | 2021 ASPCA APCC review (2001–2019): 211 total reports → 87 symptomatic (62 cats, 25 dogs; 41.2% caller-selected); 8/62 symptomatic cats died (12.9% symptomatic-cohort mortality) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **TOPICAL MINOXIDIL PET TOXICOSIS:** **59.7% moderate–major illness in symptomatic cats** — In ASPCA APCC surveillance (2001–2019), 59.7% of symptomatic cats and 56.0% of symptomatic dogs developed moderate-to-major illness even from drops or licks, mostly via owner skin or pillowcase transfer in cats.
+- **Primary Surveillance Source:** [Tater et al., J Am Anim Hosp Assoc (2021) · PMID 34370845](https://pubmed.ncbi.nlm.nih.gov/34370845/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -17721,7 +17716,7 @@ Because permethrin cannot be sugar-tagged by the feline liver, the fat-soluble m
 
 ### The Fat-Tissue Boomerang and the 12-Hour Relapse
 
-Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain, IV Ringer’s lactate, and a warm-water mild-detergent wash to strip unabsorbed liquid off his coat.
+Real-world veterinary medicine operates inside real-world budgets. Due to financial constraints—and the uselessness of waiting days for a send-out chemical assay while a kitten seizes—the ER team skipped electrolytes, creatinine, lactate, and blood permethrin levels altogether. They ran a rapid minimum database: glucose 5.21 mmol/L (~93.8 mg/dL, ruling out seizure-induced sugar depletion), total solids 74 g/L (7.4 g/dL plasma proteins on a refractometer), and packed cell volume 45% (ruling out severe anemia, not measuring “remaining blood volume”). History plus convulsions dictated instant action: flow-by oxygen, IV diazepam to quiet the brain (veterinary neurology guidance stresses IV benzodiazepines—never oral diazepam in cats, which carries an idiosyncratic hepatic failure risk), IV Ringer’s lactate, and a warm-water mild-detergent wash once tremors were controlled to strip unabsorbed liquid off his coat.
 
 The huge spasms eased, leaving stubborn twitching around his ears and lips—then roughly an hour later, severe tremors roared right back. Diazepam merely muffles the alarm while permethrin keeps leaning on the doorbell. Clinicians pivoted to intravenous lipid emulsion (ILE), a sterile milky fat solution originally invented for IV nutrition and repurposed as a toxicological “lipid sink” or shuttle: creating a circulating fat compartment inside the veins that pulls lipophilic permethrin away from nerve tissue. A bolus plus continuous infusion quieted the severe tremors rapidly.
 
@@ -17758,12 +17753,12 @@ Two subtler household traps finish the dossier. Australian guidance (APVMA) flag
 | **Two-Round ILE Course** | O₂, IV diazepam, mild-detergent wash, Ringer’s lactate → relapse at ~1 h → ILE bolus/CRI stopped tremors → adipose-redistribution relapse at ~12 h (table notes 10 h) → visual serum lipemia check → 2nd ILE → discharged at 40 h |
 | **RCT Evidence Context** | Peacock et al. (2015), JVECC (PMID 26088727): multicenter RCT of 34 cats (20 ILE [58.8% allocation, not success rate] vs 14 saline) — ILE reached lower clinical stages earlier |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE PERMETHRIN SPOT-ON IN CATS:** **750 feline cases · 166 deaths (2-yr survey)** — An Australian survey of 255 veterinary practices logged 750 feline permethrin spot-on poisonings and 166 deaths over two years, with 81% of clinics treating cases—mostly from supermarket dog products.
+- **Primary Surveillance Source:** [Malik et al., J Feline Med Surg (2010) · PMID 20123482](https://pubmed.ncbi.nlm.nih.gov/20123482/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -17831,12 +17826,12 @@ Prevention starts by treating ingredient lists like a detective novel. Xylitol h
 | **Hour-15 Coagulopathy** | Woke bright & walking at Hour 14 → IV/ECG-pad ecchymoses at Hour 15; PT >120 s (norm ~7–9), aPTT >140 s (norm ~10–13), platelets 37 × 10⁹/L (clumped); bumpy recovery (48 h 14.3/19.6 s → Day 3 18.5/23.2 s); normalized at recheck noted '24 days later' |
 | **Cohort & Guidelines** | 2015 university cohort: 192 xylitol dogs, 30/192 (15.6%) hypoglycemic under hospital care, 192/192 survived to discharge, 34 lost to 28-day follow-up; Mandell et al. (2026) RECOVER guidelines advise against routine home emesis |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE XYLITOL HEPATOTOXICITY:** **49.5% hepatopathy across 95 dogs (2018–2022)** — Across 95 xylitol-exposed dogs at two veterinary hospitals (2018–2022), 49.5% developed hepatopathy regardless of estimated dose, with pre-arrival signs raising risk 1.95-fold alongside presenting hypokalemia.
+- **Primary Surveillance Source:** [Lovell et al., J Vet Emerg Crit Care (2025) · PMID 41056358](https://pubmed.ncbi.nlm.nih.gov/41056358/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -17904,12 +17899,12 @@ Ignore survivalist forums promising DIY fixes. For grapes or raisins (Cornell, A
 | **Pediatric GDV Case** | 2025 IJVS report (DOI 10.47278/journal.ijvs/2025.136): 2-month-old, 6.4 kg crossbreed puppy; clockwise GDV ('Popeye arm' X-ray), NO retching/collapse, pink gums, CRT 1–2 s, T 38.1°C, lactate unavailable; viable tissue, gastropexy, Day 2 owner-requested discharge |
 | **GDV Lactate Benchmark** | Zacher et al. (2010), JAVMA (PMID 20392189): 64 GDV dogs — initial lactate ≤9.0 mmol/L: 36/40 (90%) survived; >9.0 mmol/L: 13/24 (54.2%) still survived (not an automatic futility cutoff) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE GRAPE & RAISIN NEPHROTOXICITY:** **6.7% AKI across 120 tested dogs (2005–2014)** — Across 139 grape- or raisin-exposed dogs at three university hospitals, 88% were decontaminated, 6.7% (8/120 tested) developed acute kidney injury (4.5% early vs. 9% late), two required CRRT, and 138 survived.
+- **Primary Surveillance Source:** [Reich et al., J Vet Emerg Crit Care (2020) · PMID 31714003](https://pubmed.ncbi.nlm.nih.gov/31714003/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -17978,12 +17973,12 @@ For pet owners, the survival math starts long before rubber jaw. Take a purely h
 | **Comparative Cohort** | Cortadellas et al. (2010): 41/54 (75.9%) dogs with naturally occurring CKD vs 22 healthy controls met hyperparathyroidism criteria (biological plausibility only—NOT this dog’s unmeasured PTH) |
 | **Audit Boundaries** | Subsequent bloodwork labeled only 'severe renal disease' (no numeric Cr, BUN, Ca, P, or PTH preserved); no ABG; renal bone disease does NOT automatically exclude concurrent abuse |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **FORENSIC RIB FRACTURES & ABUSE MIMICS:** **426 MVA vs. 50 abuse trauma cases compared** — Comparing 426 vehicle-trauma and 50 abuse-injured pets, bilateral rib fractures and older healing fractures strongly flagged non-accidental injury—explaining why metabolic bone mimics require full chemistry.
+- **Primary Surveillance Source:** [Intarapanich et al., J Forensic Sci (2016) · PMID 27364279](https://pubmed.ncbi.nlm.nih.gov/27364279/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -18046,12 +18041,12 @@ Real prevention starts at the trash lid. Treat discarded bones as an accessible 
 | **Retrospective Cohort Risk** | Bongard et al. (2019, J Vet Emerg Crit Care · PMC9169412, n=114 dogs in Minnesota): severe esophagitis 17/32 (53.1%) at >24 h vs. 13/70 (18.6%) at ≤24 h (34.6 percentage-point gap, ~2.86× ratio; NOT a safe 24-h grace period); endoscopy succeeded in 104/109 |
 | **Audit Boundary** | Bone width, mass, esophageal diameter, and mucosal contact pressure unpublished; Cornell lower-GI bowel-suture recovery timelines do not transfer directly to esophageal gastrotomy retrieval |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE ESOPHAGEAL BONE IMPACTION:** **349 canine cases · 77.4% bones · 4.6% fatal** — In an Australian review of 349 canine esophageal foreign bodies (2001–2017), bones caused 77.4% of obstructions, 5.9% suffered retrieval complications (14 perforations), 2.6% strictured, and 4.6% died.
+- **Primary Surveillance Source:** [Wyatt & Barron, Aust Vet J (2019) · PMID 30919444](https://pubmed.ncbi.nlm.nih.gov/30919444/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -18115,12 +18110,12 @@ Never treat visible drainage as safety. In Jitpean and colleagues’ separate 20
 | **Population Context** | Jitpean et al. (2017) cohort (111 surgical pyometra dogs, distinct from index dog): SIRS in 30/39 (76.9%) closed-cervix vs. 36/71 (50.7%) evaluable open-cervix; all 5/111 fatalities occurred in open-cervix group |
 | **Audit Boundary** | Index case lacks numeric renal/glucose/HR/RR values, serum progesterone, and uterine histopathology; 3.5× L5 is a vertebral ratio (not cm); one-day triage is historical, never a safe waiting clock |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE PYOMETRA POPULATION RISK:** **19% cumulative risk by age 10 (260,000+ dogs)** — Across >260,000 insured Swedish female dogs (1995–2006), 20,423 developed pyometra (199 cases per 10,000 dog-years), affecting 19% of bitches by age 10 at a mean diagnosis age of 7.0 years.
+- **Primary Surveillance Source:** [Jitpean et al., Reprod Domest Anim (2012) · PMID 23279535](https://pubmed.ncbi.nlm.nih.gov/23279535/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18185,12 +18180,12 @@ The 2025 iCatCare consensus guidelines (Taylor et al., PMC11816079), PDSA, and C
 | **Guidelines & 2003 Cohort** | 2025 iCatCare guidelines (Taylor et al., PMC11816079); 2003 male-cat cohort (DOI 10.1111/j.1534-6935.2003.00100.x): 223 cats (1997–1999), severe hyperkalemia 24/199 (12.1%), known survival 205/219 (93.6%) |
 | **Audit Boundary** | Numerical pH, HCO₃⁻, lactate, and ECG tracings unreported; 3-wk recheck well (Cr 1.4, BUN 27, clear US) then lost to follow-up (no lifelong cure proof); authors critiqued own initial dual antimicrobial regimen |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **FELINE STRUVITE UROLITHIASIS:** **3,940 feline stones · struvite rose to 54.5%** — Across 3,940 feline urinary stones analyzed at UC Davis (2005–2018), struvite uroliths climbed from 41.8% to 54.5% of submissions while calcium oxalate fell from 50.1% to 37.7%, with urate third at 9.2%.
+- **Primary Surveillance Source:** [Kopecny et al., J Vet Intern Med (2021) · PMID 33955071](https://pubmed.ncbi.nlm.nih.gov/33955071/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18256,12 +18251,12 @@ Put that rescue beside Nemi and colleagues' 2023 retrospective review (PMID 3708
 | **Comparative Series** | Nemi et al. (2023), J Vet Emerg Crit Care (PMID 37087613) · 31 NCPE cases (30 dogs, 1 cat): 23/31 (74.2%) survived overall; 2/6 (33.3%) ventilated survived (severity confounding, non-predictive) |
 | **Audit Variances** | Preserved published ambiguities: '120/80 mmHg' labeled as MAP, 'mmHg' attached to unitless SpO₂/FiO₂ ratio, Abstract 2 d vs. body 72 h discharge; no admission CBC/chem/ABG/ECG/biomarkers or long-term neuro-testing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **ELECTRIC-SHOCK LUNG EDEMA IN PUPS:** **26 NCPE cases · 7 electric shocks · 9 died** — In a retrospective series of 26 noncardiogenic pulmonary edema cases (23 dogs, 3 cats), electric shock caused seven, 19 of 26 pets were under one year old, signs lagged minutes to hours, and nine died.
+- **Primary Surveillance Source:** [Drobatz et al., J Am Vet Med Assoc (1995) · PMID 7782246](https://pubmed.ncbi.nlm.nih.gov/7782246/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18330,12 +18325,12 @@ Surviving Hospital Act One never clears Act Two. Clinical signs always outrank p
 | **Day 24–25 Addison’s** | ALT down to 85 IU/L, glucose 43 mg/dL, Na⁺ 131 mmol/L, K⁺ 5.1 (prose, Na:K 25.7) vs 5.6 mmol/L (Table 3); ACTH stim flatlined at 0.4 → 0.4 µg/dL; stored Day 1 citrated plasma showed aldosterone 42 pmol/L, baseline cortisol 2.0 µg/dL (cause unproven, no histopathology); stable on therapy Day 106 |
 | **Referral Cohort Note** | 2021 Northern California specialty-hospital abstract (2006–2019): 13/59 confirmed alpha-amanitin dogs survived to discharge = 22.0% (Cohen et al. intro printed 26%); severe referral cohort, not universal yard risk |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE WILD MUSHROOM POISONING:** **421 dog exposures · 33% hospitalized (2011–2022)** — Across 421 mycologist-identified canine mushroom calls to Norway's poison center (2011–2022), 45% were non-toxic and 98.6% survived, yet 33% required hospitalization with deaths tied to Amanita and Cortinarius.
+- **Primary Surveillance Source:** [Seljetun & Kragstad, Vet Rec Open (2023) · PMID 37057032](https://pubmed.ncbi.nlm.nih.gov/37057032/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -18401,12 +18396,12 @@ Even sharper is the literature footnote hiding underneath. The 2024 report summa
 | **Historical Crossover Audit** | Dougherty et al. (2008) abstract only (8 healthy dogs): PEG control mean colon score 9.4 vs. oral sodium phosphate 13.6 (diff 4.2 ordinal units, 5 best–20 worst); explicitly showed moderate clinically occult hyperphosphatemia & hypocalcemia resolving within 24 h (contradicting 2024 prose summary) |
 | **Audit Boundary** | 2024 Discussion states phosphorus was not measured despite baseline 7.0 mg/dL in morning panel (crisis P and Mg were unmeasured); exact product doses omitted; simultaneous fluids/cooling/Ca²⁺ prevent isolating single-drug effect |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **ORAL SODIUM PHOSPHATE BOWEL PREP:** **13 RCTs (2,773 patients) · sharper Ca/P shifts** — A 2023 meta-analysis of 13 colonoscopy trials (2,773 patients) found oral sodium phosphate matched PEG cleansing (RR 1.02) yet significantly spiked serum phosphorus (P<0.00001) while dropping calcium and potassium.
+- **Primary Surveillance Source:** [Yao-Dong et al., Front Med (2023) · PMID 37305114](https://pubmed.ncbi.nlm.nih.gov/37305114/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18470,12 +18465,12 @@ Worst of all are the well-meaning chores and barn panics that boomerang. Per Nat
 | **Pasture Ecology & Taxonomy** | Valberg et al. (2013), Equine Vet J (PMID 23167695; abstract scope): 12 North American cases, 11 affected pastures vs. 23 control farms; Acer negundo (box elder) seeds on 100% affected & 61% healthy control pastures; distinguish Acer pseudoplatanus (sycamore maple) & Acer negundo from Platanus occidentalis |
 | **Audit Boundary** | Exact seed ingestion time/dose unknown; parent MCPG undetected in diluted dried blood spots (does not exclude involvement); 40 L/day IV fluids + multimodal ICU drugs prevent isolating any single therapy; plant tests are single-day snapshots |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **EQUINE ATYPICAL MYOPATHY OUTBREAKS:** **354 confirmed European cases · 26% survived** — European Atypical Myopathy Alert Group surveillance (2006–2009) confirmed 354 grazing-equid cases out of 600 reports, peaking in autumn on tree-lined pastures (>6 h/day turnout) with only 26% survival.
+- **Primary Surveillance Source:** [van Galen et al., Equine Vet J (2012) · PMID 22448904](https://pubmed.ncbi.nlm.nih.gov/22448904/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18540,12 +18535,12 @@ Nor should dog-and-cat statistics lull bird owners into false safety. Khan, McLe
 | **Mammalian Toxicosis Series** | Khan et al. (2014), JAVMA (PMID 24344857; abstract scope): 443 ASPCA APCC concentrated tea tree oil incidents (2002–2012) — 337 dogs (76.1%) & 106 cats (23.9%); reflects call/reporting selection, NOT species susceptibility or avian risk |
 | **Audit Boundary** | No terpene chemical assay, biopsy, or histology performed; swallowed preening volume unmeasured; exact feather-cleaning agent unspecified; direct dermal case kept distinct from ASPCA diffuser-inhalation prevention advice |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **ESSENTIAL-OIL PET PRODUCT TOXICITY:** **92% adverse effects · 77% used per label** — In an ASPCA APCC cohort of 48 pets (39 cats, 9 dogs) given EPA-exempt essential-oil products (2006–2008), 92% had adverse effects despite 77% following label directions, with 1 death and 2 euthanasias in 28 tracked.
+- **Primary Surveillance Source:** [Genovese et al., J Vet Emerg Crit Care (2012) · PMID 22805458](https://pubmed.ncbi.nlm.nih.gov/22805458/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18610,12 +18605,12 @@ Because neither report defines a safe nibble, a harmless seed count, or a forgiv
 | **Historical Cohort** | Ferguson et al. (2011), J Vet Intern Med 25:831–837 (PMID 21777288; abstract scope): 34 client-owned Louisiana dogs (2003–2010) with cycad toxicosis; 17/34 (50%) died or were euthanized as a direct consequence (combined selected-cohort endpoint, not population risk) |
 | **Audit Boundary** | Presumptive diagnosis (no seed toxin assay or brain histology); no comprehensive follow-up liver-function panel performed; late phone follow-up prints 8 mo (case) vs. 9 mo (Discussion) — unreconciled; human PRES analogy unconfirmed; PDF & XML agree on CC BY 4.0 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE CYCAD PALM TOXICOSIS:** **130 dogs · 12.3% fatal · charcoal cut odds 82%** — In 130 dogs with confirmed cycad ingestion, 82.3% developed signs and 12.3% died or were euthanized; high ALT and thrombocytopenia predicted death, whereas activated charcoal reduced mortality odds by 82%.
+- **Primary Surveillance Source:** [Lake et al., Aust Vet J (2020) · PMID 32839978](https://pubmed.ncbi.nlm.nih.gov/32839978/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18682,12 +18677,12 @@ Because nobody knows a household trick that stops a rabbit's caudate liver lobe 
 | **Multi-Center Cohort** | Ozawa et al. (2022), JAVMA 260:1334–1342 (PMID 35943924; abstract scope): 82 rabbit liver lobe torsion cases (4 institutions, 2010–2020); study-frame prevalence 82/11,402 = 0.719% (0.7%); 7-day survival 50/82 = 60.98% (61%; 32 did not survive) |
 | **Audit Boundary** | No genetic PKD, cancer, or single shared cause proved; CBC (30 Jan) and chemistry (5 Feb) dates kept distinct; long-term renal follow-up recommended but not documented completed; publisher HTML states CC BY-NC-ND 4.0 (no PDF reuse notice or XML supplied) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **PET RABBIT LIVER LOBE TORSION:** **40 cases (2016–2021) · 100% anorexia · 75% survived** — In an Australian series of 40 pet rabbits with liver lobe torsion (2016–2021), 100% presented with reduced appetite and 50% with a doughy stomach mimicking gut stasis; CT confirmed 100% (34/34) and 75.0% survived.
+- **Primary Surveillance Source:** [Sheen et al., Vet Rec (2022) · PMID 35841624](https://pubmed.ncbi.nlm.nih.gov/35841624/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Thailand — World Bank Open Data):** Pop. 71.6M (2025) · Life expectancy 76.56 yrs · Age >=65: 16.02% · Rural: 37.2% · Unintentional poisoning: 0.38 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18754,12 +18749,12 @@ In Zacher and colleagues' 2010 JAVMA cohort of 64 GDV dogs (abstract scope), ini
 | **Historical Lactate Cohort** | Zacher et al. (2010), JAVMA (PMID 20392189; abstract scope): 64 GDV dogs — initial plasma lactate ≤9.0 mmol/L survived 36/40 (90%); >9.0 mmol/L survived 13/24 (~54.2%), refuting single-value euthanasia cutoffs |
 | **Audit Boundary** | Meal quantity, eating speed, post-meal exercise, symptom-to-surgery interval, exact volvulus angle, plasma lactate, and long-term adult-growth follow-up are unrecorded; rice/chicken diet & outdoor housing are background only, not proven causes |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE GASTRIC DILATATION-VOLVULUS:** **1.74 / 1,000 dog-years across 47,444 U.S. dogs** — In the 47,444-dog U.S. Dog Aging Project (2019–2023), 170 dogs experienced GDV (0.23% lifetime prevalence; 1.74/1,000 dog-years), skewed toward males, purebreds, and dogs >40 kg—with no link to diet type.
+- **Primary Surveillance Source:** [McCord et al., J Am Vet Med Assoc (2026) · PMID 41349220](https://pubmed.ncbi.nlm.nih.gov/41349220/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18824,12 +18819,12 @@ Never cut brodifacoum therapy to a 7–10-day warfarin course—dogs require 28 
 | **1.99-Å Clamp & K₃ Toxicity** | Liu S, Li W et al. (2021, Science, PMID 33154105 · PDB 6WVH, 1.99 Å): ~14-Å tail locks Phe55/Phe63/Phe87 VKORC1 tunnel (canine >88% conserved); K₁ + fat boosts bioavailability 4–5× (IV ≤1 mg/min vs Cremophor ~3/10,000); K₃ (menadione) causes Heinz-body hemolysis & renal necrosis (Rebhun et al. 1984, PMID 6735842) |
 | **Audit Boundary** | Transcript synthesizes the Labrador and 34-yr Illinois clinical intake trajectories alongside verified CDC MMWR outbreak, Rebhun (1984), Hadler (1975), and PDB 6WVH (+142 fusion-numbering offset in raw PDB coordinates) without standalone case-report DOIs for the individual intake files |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **ANTICOAGULANT RODENTICIDE BLEEDING:** **349 canine cases · 92% 2nd-gen · 43% pleural bleeds** — Across 349 confirmed canine rodenticide poisonings (1999–2022), 92% involved second-generation baits and 61% were urban; the pleural space was the top bleed site (43%), yet 86% of bleeding dogs survived.
+- **Primary Surveillance Source:** [Paulin et al., Can Vet J (2024) · PMID 38694735](https://pubmed.ncbi.nlm.nih.gov/38694735/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18897,12 +18892,12 @@ That leaves real-world prevention anchored to PDSA (diet guidance updated Oct 20
 | **Population Ocular Context** | Williams & Sullivan (2010), Vet Ophthalmol (PMID 20840091) · Abstract survey of 1,000 guinea pigs: 45% ocular abnormalities, 17% (~170) cataracts, 21% subclinical lens changes (not a diabetes prevalence rate) |
 | **Epistemological Boundaries** | Type 1 autoimmune cause suspected (no pancreatic biopsy or unethical withdrawal test); negative ketone strips have species-calibration blind spots; zero proof blaming a specific food/owner |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **PET GUINEA PIG OCCULT MORBIDITY:** **51,622 UK guinea pigs · 4.03-yr median death age** — In a UK VetCompass study of 51,622 primary-care guinea pigs (2019), ocular corneal ulceration ranked third among disorders (4.99%), while nonspecific anorexia (13.87%) and collapse (9.81%) led 757 recorded deaths.
+- **Primary Surveillance Source:** [O'Neill et al., PLoS One (2024) · PMID 38536813](https://pubmed.ncbi.nlm.nih.gov/38536813/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Austria — World Bank Open Data):** Pop. 9.2M (2025) · Life expectancy 82.0 yrs · Age >=65: 21.09% · Rural: 30.28% · Unintentional poisoning: 0.18 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -18971,12 +18966,12 @@ Just as critical: never delay transport to shoot phone video, and never fast or 
 | **Treatment Cohort Confounding** | Weiss, Williams & Scott (1998), J Am Anim Hosp Assoc (PMID 9826281) · 66 confirmed cases: 10 medical (mean survival 186 d, DFI 22 d), 27 nodulectomy (456 d, DFI 234 d), 29 nodulectomy + partial pancreatectomy (668 d, DFI 365 d); 482-d gap is retrospective confounding by indication |
 | **Emergency & Diet Boundaries** | Merck Veterinary Manual & RSPCA (verified Nov 2026): zero oral intake during seizures, immediate emergency stabilization, written ongoing care plan, complete vet-discussed commercial diet (zero peer-reviewed diet cure/cause) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **FERRET PANCREATIC INSULINOMA:** **#1 ferret tumor · 22.3% of 945 neoplasms** — Across 945 pet ferret tumors compiled from 29 Japanese clinics (2000–2005), pancreatic islet-cell insulinoma ranked first (211/945; 22.3%) ahead of adrenal tumors (21.9%) and lymphoma (16.1%), peaking at ages 4–6.
+- **Primary Surveillance Source:** [Miwa et al., J Vet Med Sci (2009) · PMID 19420840](https://pubmed.ncbi.nlm.nih.gov/19420840/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -19044,12 +19039,12 @@ Nor does one rescue guarantee forever. Case 1 gained 5 grams within a month and 
 | **GnRH Implant Audit** | Čermáková et al. (2019), Vet Med (DOI 10.17221/167/2018-VETMED): 14 healthy geckos (10 implant vs 4 placebo), Season 1 3.8 vs 3.75 clutches, Season 2 4.7 vs 4.7 (diff 0.00); pseudoreplication (28 seasons ≠ 28 animals), no p-values/CIs; Case 3 relapsed at 6 mo with calcified shell remnant |
 | **Follow-Up Boundaries** | Case 1 gained 5 g at 1 mo & laid 6 infertile eggs normally at 1 yr; Case 2 well at 2 yr; Case 3 post-ovariosalpingectomy unremarkable at 3 mo (unequal follow-up ≠ lifelong cure) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **PET REPTILE DYSTOCIA & EGG STASIS:** **11.11% of 646 reptile cases · 85.11% recovered** — Across 646 pet reptiles at an Italian exotic center (2020–2023), reproductive disorders comprised 11.11% of cases—including 19.15% pre-ovulatory and 14.89% post-ovulatory egg stasis—with 85.11% positive outcomes.
+- **Primary Surveillance Source:** [Vetere et al., Animals (Basel) (2026) · PMID 42791788](https://pubmed.ncbi.nlm.nih.gov/42791788/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -19118,12 +19113,12 @@ Remember the limits of speculation, too. Good dental hygiene prevents painful pe
 | **Biopsy Selection Audit** | Okada et al. (2018), J Vet Med Sci (PMID 30089737 · PMC6207529): 105 lab specimens from 100 selected pet hedgehogs (5 gave 2 samples); 63/105 (60%) neoplastic, 47/63 (74.6%) malignant—lab biopsy denominator ≠ population risk |
 | **Oral Biopsy Split** | Okada 19 oral submissions: 8 neoplastic (5 SCC, 3 fibrosarcomas) vs 11/19 (57.9%) non-neoplastic (7 suppurative inflammation, 4 hyperplasia) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **AFRICAN PYGMY HEDGEHOG MALIGNANCY:** **53% tumor prevalence · 85% malignant (n=66)** — Among 66 captive African hedgehogs necropsied at Northwest ZooPath (1994–1999), 53% (35/66) harbored 40 tumors—85% malignant, including oral SCC, at a 3.5-year median age—and three carried multiple tumor types.
+- **Primary Surveillance Source:** [Raymond & Garner, J Comp Pathol (2001) · PMID 11222009](https://pubmed.ncbi.nlm.nih.gov/11222009/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -19192,12 +19187,12 @@ Just as crucial is resisting comforting human instincts that violate vascular ph
 | **False Mirage & Necropsy** | Diuretics lowered RR 68->42 & LA 18.1->16.3 mm while legs stayed pulseless; died early Day 2; necropsy confirmed saddle clot, pulmonary edema, large unseen LA thrombus, diffuse interstitial edema & wavy fibers without necrosis/fibrosis -> TMT-like acute injury |
 | **UK 250-Cat Denominators** | Borgeat et al. (2014), J Vet Intern Med (PMID 24237457 · PMC4895537): 166/62,856 attending cats = 0.264% (2.64/1,000); median age 12 yr; 153/250 euthanized at triage; 97 treated -> 68 alive Day 1 (70.1% treated / 27.2% all), 30 Day 7 (44.1% / 12%), 6 at 1 yr (20% / 2.4%) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **FELINE AORTIC THROMBOEMBOLISM:** **Only 15% had prior heart disease (75-cat RCT)** — In the multicenter FAT CAT trial of 75 cats surviving cardiogenic thromboembolism, 76% were male and just 15% (11/75) had prior known heart disease; clopidogrel delayed median recurrence to 443 vs. 192 days on aspirin.
+- **Primary Surveillance Source:** [Hogan et al., J Vet Cardiol (2015) · PMID 26776588](https://pubmed.ncbi.nlm.nih.gov/26776588/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -19262,12 +19257,12 @@ One tragic timeline is never a blanket prognosis for every tilted rabbit; plenty
 | **Necropsy Friction** | Bilateral renal subcapsular petechiae, perivascular lymphoplasmacytic encephalitis & renal fibrosis—yet ZERO microsporidian spores seen microscopically, and liver/eye sections appeared normal; fenbendazole withheld over liver-failure concern |
 | **Italian Serology Lower Bound** | Dipineto et al. (2008), Zoonoses Public Health (PMID 18331521 · n=125 pet rabbits): 78 symptomatic (62.4%), 47 healthy, 84 seropositive (67.2%) → at least 84 − 78 = 6 healthy rabbits positive; no significant link between antibodies and illness |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **RABBIT HEAD TILT & DUAL ETIOLOGY:** **36.1% had BOTH E. cuniculi & ear disease (n=73)** — In a UK study of 73 head-tilt pet rabbits (2009–2020), E. cuniculi alone caused 41.7% and otitis media/interna 22.2%, while 36.1% had both concurrently—with 66.7% keeping residual tilt and 42.1% relapsing.
+- **Primary Surveillance Source:** [Liatis et al., Vet Rec (2024) · PMID 38831734](https://pubmed.ncbi.nlm.nih.gov/38831734/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19332,12 +19327,12 @@ Essential dietary zinc in balanced kibble is NOT the villain here; repeated inge
 | **Rescue & Outcome** | Whole-blood transfusion raised hematocrit 10% → 26% (+16 percentage points, still below 41% floor); discharged Day 3; RBC abnormalities resolved at 1 week; normal activity by 1 month (no numeric repeat zinc published) |
 | **Historical Denominator** | Gurnee & Drobatz (2007), JAVMA (PMID 17501656 · 1991–2003, n=19 dogs): 14/19 (73.7%) vomiting, 12/19 (63.2%) pigmenturia (≥7 with both), 19/19 anemic, 17/19 (89.5%) survived; medians 1.3 yr, 5.6 kg, 2-day stay |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **CANINE OXIDATIVE ZINC TOXICOSIS:** **55 dogs (6 hospitals) · 18.2% fatal · 67.3% transfused** — In 55 zinc-poisoned dogs across six university hospitals (2005–2021; 67.3% post-1982 pennies), sequelae included anemia (87%), liver injury (82%), coagulopathy (71%), and AKI (26.9%); 18.2% died or were euthanized.
+- **Primary Surveillance Source:** [Henke et al., J Vet Emerg Crit Care (2023) · PMID 37846884](https://pubmed.ncbi.nlm.nih.gov/37846884/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19402,12 +19397,12 @@ Prevention begins behind a latched door, keeping every bait in its original labe
 | **Paired Iron & Follow-Up Caveats** | All 16 paired serum iron checks dropped post-treatment (cannot separate excretion from tissue uptake); no delayed GI strictures observed, yet incomplete follow-up cannot prove absence; minor pre/post count mismatch (40/22 vs. 41/21) |
 | **Comparative Melbourne Series** | Lauinger et al. (2025), Aust Vet J (PMID 39551481 · 2013–2019, 73 dogs across 4 hospitals): 69/73 (94.5%) reported discharged (abstract-only; do not pool blindly with Luswanto) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **IRON-BASED SNAIL BAIT POISONING:** **215 iron-bait reports · 60% asymptomatic at call** — In 1,500 NPIC animal molluscicide reports (2001–2011), iron-phosphate calls jumped from 4 (2006) to 73 (2010) as metaldehyde fell from 193 to 21, with 60% (130/215) showing no clinical signs at initial call.
+- **Primary Surveillance Source:** [Buhl et al., J Am Vet Med Assoc (2013) · PMID 23600781](https://pubmed.ncbi.nlm.nih.gov/23600781/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19476,12 +19471,12 @@ For reptile keepers, current Washington State University and RSPCA guidance pair
 | **Comparative Feline Context** | Craig LE, Krimer PM & O’Toole AD (2020), Vet Pathol (PMID 32436816) · 16 selected feline joint cases: 11/16 (68.75%) mixed, 3 cystic, 2 solid; 4/5 (80%) whole-limb specimens mixed (nested subset; illustrates heterogeneous sampling) |
 | **Audit Boundaries** | Single weight (no weight-loss curve); zero serum Ca/P/PTH/vitamin D or renal blood panels (60% kidney scarring ≠ functional %); cyst-to-tumor continuum unproven; earlier detection not guaranteed to alter outcome |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **BEARDED DRAGON MULTI-ORGAN DISEASE:** **33.33% had multiple lethal causes (36 necropsies)** — In a 20-year necropsy review of 36 bearded dragons, 33.33% (12/36) died with multiple concurrent diseases—led by inflammatory (69.44%) and chronic degenerative (47.22%) disorders, chiefly systemic or hepatobiliary.
+- **Primary Surveillance Source:** [Crouch et al., J Comp Pathol (2021) · PMID 34340804](https://pubmed.ncbi.nlm.nih.gov/34340804/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19550,12 +19545,12 @@ Prevention starts before you walk out of the pharmacy, following Merck/MSD Veter
 | **Qualified Recovery** | Gained almost 1 kg (starting weight omitted → no % gain); asymptomatic up to 6 mo strictly on a semi-solid diet; pill retention directly unobserved & owner-noncompliance guess unproven |
 | **Historical Cohort** | Adamama-Moraitou KK et al. (2002), Can J Vet Res (PMID 11858650 · PMC226983) · 20 referred strictures (13 dogs, 7 cats): 14/20 (70%) 'good' (includes dry-food regurgitation), 6 euthanized; 12/16 (75%) vs 2/4 (50%) reflects severity triage bias |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **FELINE DRY-PILL ESOPHAGEAL BURN:** **0% dry pills cleared at 60 s vs. 93.3% with water** — In fluoroscopy of 30 cats, 0.0% of dry tablets reached the stomach at 60 seconds and only 36.7% at 300 seconds (16.7% for dry capsules), while a water bolus cleared 93.3% by 60 seconds and 100% thereafter.
+- **Primary Surveillance Source:** [Westfall et al., J Vet Intern Med (2001) · PMID 11596734](https://pubmed.ncbi.nlm.nih.gov/11596734/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19624,12 +19619,12 @@ Source skepticism saves birds from bad chemicals too: Philadelpho’s 2015 paper
 | **Negative-Test Studies** | Phalen et al. (2000, abstract): 92 parrots, 6 nestlings & 3 adults viremic with inconsistent cloacal swabs (viremic denominator missing); Rahaus & Wolff (2005, abstract): 0/85 feather PCR+ (idealized binomial 95% upper bound ~3.46% illustrates zero-sample limits) |
 | **Audit & Retraction Alert** | No renal chemistry, EPO assay, or bone-marrow cytology performed (anemia mechanism unproven); 2015 paper cited Potti et al. (2007) ectoparasite APV claim that was formally retracted in 2013—excluded from guidance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **AVIAN POLYOMAVIRUS IN PARROTS:** **31% APyV-positive in 210 deceased parrots** — Across 210 pet and breeder parrots necropsied in Poland (2014–2024), avian polyomavirus DNA appeared in 65 birds (31%), outranking circovirus (28%) and bornavirus (23.8%).
+- **Primary Surveillance Source:** [Szotowska & Ledwoń, J Vet Res (2026) · PMID 41953735](https://pubmed.ncbi.nlm.nih.gov/41953735/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19697,12 +19692,12 @@ Hands stay strictly off suspect fractures: never squeeze bones, test range of mo
 | **Source Text Discrepancies** | Preserved verbatim: abstract says grasping NOT regained at Day 24 vs body 'occasionally seen'; Fig 2 labeled '1 month' vs Day 24 in text; abstract says good ulnar/no radial callus vs Fig 2 caption noting callus in both with incomplete ulnar healing |
 | **Comparative Case (2016)** | Desprez et al. (2016, J Am Vet Med Assoc, PMID 27654167, abstract only): 3-mo female chinchilla, 4 fractured metatarsals (part of 2nd excised) → weight-bearing Day 9; union of 3rd–4th Day 35 (2/4 = 50%) & 3rd–5th Day 56 (3/4 = 75%)—one-foot site fractions, NOT population success rates |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **EXOTIC SMALL-MAMMAL LIMB FRACTURES:** **39.6% complication rate across 328 repairs** — In a 6-center cohort of 387 pet-rabbit limb fractures (1999–2020), 76.5% involved long bones, 39.6% suffered treatment complications, and 26.3% retained permanent posture anomalies.
+- **Primary Surveillance Source:** [Hetterich et al., Vet Rec (2023) · PMID 36349546](https://pubmed.ncbi.nlm.nih.gov/36349546/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19769,12 +19764,12 @@ Just as critical is what keepers must never do. Never net, squeeze, or stick a n
 | **Evidence Boundaries** | WHO mammalian diffuse vs classical comparison is descriptive only (unvalidated in koi); c-KIT/PLAP antibody panels discussed only in literature review (NOT performed here); cytology did not alter this fatal outcome |
 | **Pathology Archive (2016)** | Ott Knüsel et al. (2016, Dis Aquat Organ, PMID 27225205): 117 selected koi tumors (2008–2012, referral bias—NOT pond prevalence); 90 reproductive (73 sex-cord stromal); 3 pure germ-cell (2 seminomas, 1 unidentified gonad; 1 mixed kept separate) → 3/117 = 2.56% (printed 2.5%), 2/117 = 1.71%, 3/90 = 3.33%; zero metastases ≠ benign |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **KOI & ORNAMENTAL FISH NEOPLASIA:** **Koi #1 at 18.5% of 455 fish tumors** — Across 455 confirmed fish tumors in the U.S.–England ESCRA registry, koi led all species at 18.5% (mean age 99.45 months), yet only 2.9% (13/455) received any treatment.
+- **Primary Surveillance Source:** [Ferraro et al., Animals (Basel) (2024) · PMID 38338107](https://pubmed.ncbi.nlm.nih.gov/38338107/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19843,12 +19838,12 @@ Because RHDV2 shrugs off freezing and heat and survives for months in organic ma
 | **Molecular Confirmation** | Liver IHC (mAb 1G5) positive but cross-reacts with classical RHDV & RHDV2; reference RT-qPCR in Spain confirmed GI.2 (RHDV2) in all 4 rabbits; transmission fomite never proven (clinic visit & park grass unconfirmed) |
 | **French Emergence Math** | Le Gall-Reculé et al. (2013), Vet Res 44 (PMID 24011218 · PMC3848706) · Natural wild-outbreak share of RHDV2: 25/34 (73.5%, rep. 74%, May–Dec 2010) → 29/40 (72.5%, rep. 73%, Jan–Jun 2011) → 41/43 (95.3%, rep. 95%, Jul–Dec 2011; denominator = recorded outbreaks, not individual risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **RHDV2 SUDDEN PET-RABBIT DEATH:** **62% RHD-positive · 42% grossly normal** — In a UK outbreak audit of 300 sudden pet-rabbit deaths, RHD hepatocellular necrosis explained 62% (185/300), yet 42% (78/185) of fatal cases showed zero gross abnormalities at necropsy.
+- **Primary Surveillance Source:** [Harcourt-Brown et al., J Small Anim Pract (2020) · PMID 32383506](https://pubmed.ncbi.nlm.nih.gov/32383506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19913,12 +19908,12 @@ University of Arizona, Merck Veterinary Manual, and US FDA guidance turn this bi
 | **Separate Troponin Study** | Foreman et al. (2025), Animals (PMID 39795035 · PMC11718798) · 23 cardiac horses + 12 healthy ponies (ZERO monensin cases; NO troponin in Brazil); human-origin cTnI healthy pony range 0.01–0.03 ng/mL; unknown-cause arrhythmia mare: 80.42 → 0.35 (Day 40, −99.6%) → 0.10 ng/mL (Day 60, still >0.03); prose 10× median contrast omitted due to Table AF mismatch |
 | **Prevention & Reporting** | Univ. of Arizona, Merck Vet Manual & US FDA guidance: read species labels, retain lot/purchase records, strict physical separation & dedicated scoops, zero DIY fluids, US FDA reporting tracks patterns without proving mill fault |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **EQUINE MONENSIN FEED POISONING:** **12 of 16 horses died · 60%–100% lethal** — Across three Brazilian outbreaks from calf ration containing 180 ± 20 ppm sodium monensin, equine morbidity reached 100% and farm lethality ranged from 60% to 100% (12 deaths in 16 horses).
+- **Primary Surveillance Source:** [Bezerra et al., Vet Hum Toxicol (1999) · PMID 10592947](https://pubmed.ncbi.nlm.nih.gov/10592947/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -19983,12 +19978,12 @@ One household temptation deserves an absolute ban. As the UK’s PDSA (February 
 | **Imaging & Causation Limits** | Not a head-to-head CT vs CBCT trial; CBCT excels at sub-mm bone/enamel but has lower soft-tissue contrast & partial-volume voxel artifacts needing multi-planar review; cross-sectional CT cannot settle diet-first vs bone-first/genetic causation |
 | **Welfare & Triage Guidance** | Scottish Govt (Apr 2018) & RSPCA: anorexia/no droppings = urgent emergency; PDSA UK (Feb 2023): strict ban on home tooth clipping; ask vets which clinical decision repeat anesthetized imaging improves |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **PET RABBIT ACQUIRED DENTAL DISEASE:** **25.4% prevalence across 1,420 pet rabbits** — Among 1,420 pet rabbits examined in private practice (2018–2021), 25.4% had acquired dental disease—higher in males (OR 1.591) and older rabbits, while eating hay was protective (OR 0.323).
+- **Primary Surveillance Source:** [Palma-Medel et al., Animals (Basel) (2023) · PMID 36830463](https://pubmed.ncbi.nlm.nih.gov/36830463/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Poland — World Bank Open Data):** Pop. 36.4M (2025) · Life expectancy 78.41 yrs · Age >=65: 20.75% · Rural: 39.91% · Unintentional poisoning: 1.22 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20056,12 +20051,12 @@ Finally, stop trusting crystal-clear water or a single panic-day test strip. A o
 | **Multimodal Rescue & Gap** | Simultaneous drainage + oral enrofloxacin + 15–20°C cooling + larger tank + lighting + high-pH water buffering + varied diet; improved Wks 1 & 3, no fluid return Wk 2; follow-up text says 6 mo vs abstract 1 yr (discrepancy preserved) |
 | **7-Year Japanese Cohort** | Takami & Une (2017), J Vet Med Sci (PMID 28529268 · PMC5487785) · Jan 2008–Oct 2014 single-hospital review: 97 sick pet axolotls, 116 disease entries, 32 hydrocoelom (27.6% of clinic disease entries — hospital-biased, not general annual risk) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **AQUATIC AMPHIBIAN RENAL FAILURE:** **73.7% of adult deaths tied to renal disease** — In a 22-year, 3-institution review of 62 fully aquatic amphibian deaths (1997–2019), renal disease was the top adult lesion and death contributor (73.7%, 28/38), followed by skin disease (42.1%).
+- **Primary Surveillance Source:** [Kane et al., J Zoo Wildl Med (2021) · PMID 34687506](https://pubmed.ncbi.nlm.nih.gov/34687506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20129,12 +20124,12 @@ After stone removal, redefine success from “cured” to actively managing an u
 | **Gross Necropsy Findings** | Markedly distended bladder with fluid, sludge & 8 cm solid deposit (regrowth vs de novo unresolved); dark-green biliverdin-stained liver + stone on right lobe; renal cortex clogged with fine white urate sand; fibrous-encapsulated chalky gouty tophi in knees & jaw |
 | **20-Year Japanese Survey** | Takami et al. (2021), J Vet Med Sci (PMID 33473048 · PMC8025420) · 3 hospitals (1998–2019): 101 tortoises with urolithiasis (42 African spurred), 86 operated, 66/66 analyzed stones ammonium acid urate; 23/86 (26.7%) clinically normal return-visit coverage (NOT cure/survival rate; 3 perioperative deaths; no healthy controls) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CHELONIAN URATE UROLITHIASIS:** **5.1 per 100 pet chelonians · 100% urate** — In a U.S. teaching-hospital series (1987–2012), urolithiasis struck 5.1 per 100 examined pet chelonians (40 cases, 100% urate), yet only 5/40 had urogenital exam signs and 4/17 died post-surgery.
+- **Primary Surveillance Source:** [Keller et al., J Am Vet Med Assoc (2015) · PMID 26331424](https://pubmed.ncbi.nlm.nih.gov/26331424/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20203,12 +20198,12 @@ Panic breeds fatal home remedies: never give human medications, never attempt un
 | **Preserved Record Quirks** | Prose incident Feb 20 vs Fig 4 Feb 21; necropsy Feb 26 vs Table 1 duodenum Feb 24; community survey typo 'March 2012' (for March 2021); PCA linked clarity, DO, zebra-mussel benthification & low inflows (correlation, not single-cause proof) |
 | **Precursor Event (2019)** | Manning SR, Perri KA & Bellinger BJ (2020), Data Brief (PMID 33024803 · PMC7528197): Lady Bird Lake mats carried dhATX (microscopy + ribosomal genetics + chemistry, no dog tissue necropsy); persisted Aug 3–Nov 12 = 101 elapsed days (persistence window, NOT half-life or safe-return clock) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE CYANOTOXIN POISONING:** **368 U.S. dog poisonings across 231 blooms** — A multi-source U.S. audit (1920s–2012) across CDC HABISS, veterinary records, and case reports documented 368 canine cyanotoxin poisonings in 231 bloom events—only a fraction of annual cases.
+- **Primary Surveillance Source:** [Backer et al., Toxins (Basel) (2013) · PMID 24064718](https://pubmed.ncbi.nlm.nih.gov/24064718/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20277,12 +20272,12 @@ Upstream, ask your veterinarian directly whether your licensed preventative actu
 | **Necropsy Trio (Cases 2–4)** | 8-yr Caucasian shepherd, 1.5-yr poodle, 5-mo mixed puppy: dark-red liver-like lung consolidation & hemorrhage; adult A. vasorum in pulmonary arteries (Cases 2 & 4) + dual D. immitis in right ventricle (Case 2); Case 3 lacked reported PCR/gross artery exam (selected deaths ≠ population mortality) |
 | **Serial Recovery (2004)** | Brennan SF et al. (2004), Ir Vet J (PMID 21851655 · PMC3113816) · Case 3 (23-mo Jack Russell): cough, syncope, HR 192 bpm, RR 88/min; serial echoes proved right-heart shrinkage after treatment, though syncope lagged initially & 1 negative Baermann never guarantees lifelong clearance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE LUNGWORM PULMONARY HYPERTENSION:** **92.9% discharged · TR resolved in 32.1%** — In a teaching-hospital cohort of 28 dogs with Angiostrongylus vasorum and pulmonary hypertension (2007–2023), 92.9% survived to discharge, yet tricuspid pressure gradients normalized in only 32.1% (9/28).
+- **Primary Surveillance Source:** [Turner et al., J Small Anim Pract (2025) · PMID 40579840](https://pubmed.ncbi.nlm.nih.gov/40579840/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20352,12 +20347,12 @@ Upstream, never trust a plump newt or a seller’s three-week-old negative PCR s
 | **Definition Shift & Gap** | Table 1: 6/20 (30%) strictly confirmed vs 9/20 (45%) including unconfirmed signals (15-point classification shift, NOT spread; abstract mentions 10—bounded by Table 1). Combining 11 + 20 = 31 collections is invalid due to overlapping 2015–2016 anonymous German sampling |
 | **2026 Biosecurity Rules** | DEFRA/APHA England (June 3, 2021; verified Nov 2026): legally notifiable disease (harmless to humans, moved by people/gear). USGS NWHC (Jan 23, 2026): report unusual deaths. Cornell Wildlife Health Lab (verified Nov 23, 2026): zero wild releases & authorized wastewater disposal |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **BSAL CHYTRID AMPHIBIAN HOST RANGE:** **67 positive host species · 20 threatened** — A global systematic review of Bsal testing identified 67 positive amphibian species—including 20 threatened taxa—whose native ranges span 69 countries, concentrated in Salamandridae and Plethodontidae.
+- **Primary Surveillance Source:** [Castro Monzon et al., EcoHealth (2022) · PMID 36611108](https://pubmed.ncbi.nlm.nih.gov/36611108/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20426,12 +20421,12 @@ Solving a zoonotic puzzle also demands linking human medicine to veterinary and 
 | **2018 Poultry Outbreak** | Shaw KA, Szablewski CM et al. (2019), Emerg Infect Dis (PMID 31625859 · PMC6810211) · VA (50 clinical / 5 confirmed) + GA (30 clinical / 8 confirmed) = 80 clinical cases, 13 PCR-confirmed (16.25%), 29 hospitalized (36.25%), 3 ICU, 0 deaths |
 | **Clean-Swab Boundary** | 67 unconfirmed plant workers ≠ 67 proven false negatives (16.25% ≠ PCR sensitivity); 108/108 environmental swabs (62 VA, 46 GA) were negative AFTER plant shutdown & deep cleaning—later negatives never erase prior exposure |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **ZOONOTIC PSITTACOSIS PNEUMONIA:** **1.03% of community-acquired pneumonias** — In a meta-analysis of 57 pneumonia etiology studies (>=100 patients each), Chlamydia psittaci caused 1.03% (range 0–6.7%) of community-acquired pneumonias, most treated empirically without testing.
+- **Primary Surveillance Source:** [Hogerwerf et al., Epidemiol Infect (2017) · PMID 28946931](https://pubmed.ncbi.nlm.nih.gov/28946931/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
 - **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20464,7 +20459,7 @@ Then reality punctured the paper’s own abstract. Under isoflurane anesthesia o
 
 Cases 2 and 3 scrambled every tidy assumption about time and tissue. Case 2—a 6-month-old, 555-gram male Triton cockatoo presenting 5 days post-ingestion with reduced appetite—showed proventricular lining stained green and coated in white-to-green plaques. Because birds lack mammalian neutrophil myeloperoxidase, acute heterophilic inflammation plus avian biliverdin bile pigment turns inflammatory exudate green—proving severe local irritation without proving specific bacterial or fungal infection absent biopsy or culture. Worse, because avian tracheas consist of complete, non-expanding cartilaginous rings, endotracheal-tube pressure necrosis left him with tracheitis and a persistent one-week post-op cough. Meanwhile Case 3—a 4-month-old, 750-gram female macaw arriving just 1 day post-ingestion—was lethargic with continuous green biliverdin vomiting from acute blockage, yet her proventricular mucosa looked completely normal (just like Case 1 at 7 days!), proving spotless mucosa never rules out lethal obstruction.
 
-Three statistical traps lurk inside this 2023 paper. First, Session 1 took 30 minutes versus 5 minutes on Session 2—yet dividing 30 by 5 never proves ventral positioning is ‘six times safer’: Day 1 wrestled a floppy, view-blocking silicone tube during an aborted code across 3 birds and 4 procedures (not 4 independent patients), while Day 2 grabbed an unobstructed rigid steel hub. Second, Table 1’s SpO₂ values of 93–98% and 98–99% were intubated, oxygen-supplemented surgical readings—never living-room room-air safety thresholds on an Amazon pulse oximeter. Third, Figure 1’s positioning labels contradict the text and Table 1, reminding critical readers to trust clinical tables over layout typos (while noting uniform long-term mucosal follow-up was unprinted).
+Three statistical traps lurk inside this 2023 paper. First, Session 1 took 30 minutes versus 5 minutes on Session 2—yet dividing 30 by 5 never proves ventral positioning is ‘six times safer’: Day 1 wrestled a floppy, view-blocking silicone tube during an aborted code across 3 birds and 4 procedures (not 4 independent patients), while Day 2 grabbed an unobstructed rigid steel hub. Second, Table 1’s SpO₂ values of 93–98% and 98–99% were intubated, oxygen-supplemented surgical readings—never living-room ambient-air safety thresholds on an Amazon pulse oximeter. Third, Figure 1’s positioning labels contradict the text and Table 1, reminding critical readers to trust clinical tables over layout typos (while noting uniform long-term mucosal follow-up was unprinted).
 
 For pre-endoscopy contrast, M. Champour and N. Ojrati (Veterinární medicína, 2014) reported a 7-month-old common myna in Iran with 2 days of severe vomiting, anorexia, lethargy, and lost vocalization after swallowing wire. Two-dimensional X-rays cast a single dense ‘shadow puppet’; after blind oral retrieval failed, surgical ventriculotomy revealed that thick wire tangled inside a dense mesh of fine wires. Post-op radiographs looked normal and 3-month owner follow-up stayed uneventful—yet the authors leaped off an evidentiary cliff by claiming mechanical recovery ruled out heavy-metal toxicosis without ever running serum lead or zinc tests, despite stomach acid leaching toxic ions from galvanized wire straight into blood.
 
@@ -20500,12 +20495,12 @@ Zooming upstream, both the Association of Avian Veterinarians (2021 handout) and
 | **Myna Wire Comparator** | Champour M & Ojrati N (2014), Veterinární medicína (DOI 10.17221/7577-VETMED) · 7-mo common myna (Iran), 2 days vomiting/anorexia/lost voice; X-ray shadow hid thick wire tangled in fine wires; ventriculotomy succeeded (3-mo clear follow-up)—YET authors claimed no heavy-metal toxicosis without measuring blood lead or zinc |
 | **Welfare & ER Guidance** | MSD Vet Manual (May 2026 updates; checked Nov 23, 2026): weakness, fluffed floor sitting, or dyspnea = emergency; NO feeding trials/blind retrieval. AAV (2021) & AVA (July 25, 2013 policy, not universal law): reject public sale of unweaned altricial chicks |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Iran — World Bank Open Data):** Pop. 92.4M (2025) · Life expectancy 77.85 yrs · Age >=65: 8.58% · Rural: 22.62% · Unintentional poisoning: 0.62 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **PSITTACINE UPPER-GI FOREIGN BODIES:** **33% mortality across 33 pet cockatiels** — In a clinical series of 33 pet cockatiels with ingested crop fibrous foreign bodies managed surgically or medically, vomiting, lethargy, and weight loss predominated and overall mortality reached 33%.
+- **Primary Surveillance Source:** [Rosenwax & Cowan, Aust Vet J (2015) · PMID 26412121](https://pubmed.ncbi.nlm.nih.gov/26412121/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (South Korea — World Bank Open Data):** Pop. 51.7M (2025) · Life expectancy 83.63 yrs · Age >=65: 20.33% · Rural: 18.83% · Unintentional poisoning: 0.25 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20572,12 +20567,12 @@ Between emergencies, follow-up must look past the microchip. Institutional proto
 | **25-Year Dog Cohort** | Noszczyk-Nowak A et al. (2019), J Vet Res (PMID 30989145 · PMC6458549) · 31 dogs (1992–2017; 22 complete AV block): complications in 11/31 dogs (35.5%) across 15 events (patients ≠ events!); 3 echogenic lead cuffs (probable clots, not proven histologically) |
 | **Care Boundaries** | Cornell (Mar 2025): dyspnea/cyanosis/collapse = immediate ER oxygen without paperwork delay. LMU Munich: routine pacing follow-up (institutional, not rigid universal calendar). Authors’ UPC screening & prophylactic anticoagulant ideas = single-case proposals, NOT proven guidelines |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CANINE PACEMAKER-LEAD THROMBOSIS:** **10.4% incidence · survival cut to 677 days** — Across 7 centers (260 transvenous pacemaker dogs with echo follow-up), lead thrombosis struck 10.4% (55.6% incidental, 83.3% proteinuric at diagnosis), cutting survival from 1,105 to 677 days.
+- **Primary Surveillance Source:** [McGrath et al., J Vet Cardiol (2023) · PMID 37541127](https://pubmed.ncbi.nlm.nih.gov/37541127/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20644,12 +20639,12 @@ Upstream, MSD Veterinary Manual guidance (reviewed June 2022, updated July 2026,
 | **1990s Copper Cases** | Braun U, Gansohr B & Flückiger M (2003), Schweiz Arch Tierheilkd (PMID 12741094) · Separate 4-cow series (never pooled with 503): Cow 2 (38.6°C, HR 84, reticular atony) failed new magnet; Cows 3 (39.6°C) & 4 failed pre-existing magnets; Cow 1 slaughter + Cows 2–4 surgery proved non-magnetic copper wires |
 | **Physics & Follow-Up** | Non-attachment on X-ray suggests non-magnetic wire but never proves it alone (sediment, deep embedding, or fibrin ‘concrete’ can block steel too). 2-yr phone follow-up: Cow 2 slaughtered at 1 yr for infertility; Cows 3 & 4 stayed fertile/productive (bounded history ≠ cure rate); MSD Vet Manual checked Nov 23, 2026 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **BOVINE TRAUMATIC RETICULOPERITONITIS:** **0.6% per-lactation risk in 61,124 cows** — In a cohort of 61,124 Finnish Ayrshire dairy cows, traumatic reticuloperitonitis carried a 0.6% lactational incidence risk—declining with parity and persisting year-round without a summer dip.
+- **Primary Surveillance Source:** [Gröhn & Bruss, J Dairy Sci (1990) · PMID 2258485](https://pubmed.ncbi.nlm.nih.gov/2258485/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20718,12 +20713,12 @@ Once a horse recovers, drop blame and examine the whole habitat with qualified v
 | **2008 Swedish Control Proof** | Kendall et al. (2008), Acta Vet Scand (PMID 18554381 · PMC2467425) · 30 asymptomatic GI-healthy control horses vs 37 archived clinical sand-impaction cases (1 ungradable excluded): 20/30 (66.7%, printed 66%; clinic sample, NOT national prevalence) healthy controls showed visible sand |
 | **Overlap & Projection Limits** | Kendall medians: sand-positive controls 83 × 9 mm vs clinical cases 265 × 90 mm—YET one healthy control had high-grade rounded sand; older 0–4 scale ≠ 2026 12-point rubric; 2D beam-distance magnification distorts size; Table 1 preserves 28 control site counts under n = 20 |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **EQUINE SAND ENTEROPATHY & COLIC:** **90% survival · 7 of 9 surgicals had co-lesions** — Across 3 referral hospitals (62 mature horses medically managed for sand enteropathy, 2000–2010), 90% survived, but 7 of 9 requiring laparotomy harbored concurrent GI lesions linked to nonsurvival.
+- **Primary Surveillance Source:** [Hart et al., Equine Vet J (2013) · PMID 23205506](https://pubmed.ncbi.nlm.nih.gov/23205506/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -20792,12 +20787,12 @@ When wiring fails, spotless nostrils never promise a safe swallow. AAEP guidance
 | **Healed-Surface Paradox** | Eichentopf A, Snyder A, Recknagel S, Uhlig A, Waltl V & Schusser GF (2013), Ir Vet J (PMID 23845027 · PMC3710512) · 20-yr pony mare: dysphagia, regurgitation, no choke; focal left-pouch plaque beside pharyngeal branch of vagus (swollen locally, atrophied distally); biopsy histology proved fungal hyphae (no species cultured) |
 | **Fatal Functional Split** | Eichentopf pony’s pouch mucosa healed to completely normal appearance yet nerve stayed abnormal and swallowing never recovered; euthanized 3 weeks post-discharge with severe respiratory distress & pneumonia (no complete necropsy performed). Guidance: ACVS, AAEP (May 2025), MSD Vet Manual (July 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **EQUINE GUTTURAL POUCH MYCOSIS:** **50% fatal (14/28) · dysphagia p = 0.008** — In a retrospective cohort of 28 horses with guttural pouch mycosis, half (14/28) died or were euthanized—with dysphagia from pharyngeal nerve injury the top predictor of non-survival (p = 0.008).
+- **Primary Surveillance Source:** [Dobesova et al., Vet Rec (2012) · PMID 23118043](https://pubmed.ncbi.nlm.nih.gov/23118043/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20864,12 +20859,12 @@ Preparation starts before the trailhead: study local regional wildlife, map exac
 | **2014 Vaccine Cohort** | Leonard MJ, Bresee C & Cruikshank A (2014), Vet Med (Auckl) (PMID 32670855 · PMC7337165) · 136 Southern California records screened → 82 moderate-to-severe antivenom-treated dogs (14 vaccinated, 68 unvaccinated): 77 discharged, 0 euthanized, 5 died (0/14 vacc vs 5/68 unvacc). Unvaccinated morbidity adjusted OR 2.73 (95% CI 0.66–11.37; p = 0.1673—wide uncertainty, NOT causal proof) |
 | **Study Biases & CSU Rules** | Leonard 2014 biases: circular morbidity score (included antivenom vials & ICU days), exclusion of mild/untreated/field-death cases, unconfirmed California species (≠ FL timber rattlesnake), unknown vaccine timing. CSU Veterinary Health System (June 2026): prompt ER call-ahead, zero DIY tourniquets/cuts/ice/shocks, pre-mapped trail dead zones, vaccine never clears a new bite |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **CANINE CROTALID PIT VIPER BITES:** **3.9% fatal in 282 antivenom-treated dogs** — Among 282 Arizona dogs given antivenom for pit viper envenomation (2014–2018), 96.1% survived to discharge, while lower body weight, older age, thoracic strikes, and infusion reactions raised mortality.
+- **Primary Surveillance Source:** [Carotenuto et al., J Am Vet Med Assoc (2021) · PMID 34388014](https://pubmed.ncbi.nlm.nih.gov/34388014/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -20936,12 +20931,12 @@ Current Merck Veterinary Manual guidance puts owners back in the role they actua
 | **Micro-Volume ALT Math** | Tiny blood volumes limited per-test counts: ALT n = 39, AST n = 38, WBC n = 33. Table 3 ALT reference interval: 24.9–189.4 U/L (width 164.5 U/L). Prose mentions 95% CI while qualified tables specify 90% boundary confidence limits (follow qualified tables). Strictly healthy young-adult spread—NOT patient’s ALT or safe iron diet math |
 | **Diet & Care Boundaries** | Commercial diet in Nojiri case was NEVER chemically analyzed (unknown iron mg, lifetime dose, treat ratio, or genetics)—forbids keeper blame, brand indictment, or diet guarantees. Merck Vet Manual: daily observation, urgent vs. emergency triage, zero forum DIY supplements or iron elimination, pre-established exotic vet & professional nutritional review |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **EXOTIC HEPATIC IRON STORAGE DISEASE:** **64.0% iron deposits · 2/103 overt disease** — Across 103 zoo and wild birds necropsied over a decade (13 orders, 52 genera), 64.0% (66/103) held hepatic iron deposits regardless of captivity, yet only 2/103 progressed to clinical iron storage disease.
+- **Primary Surveillance Source:** [de Oliveira et al., J Zoo Wildl Med (2022) · PMID 35758588](https://pubmed.ncbi.nlm.nih.gov/35758588/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21010,12 +21005,12 @@ Once deprivation is discovered or head-pressing and seizures appear, pivot insta
 | **2012 Companion IHC** | Boos GS, Watanabe TTN, Almeida PR, et al. (2012), Pesq Vet Bras 32(4):329–332 (DOI 10.1590/S0100-736X2012000400009) · 70 deaths across 2 farms (1,500 pigs, salted whey; 3 necropsies, DO NOT pool with Brum). Found Alzheimer type II astrocytes (metabolic shape descriptor, NOT dementia): weak/absent GFAP + strong S100 (slide staining controls only, NOT live farm controls) |
 | **Modern Triage Standards** | Defra Pig Welfare Code (England, Oct 2023; contemporary planning blueprint, NOT retrospective Brazilian law): verified water access, contingencies, daily logs. Merck Veterinary Manual (May 2022 / updated Sept 2024): avoid uncontrolled free water after hypernatremia; vet-controlled slow rehydration prevents fatal osmotic cerebral edema |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **VETERINARY SEVERE HYPERNATREMIA:** **20.6%–28.1% fatal vs. 4.4%–4.5% baseline** — In a 60-month cohort of 16,691 dogs and 4,211 cats, hypernatremia occurred in 5.7%–8.0% but drove 20.6% canine and 28.1% feline case fatality—rising linearly with serum sodium severity (P < 0.0001).
+- **Primary Surveillance Source:** [Ueda et al., J Vet Intern Med (2015) · PMID 25996661](https://pubmed.ncbi.nlm.nih.gov/25996661/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21080,12 +21075,12 @@ Upstream prevention lives in Merck zoo carnivore nutrition standards (reviewed S
 | **Four Raw-Fed Puppies** | Nowak L, van Loon S, Hagen-Plantinga E & Bergknut N (2024), Animals 14(12):1783 (PMID 38929402 · PMC11200917) · 4 selected large-breed puppies on unsupplemented boneless raw meat with pain, paresis & washed-out bones—yet 4/4 (100% of selected hospital series, NOT sensitivity/population risk) had NORMAL total Ca: 2.4, 2.5, 2.98, 2.4 mmol/L |
 | **Canine Lesions & Limits** | Dog B pelvic folding fracture (inherited bone disorder not fully excluded); Dog D old unhealed rib fracture; 1 necropsy confirmed severe resorption & visibly hypertrophied parathyroids. PTH & ionized Ca measured in only 1/4 puppies; 2 euthanized, 2 improved on analgesia + balanced commercial diet (unequal follow-up; never pool with servals) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **UNBALANCED DIET CALCIUM DEFICIENCY:** **73% of 106 home pet diets calcium-deficient** — A nutritional audit of 106 published home-prepared pet diets found 100% missed at least one FEDIAF guideline, with calcium deficient in 73.2% of dog recipes and 73% of cat recipes.
+- **Primary Surveillance Source:** [Pedrinelli et al., J Nutr Sci (2017) · PMID 29152237](https://pubmed.ncbi.nlm.nih.gov/29152237/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21150,12 +21145,12 @@ Practical protection lives at the boundary, anchored in CDC wildlife guidance (d
 | **2023 Wild Germany Survey** | Reinhardt NP, Köster J, Thomas A, Arnold J, Fux R & Straubinger RK (2023), Pathogens 12(3):389 (PMID 36986312 · PMC10054312) · 102 free-ranging raccoons in Baden-Württemberg (2019–2020: 100 hunted + 2 found dead—convenience regional frame, NOT continental census). Intestinal qPCR: 8/102 (7.8%, all urban) CPPV-1 positive; 1/8 typed FPV (12.5% typing coverage = lab sequencing yield, NOT prevalence/sensitivity/mortality) |
 | **Detection vs. Tissue Injury** | Reinhardt’s 8 PCR-positive wild raccoons had NO typical gross intestinal lesions at necropsy, and Salmonella was NOT tested—zero evidence of a wild dual-infection outbreak or human spillover. Primary-text warts noted: printed 30/102 overall positivity as 28.3% (actual math 30 ÷ 102 = 29.4%), and 1 weak Leptospira signal (Ct 40.1) failed secondary confirmation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **WILD RACCOON ZOONOTIC SALMONELLA:** **15.1% positive · 16 human-matching strains** — Among 371 free-ranging Pennsylvania raccoons across 65 counties, 15.1% (56/371) shed Salmonella, carrying 16 PFGE pulsetypes indistinguishable from strains isolated in clinically ill humans.
+- **Primary Surveillance Source:** [Very et al., Zoonoses Public Health (2016) · PMID 26272724](https://pubmed.ncbi.nlm.nih.gov/26272724/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21222,12 +21217,12 @@ Ground living-room action in Cornell Feline Health Center house-soiling guidance
 | **2022 Subsequent AMH Study** | Flock U et al. (2022), J Feline Med Surg (PMID 35635063 · PMC9315174 · doi: 10.1177/1098612X221099195) · Published 3 yr later (AMH NOT measured in 2019 case). Chemiluminescence immunoassay across selectively enrolled final-table groups (not prevalence): 15 suspected ORS (14/15 = 93.33% histologic confirmation coverage—NOT diagnostic sensitivity; 1 lacked histology), 10 spayed controls, 15 intact controls. AMH: spayed ≤0.01 ng/mL; ORS 0.02–1.63 ng/mL (median 0.60; lowest with active luteal tissue); intact ≥2.59 ng/mL. No universal cutoffs across CLIA/ELISA platforms |
 | **Paper Warts & Mimic Control** | Published Flock et al. discrepancies preserved transparently: abstract lists 16 ORS & 9 spayed vs. final tables listing 15 ORS & 10 spayed; ultrasound reported as 11/13 in results vs. 13/15 in discussion. Crucial mimic control: one spayed cat with intense estrus-like behavior had undetectable AMH and was linked to external estrogen exposure |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **OVARIAN REMNANT SYNDROME:** **93 referral cases · 23 cats & 70 dogs** — In a Bologna referral cohort of 93 spayed pets with ovarian remnant syndrome (70 dogs, 23 cats), bilateral remnants exceeded prior estimates, 10% of dogs developed neoplasia, and adhesions complicated surgery.
+- **Primary Surveillance Source:** [Zambelli et al., Animals (Basel) (2025) · PMID 41227437](https://pubmed.ncbi.nlm.nih.gov/41227437/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -21298,12 +21293,12 @@ When a dog’s back legs fold on Tuesday afternoon, leave math in the drawer and
 | **Allele Frequency vs. Dog Risk Math** | 313 dogs = 626 DNM1 gene copies: 11 EE (~3.5% of dogs; 22 mutant alleles), 91 EN carriers (91 mutant alleles), 211 NN clear → 113/626 = 18.05% selected allele frequency (NOT 18% of Labradors collapsing and NOT per-run risk). EE split: 8 in ruptured-CCL group vs. 3 in controls—11 total EE dogs is severely underpowered (wide confidence intervals; neither proves nor excludes CCL association) |
 | **Emergency Triage & Planning Rules** | Merck emergency triage principles: sudden collapse, inability to walk, altered consciousness, or breathing difficulty = immediate emergency. High-drive alert demeanor never proves safety; some dogs die during collapse episodes. Ban home provocation, delayed filming, ice-water dousing (shock risk), and forced oral pastes/water (aspiration risk); pair individualized vet care plans with handler handoffs and veterinary genetic counseling |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **DNM1 EXERCISE-INDUCED COLLAPSE:** **17.9%–38.0% carriers · 83.6% EE collapse** — Across show, field, pet, and service Labrador lines, 17.9%–38.0% carried the DNM1 mutation and 1.8%–13.6% were homozygous EE, with 83.6% of EE dogs experiencing collapse by age 4.
+- **Primary Surveillance Source:** [Minor et al., Vet J (2011) · PMID 21782486](https://pubmed.ncbi.nlm.nih.gov/21782486/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21374,12 +21369,12 @@ Survival splits into two calm, simultaneous lanes: veterinary vigilance and huma
 | **Clinical Outcome & Zero Human Spread** | Continued decline after 8 days of targeted antifungal therapy (depressed consciousness, hypothermia, worsening facial abscesses); refractory hypotension and irreversible multi-system failure led to humane euthanasia on day 21. No human transmission reported in this case; lab dish susceptibility does not guarantee living-host recovery |
 | **Rio de Janeiro Outbreak Context (2005)** | Schubach A et al. (2005), Emerg Infect Dis (PMID 16485488 · PMC3367617) · 1998–2001 subset (178 humans, 347 cats) nested inside cumulative total through 2003 (497 humans, 1,056 cats). Cat contact in 421/497 (84.7% clinic-case proportion, NOT petting risk); 284 recalled bite/scratch, 137 did not; 10/101 healthy-looking contact cats positive (selected contacts, NOT population prevalence); historical S. schenckii naming predates modern molecular typing |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **CAT-TRANSMITTED SPOROTHRIX BRASILIENSIS:** **0.3 to 21.4 per 100,000 visit-years (2011–2021)** — In Curitiba, Brazil (216 cases, 2011–2022), cat-transmitted Sporothrix brasiliensis incidence jumped from 0.3 to 21.4 per 100,000 outpatient visit-years, with 58% diagnosed in 2019–2021.
+- **Primary Surveillance Source:** [Cognialli et al., Emerg Infect Dis (2023) · PMID 37347527](https://pubmed.ncbi.nlm.nih.gov/37347527/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21444,12 +21439,12 @@ Aligned with the American College of Veterinary Surgeons and the Merck Veterinar
 | **Delayed-Onset Hypothesis & Day 107** | Authors’ unproven fluid-dynamic hypothesis for 9-yr compensation: higher pulmonary vs. systemic venous pressure narrowed flow gradient, plus expiratory intrathoracic pressure compressed the chest segment. Day 107 post-op: good clinical condition, ammonia 54 µg/dL, fasting BA 2.2, postprandial BA 3.2—yet microhepatia persisted and Day 13 platelets dipped to 283 (RI 300–800) |
 | **2020 Retrospective 34-Cat Cohort** | Valiente P et al. (2020, online 2019), J Vet Intern Med (PMID 31742779 · PMC6979105 · doi: 10.1111/jvim.15649) · 34 cats across 3 centers (2008–2017), median age 8 mo, congenital extrahepatic shunts treated with thin-film attenuation (not RCT). Post-op seizures: 8/34 (~23.5%; some new or post-discharge; all pre-treated with anti-seizure meds—correlation ≠ causation or guarantee). Post-op BA normalized in 25/28 (~89.3%), yet 3 seizing cats had normal BA and 1 had normal ammonia; 30 discharged (median follow-up 8 mo, range 0.5–84 mo) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **FELINE PORTOSYSTEMIC SHUNT SURGERY:** **50.0% 30-day survival after shunt seizures** — Across 10 institutions (59 cats with post-attenuation neurologic signs after shunt surgery, 2010–2023), 78.0% survived 30 days overall, dropping to 50.0% (13/26) once seizures occurred (OR 0.015).
+- **Primary Surveillance Source:** [Otero Balda et al., Vet Surg (2025) · PMID 40349143](https://pubmed.ncbi.nlm.nih.gov/40349143/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 
@@ -21514,12 +21509,12 @@ Together with current CDC and Cornell veterinary guidance, these two records han
 | **Arizona Outbreak & Daycare Odds** | Iverson SA et al. (2021), JAVMA 258(6):616–629 (PMID 33683958 · PMC8786034 · doi: 10.2460/javma.258.6.616) · 71 Maricopa County cases (54 confirmed, 17 probable): 8-dog household cluster (1 typed L. kirschneri) + 63-dog community outbreak (6 typed L. interrogans). Table 5 daycare nested case-control: 26/18 cases vs. 42/238 controls (n=280) -> crude OR ~8.2; adjusted OR 7.7 (95% CI 3.5–16.7) |
 | **Epidemiological & Prevention Boundaries** | Convenience non-matched controls, recall-window gaps, untested controls, awareness/detection bias & probable-case exposure criteria mean OR 7.7 is an association, NOT a personal risk multiplier; incomplete control vaccine records prevented VE% calculation. CDC (Feb 10, 2026) & Cornell (Nov 2024): prompt human care, cross-clinic record sharing, fluid hygiene & vet-tailored canine vaccination |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **GLOBAL ZOONOTIC LEPTOSPIROSIS:** **1.03M cases & 58,900 deaths/year worldwide** — A systematic review of 80 studies across 34 countries estimates 1.03 million human leptospirosis cases and 58,900 deaths annually worldwide, with 48% of cases and 42% of deaths in men aged 20–49.
+- **Primary Surveillance Source:** [Costa et al., PLoS Negl Trop Dis (2015) · PMID 26379143](https://pubmed.ncbi.nlm.nih.gov/26379143/)
+- **Broader Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** 81,410 – 137,880 snakebite deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 
@@ -21585,12 +21580,12 @@ Second, before anyone hoses down a wounded pet or accepts a boarding facility’
 | **Claw Hairs vs. Frozen Wound Swabs** | In Hsiou et al. (2022), broken claws trapped attacker hairs in 5/16 cases (31.3%) and confirmed BLAST Canis lupus familiaris CytB in 4/5 cases (80.0%, 5/10 hairs = 50.0%) vs. 3/11 cases (27.3%, 7/42 swabs = 16.7%) on freeze-thawed wound swabs—a 2.93x higher case confirmation yield |
 | **ISFG, AVMA & CDC Bite/Forensic Standards** | ISFG Non-Human DNA Recommendations (2011), AVMA Dog Bite Prevention & Safe Handling Guidance, and CDC Bite Wound Care: barrier separation without bare hands, urgent occult-pneumothorax imaging, 5–15 min human bite soap-and-water flush, pre-wash paper-envelope swabs + claw/tooth hair recovery, and 4 °C full-skinning necropsy |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **DOG-ON-PET MAULING TRAUMA:** **46.3% cat vs. 91.8% dog ER survival** — Across 4 Melbourne specialty veterinary ERs in 2018, 459 dog-attack victims comprised 2.4% of all emergency visits, with attacked cats surviving to discharge at just 46.3% versus 91.8% for dogs.
+- **Primary Surveillance Source:** [Heyward et al., Prev Vet Med (2022) · PMID 35303610](https://pubmed.ncbi.nlm.nih.gov/35303610/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

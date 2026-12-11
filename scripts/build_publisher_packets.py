@@ -326,8 +326,14 @@ def build_sample_chapters_html(catalog, stories, exhibits, bespoke_diagrams, epi
         dom = epi_domains.get(sm.get("domainId", ""))
         co = epi_countries.get(sm.get("countryIso3", ""), epi_countries.get("WLD", {}))
         epi_html = ""
-        if dom:
-            co_tag = f" · Setting: {html_mod.escape(co.get('short', 'Global'))}" if co and co.get("iso3") != "WLD" else ""
+        co_tag = f" · Setting: {html_mod.escape(co.get('short', 'Global'))}" if co and co.get("iso3") != "WLD" else ""
+        if sm.get("hazardLabel") and sm.get("headlineStat") and sm.get("summary"):
+            epi_html = (
+                f'<div class="epi-strip"><strong>POPULATION SCALE ({html_mod.escape(sm["hazardLabel"].upper())}{co_tag}):</strong> '
+                f'{html_mod.escape(sm["headlineStat"])} — {html_mod.escape(sm["summary"])} '
+                f'<em>[{html_mod.escape(sm.get("sourceCitation", ""))}]</em></div>'
+            )
+        elif dom:
             epi_html = (
                 f'<div class="epi-strip"><strong>POPULATION SCALE ({html_mod.escape(dom["shortTitle"].upper())}{co_tag}):</strong> '
                 f'{html_mod.escape(dom["headlineNumber"] + " " + dom["headlineUnit"])} — {html_mod.escape(dom["demographicSkew"])} '

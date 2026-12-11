@@ -55,12 +55,12 @@ Medicine has known this trap since a 1952 JAMA report documented fatal postopera
 | **Pre-Steroid Cortisol** | Drawn before hydrocortisone: random cortisol 106 nmol/L; short Synacthen basal 25 → 30-min 40 nmol/L (increment 15 nmol/L); ICU rescue = 10 L IV fluids/48 h + norepinephrine + antibiotics + IV hydrocortisone (100 mg, then 50 mg q6h) |
 | **Audit Boundaries** | Exact cream amounts, sites, discharge day, ACTH/renin/antibodies, and recovery cortisol not reported; cannot separate exogenous suppression vs. CIRCI; 1952 JAMA fatal case & 2015 cohort (64 crises / 767.5 patient-years = 8.3/100 patient-years) kept distinct |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **TOPICAL STEROID HPA-AXIS SUPPRESSION:** **6.6% HPA suppression with Class 1–2 creams** — Across 12 trials (522 children) using cosyntropin testing after short-term topical steroids, HPA-axis suppression rose from 2% with Class 6–7 to 6.6% with Class 1–2 creams (3.8% overall).
+- **Primary Surveillance Source:** [Wood Heickman LK et al., Horm Res Paediatr (2018) · PMID 29898449](https://pubmed.ncbi.nlm.nih.gov/29898449/)
+- **Broader Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** 2,092,689 U.S. human poison exposures / yr (NPDS) ([Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299))
 - **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

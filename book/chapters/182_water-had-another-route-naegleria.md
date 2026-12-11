@@ -58,12 +58,12 @@ Biology explains the hazard cleanly. Chlorine fluctuates in warm building pipes,
 | **Histology & Assay** | Perivascular trophozoites negative for human CD45/CD68 IHC; Qvarnstrom et al. (2006), J Clin Microbiol (PMID 17021087 · PMC1594764) validated multiplex 18S rRNA PCR on 22 cultured strains + 9 clinical specimens (incl. 1 horse; 3/9 = 33.3% N. fowleri; 9/9 IFA, 8/8 culture) |
 | **Exposure Boundary** | Family confirmed ZERO freshwater swimming; daily nasal irrigation with holiday tap water + 1 tbsp table salt → proven organism in brain vs suspected tap-water source (no positive holiday water assay) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Venomous Bites, Stings & Environmental Zoonoses):** **81,410 – 137,880 snakebite deaths / yr globally (WHO)** — ~5.4 million snakebites/yr globally cause ~2.7 million clinical envenomings and ~3× as many permanent disabilities/amputations as deaths
-- **Demographic Risk Skew:** Heavily concentrated in rural agricultural communities across South Asia, sub-Saharan Africa, and Latin America, disproportionately striking farmworkers, children, and homes near floodwaters or livestock.
-- **Country Demographic Context (Denmark — World Bank Open Data):** Pop. 6.0M (2025) · Life expectancy 82.25 yrs · Age >=65: 21.12% · Rural: 11.15% · Unintentional poisoning: 0.0 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Snakebite Envenoming](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)
+- **NAEGLERIA FOWLERI BRAIN INFECTION:** **381 global cases · only 7 confirmed survivors** — A global review merging international reports with CDC surveillance through 2018 identified 381 Naegleria fowleri PAM cases worldwide—75% male, median age 14 years—with only 7 confirmed survivors.
+- **Primary Surveillance Source:** [Gharpure et al., Clin Infect Dis (2021) · PMID 32369575](https://pubmed.ncbi.nlm.nih.gov/32369575/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
+- **Country Demographic Context (Thailand — World Bank Open Data):** Pop. 71.6M (2025) · Life expectancy 76.56 yrs · Age >=65: 16.02% · Rural: 37.2% · Unintentional poisoning: 0.38 / 100k
 
 ### Primary Sources & Companion Links
 

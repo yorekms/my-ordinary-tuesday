@@ -57,12 +57,12 @@ Whenever someone dies alone with severe neck compression, investigators must rig
 | **Bed Autopsy & Micro-CT** | Pale rectangular lividity-sparing band across anterior neck/clavicles/wrists; Skyscan 1275 micro-CT (15.7 µm voxel) proved zero hyoid/laryngeal microfractures; ethanol negative, subtherapeutic diazepam/flurazepam/escitalopram |
 | **Audit Boundary** | EMS moved bed victim supine prior to DSI (position reconstructed via lividity sparing); numeric drug levels and bed-case organ weights not reported; 8/17/2022 OA funding update noted |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
+- **ADULT POSITIONAL ASPHYXIA:** **78% overweight/obese in 32 adult deaths** — A 17-year forensic audit (2003–2019) identified 32 adult positional asphyxia deaths (mean age 49, 3:1 male), with 78% overweight or obese and accidents (25%) leading alcohol and neurologic causes.
+- **Primary Surveillance Source:** [Byard RW, Leg Med (2020) · PMID 31982838](https://pubmed.ncbi.nlm.nih.gov/31982838/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

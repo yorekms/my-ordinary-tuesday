@@ -58,12 +58,12 @@ Because no diet or routine prevents spontaneous autoimmune inhibitors, St. James
 | **EACH2 Registry Funnel** | Baudo et al. (2012), Blood (PMID 22618709, abstract): 501 registered -> 482 bleeding (96.2%, 19 non-bleeding) -> 338 treated (144 untreated) -> 307 hemostatic agents (31 symptomatic; 174+63+56+14=307); 269/338 (79.6%) achieved control (69 missed endpoint ≠ automatic death) |
 | **Workup & Boundaries** | CT chest/abdomen/pelvis & later bone marrow biopsy unremarkable; anticoagulation not restarted (individual decision); exact follow-up duration & prior subtherapeutic INR value not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **ACQUIRED HEMOPHILIA A (FACTOR VIII):** **0.65 per million/yr · 64% 1-year survival** — In a nationwide Finnish registry (2006–2019; 55 unselected cases, median age 76), acquired hemophilia A hit 0.65 per million annually—92% with severe bleeding, 13% bleed mortality, and 9% fatal treatment infections.
+- **Primary Surveillance Source:** [Nummi et al., Haemophilia (2024) · PMID 38941448](https://pubmed.ncbi.nlm.nih.gov/38941448/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

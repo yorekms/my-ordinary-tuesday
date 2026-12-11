@@ -56,12 +56,12 @@ Ground living-room action in Cornell Feline Health Center house-soiling guidance
 | **2022 Subsequent AMH Study** | Flock U et al. (2022), J Feline Med Surg (PMID 35635063 · PMC9315174 · doi: 10.1177/1098612X221099195) · Published 3 yr later (AMH NOT measured in 2019 case). Chemiluminescence immunoassay across selectively enrolled final-table groups (not prevalence): 15 suspected ORS (14/15 = 93.33% histologic confirmation coverage—NOT diagnostic sensitivity; 1 lacked histology), 10 spayed controls, 15 intact controls. AMH: spayed ≤0.01 ng/mL; ORS 0.02–1.63 ng/mL (median 0.60; lowest with active luteal tissue); intact ≥2.59 ng/mL. No universal cutoffs across CLIA/ELISA platforms |
 | **Paper Warts & Mimic Control** | Published Flock et al. discrepancies preserved transparently: abstract lists 16 ORS & 9 spayed vs. final tables listing 15 ORS & 10 spayed; ultrasound reported as 11/13 in results vs. 13/15 in discussion. Crucial mimic control: one spayed cat with intense estrus-like behavior had undetectable AMH and was linked to external estrogen exposure |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **OVARIAN REMNANT SYNDROME:** **93 referral cases · 23 cats & 70 dogs** — In a Bologna referral cohort of 93 spayed pets with ovarian remnant syndrome (70 dogs, 23 cats), bilateral remnants exceeded prior estimates, 10% of dogs developed neoplasia, and adhesions complicated surgery.
+- **Primary Surveillance Source:** [Zambelli et al., Animals (Basel) (2025) · PMID 41227437](https://pubmed.ncbi.nlm.nih.gov/41227437/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

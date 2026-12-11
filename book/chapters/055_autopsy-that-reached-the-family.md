@@ -57,12 +57,12 @@ Nor can anyone extrapolate 5 carriers out of 19 into community prevalence (ascer
 | **Family Breakdown (n = 19)** | 1 deceased proband + 3 living LDAC carriers (2 definite: LGE in 21 & 19 LV segments; 1 63-yr possible) + 1 sister (normal CMR, Holter ectopy/NSVT) + 14 variant-negative; 4 deceased obligate carriers excluded from n = 19 |
 | **Audit Boundaries** | No 2008 rhythm strip, cardiac enzymes, or exact DSP molecular breakpoints; 2 ICDs = intervention, not proven longitudinal shock outcome; 9-yr gap is timeline, not guideline |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **DESMOPLAKIN DSP CARDIOMYOPATHY:** **2.6% annual sustained VA (471 carriers)** — In the multinational DSP-ERADOS registry (471 DSP carriers, mean age 37.8, 65.6% female), 71 suffered sustained ventricular arrhythmias over median 4.0 years even though only 26% had baseline LVEF <50%.
+- **Primary Surveillance Source:** [Carrick et al., Eur Heart J (2024) · PMID 39011630](https://pubmed.ncbi.nlm.nih.gov/39011630/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

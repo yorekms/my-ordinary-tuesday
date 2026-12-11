@@ -55,12 +55,12 @@ One supreme rule overrides even spinal stillness. Under the 2025 Resuscitation C
 | **Strict Audit Boundaries** | NO AUTOPSY performed (no histology, toxicology, direct cord inspection, or terminal ECG) → imaging established probable severe cervical trauma; 3 m = structure height, NOT witnessed fall distance or known ladder-break sequence |
 | **Guidance Anchors** | AHA/ARC (2024): activate EMS, keep still, ZERO improvised collars; Resuscitation Council UK (2025): airway/CPR override spinal alignment in arrest; NICE NG41: CT bone + MRI if neuro signs persist; OSHA ladder inspection |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **COMBINED C1–C2 NECK FRACTURES:** **26.7% 120-day mortality in C1–C2 breaks** — In a Scottish regional CT cohort of 171 adults with upper cervical fractures (2013–2015), 26.7% with combined C1–C2 breaks died within 120 days versus 18.5% with isolated fractures, skewing older.
+- **Primary Surveillance Source:** [Riddoch et al., Cureus (2022) · PMID 36059318](https://pubmed.ncbi.nlm.nih.gov/36059318/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

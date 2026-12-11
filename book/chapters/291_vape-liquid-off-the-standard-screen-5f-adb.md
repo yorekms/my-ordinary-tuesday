@@ -54,12 +54,12 @@ Second, stop trusting unregulated labels or routine hospital immunoassays. Count
 | **The 0-for-24 Blood Detection Gap** | In Kaneko (2017), 5F-ADB led all individual compounds (24/96 = 25.0% of crashes; vomiting in 14/23 = 60.9%), yet ultra-low transient levels yielded 0/24 (0.0%) blood detections and 2/24 (8.3%) urine detections—proving why physical vape/pouch seizure + early fluoride plasma is essential |
 | **EUDA & Poison Center Clinical Standards** | European Union Drugs Agency (EUDA) Synthetic Cannabinoids Guide & America’s Poison Centers Triage Standards: lateral airway protection against emesis, calm space without prone floor restraint, zero driving/unverified vape use, and gloved product handoff for targeted LC-MS/MS |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** **23,005 U.S. ED visits / yr from supplements** — 2,154 annual U.S. hospitalizations directly attributed to dietary and herbal supplement adverse events
-- **Demographic Risk Skew:** Young adults aged 20–34 drive cardiac/arrhythmia visits from weight-loss, energy, and enhancement packets; unsupervised children account for ~21% of visits, and older adults ≥65 face high rates of pill dysphagia and drug-herb interactions.
+- **SYNTHETIC CANNABINOID POISONING:** **7,600 U.S. calls · 61 deaths (2016–2019)** — U.S. poison centers logged 7,600 synthetic cannabinoid exposures from 2016 to 2019, with 64.8% requiring medical care and 61 deaths; states with permissive cannabis laws saw 37% fewer poisonings.
+- **Primary Surveillance Source:** [Klein et al., Clin Toxicol (2022) · PMID 35942512](https://pubmed.ncbi.nlm.nih.gov/35942512/)
+- **Broader Hazard Domain (Dietary Supplements, Botanicals & Unlisted Adulterants):** 23,005 U.S. ED visits / yr from supplements ([Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267))
 - **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
-- **Epidemiology Source:** [Geller, Shehab, Budnitz et al. (New England Journal of Medicine, 2015; 373:1531–1540)](https://doi.org/10.1056/NEJMsa1504267)
 
 ### Primary Sources & Companion Links
 

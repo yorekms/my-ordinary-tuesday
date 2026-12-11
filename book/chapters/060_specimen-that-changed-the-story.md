@@ -57,12 +57,12 @@ Two practical rules survive the forensic fog. First, under NHS guidance, ordinar
 | **Discordant Specimens** | Postmortem aerobic/anaerobic blood culture: NO GROWTH; postmortem valve vegetation culture: Granulicatella adiacens (typical pathogen in 2023 Duke-ISCVID criteria); ASOT 400 IU/mL (= 400,000 IU/L; antibody history, not species ID) |
 | **Audit Boundaries** | No clinic vitals, murmur exam, premortem cultures, echo, or antibiotic name/dose/timing; natural dentition & good oral hygiene documented (portal of entry remains unknown) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **GRANULICATELLA VALVE ENDOCARDITIS:** **1.2% of 822 IE cases · 70% valve surgery** — Across 822 endocarditis cases (2004–2021), fastidious Abiotrophia and Granulicatella caused 1.2%—mean age 46, 2 of 10 blood-culture-negative until valve PCR, 70% needing surgery, and 20% 1-year mortality.
+- **Primary Surveillance Source:** [Estévez et al., Front Biosci (Elite Ed) (2022) · PMID 36137991](https://pubmed.ncbi.nlm.nih.gov/36137991/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

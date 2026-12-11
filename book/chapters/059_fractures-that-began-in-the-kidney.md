@@ -57,12 +57,12 @@ For pet owners, the survival math starts long before rubber jaw. Take a purely h
 | **Comparative Cohort** | Cortadellas et al. (2010): 41/54 (75.9%) dogs with naturally occurring CKD vs 22 healthy controls met hyperparathyroidism criteria (biological plausibility only—NOT this dog’s unmeasured PTH) |
 | **Audit Boundaries** | Subsequent bloodwork labeled only 'severe renal disease' (no numeric Cr, BUN, Ca, P, or PTH preserved); no ABG; renal bone disease does NOT automatically exclude concurrent abuse |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **FORENSIC RIB FRACTURES & ABUSE MIMICS:** **426 MVA vs. 50 abuse trauma cases compared** — Comparing 426 vehicle-trauma and 50 abuse-injured pets, bilateral rib fractures and older healing fractures strongly flagged non-accidental injury—explaining why metabolic bone mimics require full chemistry.
+- **Primary Surveillance Source:** [Intarapanich et al., J Forensic Sci (2016) · PMID 27364279](https://pubmed.ncbi.nlm.nih.gov/27364279/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Netherlands — World Bank Open Data):** Pop. 18.1M (2025) · Life expectancy 81.97 yrs · Age >=65: 20.87% · Rural: 4.06% · Unintentional poisoning: 0.08 / 100k
 
 ### Primary Sources & Companion Links
 

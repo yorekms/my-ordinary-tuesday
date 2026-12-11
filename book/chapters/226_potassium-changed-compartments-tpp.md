@@ -58,12 +58,12 @@ After discharge, remember that restored muscle strength never proves hormone exc
 | **Preserved Chart Anomalies** | Arrival ABG (pH 7.52, pCO₂ 29, HCO₃⁻ 30) internally inconsistent (retained unadjusted); negative urine drug screen ≠ all-substance exclusion; prior isotretinoin ≠ proven cause; absent family history ≠ genetic exclusion of familial periodic paralysis |
 | **135-Patient Cohort Reality** | Chang et al. (2013), Eur J Endocrinol (PMID 23939916 · PMC3789562) · Titled ‘10-year’ across Jan 2002–Dec 2012 (11 inclusive yrs), Taiwan: only 23/135 overt Wayne clinical signs; 46/135 (34.1%) identified triggers vs 89 (65.9%) none; monitored hospital glucose load in 55 triggered paralysis in only 10 (18.2%) with similar insulin responses |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (China — World Bank Open Data):** Pop. 1.41B (2025) · Life expectancy 78.02 yrs · Age >=65: 14.91% · Rural: 33.66% · Unintentional poisoning: 1.47 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **THYROTOXIC PERIODIC PARALYSIS:** **23% rebound hyperkalemia · 0.5% of hyperthyroid cases** — Over 16 years at a U.S. tertiary center, TPP affected ~0.5% of hyperthyroid patients (33 cases; 100% male, median age 28, 85% Hispanic), and 23% developed rebound hyperkalemia following potassium repletion.
+- **Primary Surveillance Source:** [Gulde et al., J Emerg Med (2023) · PMID 36710091](https://pubmed.ncbi.nlm.nih.gov/36710091/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

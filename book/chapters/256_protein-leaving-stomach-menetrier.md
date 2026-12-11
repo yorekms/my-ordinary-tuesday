@@ -60,12 +60,12 @@ Nor is cetuximab a gentle wand, because healthy skin and hair follicles rely on 
 | **2009 Foundational Clinical Trial** | Fiske WH et al. (2009), Science Translational Medicine (PMID 20368185 · PMC3638759) · Prospective, open-label, single-arm trial requiring 8 yrs to enroll 9 adults with severe refractory Ménétrier’s (>6 mo symptoms, facing gastrectomy; active CMV/H. pylori excluded). 7/9 (77.8%) completed 1-mo protocol (1 withdrew from personal concern without toxicity; 1 excluded after baseline biopsy review revealed preexisting tiny gastric cancer) |
 | **Asynchronous Clocks, Surgery Math & Cancer Limits** | Table 2 (1-mo paired n=7): mean albumin 3.04 -> 3.02 g/dL (p=0.97) despite improved quality of life and histology (do NOT merge 1-mo trial clock with 2-mo case report). 4/7 (57.1%) completers later underwent gastrectomy (post-cessation dysplasia, severe infusion reaction, or personal trade-off vs. indefinite IV therapy—NOT a uniform failure rate); 2 stopped drug in remission. NCI notes possible elevated population-level gastric cancer risk; cetuximab is NOT proved to prevent cancer |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **MÉNÉTRIER'S GASTROPATHY:** **65.0% 10-year survival · 8.9% gastric cancer** — In Mayo Clinic's cohort of 76 Ménétrier's patients (1975–2005; 59% male, mean age 56), 5- and 10-year survival fell to 72.7% and 65.0% vs. 100% in controls, with 8.9% developing gastric cancer by 10 years.
+- **Primary Surveillance Source:** [Almazar et al., Clin Gastroenterol Hepatol (2021) · PMID 32184187](https://pubmed.ncbi.nlm.nih.gov/32184187/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

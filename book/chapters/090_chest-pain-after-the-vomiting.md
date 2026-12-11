@@ -55,12 +55,12 @@ Beware statistical shortcuts when reading older Boerhaave numbers. A 2007 retros
 | **Surgery & Recovery** | Emergency primary suture repair + chest drains + feeding jejunostomy; ICU extubated <24 h (SpO₂ 100%, BP 112/72, HR 98); Day 10 barium swallow leak-free; discharged Day 12; tube out Day 30; normal Day 60 |
 | **Audit Boundaries** | Original table prints WBC 15.09 with malformed units (preserved); no ABG/lactate/CRP/cultures or CK baseline reported; 2007 retrospective abstract (34 cases, 1991–2006) 17/22 (77.3%) swallow & 4/11 CT rates reflect denominator selection & older tech |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Airway Choking, Ingested Sharps & Button-Battery Burns):** **7,032 U.S. pediatric battery ED visits / yr** — 84.7% of specified pediatric battery ED visits involve button batteries (more than 2× prior decades); thousands die from food choking annually
-- **Demographic Risk Skew:** Sharp bimodal risk: toddlers <5 years dominate lithium coin-cell, magnet, and small-part ingestions, whereas older adults ≥65–74 years account for the majority of fatal food-bolus ('café coronary') airway obstructions.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [Chandler et al. (Pediatrics, 2022; 150:e2022056709) & National Safety Council Injury Facts](https://doi.org/10.1542/peds.2022-056709)
+- **BOERHAAVE ESOPHAGEAL RUPTURE:** **216 European cases · 40% delayed >24 h · 12% fatal** — Across 23 European tertiary centers (2019–2023), 216 Boerhaave syndrome patients (70% male, median age 62) saw 40% treated past 24 hours, a median 8-day ICU and 27-day hospital stay, and 12% 90-day mortality.
+- **Primary Surveillance Source:** [Hauge et al., Br J Surg (2025) · PMID 41324551](https://pubmed.ncbi.nlm.nih.gov/41324551/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -44,7 +44,7 @@ Two statistical traps also ambush worried owners. Bennett and Reineke’s (2013)
 
 1. **REMOVE THE CAT & CALL AN ER VET NOW:** Separate your cat from the bouquet and vase water immediately, then call an emergency veterinarian even if your cat is purring, eating, and acting totally normal.
 2. **IDENTIFY THE EXACT PLANT SAFELY:** Snap a clear photo of the flowers and leaves—or seal a sample in a closed bag inside your car trunk so your cat cannot brush against pollen again en route.
-3. **SKIP HOME REMEDIES COMPLETELY:** Do NOT induce vomiting, give home fluids, or administer human diuretics. Early professional decontamination and IV fluid diuresis are the core rescue tools.
+3. **SKIP HOME REMEDIES COMPLETELY:** Do NOT induce vomiting, give home fluids, or give human diuretics. Early vet decontamination and individualized IV fluid therapy—monitoring urine output and electrolytes to prevent fluid overload (2024 IRIS/AAHA guidelines)—are the core rescue tools.
 4. **BAN TRUE LILIES FROM CAT HOMES:** Keep all Lilium and Hemerocallis species out of the house and yard permanently—high shelves do not defeat a species engineered to leap onto kitchen counters.
 
 ### Autopsy & Clinical Proof Ledger
@@ -57,12 +57,12 @@ Two statistical traps also ambush worried owners. Bennett and Reineke’s (2013)
 | **Resolution & Bounds** | Urination 6 h post-furosemide (>6 mL/kg/hr); sinus rhythm Day 2; Cr 0.9 Day 6; discharged Day 4, asymptomatic at 3 months (bounded follow-up; spontaneous recovery not excluded) |
 | **Data Transparency** | Preserved Table 1 vs. prose variances (D0 K⁺ 9.6 vs 9.36; D0 21:30 K⁺ 9.36 vs 9.49 & Na⁺ 138.4 vs 133.0); Bennett & Reineke (2013) 25/25 survival & Chawla (2013) human FST AUC 0.87 are non-prescriptive |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **TRUE LILY FELINE NEPHROTOXICITY:** **Only 27% of owners knew lilies were toxic** — In an APCC survey of 57 lily-exposed cats across 48 households, 69% of owners recognized lilies yet only 27% knew they were toxic; despite 93% getting prompt care, 5% suffered renal insufficiency and 5% were euthanized.
+- **Primary Surveillance Source:** [Slater & Gwaltney-Brant, J Am Anim Hosp Assoc (2011) · PMID 22058344](https://pubmed.ncbi.nlm.nih.gov/22058344/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

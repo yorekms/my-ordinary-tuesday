@@ -59,12 +59,12 @@ The physics requires zero conspiracy. Rotary mower blades do not snip grass like
 | **National Surveillance Scale** | Harris et al. (2018), Am J Emerg Med (PMID 29395756) · NEISS 2005–2015 (11 inclusive yrs): 934,394 estimated U.S. ED lawnmower visits (~84,944.9/yr; abstract prints 84,944); no mowing-hours denominator |
 | **Projectile Share & Boundaries** | Ejected wood/metal/glass projectiles = 3%–17% of mower injuries (blade tips >200 mph); case report notes NO mower model, NO guard defect, NO wire origin, and NO claim of operator negligence |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **LAWNMOWER EJECTED-PROJECTILE TRAUMA:** **120,613 U.S. eye injuries (2004–2023) · 77% debris** — U.S. NEISS surveillance (2004–2023) tracked 120,613 lawnmower eye injuries—99% at home, 82% male, and 77% from ejected projectiles, with eye protection documented in only 2% and bystanders hospitalized more often.
+- **Primary Surveillance Source:** [Stange & Jennissen, Am J Ophthalmol (2025) · PMID 40349815](https://pubmed.ncbi.nlm.nih.gov/40349815/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 

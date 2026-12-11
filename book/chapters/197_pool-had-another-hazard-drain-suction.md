@@ -57,12 +57,12 @@ If entrapment occurs, shout explicitly that pool equipment is trapping someone�
 | **Tour-Operator Survey** | Davison & Puntis (2003) · 42 UK firms contacted -> 24 offered pool holidays (valid denominator); only 7/24 (29.2%) ran own drain checks, 17/24 (70.8%) did not; 37.5% gave generic safety leaflets, 0% routine suction warnings |
 | **Regulatory Context** | US 2007 Virginia Graeme Baker Pool and Spa Safety Act / 16 CFR Part 1450 (US framework, not retroactive to European cases) + Sept 2026 CPSC drain-cover brand warning proving hardware degrades and requires continuous maintenance |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **POOL & SPA SUCTION ENTRAPMENT:** **11 U.S. victims (2014–2018) · 100% under age 15** — Post-mandate CPSC tracking logged 11 U.S. circulation-entrapment victims (2014–2018)—2 fatal (18%) and 9 injured—all younger than 15, split across spas (64%) and pools (36%) via hair (55%) or limb (36%) suction.
+- **Primary Surveillance Source:** [U.S. CPSC Circulation/Suction Entrapment Report (2019)](https://www.cpsc.gov/s3fs-public/2019_Circulation_Entrapment.pdf)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Italy — World Bank Open Data):** Pop. 58.9M (2025) · Life expectancy 83.95 yrs · Age >=65: 25.1% · Rural: 30.32% · Unintentional poisoning: 0.31 / 100k
 
 ### Primary Sources & Companion Links
 

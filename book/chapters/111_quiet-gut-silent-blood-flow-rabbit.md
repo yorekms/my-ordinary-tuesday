@@ -53,12 +53,12 @@ Because nobody knows a household trick that stops a rabbit's caudate liver lobe 
 | **Multi-Center Cohort** | Ozawa et al. (2022), JAVMA 260:1334–1342 (PMID 35943924; abstract scope): 82 rabbit liver lobe torsion cases (4 institutions, 2010–2020); study-frame prevalence 82/11,402 = 0.719% (0.7%); 7-day survival 50/82 = 60.98% (61%; 32 did not survive) |
 | **Audit Boundary** | No genetic PKD, cancer, or single shared cause proved; CBC (30 Jan) and chemistry (5 Feb) dates kept distinct; long-term renal follow-up recommended but not documented completed; publisher HTML states CC BY-NC-ND 4.0 (no PDF reuse notice or XML supplied) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
+- **PET RABBIT LIVER LOBE TORSION:** **40 cases (2016–2021) · 100% anorexia · 75% survived** — In an Australian series of 40 pet rabbits with liver lobe torsion (2016–2021), 100% presented with reduced appetite and 50% with a doughy stomach mimicking gut stasis; CT confirmed 100% (34/34) and 75.0% survived.
+- **Primary Surveillance Source:** [Sheen et al., Vet Rec (2022) · PMID 35841624](https://pubmed.ncbi.nlm.nih.gov/35841624/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Thailand — World Bank Open Data):** Pop. 71.6M (2025) · Life expectancy 76.56 yrs · Age >=65: 16.02% · Rural: 37.2% · Unintentional poisoning: 0.38 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

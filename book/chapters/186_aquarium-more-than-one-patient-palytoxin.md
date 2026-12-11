@@ -54,12 +54,12 @@ SA Health’s aquarium coral guidance cuts through the guesswork. Zoanthids can 
 | **Retail Trade Study** | Deeds et al. (2011), PLoS One (PMID 21483745 · PMC3070722) · Initial blind search 1/7 (14.29%) + visually targeted search 3/8 (37.5%) = 4/15 (26.67%) selected colony fraction (NOT random market prevalence); 16 genetic specimens incl. separate Virginia case (10 dual-marker, 6 single-marker) |
 | **Mechanism & Guidance** | Artigas & Gadsby (2003 abstract): palytoxin converts Na⁺/K⁺-ATPase into an open ion channel (literature mechanism, not measured in patient); SA Health undated coral guidance (checked Nov 21, 2026) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
+- **AQUARIUM PALYTOXIN AEROSOL EXPOSURE:** **171 U.S. poison-center cases · 10 ICU admissions** — U.S. National Poison Data System records (2000–2014) logged 171 inhalational and dermal palytoxin exposures, mostly at home, with 10 patients requiring intensive care admission and no fatalities.
+- **Primary Surveillance Source:** [Murphy & Charlton, Environ Toxicol Pharmacol (2017) · PMID 28843098](https://pubmed.ncbi.nlm.nih.gov/28843098/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
 
 ### Primary Sources & Companion Links
 

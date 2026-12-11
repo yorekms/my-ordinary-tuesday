@@ -58,12 +58,12 @@ After confirmation, rare-disease honesty matters just as much as consistency. Bo
 | **Long-Term Phlebotomy** | Monitored phlebotomy (>19 yrs younger sister; >6 yrs older) dropped ferritin <50 ng/mL in both; NO printed numerical hormone/cardiac follow-up to prove organ reversal; p.I281T delay & green-tea/estradiol notes are unproven speculation |
 | **Mouse Knockout Proof** | Huang FW et al. (2005), J Clin Invest (PMID 16075059 · PMC1180543) · Total Hjv knockout (Fig 1: 6 WT + 7 het + 4 KO = 17; 23.5% is chart makeup, NOT human risk): ~20× wet-tissue liver iron + low splenic iron (low hepcidin mRNA, open ferroportin)—YET zero frank cardiomyopathy, diabetes, fibrosis, or infertility |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
+- **HJV JUVENILE HEMOCHROMATOSIS:** **132 global HJV cases · 66.0% vs. 91.3% early onset** — In a systematic review of 132 HJV hemochromatosis cases (117 biallelic), early onset struck 91.30% of exon 2–3 homozygotes versus just 66.00% of exon 4 homozygotes (P=0.024), with missense hypogonadism at 72.55%.
+- **Primary Surveillance Source:** [Kong et al., Orphanet J Rare Dis (2019) · PMID 31286966](https://pubmed.ncbi.nlm.nih.gov/31286966/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Japan — World Bank Open Data):** Pop. 123.4M (2025) · Life expectancy 84.04 yrs · Age >=65: 29.99% · Rural: 7.7% · Unintentional poisoning: 0.18 / 100k
 
 ### Primary Sources & Companion Links
 

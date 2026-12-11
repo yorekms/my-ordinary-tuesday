@@ -54,12 +54,12 @@ Second, inside the mortuary and family conference room, single-environment ADD t
 | **C1–C2 Chop Vitality & 350 km Tattoo Lead** | Case 2 (40–50M buried 10–12 d under damp sand/tarpaulin): adipocere preserved clavicular scar & occipital C1–C2 chop wound with antemortem bony blood infiltration. Case 3 (50M Kerala fisherman washed ashore ~350 km away at 10–14 d): waxy adipocere preserved right forearm cross tattoo & wrist thread alongside molar-tooth DNA |
 | **U.S. NIJ 2024 Scene & Identification Standards** | National Institute of Justice — Death Investigation: A Guide for the Scene Investigator (NCJ 308955, July 2024): preserve shoreline/submerged context until scaled photography and water/air temperature logging, recover in water bags to cold storage, and verify visual/tattoo leads via dental, fingerprint, radiographic, or DNA identification |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **AQUATIC DECOMPOSITION PMI BIAS:** **663 estimated vs 349 actual ADD (n = 53 bodies)** — Across 53 submerged human autopsies in Haryana (2016–2017), applying Heaton's U.K. aquatic decomposition formula nearly doubled true thermal age—predicting a mean 663 ADD versus 349 actual ADD.
+- **Primary Surveillance Source:** [Dalal et al., J Forensic Sci (2023) · PMID 36789865](https://pubmed.ncbi.nlm.nih.gov/36789865/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
 - **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

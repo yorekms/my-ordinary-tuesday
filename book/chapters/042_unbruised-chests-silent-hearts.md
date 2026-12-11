@@ -53,12 +53,12 @@ Most humbling of all is Roger Byard’s 2023 case: a 39-year-old woman (BMI 36.9
 | **Unbruised Youth & Court** | Ep 907 ledger: Zerbo (14-yr M, 320 g heart, slit-like single-ostium interarterial RCA); Gentile (14-yr moped hit, ER LBBB missed, Day-5 700 cc tamponade, 3 mm posterior LV tear); Gao (21-yr M, BAC 0.213 g/dL, >5.1 kN elbow at end-diastole, 0.3 × 0.1 cm apical tear + vital platelet thrombus) |
 | **Audit Caveats** | Zerbo swaps football/basketball; Byard swaps post-cesarean vs. post-discharge day; Hernández-Guerra prints LLOQ 100 µg/L (for 1.00) & '200 mL' (for µL); Basilicata contradicts HTN therapy, prints 132.0 µg/mL blood COC vs. ng/g organs, and mislabels Type B 'most severe' |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
+- **EXERTIONAL ATHLETE CARDIAC DEATH:** **100% exertional in coronary anomalies** — Across 20 years of NCAA surveillance (2002–2022; 143 cardiac deaths, 1:63,682 athlete-years), every coronary-anomaly fatality struck during exertion, with Division I male basketball highest at 1:8,188.
+- **Primary Surveillance Source:** [Petek et al., Circulation (2024) · PMID 37955565](https://pubmed.ncbi.nlm.nih.gov/37955565/)
+- **Broader Hazard Domain (Sudden Cardiac Arrest, Channelopathies & Anaphylaxis):** 10.2% → 37%+ OHCA survival (overall vs. witnessed + CPR/AED) ([Cardiac Arrest Registry to Enhance Survival (CARES) National Annual Summary Report](https://mycares.net/))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
 
 ### Primary Sources & Companion Links
 

@@ -30,7 +30,7 @@ Serial bloodwork proved the oven had roared, unfolding on staggered clocks: ED p
 
 Zoom out to an organized race system and the thermodynamics look extraordinary. In a 2024 Journal of Athletic Training study of the ~11.3-kilometer Falmouth Road Race, Stearns and colleagues analyzed 180 new exertional heat stroke cases from 2012–2019 (added to 274 prior cases for 454 combined historically—never double-count them). EHS made up 180 of 419 heat-tent visits (43.0% of tent caseload, NOT a 43% race risk), and 180 out of 180 (100%) survived via rapid on-site cold-water immersion (an observational outcome, not a randomized trial; age n=167, cooling time n=59).
 
-At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember "you are not dead until you are warm and dead." On hot roads, never wait for dry skin or a thermometer before cooling a confused or seizing runner—and NEVER pour drinks into an altered victim's mouth, turning water straight into lung aspiration.
+At both thermal extremes, treat the failing brain—not the thermometer. In cold rain even above 32 °F (0 °C), watch companions for fumbling hands, slurred speech, and strange stubbornness; strip wet gear, warm the CORE first, never rub frozen limbs (which drives cold acidic limb blood back to the heart in lethal afterdrop arrhythmias), handle gently, and remember "you are not dead until you are warm and dead." On hot roads, the 2025 Society of Critical Care Medicine (SCCM) Heat Stroke Guidelines strongly endorse rapid active cooling (cold-water immersion first, or rotating ice-water-soaked towels—which cooled runners at 0.12 °C/min in a 2024 field cohort—when no tub is on hand) and explicitly recommend against antipyretics like acetaminophen or ibuprofen; apply "cool first, transport second" for exertional heatstroke at supervised venues, never wait for dry skin, and NEVER pour drinks into an altered victim’s mouth.
 
 ### RED FLAGS · WATCH THE BRAIN, NOT THE THERMOMETER — Thermal Traps at Both Ends of the Scale
 
@@ -42,7 +42,7 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 ### FIRST 60 SECONDS — FIRST 60 SECONDS · EXTREME COLD & EXERTIONAL HEAT
 *Warm the core gently in snow; cool fast without forcing drinks in heat.*
 
-1. **HEAT COLLAPSE + CONFUSION: CALL 911 & COOL FIRST:** Move to shade, strip outer gear, and start immediate cold-water immersion, ice packs, or soaked cold towels—NEVER wait for dry skin or a thermometer reading.
+1. **HEAT COLLAPSE + CONFUSION: CALL 911 & COOL FIRST:** Move to shade, strip outer gear, and start immediate cold-water immersion (or continuously rotated ice-water-soaked towels if no tub is available)—NEVER give antipyretics (2025 SCCM Guidelines) or wait for dry skin.
 2. **NEVER FORCE DRINKS IN HEAT STROKE:** Altered mental status breaks gag/swallowing reflexes—pouring water into a confused or seizing runner's mouth risks choking and aspiration.
 3. **COLD EMERGENCY: STRIP WET GEAR & WARM CORE FIRST:** Call 911, move to warm dry shelter, replace wet clothes with dry insulation, and warm chest/neck/head/groin first—NEVER rub frozen limbs (prevents fatal afterdrop arrhythmias).
 4. **HANDLE GENTLY & NEVER CALL COLD DEATH EARLY:** Move severe hypothermia victims gently to avoid cardiac arrest; if pulseless/unresponsive, begin CPR immediately—'you are not dead until you are warm and dead.'
@@ -57,12 +57,12 @@ At both thermal extremes, treat the failing brain—not the thermometer. In cold
 | **Heat Multi-Organ Clocks** | ED pH 7.24, lactate 8.06 mmol/L (<1.0 Day 2), HCO₃⁻ 14.8, K 3.37, Cr 149 µmol/L (eGFR 53 → 86 → 81); CK 247 → 3,745 U/L (15.2×); hs-TnI 0.38 → 3.87 ng/mL (3,870 ng/L) at 12 h; LVEF 60%; discharged Day 4 (pace/weather & rectal temp not reported) |
 | **Falmouth Race Cohort** | Stearns RL et al. (2024), J Athl Train 59(3):304–309 · DOI 10.4085/1062-6050-0065.23 · PMC10976335 · 180 new EHS (+274 prior = 454 total; 43.0% of 419 heat-tent visits); 180/180 (100%) survived with on-site cold-water immersion (age n=167, cooling time n=59) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **EXERTIONAL HEAT-ILLNESS ED VISITS:** **54,983 U.S. ED visits (1997–2006) · +133.5% surge** — U.S. NEISS surveillance logged an estimated 54,983 exertional heat-injury ED visits (1997–2006), jumping 133.5% over the decade; 75.5% struck during sport or exercise, 11.0% during yard work, and 47.6% in youth <=19.
+- **Primary Surveillance Source:** [Nelson et al., Am J Prev Med (2011) · PMID 21146768](https://pubmed.ncbi.nlm.nih.gov/21146768/)
+- **Broader Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** Thousands / yr U.S. heat deaths + surging ≥65 global toll ([The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

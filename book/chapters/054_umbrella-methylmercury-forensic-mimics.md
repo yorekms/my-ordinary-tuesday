@@ -53,12 +53,12 @@ Thermodynamics misfired just as dangerously in a German cell. Potente and collea
 | **Hypothermic Sepsis vs. Henßge** | Potente S et al. (2024), IJLM (10.1007/s00414-024-03193-4 · PMC11164732): 59 kg prisoner alive on CCTV at 13:23, apneic 13:28, tricuspid endocarditis, Wischnewski spots, renal HSP70 +2/+3; invalidated 37.2 °C Henßge nomogram |
 | **Elder-Abuse CT & Pediatric BHB** | Zhou Y et al. (2025, PMC12302708): 66F & 57F elder abuse, 0% rib-palpation tenderness vs. multi-stage 3D chest CT fractures. Haghandish N et al. (2026, PMC12967725): 20/512 pediatric autopsies vitreous BHB 2.0–11.86 mmol/L (#1 infection; renal vacuoles p = 0.014) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (South Africa — World Bank Open Data):** Pop. 64.7M (2025) · Life expectancy 66.31 yrs · Age >=65: 6.89% · Rural: 36.18% · Unintentional poisoning: 1.69 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **INFANT BESS SUBDURAL MIMICS:** **5.8% incidental subdurals · OR 3.68** — In 538 infant macrocephaly scans (age <=2 years), benign subarachnoid enlargement (311 cases) carried 5.8% incidental subdural collections (OR 3.68)—confirming an anatomical mimic of abusive head injury.
+- **Primary Surveillance Source:** [Tucker et al., J Neurosurg Pediatr (2016) · PMID 26942270](https://pubmed.ncbi.nlm.nih.gov/26942270/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
+- **Country Demographic Context (Germany — World Bank Open Data):** Pop. 83.5M (2025) · Life expectancy 80.79 yrs · Age >=65: 23.7% · Rural: 17.86% · Unintentional poisoning: 0.4 / 100k
 
 ### Primary Sources & Companion Links
 

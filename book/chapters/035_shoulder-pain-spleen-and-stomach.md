@@ -53,12 +53,12 @@ Mechanically, a third-ventricle colloid cyst behaves like a loose rubber sink st
 | **Colloid Cyst Report** | Alzahrani et al. (2023), Egypt J Forensic Sci · 8F admitted with intense headaches, died pre-diagnosis; 1,700 g edematous brain + PAS+ third-ventricle mucoid cyst (queried colloid vs. enterogenous cyst); vitals/imaging not reported |
 | **Shared Diagnostic Trap** | All 3 bypass textbook expectations: normal-sized spleen + 99% SpO₂, 'stomach bug' retching without vomit, and 'migraine' headache that turns off when lying down |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** **842,000 fatal falls / yr globally (WHO)** — Second-leading cause of unintentional injury mortality worldwide (after road traffic injuries at 16.7 per 100,000)
-- **Demographic Risk Skew:** Adults aged ≥60 years suffer the highest number of fatal falls in every world region, while infants <1 year face peak entanglement/positional asphyxia risk and harness workers face rapid orthostatic suspension shock.
+- **ATRAUMATIC SPLENIC RUPTURE:** **12.2% mortality across 845 global cases** — A 28-year systematic review (632 studies) traced 30.3% of atraumatic ruptures to cancer, 27.3% to infections, and 7.0% to structurally normal spleens—requiring total splenectomy in 84.1% of patients.
+- **Primary Surveillance Source:** [Renzulli et al., Br J Surg (2009) · PMID 19787754](https://pubmed.ncbi.nlm.nih.gov/19787754/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls)
 
 ### Primary Sources & Companion Links
 

@@ -57,12 +57,12 @@ Because scombroid masquerades so convincingly as IgE-mediated seafood anaphylaxi
 | **Regulatory & Traceback** | FDA CPG 540.525 histamine surveillance rules; contrasted with 2006 CDC Louisiana/Tennessee tuna traceback investigations |
 | **Clinical Distinction** | Intoxication (not permanent fish allergy); self-limited or responds to antihistamines, but airway/BP emergencies require full ER evaluation |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** **1.52 million foodborne deaths / yr globally (WHO)** — 866 million foodborne illnesses annually across biological and chemical food hazards worldwide
-- **Demographic Risk Skew:** Children under 5 carry disproportionate global mortality from foodborne toxins and dehydration, while home-fermented grains, reef fish, wild cucurbits/mushrooms, and heavy-metal cookware cluster by regional diet.
-- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
-- **Epidemiology Source:** [World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases)
+- **SCOMBROID HISTAMINE POISONING:** **35,142 est. U.S. cases/yr · 162 hospitalized** — Although U.S. outbreak surveillance captures only 28 scombroid clusters (108 cases) and 200 poison-center calls yearly, underdiagnosis-adjusted modeling estimates 35,142 annual illnesses and 162 hospitalizations.
+- **Primary Surveillance Source:** [Pennotti et al., Foodborne Pathog Dis (2013) · PMID 24093307](https://pubmed.ncbi.nlm.nih.gov/24093307/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
+- **Country Demographic Context (France — World Bank Open Data):** Pop. 68.7M (2025) · Life expectancy 82.98 yrs · Age >=65: 22.54% · Rural: 21.16% · Unintentional poisoning: 0.34 / 100k
 
 ### Primary Sources & Companion Links
 

@@ -58,12 +58,12 @@ Upstream, never trust a plump newt or a seller’s three-week-old negative PCR s
 | **Definition Shift & Gap** | Table 1: 6/20 (30%) strictly confirmed vs 9/20 (45%) including unconfirmed signals (15-point classification shift, NOT spread; abstract mentions 10—bounded by Table 1). Combining 11 + 20 = 31 collections is invalid due to overlapping 2015–2016 anonymous German sampling |
 | **2026 Biosecurity Rules** | DEFRA/APHA England (June 3, 2021; verified Nov 2026): legally notifiable disease (harmless to humans, moved by people/gear). USGS NWHC (Jan 23, 2026): report unusual deaths. Cornell Wildlife Health Lab (verified Nov 23, 2026): zero wild releases & authorized wastewater disposal |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
-- **Country Demographic Context (Spain — World Bank Open Data):** Pop. 49.4M (2025) · Life expectancy 83.89 yrs · Age >=65: 21.64% · Rural: 19.49% · Unintentional poisoning: 0.34 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
+- **BSAL CHYTRID AMPHIBIAN HOST RANGE:** **67 positive host species · 20 threatened** — A global systematic review of Bsal testing identified 67 positive amphibian species—including 20 threatened taxa—whose native ranges span 69 countries, concentrated in Salamandridae and Plethodontidae.
+- **Primary Surveillance Source:** [Castro Monzon et al., EcoHealth (2022) · PMID 36611108](https://pubmed.ncbi.nlm.nih.gov/36611108/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (United Kingdom — World Bank Open Data):** Pop. 69.5M (2025) · Life expectancy 81.39 yrs · Age >=65: 19.7% · Rural: 16.68% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 

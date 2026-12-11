@@ -55,12 +55,12 @@ Phase 2 (roughly 24 to 72 hours post-ingestion) is where the floor drops out: bo
 | **Clinical Course** | Three-stage toxidrome: (1) early GI distress (<24 h), (2) bone-marrow/cardiac/multi-organ failure (24–72 h), (3) delayed alopecia & recovery in survivors |
 | **Treatment Reality** | No routine widely stocked antidote; large volume of distribution limits hemodialysis—early recognition & decontamination are decisive |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (OTC Analgesics, Prescription Drug Traps & Toxic Alcohols):** **2,092,689 U.S. human poison exposures / yr (NPDS)** — Analgesics (10.5%), antidepressants (5.50%), and cardiovascular drugs (5.12%) lead pharmaceutical exposure classes across 2.42M encounters
-- **Demographic Risk Skew:** Children <6 years represent the highest volume of exploratory single-pill exposures, while adults ≥65 suffer ~100,000+ U.S. emergency hospitalizations/yr from polypharmacy, renal clearance shifts, and narrow-index prescriptions.
+- **AUTUMN CROCUS FORAGING POISONING:** **35% fatal across 74 accidental cases (26/74)** — Across a 20-year Slovenian series and literature review of 74 accidental Colchicum autumnale poisonings (95% mistaken for wild garlic), 35% died; early vomiting (<2 h) and elevated troponin I predicted lethal shock.
+- **Primary Surveillance Source:** [Razinger et al., Clin Toxicol (2021) · PMID 33156711](https://pubmed.ncbi.nlm.nih.gov/33156711/)
+- **Broader Hazard Domain (Foodborne Pathogens, Heat-Stable Toxins & Foraged Poisons):** 1.52 million foodborne deaths / yr globally (WHO) ([World Health Organization (WHO) Global Burden of Foodborne Diseases](https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Beuhler et al., 42nd Annual Report of America's Poison Centers NPDS (Clinical Toxicology, 2025)](https://doi.org/10.1080/15563650.2025.2571299)
 
 ### Primary Sources & Companion Links
 

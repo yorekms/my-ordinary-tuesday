@@ -56,12 +56,12 @@ On the water, U.S. NOAA public guidance (explicitly U.S. regional policy, not gl
 | **Telemetry Denominator** | 15 satellite-tagged releases (30-day window; mortality criteria = prolonged surface float or 24-hr constant bottom depth): 11 survived ≥30 days + 3 classified deaths within 6 days + 1 unknown fate = 15 → 3 ÷ 15 = 20% classified mortality (exclude 16th untagged turtle; never convert unknown to survivor; no dive-profile proof of self-recompression) |
 | **2014 Spanish Foundation** | García-Párraga D et al. (2014), Dis Aquat Organ 111(3):191–205 (PMID 25320032) · 29/67 bycaught turtles had gas embolism proved on LIVING turtles via X-ray, ultrasound & CT (ruling out rot); 13 nitrogen-dominated gas samples ALL from ONE dead turtle; hyperbaric O₂ + supportive care improved 2 turtles (n = 2 proof of concept, NOT an RCT) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **BYCAUGHT SEA TURTLE GAS EMBOLISM:** **50% estimated mortality at 65 m trawl depth** — Modeling 128 loggerhead sea turtle trawl and gillnet captures showed fatal decompression gas embolism rises directly with gear depth, reaching an estimated 50% bycatch mortality at an average 65 m trawl.
+- **Primary Surveillance Source:** [Fahlman et al., Sci Rep (2017) · PMID 28572687](https://pubmed.ncbi.nlm.nih.gov/28572687/)
+- **Broader Hazard Domain (Drowning, Submersion Hypoxia & Aquatic Entrapment):** 236,000 – 300,000 drowning deaths / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Drowning](https://www.who.int/news-room/fact-sheets/detail/drowning))
+- **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
 
 ### Primary Sources & Companion Links
 

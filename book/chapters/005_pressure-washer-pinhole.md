@@ -57,12 +57,12 @@ Now watch the denominator sleight of hand that tricks headlines every year. Beca
 | **Industrial Cohort & Denominator Audit** | Vitale et al. (2019), J Clin Med (PMID 31744068 · PMC6912633): 71 industrial grease/oil/paint cases, 20 amputations (28.2%); ≤6 h: 5/26 (19.2%) vs. >6 h: 15/45 (33.3%)—NOT 75% personal risk (15/20 is share of amputations); 42 follow-up / 34 functional scores |
 | **Audit Boundaries** | Exact machine PSI, injected fluid volume, numeric lab values, stay duration, antibiotic names/doses & follow-up dates not reported; Vitale industrial chemical rates cannot be directly transplanted onto household water injuries |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HIGH-PRESSURE INJECTION HAND TRAUMA:** **30% amputation rate across 435 hand cases** — A 1966–2003 review of 435 upper-extremity high-pressure injection cases found a 30% amputation rate—highest in fingers injected with solvents—while debridement <=6 h cut loss and steroids showed no benefit.
+- **Primary Surveillance Source:** [Hogan & Ruland, J Orthop Trauma (2006) · PMID 16891944](https://pubmed.ncbi.nlm.nih.gov/16891944/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
+- **Country Demographic Context (United States — World Bank Open Data):** Pop. 341.8M (2025) · Life expectancy 78.89 yrs · Age >=65: 18.39% · Rural: 19.81% · Unintentional poisoning: 0.53 / 100k
 
 ### Primary Sources & Companion Links
 

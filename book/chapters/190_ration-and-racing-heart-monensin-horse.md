@@ -54,12 +54,12 @@ University of Arizona, Merck Veterinary Manual, and US FDA guidance turn this bi
 | **Separate Troponin Study** | Foreman et al. (2025), Animals (PMID 39795035 · PMC11718798) · 23 cardiac horses + 12 healthy ponies (ZERO monensin cases; NO troponin in Brazil); human-origin cTnI healthy pony range 0.01–0.03 ng/mL; unknown-cause arrhythmia mare: 80.42 → 0.35 (Day 40, −99.6%) → 0.10 ng/mL (Day 60, still >0.03); prose 10× median contrast omitted due to Table AF mismatch |
 | **Prevention & Reporting** | Univ. of Arizona, Merck Vet Manual & US FDA guidance: read species labels, retain lot/purchase records, strict physical separation & dedicated scoops, zero DIY fluids, US FDA reporting tracks patterns without proving mill fault |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **EQUINE MONENSIN FEED POISONING:** **12 of 16 horses died · 60%–100% lethal** — Across three Brazilian outbreaks from calf ration containing 180 ± 20 ppm sodium monensin, equine morbidity reached 100% and farm lethality ranged from 60% to 100% (12 deaths in 16 horses).
+- **Primary Surveillance Source:** [Bezerra et al., Vet Hum Toxicol (1999) · PMID 10592947](https://pubmed.ncbi.nlm.nih.gov/10592947/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Brazil — World Bank Open Data):** Pop. 212.8M (2025) · Life expectancy 76.02 yrs · Age >=65: 11.48% · Rural: 11.82% · Unintentional poisoning: 0.14 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

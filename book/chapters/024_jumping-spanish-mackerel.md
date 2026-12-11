@@ -57,12 +57,12 @@ Cold-water diving IPE flips the rescue playbook completely upside down. Because 
 | **Diving IPE Autopsy Ledger** | 56-year-old novice diver (BMI 33), 7 °C Lake Geneva, 19.5 m at 10 min → 13-min ascent, hemoptysis, arrest (104 min CPR; 84-min pH 6.38, lactate 27 mmol/L); PMCT anterior panlobar consolidations; lungs 940 g R / 820 g L; 540 g hypertrophic heart; no drowning signs |
 | **Audit Caveats** | Mackerel: exact fish speed, organ weights, PMCT, histology & numeric moclobemide level not reported (commotio cordis excluded). IPE: NT-proBNP 132 ng/L normal from rapid death; hs-troponin T 1,319 ng/L hemolysis-confounded; pre-arrest hemoptysis & PMCT excluded CPR artifact |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Heatstroke, Hypothermia, Exertional Rhabdo & Altitude):** **Thousands / yr U.S. heat deaths + surging ≥65 global toll** — Heat-related mortality among adults aged ≥65 has climbed sharply worldwide (Lancet Countdown); CDC NVSS tracks rising multi-thousand annual U.S. heat fatalities
-- **Demographic Risk Skew:** Dual demographic curve: older adults ≥65, infants in parked vehicles, and low-canopy urban neighborhoods suffer classic heatstroke, while fit young athletes, indoor spin novices, and outdoor workers develop exertional heatstroke and rhabdomyolysis.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [The Lancet Countdown on Health and Climate Change & CDC Heat & Health Tracker (NVSS)](https://www.cdc.gov/nceh/tracking/topics/Heat.htm)
+- **BLUNT TRAUMATIC DIAPHRAGM RUPTURE:** **52.2% had splenic injury · CXR caught just 56.5%** — Across 46 blunt diaphragmatic ruptures (1995–2007), 73.9% tore the left hemidiaphragm and 52.2% involved splenic injury, yet chest X-ray was diagnostic in only 56.5% and 4.3% proved fatal.
+- **Primary Surveillance Source:** [Al-Refaie et al., Interact Cardiovasc Thorac Surg (2009) · PMID 19349291](https://pubmed.ncbi.nlm.nih.gov/19349291/)
+- **Broader Hazard Domain (Falls, Positional/Suspension Asphyxia & Occult Trauma):** 842,000 fatal falls / yr globally (WHO) ([World Health Organization (WHO) Fact Sheet: Falls](https://www.who.int/news-room/fact-sheets/detail/falls))
+- **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
 
 ### Primary Sources & Companion Links
 

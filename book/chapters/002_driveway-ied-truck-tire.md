@@ -57,12 +57,11 @@ The far deadlier misreading happens in real life when someone survives a tire bl
 | **Case 2 Autopsy** | 24-yr male repair worker (179 cm), hurled several meters at ~4:00 p.m.: right ear bleeding, left petrous skull-base fracture, intact hyoid/thyroid, hemorrhagic lungs R 1,060 g / L 1,046 g, left subdural hematoma, tox negative |
 | **Audit Boundary** | Internal text contradiction: Abstract & Case Reports place hyoid fracture in Case 1 (intact in Case 2), whereas Discussion line 193 erroneously assigns it to Case 2; PMCT, histology & Case 2 EMS interval not reported |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** **100 – 150+ U.S. workplace electrocution deaths / yr** — Majority of fatal occupational electrocutions strike non-electrical workers (NIOSH / ESFI)
-- **Demographic Risk Skew:** Construction, maintenance, and DIY operators using ungrounded transformers, wet 120–240 V circuits, or high-pressure tires/cylinders suffer heavily male-skewed working-age trauma.
-- **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/)
+- **HEAVY TRUCK TIRE BLAST TRAUMA:** **19% mortality across 763 published cases** — A pooled literature review of 763 large-tire blast patients—mostly young male mechanics injured during inflation—found 48% head/face trauma, ~25% multi-trauma, and 19% overall mortality.
+- **Primary Surveillance Source:** [Hefny et al., Injury (2009) · PMID 19054510](https://pubmed.ncbi.nlm.nih.gov/19054510/)
+- **Broader Hazard Domain (Electrical Arcs, Pressurized Vessels & Workshop Physics):** 100 – 150+ U.S. workplace electrocution deaths / yr ([CDC National Institute for Occupational Safety and Health (NIOSH) / BLS CFOI & Electrical Safety Foundation International (ESFI)](https://www.cdc.gov/niosh/electrical/))
 
 ### Primary Sources & Companion Links
 

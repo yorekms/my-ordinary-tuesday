@@ -58,12 +58,12 @@ In fragmented multi-specialty care, patients and families protect themselves thr
 | **Outcome** | Steroids tapered & ivermectin initiated once larvae identified; progressive respiratory & renal failure; life-saving measures withdrawn per patient wishes; patient died |
 | **Serology Audit (2014)** | Bisoffi et al. (2014, PLoS Negl Trop Dis, DOI 10.1371/journal.pntd.0002640): 399 archived sera across 5 tests (114 stool+, 115 unexposed, 170 exposed stool−); ≥3/5 rule caught 107/114 (93.9%, 7/114 = 6.1% missed) & reclassified 16/170 (9.4%) → 130/399 composite infected; EXPLICITLY EXCLUDED hyperinfection & disseminated disease |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **STRONGYLOIDES HYPERINFECTION:** **68.5% fatal in disseminated disease (244 cases)** — In a systematic review of 244 severe strongyloidiasis cases (1991–2011), corticosteroids triggered 67% of flares, fatality hit 60% in hyperinfection and 68.5% in disseminated disease, and microscopy confirmed 100%.
+- **Primary Surveillance Source:** [Buonfrate et al., BMC Infect Dis (2013) · PMID 23394259](https://pubmed.ncbi.nlm.nih.gov/23394259/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

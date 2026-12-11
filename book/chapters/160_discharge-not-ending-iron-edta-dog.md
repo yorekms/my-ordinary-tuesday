@@ -54,12 +54,12 @@ Prevention begins behind a latched door, keeping every bait in its original labe
 | **Paired Iron & Follow-Up Caveats** | All 16 paired serum iron checks dropped post-treatment (cannot separate excretion from tissue uptake); no delayed GI strictures observed, yet incomplete follow-up cannot prove absence; minor pre/post count mismatch (40/22 vs. 41/21) |
 | **Comparative Melbourne Series** | Lauinger et al. (2025), Aust Vet J (PMID 39551481 · 2013–2019, 73 dogs across 4 hospitals): 69/73 (94.5%) reported discharged (abstract-only; do not pool blindly with Luswanto) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Companion-Animal & Livestock Toxicología (One Medicine)):** **451,000+ animal poison exposure calls / yr (ASPCA)** — Top exposures: human OTC meds (16.5%), human foods/xylitol/grapes (16.1%), chocolate (13.6%), veterinary chews (8.6%), plants/fungi (8.1%), rodenticides (7.0%)
-- **Demographic Risk Skew:** Dogs account for ~75%–80% of poisoning calls due to rapid indiscriminate ingestion, whereas cats suffer acute species-specific metabolic sensitivity to Lilium pollen, permethrin spot-ons, minoxidil, and phenolic compounds.
+- **IRON-BASED SNAIL BAIT POISONING:** **215 iron-bait reports · 60% asymptomatic at call** — In 1,500 NPIC animal molluscicide reports (2001–2011), iron-phosphate calls jumped from 4 (2006) to 73 (2010) as metaldehyde fell from 193 to 21, with 60% (130/215) showing no clinical signs at initial call.
+- **Primary Surveillance Source:** [Buhl et al., J Am Vet Med Assoc (2013) · PMID 23600781](https://pubmed.ncbi.nlm.nih.gov/23600781/)
+- **Broader Hazard Domain (Companion-Animal & Livestock Toxicology (One Medicine)):** 451,000+ animal poison exposure calls / yr (ASPCA) ([ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center (APCC) Annual Toxicology Report (2024)](https://www.aspcapro.org/resource/top-pet-toxins)
 
 ### Primary Sources & Companion Links
 

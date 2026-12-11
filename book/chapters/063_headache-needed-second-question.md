@@ -55,12 +55,12 @@ The deadlier misconception lives outside the lab. Public health checklists from 
 | **Diagnostic Assay Math** | Binnicker et al. (2012, Clin Vaccine Immunol · PMC3535868): LFA vs. latex agglutination on 634 sera (632 routine, 2 archived) — 9/9 positive agreement (100%, 95% CI 65.5%–100%) and 624/625 negative (99.84%) |
 | **Audit Boundary** | No ward antifungal drugs, LP opening pressure, antigen titers, or exposure source recorded; CDC issues no general environmental avoidance rules (CrAg screening targets advanced untreated HIV, transplant, or heavy immunosuppression) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** **48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths)** — Nearly 1 in 5 deaths worldwide is associated with sepsis—roughly double pre-GBD global estimates
-- **Demographic Risk Skew:** Children under 5 account for 41.5% of global incident sepsis cases (20.3 million/yr), alongside a steep mortality climb in adults ≥65 and ~85% of cases occurring in low- and middle-income countries.
+- **CRYPTOCOCCAL MENINGITIS:** **194,000 global cases/yr · 75.8% fatal** — A global fungal disease audit across >120 countries (2019–2021) estimated 194,000 annual cryptococcal meningitis cases causing 147,000 deaths—ranking among the deadliest invasive mycoses worldwide.
+- **Primary Surveillance Source:** [Denning, Lancet Infect Dis (2024) · PMID 38224705](https://pubmed.ncbi.nlm.nih.gov/38224705/)
+- **Broader Hazard Domain (Sepsis, Necrotizing Infections & Fastidious Pathogens):** 48.9M cases · 11.0M deaths global sepsis toll / yr (19.7% of all deaths) ([Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7))
 - **Country Demographic Context (Australia — World Bank Open Data):** Pop. 27.6M (2025) · Life expectancy 83.05 yrs · Age >=65: 18.09% · Rural: 12.28% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [Rudd et al., Global Burden of Disease Sepsis Study (The Lancet, 2020; 395:200–211)](https://doi.org/10.1016/S0140-6736(19)32989-7)
 
 ### Primary Sources & Companion Links
 

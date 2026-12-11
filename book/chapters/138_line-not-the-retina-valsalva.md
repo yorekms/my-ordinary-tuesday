@@ -58,12 +58,12 @@ Against specialist exams, emergency POCUS logged an eye-popping 96.9% sensitivit
 | **ED POCUS Accuracy Benchmark** | Lahham et al. (2019), JAMA Netw Open (PMID 30977855 · PMC6481597) · 75 ED clinicians, 4 academic centers; 225/252 analyzed (89.29% retention; 27 excluded); RD sensitivity 96.9% (80.6–99.6%), specificity 88.1%, PPV 64.5% |
 | **Public Sight-Saving Standards** | NEI (updated Dec 4, 2024) & UK NHS (reviewed Jun 20, 2023; review overdue Jun 20, 2026): sudden floaters, flashes, or dark curtain/shadow require immediate urgent eye/ED care |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** **795,000 U.S. serious diagnostic harms / yr** — Permanent disability or death from diagnostic error across U.S. care settings; the 'Big Three' (vascular events, infections, cancers) drive ~75% of serious harms
-- **Demographic Risk Skew:** Stroke, aortic dissection, pulmonary embolism, spinal abscess, and testicular/ovarian torsion lead high-severity emergency misses, with women and racial/ethnic minorities experiencing 20%–30% higher misdiagnosis odds in acute presentations.
+- **VALSALVA HEMORRHAGIC RETINOPATHY:** **42.3% subhyaloid bleed · 20/163 to 20/22** — Across 58 Valsalva retinopathy eyes (2010–2020), lifting (34.4%), vomiting (20.6%), straining (20.6%), and coughing (17.2%) drove subhyaloid bleeds (42.3%) that improved from 20/163 to 20/22 by one year.
+- **Primary Surveillance Source:** [Rohowetz et al., Retina (2023) · PMID 36893442](https://pubmed.ncbi.nlm.nih.gov/36893442/)
+- **Broader Hazard Domain (Diagnostic Fakeouts, Vascular Dissections & Lab Artifacts):** 795,000 U.S. serious diagnostic harms / yr ([Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130))
 - **Country Demographic Context (Global / Multi-Country Clinical Record — World Bank Open Data):** Pop. 8.22B (2025) · Life expectancy 73.48 yrs · Age >=65: 10.4% · Rural: 42.17% · Unintentional poisoning: 0.75 / 100k
-- **Epidemiology Source:** [Newman-Toker et al. (BMJ Quality & Safety, 2024; 33:109–120)](https://doi.org/10.1136/bmjqs-2021-014130)
 
 ### Primary Sources & Companion Links
 

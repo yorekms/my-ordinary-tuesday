@@ -58,12 +58,12 @@ Remember the limits of speculation, too. Good dental hygiene prevents painful pe
 | **Biopsy Selection Audit** | Okada et al. (2018), J Vet Med Sci (PMID 30089737 · PMC6207529): 105 lab specimens from 100 selected pet hedgehogs (5 gave 2 samples); 63/105 (60%) neoplastic, 47/63 (74.6%) malignant—lab biopsy denominator ≠ population risk |
 | **Oral Biopsy Split** | Okada 19 oral submissions: 8 neoplastic (5 SCC, 3 fibrosarcomas) vs 11/19 (57.9%) non-neoplastic (7 suppurative inflammation, 4 hyperplasia) |
 
-### Population Scale & Open-Source Demographic Context
+### Population Scale & Hazard Surveillance Context
 
-- **Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** **Minutes – Hours surgical window in GDV, urethral block & torsion** — Companion animals share silent visceral-ischemia, airway-edema, and electrolyte physiology across 451,000+ annual vet-tox/emergency consults
-- **Demographic Risk Skew:** Gastric dilatation-volvulus strikes deep-chested dogs AND young puppies breaking breed stereotypes; urethral stones strike female cats as well as males; rabbits, ferrets, birds, reptiles, and amphibians mask fatal illness until decompensation.
-- **Country Demographic Context (Switzerland — World Bank Open Data):** Pop. 9.1M (2025) · Life expectancy 84.41 yrs · Age >=65: 20.43% · Rural: 14.27% · Unintentional poisoning: 0.12 / 100k
-- **Epidemiology Source:** [ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins)
+- **AFRICAN PYGMY HEDGEHOG MALIGNANCY:** **53% tumor prevalence · 85% malignant (n=66)** — Among 66 captive African hedgehogs necropsied at Northwest ZooPath (1994–1999), 53% (35/66) harbored 40 tumors—85% malignant, including oral SCC, at a 3.5-year median age—and three carried multiple tumor types.
+- **Primary Surveillance Source:** [Raymond & Garner, J Comp Pathol (2001) · PMID 11222009](https://pubmed.ncbi.nlm.nih.gov/11222009/)
+- **Broader Hazard Domain (Veterinary Surgical, Airway & Metabolic Emergencies):** Minutes – Hours surgical window in GDV, urethral block & torsion ([ASPCA Animal Poison Control Center & ACVECC Veterinary Emergency Literature](https://www.aspcapro.org/resource/top-pet-toxins))
+- **Country Demographic Context (Portugal — World Bank Open Data):** Pop. 10.8M (2025) · Life expectancy 82.38 yrs · Age >=65: 24.94% · Rural: 38.5% · Unintentional poisoning: 0.33 / 100k
 
 ### Primary Sources & Companion Links
 
